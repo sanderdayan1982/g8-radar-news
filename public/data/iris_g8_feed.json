@@ -3,16 +3,16 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-11-29T13:05:15.959Z",
+  "generated_at": "2026-11-29T13:06:26.911Z",
   "health": {
-    "sources_active": 34,
-    "sources_live": 34,
+    "sources_active": 24,
+    "sources_live": 24,
     "sources_cached": 0,
     "sources_total": 35,
-    "sources_empty": 1,
-    "sources_error": 0,
+    "sources_empty": 2,
+    "sources_error": 9,
     "agenda_events_count": 100,
-    "status": "DEGRADED"
+    "status": "CRITICAL"
   },
   "coverage": {
     "USD": {
@@ -24,7 +24,7 @@
       "silence": false
     },
     "EUR": {
-      "count_72h": 63,
+      "count_72h": 62,
       "count_official_45d": 237,
       "last_item_at": "2026-11-29T12:11:05.000Z",
       "hours_since_last": 0.9,
@@ -48,7 +48,7 @@
       "silence": false
     },
     "CHF": {
-      "count_72h": 81,
+      "count_72h": 80,
       "count_official_45d": 18,
       "last_item_at": "2026-11-29T02:49:23.000Z",
       "hours_since_last": 10.3,
@@ -466,7 +466,7 @@
           "lock_class": "DISCURSO",
           "title": "RBA Gov Bullock Speaks",
           "time": "2026-12-01T08:15:00.000Z",
-          "hours_until": 43.2,
+          "hours_until": 43.1,
           "retirar_limitadas": false
         }
       ],
@@ -1262,7 +1262,7 @@
       "actual": null,
       "forecast": "54.2",
       "previous": "55.3",
-      "hours_from_now": 25.7,
+      "hours_from_now": 25.6,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1427,7 +1427,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 43.2,
+      "hours_from_now": 43.1,
       "window_status": "NO_AMPLIAR",
       "lock_class": "DISCURSO",
       "lock_level": "NO_AMPLIAR",
@@ -1442,7 +1442,7 @@
       "actual": null,
       "forecast": "52.5",
       "previous": "52.2",
-      "hours_from_now": 43.2,
+      "hours_from_now": 43.1,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1472,7 +1472,7 @@
       "actual": null,
       "forecast": "49.9",
       "previous": "49.4",
-      "hours_from_now": 43.7,
+      "hours_from_now": 43.6,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -3319,7 +3319,7 @@
       "source": "BoC",
       "source_id": "boc",
       "source_type": "oficial",
-      "published_at": "2026-11-28T19:18:09.000Z",
+      "published_at": "2026-11-28T19:18:07.000Z",
       "currencies": [
         "CAD"
       ],
@@ -16777,38 +16777,6 @@
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "1ffe0737c38b7515943e227320316b5df1b25244d48e2746731e5fb8728a4feb",
-      "sha256": "1ffe0737c38b7515943e227320316b5df1b25244d48e2746731e5fb8728a4feb",
-      "title": "EUR/CHF Breakdown as Safe-Haven Demand Outweighs ECB–SNB Rate Repricing - Action Forex",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ1RvLS1NT0xEOC1QZFpjb0lZdk9FSXJLQ1hqS3h1RS12U3FOa3hjSXBBdmFyQ1AtZml4QWc5Z3RfSFhSZWh4MmplNzRBNWlXcmIwYk1TR1dMME9mWlV4TTU1VzJ5LTNBVnFaWktTVVdESF9JVUxBR0MwWWJpdWJBQ2ppaFczX0I3LW5pMEJuTmlNbTl3MHBWd2JkbV9IUTVRc0phQXVjQ054MURhQTdvYnJ1V19weDM1aElQZDM1aU84dlhaQVV6dDJXZ3JkVHdld3Nvaw?oc=5",
-      "source": "Prensa CH",
-      "source_id": "ch-press",
-      "source_type": "agencia",
-      "published_at": "2026-11-26T13:06:06.000Z",
-      "currencies": [
-        "EUR",
-        "CHF"
-      ],
-      "divisas": [
-        "EUR",
-        "CHF"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 3,
       "actual": null,
       "forecast": null,
       "previous": null,
