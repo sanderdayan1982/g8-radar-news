@@ -3,16 +3,16 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-11-30T17:27:41.447Z",
+  "generated_at": "2026-11-30T17:29:09.650Z",
   "health": {
-    "sources_active": 34,
-    "sources_live": 34,
+    "sources_active": 24,
+    "sources_live": 24,
     "sources_cached": 0,
     "sources_total": 35,
-    "sources_empty": 1,
-    "sources_error": 0,
+    "sources_empty": 2,
+    "sources_error": 9,
     "agenda_events_count": 100,
-    "status": "DEGRADED"
+    "status": "CRITICAL"
   },
   "coverage": {
     "USD": {
@@ -58,7 +58,7 @@
     "CAD": {
       "count_72h": 15,
       "count_official_45d": 9,
-      "last_item_at": "2026-11-30T16:59:56.000Z",
+      "last_item_at": "2026-11-30T16:59:52.000Z",
       "hours_since_last": 0.5,
       "hours_since_last_business": 0.5,
       "silence": false
@@ -75,8 +75,8 @@
       "count_72h": 38,
       "count_official_45d": 84,
       "last_item_at": "2026-11-30T17:13:20.000Z",
-      "hours_since_last": 0.2,
-      "hours_since_last_business": 0.2,
+      "hours_since_last": 0.3,
+      "hours_since_last_business": 0.3,
       "silence": false
     },
     "XAU": {
@@ -1303,7 +1303,7 @@
       "actual": null,
       "forecast": "2.4%",
       "previous": "2.1%",
-      "hours_from_now": 6.6,
+      "hours_from_now": 6.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1483,7 +1483,7 @@
       "actual": null,
       "forecast": "55.0",
       "previous": "55.0",
-      "hours_from_now": 15.5,
+      "hours_from_now": 15.4,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1498,7 +1498,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 15.5,
+      "hours_from_now": 15.4,
       "window_status": null,
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -2745,7 +2745,7 @@
       "source": "BoC",
       "source_id": "boc",
       "source_type": "oficial",
-      "published_at": "2026-11-30T16:59:56.000Z",
+      "published_at": "2026-11-30T16:59:52.000Z",
       "currencies": [
         "CAD"
       ],
@@ -21948,6 +21948,36 @@
       "z": null
     },
     {
+      "id": "ccebd19cf76f5344978eb18df04a802a2db7fd51536724321a99b7167d4fd3ac",
+      "sha256": "ccebd19cf76f5344978eb18df04a802a2db7fd51536724321a99b7167d4fd3ac",
+      "title": "The Bank of Japan's Semiannual Report on Currency and Monetary Control",
+      "url": "https://www.bis.org/speeches/20261126-bank-japans-semiannual-report-currency-and-monetary-control",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-11-26T00:00:00.000Z",
+      "currencies": [
+        "JPY"
+      ],
+      "divisas": [
+        "JPY"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "4be419639c71e386fac151980046bfcb890dc3c68815ce822394be81a8c281c3",
       "sha256": "4be419639c71e386fac151980046bfcb890dc3c68815ce822394be81a8c281c3",
       "title": "Considerations at the intersection of payments and tokenized markets",
@@ -22231,36 +22261,6 @@
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "USUARIO_MONEDA",
       "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "ccebd19cf76f5344978eb18df04a802a2db7fd51536724321a99b7167d4fd3ac",
-      "sha256": "ccebd19cf76f5344978eb18df04a802a2db7fd51536724321a99b7167d4fd3ac",
-      "title": "The Bank of Japan's Semiannual Report on Currency and Monetary Control",
-      "url": "https://www.bis.org/speeches/20261126-bank-japans-semiannual-report-currency-and-monetary-control",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-11-26T00:00:00.000Z",
-      "currencies": [
-        "JPY"
-      ],
-      "divisas": [
-        "JPY"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
       "actual": null,
       "forecast": null,
       "previous": null,
@@ -27122,6 +27122,33 @@
       "z": null
     },
     {
+      "id": "89ad4bfbcecdfd31bbfab2c4a16011d0d1c66ba968b6c1309d528a60fc26bd3a",
+      "sha256": "89ad4bfbcecdfd31bbfab2c4a16011d0d1c66ba968b6c1309d528a60fc26bd3a",
+      "title": "AI forecasts GDP as well as economists",
+      "url": "https://www.bis.org/speeches/20261119-ai-forecasts-gdp-well-economists",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-11-19T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "dato_macro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "6b54ab211dcecbef03fd565b251b948abb41088fcb60a7455d5a98ba83ca5598",
       "sha256": "6b54ab211dcecbef03fd565b251b948abb41088fcb60a7455d5a98ba83ca5598",
       "title": "Made in Europe",
@@ -27455,33 +27482,6 @@
       "ficha_v6": "A1 / B2",
       "mmt_lens": "REPRICING_MONETARIO",
       "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "89ad4bfbcecdfd31bbfab2c4a16011d0d1c66ba968b6c1309d528a60fc26bd3a",
-      "sha256": "89ad4bfbcecdfd31bbfab2c4a16011d0d1c66ba968b6c1309d528a60fc26bd3a",
-      "title": "AI forecasts GDP as well as economists",
-      "url": "https://www.bis.org/speeches/20261119-ai-forecasts-gdp-well-economists",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-11-19T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC",
-        "Inflacion_Empleo"
-      ],
-      "legacy_category": "dato_macro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 2,
       "actual": null,
       "forecast": null,
@@ -34589,6 +34589,36 @@
       "z": null
     },
     {
+      "id": "412a3eb979514efc9ec0142345a769183956b868a513d639713a8bd313285505",
+      "sha256": "412a3eb979514efc9ec0142345a769183956b868a513d639713a8bd313285505",
+      "title": "Cash and the digital euro - two sides of the same coin",
+      "url": "https://www.bis.org/speeches/20261112-cash-and-digital-euro-two-sides-same-coin",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-11-12T00:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "f634812a920b5549d542a2de4026fbedf17eb3dd39fce65da3f02ac50f2c4122",
       "sha256": "f634812a920b5549d542a2de4026fbedf17eb3dd39fce65da3f02ac50f2c4122",
       "title": "The Czech National Bank’s first DLT bond and the new physics of the digital koruna",
@@ -34907,36 +34937,6 @@
       "legacy_category": "otro",
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "412a3eb979514efc9ec0142345a769183956b868a513d639713a8bd313285505",
-      "sha256": "412a3eb979514efc9ec0142345a769183956b868a513d639713a8bd313285505",
-      "title": "Cash and the digital euro - two sides of the same coin",
-      "url": "https://www.bis.org/speeches/20261112-cash-and-digital-euro-two-sides-same-coin",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-11-12T00:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
       "sovereignty_mmt": "USUARIO_MONEDA",
       "impact": 2,
       "actual": null,
@@ -36932,6 +36932,32 @@
       "z": null
     },
     {
+      "id": "97c7bf0dff984db9354754815d44ceb688b875a4ce4457a06ed4dd2fce7e0725",
+      "sha256": "97c7bf0dff984db9354754815d44ceb688b875a4ce4457a06ed4dd2fce7e0725",
+      "title": "The future of FinTech",
+      "url": "https://www.bis.org/speeches/20261110-future-fintech",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-11-10T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "dce7da0e2394739bb64ad4307bdbfeff1fece92671b4f1fb6a5b64d697bf8e77",
       "sha256": "dce7da0e2394739bb64ad4307bdbfeff1fece92671b4f1fb6a5b64d697bf8e77",
       "title": "What happens to the economy as “intelligence” gets cheaper?",
@@ -37190,32 +37216,6 @@
       "sha256": "def3d62200843a03d9c4b9c1072e257cd3830359d0608e5d2e3c41ef8f57392f",
       "title": "We have kept the policy rate unchanged",
       "url": "https://www.bis.org/speeches/20261110-we-have-kept-policy-rate-unchanged",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-11-10T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "97c7bf0dff984db9354754815d44ceb688b875a4ce4457a06ed4dd2fce7e0725",
-      "sha256": "97c7bf0dff984db9354754815d44ceb688b875a4ce4457a06ed4dd2fce7e0725",
-      "title": "The future of FinTech",
-      "url": "https://www.bis.org/speeches/20261110-future-fintech",
       "source": "BIS",
       "source_id": "bis-speeches",
       "source_type": "oficial",
