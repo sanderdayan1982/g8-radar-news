@@ -3,7 +3,7 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-11-30T00:27:05.305Z",
+  "generated_at": "2026-11-30T00:32:12.483Z",
   "health": {
     "sources_active": 34,
     "sources_live": 34,
@@ -19,7 +19,7 @@
       "count_72h": 110,
       "count_official_45d": 432,
       "last_item_at": "2026-11-29T23:18:10.000Z",
-      "hours_since_last": 1.1,
+      "hours_since_last": 1.2,
       "hours_since_last_business": 0.5,
       "silence": false
     },
@@ -27,7 +27,7 @@
       "count_72h": 50,
       "count_official_45d": 238,
       "last_item_at": "2026-11-29T22:07:15.000Z",
-      "hours_since_last": 2.3,
+      "hours_since_last": 2.4,
       "hours_since_last_business": 0.5,
       "silence": false
     },
@@ -35,15 +35,15 @@
       "count_72h": 14,
       "count_official_45d": 161,
       "last_item_at": "2026-11-30T00:23:07.000Z",
-      "hours_since_last": 0.1,
-      "hours_since_last_business": 0.1,
+      "hours_since_last": 0.2,
+      "hours_since_last_business": 0.2,
       "silence": false
     },
     "JPY": {
       "count_72h": 24,
       "count_official_45d": 96,
       "last_item_at": "2026-11-29T23:50:40.000Z",
-      "hours_since_last": 0.6,
+      "hours_since_last": 0.7,
       "hours_since_last_business": 0.5,
       "silence": false
     },
@@ -59,23 +59,23 @@
       "count_72h": 12,
       "count_official_45d": 9,
       "last_item_at": "2026-11-29T20:18:14.000Z",
-      "hours_since_last": 4.1,
+      "hours_since_last": 4.2,
       "hours_since_last_business": 0.5,
       "silence": false
     },
     "AUD": {
-      "count_72h": 69,
+      "count_72h": 71,
       "count_official_45d": 113,
-      "last_item_at": "2026-11-30T00:23:07.000Z",
-      "hours_since_last": 0.1,
-      "hours_since_last_business": 0.1,
+      "last_item_at": "2026-11-30T00:30:40.000Z",
+      "hours_since_last": 0,
+      "hours_since_last_business": 0,
       "silence": false
     },
     "NZD": {
       "count_72h": 49,
       "count_official_45d": 84,
       "last_item_at": "2026-11-29T23:58:01.000Z",
-      "hours_since_last": 0.5,
+      "hours_since_last": 0.6,
       "hours_since_last_business": 0.5,
       "silence": false
     },
@@ -83,8 +83,8 @@
       "count_72h": 9,
       "count_official_45d": 0,
       "last_item_at": "2026-11-27T15:54:51.000Z",
-      "hours_since_last": 56.5,
-      "hours_since_last_business": 8.5
+      "hours_since_last": 56.6,
+      "hours_since_last_business": 8.6
     }
   },
   "risk_map": [
@@ -285,7 +285,7 @@
           "lock_class": "DISCURSO",
           "title": "BOJ Gov Ueda Speaks",
           "time": "2026-11-30T01:05:00.000Z",
-          "hours_until": 0.6,
+          "hours_until": 0.5,
           "retirar_limitadas": true
         }
       ],
@@ -460,13 +460,20 @@
     {
       "currency": "AUD",
       "risk_level": "MEDIO",
-      "lock_level": "NO_AMPLIAR",
+      "lock_level": "TIER1",
       "lock_events": [
         {
           "lock_class": "DISCURSO",
           "title": "RBA Gov Bullock Speaks",
           "time": "2026-12-01T08:15:00.000Z",
-          "hours_until": 31.8,
+          "hours_until": 31.7,
+          "retirar_limitadas": false
+        },
+        {
+          "lock_class": "TIER1_DATO",
+          "title": "GDP q/q",
+          "time": "2026-12-02T00:30:00.000Z",
+          "hours_until": 48,
           "retirar_limitadas": false
         }
       ],
@@ -501,7 +508,7 @@
       ],
       "ea4_24h": false,
       "reasons": [
-        "discurso"
+        "dato de primer nivel entre 24 y 48 h"
       ]
     },
     {
@@ -673,13 +680,13 @@
     {
       "pair": "AUDUSD",
       "risk_level": "MEDIO",
-      "lock_level": "NO_AMPLIAR",
+      "lock_level": "TIER1",
       "legs": {
         "base": "AUD",
         "quote": "USD"
       },
       "reasons": [
-        "discurso"
+        "dato de primer nivel entre 24 y 48 h"
       ]
     },
     {
@@ -744,13 +751,14 @@
     {
       "pair": "EURAUD",
       "risk_level": "MEDIO",
-      "lock_level": "NO_AMPLIAR",
+      "lock_level": "TIER1",
       "legs": {
         "base": "EUR",
         "quote": "AUD"
       },
       "reasons": [
-        "discurso"
+        "discurso",
+        "dato de primer nivel entre 24 y 48 h"
       ]
     },
     {
@@ -802,13 +810,13 @@
     {
       "pair": "GBPAUD",
       "risk_level": "MEDIO",
-      "lock_level": "NO_AMPLIAR",
+      "lock_level": "TIER1",
       "legs": {
         "base": "GBP",
         "quote": "AUD"
       },
       "reasons": [
-        "discurso"
+        "dato de primer nivel entre 24 y 48 h"
       ]
     },
     {
@@ -824,25 +832,26 @@
     {
       "pair": "AUDJPY",
       "risk_level": "MEDIO",
-      "lock_level": "NO_AMPLIAR",
+      "lock_level": "TIER1",
       "legs": {
         "base": "AUD",
         "quote": "JPY"
       },
       "reasons": [
+        "dato de primer nivel entre 24 y 48 h",
         "discurso"
       ]
     },
     {
       "pair": "AUDCHF",
       "risk_level": "MEDIO",
-      "lock_level": "NO_AMPLIAR",
+      "lock_level": "TIER1",
       "legs": {
         "base": "AUD",
         "quote": "CHF"
       },
       "reasons": [
-        "discurso"
+        "dato de primer nivel entre 24 y 48 h"
       ]
     },
     {
@@ -854,20 +863,20 @@
         "quote": "CAD"
       },
       "reasons": [
-        "discurso",
+        "dato de primer nivel entre 24 y 48 h",
         "dato de primer nivel en 24 h"
       ]
     },
     {
       "pair": "AUDNZD",
       "risk_level": "MEDIO",
-      "lock_level": "NO_AMPLIAR",
+      "lock_level": "TIER1",
       "legs": {
         "base": "AUD",
         "quote": "NZD"
       },
       "reasons": [
-        "discurso"
+        "dato de primer nivel entre 24 y 48 h"
       ]
     },
     {
@@ -962,7 +971,7 @@
       "actual": "-1.6%",
       "forecast": "2.0%",
       "previous": "2.2%",
-      "hours_from_now": -0.6,
+      "hours_from_now": -0.7,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -977,7 +986,7 @@
       "actual": "3.6%",
       "forecast": "2.7%",
       "previous": "2.3%",
-      "hours_from_now": -0.6,
+      "hours_from_now": -0.7,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1019,11 +1028,11 @@
       "title": "Company Operating Profits q/q",
       "event_at": "2026-11-30T00:30:00.000Z",
       "impact": "Low",
-      "actual": null,
+      "actual": "1.5%",
       "forecast": "1.4%",
       "previous": "1.8%",
       "hours_from_now": 0,
-      "window_status": null,
+      "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
       "retirar_limitadas": false
@@ -1038,7 +1047,7 @@
       "forecast": "0.3%",
       "previous": "0.6%",
       "hours_from_now": 0,
-      "window_status": null,
+      "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
       "retirar_limitadas": false
@@ -1053,7 +1062,7 @@
       "forecast": "0.5%",
       "previous": "0.6%",
       "hours_from_now": 0,
-      "window_status": null,
+      "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
       "retirar_limitadas": false
@@ -1067,7 +1076,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 0.6,
+      "hours_from_now": 0.5,
       "window_status": "NO_AMPLIAR",
       "lock_class": "DISCURSO",
       "lock_level": "NO_AMPLIAR",
@@ -1127,7 +1136,7 @@
       "actual": null,
       "forecast": "-0.3%",
       "previous": "-0.2%",
-      "hours_from_now": 7,
+      "hours_from_now": 6.9,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1262,7 +1271,7 @@
       "actual": null,
       "forecast": "54.2",
       "previous": "55.3",
-      "hours_from_now": 14.3,
+      "hours_from_now": 14.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1307,7 +1316,7 @@
       "actual": null,
       "forecast": "4.3%",
       "previous": "1.6%",
-      "hours_from_now": 23.4,
+      "hours_from_now": 23.3,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1322,7 +1331,7 @@
       "actual": null,
       "forecast": "2.4%",
       "previous": "2.1%",
-      "hours_from_now": 23.6,
+      "hours_from_now": 23.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1427,7 +1436,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 31.8,
+      "hours_from_now": 31.7,
       "window_status": "NO_AMPLIAR",
       "lock_class": "DISCURSO",
       "lock_level": "NO_AMPLIAR",
@@ -1442,7 +1451,7 @@
       "actual": null,
       "forecast": "52.5",
       "previous": "52.2",
-      "hours_from_now": 31.8,
+      "hours_from_now": 31.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1472,7 +1481,7 @@
       "actual": null,
       "forecast": "49.9",
       "previous": "49.4",
-      "hours_from_now": 32.3,
+      "hours_from_now": 32.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1487,7 +1496,7 @@
       "actual": null,
       "forecast": "48.0",
       "previous": "47.9",
-      "hours_from_now": 32.4,
+      "hours_from_now": 32.3,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1502,7 +1511,7 @@
       "actual": null,
       "forecast": "55.0",
       "previous": "55.0",
-      "hours_from_now": 32.5,
+      "hours_from_now": 32.4,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1517,7 +1526,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 32.5,
+      "hours_from_now": 32.4,
       "window_status": null,
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1592,7 +1601,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 36.4,
+      "hours_from_now": 36.3,
       "window_status": null,
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1622,7 +1631,7 @@
       "actual": null,
       "forecast": "54.5",
       "previous": "54.5",
-      "hours_from_now": 38.3,
+      "hours_from_now": 38.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1712,7 +1721,7 @@
       "actual": null,
       "forecast": "49.3",
       "previous": "48.5",
-      "hours_from_now": 38.7,
+      "hours_from_now": 38.6,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1727,7 +1736,7 @@
       "actual": null,
       "forecast": "15.7M",
       "previous": "15.5M",
-      "hours_from_now": 38.8,
+      "hours_from_now": 38.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1742,7 +1751,7 @@
       "actual": null,
       "forecast": null,
       "previous": "0.0%",
-      "hours_from_now": 39.4,
+      "hours_from_now": 39.3,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1772,7 +1781,7 @@
       "actual": null,
       "forecast": null,
       "previous": "-7.9%",
-      "hours_from_now": 45.3,
+      "hours_from_now": 45.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1787,7 +1796,7 @@
       "actual": null,
       "forecast": "3.5%",
       "previous": "-9.0%",
-      "hours_from_now": 45.3,
+      "hours_from_now": 45.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1802,10 +1811,25 @@
       "actual": null,
       "forecast": "-11.2%",
       "previous": "-13.6%",
-      "hours_from_now": 47.4,
+      "hours_from_now": 47.3,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
+      "retirar_limitadas": false
+    },
+    {
+      "id": "9ccee6c3ef67ca8b",
+      "currency": "AUD",
+      "title": "GDP q/q",
+      "event_at": "2026-12-02T00:30:00.000Z",
+      "impact": "High",
+      "actual": null,
+      "forecast": "0.5%",
+      "previous": "0.4%",
+      "hours_from_now": 48,
+      "window_status": "TIER1",
+      "lock_class": "TIER1_DATO",
+      "lock_level": "TIER1",
       "retirar_limitadas": false
     }
   ],
@@ -2367,6 +2391,66 @@
     }
   },
   "items": [
+    {
+      "id": "92ffdee423cdeb62584eb22a145ef4d0ae484b8e4e7e3511dd72994e65c416d4",
+      "sha256": "92ffdee423cdeb62584eb22a145ef4d0ae484b8e4e7e3511dd72994e65c416d4",
+      "title": "AUSTRALIAN GROSS COMPANY PROFITS ACTUAL 1.5% (FORECAST 1.4%, PREVIOUS 1.8%) $MACRO",
+      "url": "https://t.me/FinancialJuice/150098",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-11-30T00:30:40.000Z",
+      "currencies": [
+        "AUD"
+      ],
+      "divisas": [
+        "AUD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "A5",
+      "mmt_lens": "EXPANSION_REAL_A5",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": "1.5%",
+      "forecast": "1.4%",
+      "previous": "1.8%",
+      "calendar_title": "Company Operating Profits q/q",
+      "z": 0.7
+    },
+    {
+      "id": "e4edf21897b66be50b4bd393fa1dc9460418dcec5ef56241526caff0289813e5",
+      "sha256": "e4edf21897b66be50b4bd393fa1dc9460418dcec5ef56241526caff0289813e5",
+      "title": "AUSTRALIAN BUSINESS INVENTORIES ACTUAL 0.4% (FORECAST -0.3%, PREVIOUS -0.2%) $MACRO",
+      "url": "https://t.me/FinancialJuice/150097",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-11-30T00:30:39.000Z",
+      "currencies": [
+        "AUD"
+      ],
+      "divisas": [
+        "AUD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "A5",
+      "mmt_lens": "EXPANSION_REAL_A5",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": "0.4%",
+      "forecast": "-0.3%",
+      "previous": "-0.2%",
+      "calendar_title": null,
+      "z": 4.7
+    },
     {
       "id": "0de7645efd756646fdb0cb1aceae7c858d081d0a8eb6c1054ba81e34eab9ebd6",
       "sha256": "0de7645efd756646fdb0cb1aceae7c858d081d0a8eb6c1054ba81e34eab9ebd6",
