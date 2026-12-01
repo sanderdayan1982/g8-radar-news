@@ -3,14 +3,14 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-01T08:06:06.731Z",
+  "generated_at": "2026-12-01T08:07:10.875Z",
   "health": {
-    "sources_active": 32,
-    "sources_live": 32,
+    "sources_active": 33,
+    "sources_live": 33,
     "sources_cached": 0,
     "sources_total": 35,
     "sources_empty": 2,
-    "sources_error": 1,
+    "sources_error": 0,
     "agenda_events_count": 101,
     "status": "DEGRADED"
   },
@@ -19,8 +19,8 @@
       "count_72h": 174,
       "count_official_45d": 451,
       "last_item_at": "2026-12-01T08:04:04.000Z",
-      "hours_since_last": 0,
-      "hours_since_last_business": 0,
+      "hours_since_last": 0.1,
+      "hours_since_last_business": 0.1,
       "silence": false
     },
     "EUR": {
@@ -171,7 +171,7 @@
           "lock_class": "DISCURSO",
           "title": "ECB President Lagarde Speaks",
           "time": "2026-12-02T08:40:00.000Z",
-          "hours_until": 24.6,
+          "hours_until": 24.5,
           "retirar_limitadas": false
         }
       ],
@@ -1649,7 +1649,7 @@
       "actual": null,
       "forecast": "49.3",
       "previous": "48.5",
-      "hours_from_now": 7.1,
+      "hours_from_now": 7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1829,7 +1829,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 24.6,
+      "hours_from_now": 24.5,
       "window_status": "NO_AMPLIAR",
       "lock_class": "DISCURSO",
       "lock_level": "NO_AMPLIAR",
@@ -20567,36 +20567,6 @@
       "z": null
     },
     {
-      "id": "e6afcd565f10efae02adbc7e7449fdb1804caa76a0a4b530a2a11c3d64078bd0",
-      "sha256": "e6afcd565f10efae02adbc7e7449fdb1804caa76a0a4b530a2a11c3d64078bd0",
-      "title": "RBA AI Risk Speech: Cyber Agents and Cloud (Nov 30) - explainx.ai",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZE1NNnNrMXlYeWZ2TnljVXdKbm1QSS14Unp3MkVrM0tlM0hLMFlpUmR6bnFfVXhRbVdmY2FUTmtJMl9FamRrdVlZRGhfUjVfWHhOMmtBYUV5c3dtdjFPRkN2LV9QUWhRVG1xS2NVY25pbmI3dTVqR0l1c0lNemNyQ3dtWl9SX29UMVI3TEpHb1QzWHc?oc=5",
-      "source": "Prensa AU",
-      "source_id": "au-press",
-      "source_type": "agencia",
-      "published_at": "2026-11-30T00:00:00.000Z",
-      "currencies": [
-        "AUD"
-      ],
-      "divisas": [
-        "AUD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "4b16c6c35d7dc7dd5be92df080b310e346e2f8d73549959063814f8f902254cb",
       "sha256": "4b16c6c35d7dc7dd5be92df080b310e346e2f8d73549959063814f8f902254cb",
       "title": "Convert 5 FF (Falcon Finance) to CHF (Swiss Franc) - Bybit",
@@ -20620,6 +20590,36 @@
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "e6afcd565f10efae02adbc7e7449fdb1804caa76a0a4b530a2a11c3d64078bd0",
+      "sha256": "e6afcd565f10efae02adbc7e7449fdb1804caa76a0a4b530a2a11c3d64078bd0",
+      "title": "RBA AI Risk Speech: Cyber Agents and Cloud (Nov 30) - explainx.ai",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQZE1NNnNrMXlYeWZ2TnljVXdKbm1QSS14Unp3MkVrM0tlM0hLMFlpUmR6bnFfVXhRbVdmY2FUTmtJMl9FamRrdVlZRGhfUjVfWHhOMmtBYUV5c3dtdjFPRkN2LV9QUWhRVG1xS2NVY25pbmI3dTVqR0l1c0lNemNyQ3dtWl9SX29UMVI3TEpHb1QzWHc?oc=5",
+      "source": "Prensa AU",
+      "source_id": "au-press",
+      "source_type": "agencia",
+      "published_at": "2026-11-30T00:00:00.000Z",
+      "currencies": [
+        "AUD"
+      ],
+      "divisas": [
+        "AUD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
       "actual": null,
       "forecast": null,
       "previous": null,
