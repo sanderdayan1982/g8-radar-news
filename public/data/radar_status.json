@@ -1,14 +1,14 @@
 {
   "schema": "radar-status/v1",
-  "last_check_at": "2026-12-01T08:01:45.759Z",
-  "feed_generated_at": "2026-12-01T08:01:45.708Z",
+  "last_check_at": "2026-12-01T08:02:50.151Z",
+  "feed_generated_at": "2026-12-01T08:02:50.100Z",
   "wrote_full_feed": true,
-  "new_items": 2,
+  "new_items": 3,
   "sources": {
-    "ok": 30,
+    "ok": 33,
     "cached": 0,
     "empty": 2,
-    "error": 3,
+    "error": 0,
     "total": 35
   },
   "failing_sources": [
@@ -17,35 +17,14 @@
       "status": "empty_feed",
       "last_error": "HTTP null con 0 titulares extraídos",
       "last_success_at": "2026-12-01T04:49:10.919Z",
-      "consecutive_failures": 41
+      "consecutive_failures": 42
     },
     {
       "id": "snb-bills",
       "status": "empty_feed",
       "last_error": "HTTP 200 con 0 titulares extraídos",
       "last_success_at": "2026-11-13T16:57:08.173Z",
-      "consecutive_failures": 4848
-    },
-    {
-      "id": "eurostat",
-      "status": "error",
-      "last_error": "HTTP 429",
-      "last_success_at": "2026-12-01T07:56:39.465Z",
-      "consecutive_failures": 1
-    },
-    {
-      "id": "nz-press",
-      "status": "error",
-      "last_error": "HTTP 429",
-      "last_success_at": "2026-12-01T07:56:39.465Z",
-      "consecutive_failures": 1
-    },
-    {
-      "id": "ch-press",
-      "status": "error",
-      "last_error": "HTTP 429",
-      "last_success_at": "2026-12-01T07:56:39.465Z",
-      "consecutive_failures": 1
+      "consecutive_failures": 4849
     }
   ],
   "calendar_events": 101,
