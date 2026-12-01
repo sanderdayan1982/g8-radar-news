@@ -3,20 +3,20 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-01T20:59:04.660Z",
+  "generated_at": "2026-12-01T20:59:57.421Z",
   "health": {
-    "sources_active": 34,
-    "sources_live": 34,
+    "sources_active": 33,
+    "sources_live": 33,
     "sources_cached": 0,
     "sources_total": 35,
-    "sources_empty": 1,
+    "sources_empty": 2,
     "sources_error": 0,
     "agenda_events_count": 101,
     "status": "DEGRADED"
   },
   "coverage": {
     "USD": {
-      "count_72h": 249,
+      "count_72h": 250,
       "count_official_45d": 466,
       "last_item_at": "2026-12-01T20:41:15.000Z",
       "hours_since_last": 0.3,
@@ -35,8 +35,8 @@
       "count_72h": 68,
       "count_official_45d": 187,
       "last_item_at": "2026-12-01T19:38:29.000Z",
-      "hours_since_last": 1.3,
-      "hours_since_last_business": 1.3,
+      "hours_since_last": 1.4,
+      "hours_since_last_business": 1.4,
       "silence": false
     },
     "JPY": {
@@ -48,7 +48,7 @@
       "silence": false
     },
     "CHF": {
-      "count_72h": 82,
+      "count_72h": 84,
       "count_official_45d": 18,
       "last_item_at": "2026-12-01T20:41:15.000Z",
       "hours_since_last": 0.3,
@@ -58,7 +58,7 @@
     "CAD": {
       "count_72h": 22,
       "count_official_45d": 10,
-      "last_item_at": "2026-12-01T20:05:52.000Z",
+      "last_item_at": "2026-12-01T20:08:38.000Z",
       "hours_since_last": 0.9,
       "hours_since_last_business": 0.9,
       "silence": false
@@ -1857,7 +1857,7 @@
       "event_at": "2026-12-02T15:30:00.000Z",
       "impact": "Low",
       "actual": null,
-      "forecast": "0.3M",
+      "forecast": "1.0M",
       "previous": "1.1M",
       "hours_from_now": 18.5,
       "window_status": null,
@@ -2082,7 +2082,7 @@
       "event_at": "2026-12-03T13:30:00.000Z",
       "impact": "Low",
       "actual": null,
-      "forecast": "190K",
+      "forecast": "192K",
       "previous": "189K",
       "hours_from_now": 40.5,
       "window_status": null,
@@ -2097,7 +2097,7 @@
       "event_at": "2026-12-03T14:45:00.000Z",
       "impact": "Low",
       "actual": null,
-      "forecast": "54.8",
+      "forecast": "54.7",
       "previous": "54.7",
       "hours_from_now": 41.8,
       "window_status": null,
@@ -2142,7 +2142,7 @@
       "event_at": "2026-12-03T15:30:00.000Z",
       "impact": "Low",
       "actual": null,
-      "forecast": null,
+      "forecast": "-21B",
       "previous": "-24B",
       "hours_from_now": 42.5,
       "window_status": null,
@@ -3014,6 +3014,36 @@
       "z": null
     },
     {
+      "id": "759f892c8fcb458a73d6738f01bd0bed661e7490e8c50959bccd320f1e807088",
+      "sha256": "759f892c8fcb458a73d6738f01bd0bed661e7490e8c50959bccd320f1e807088",
+      "title": "Bank of Canada announces finalists for the twelfth annual Governor’s Challenge",
+      "url": "https://www.bankofcanada.ca/2026/12/bank-canada-announces-finalists-twelfth-annual-governors-challenge/",
+      "source": "BoC",
+      "source_id": "boc",
+      "source_type": "oficial",
+      "published_at": "2026-12-01T20:08:38.000Z",
+      "currencies": [
+        "CAD"
+      ],
+      "divisas": [
+        "CAD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "114a5b09ec7110b22396059c7ee3bf45b8adc1d6fdc24c89f56cf33af2427f2c",
       "sha256": "114a5b09ec7110b22396059c7ee3bf45b8adc1d6fdc24c89f56cf33af2427f2c",
       "title": "Saudi Defense Minister post on X: Saudi Arabia and Qatar sign agreement for defense cooperation",
@@ -3033,36 +3063,6 @@
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "759f892c8fcb458a73d6738f01bd0bed661e7490e8c50959bccd320f1e807088",
-      "sha256": "759f892c8fcb458a73d6738f01bd0bed661e7490e8c50959bccd320f1e807088",
-      "title": "Bank of Canada announces finalists for the twelfth annual Governor’s Challenge",
-      "url": "https://www.bankofcanada.ca/2026/12/bank-canada-announces-finalists-twelfth-annual-governors-challenge/",
-      "source": "BoC",
-      "source_id": "boc",
-      "source_type": "oficial",
-      "published_at": "2026-12-01T20:05:52.000Z",
-      "currencies": [
-        "CAD"
-      ],
-      "divisas": [
-        "CAD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
       "actual": null,
       "forecast": null,
       "previous": null,
@@ -4870,20 +4870,16 @@
       "z": null
     },
     {
-      "id": "465a084a0bc80a18c83f3bd93c3400010582af6c3096cae1919e9bd97e0a307c",
-      "sha256": "465a084a0bc80a18c83f3bd93c3400010582af6c3096cae1919e9bd97e0a307c",
-      "title": "'Get on with it': Transport advocates back tunnel for second Auckland harbour crossing - Newstalk ZB",
-      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOZ2dETFBEeDdqaGxkVVpIUmk2ZlloZzJQMW5meERhRjZlODd6QmpzeVU5MlR1RVAzQTVTWGtSclJkRmpNWkZGMzVOZDcyYnNLX3F1ZG1DazJyM0k1dmR1MEtpUkgwMkptcTJSZUExZERyN1VqSzY5VG52bDZTbEZpWmpBdVpWLWg2MnFmZ01qbVI1VzkwYWtvdFhxaFJmUVZJYUZOektpWUV4TEZPdlJObTM5Z01jVm9YZC1QcFRmalRKSjdyaTF5M1F4QWh6b2xVcVEyZ1FJaWNlOGtXSEZ5UmRWbkF6MzVzcW5FaU9wS2pYck5lS0NjOENDeVRzalduNXNnQ1dyVFJBc1pSQzljaHROSDB4MHBUSHFSZHhoUVg3eW5TLUg4?oc=5",
-      "source": "Prensa NZ",
-      "source_id": "nz-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-01T17:06:47.000Z",
-      "currencies": [
-        "NZD"
-      ],
-      "divisas": [
-        "NZD"
-      ],
+      "id": "7662cf8ee911b3d7523371d059e3426dcd57faaa14b40b738d084ed6d2a2a6ec",
+      "sha256": "7662cf8ee911b3d7523371d059e3426dcd57faaa14b40b738d084ed6d2a2a6ec",
+      "title": "CoreWeave CFO: Based on the current business trajectory we expect to be adjusted net income positive in the first half of 2028 as well as for full year 2028 $CRWV",
+      "url": "https://t.me/FinancialJuice/150566",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-01T17:06:36.000Z",
+      "currencies": [],
+      "divisas": [],
       "category": "BC",
       "categories": [
         "BC"
@@ -4900,16 +4896,20 @@
       "z": null
     },
     {
-      "id": "7662cf8ee911b3d7523371d059e3426dcd57faaa14b40b738d084ed6d2a2a6ec",
-      "sha256": "7662cf8ee911b3d7523371d059e3426dcd57faaa14b40b738d084ed6d2a2a6ec",
-      "title": "CoreWeave CFO: Based on the current business trajectory we expect to be adjusted net income positive in the first half of 2028 as well as for full year 2028 $CRWV",
-      "url": "https://t.me/FinancialJuice/150566",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-01T17:06:36.000Z",
-      "currencies": [],
-      "divisas": [],
+      "id": "465a084a0bc80a18c83f3bd93c3400010582af6c3096cae1919e9bd97e0a307c",
+      "sha256": "465a084a0bc80a18c83f3bd93c3400010582af6c3096cae1919e9bd97e0a307c",
+      "title": "'Get on with it': Transport advocates back tunnel for second Auckland harbour crossing - Newstalk ZB",
+      "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxOZ2dETFBEeDdqaGxkVVpIUmk2ZlloZzJQMW5meERhRjZlODd6QmpzeVU5MlR1RVAzQTVTWGtSclJkRmpNWkZGMzVOZDcyYnNLX3F1ZG1DazJyM0k1dmR1MEtpUkgwMkptcTJSZUExZERyN1VqSzY5VG52bDZTbEZpWmpBdVpWLWg2MnFmZ01qbVI1VzkwYWtvdFhxaFJmUVZJYUZOektpWUV4TEZPdlJObTM5Z01jVm9YZC1QcFRmalRKSjdyaTF5M1F4QWh6b2xVcVEyZ1FJaWNlOGtXSEZ5UmRWbkF6MzVzcW5FaU9wS2pYck5lS0NjOENDeVRzalduNXNnQ1dyVFJBc1pSQzljaHROSDB4MHBUSHFSZHhoUVg3eW5TLUg4?oc=5",
+      "source": "Prensa NZ",
+      "source_id": "nz-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-01T17:04:00.000Z",
+      "currencies": [
+        "NZD"
+      ],
+      "divisas": [
+        "NZD"
+      ],
       "category": "BC",
       "categories": [
         "BC"
@@ -11802,6 +11802,38 @@
       "z": null
     },
     {
+      "id": "7ea8821561da5f72cd84a9fab9df70806cbc0ca7df9a49cd02a7297b29244977",
+      "sha256": "7ea8821561da5f72cd84a9fab9df70806cbc0ca7df9a49cd02a7297b29244977",
+      "title": "SN BioScience seeks special listing, advances US fast-track lung cancer drug into Phase 2 - 머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1PeldYX1hfT0RiSjd1amYyTUNLbjdfaFpKX2NqNGlWWUN3R21oQTBtLVFqTEZKdVh0Tkd4MG9pVHRCSWJWaloyeHB0Rk1fOGYtbkhZcFBHbVZYaldwYnh5UzFobzh1YzRKUko0dmRB?oc=5",
+      "source": "Prensa CH",
+      "source_id": "ch-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-01T06:47:20.000Z",
+      "currencies": [
+        "USD",
+        "CHF"
+      ],
+      "divisas": [
+        "USD",
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "92e0a0b286248c9566e6623965e39c8dbada6061a9493cac01f01f2711a07f11",
       "sha256": "92e0a0b286248c9566e6623965e39c8dbada6061a9493cac01f01f2711a07f11",
       "title": "SN BioScience Takes on Special Listing Challenge… \"US Fast-Track Lung Cancer Treatment in Phase 2 Trials\" - 머니투데이",
@@ -13952,36 +13984,6 @@
       "previous": "42.65",
       "calendar_title": null,
       "z": 0.1
-    },
-    {
-      "id": "c9eda17c4e9b5fe34dc937776daf66dc9bce16f8deb3bae07c5750bf08684180",
-      "sha256": "c9eda17c4e9b5fe34dc937776daf66dc9bce16f8deb3bae07c5750bf08684180",
-      "title": "Convert 1 CHF (Swiss Franc) to HMSTR (Hamster Kombat) - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHcnpXcUx2Mk9ucUZtNlRKNzBfTGNmbkVOOVNtcXRZQl8ySmpWWWVDeko2OWdmSUV0b0RERUVkYXZtSjVzRVRKcklqM1FDMFVndWZUMGk4Y18zU1ly?oc=5",
-      "source": "Prensa CH",
-      "source_id": "ch-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-01T00:00:00.000Z",
-      "currencies": [
-        "CHF"
-      ],
-      "divisas": [
-        "CHF"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
     },
     {
       "id": "4b16c6c35d7dc7dd5be92df080b310e346e2f8d73549959063814f8f902254cb",
@@ -22693,6 +22695,36 @@
       "z": null
     },
     {
+      "id": "d24b75c7366752d2a5d7edcb65434f487a200af9fd785144cf758a1443a3caad",
+      "sha256": "d24b75c7366752d2a5d7edcb65434f487a200af9fd785144cf758a1443a3caad",
+      "title": "Convert 1 CHF (Swiss Franc) to ETH (Ethereum) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBBcGFBMWxoMVBuTVVRcS01d0FIR2JHb29ZNzN5UlNxUjFlMXBYd3lsS2Q0YXJUbDczQm5ESVRNSk8zUkh5OGY4S1Ntc2tiUGlZRk44UVRYNA?oc=5",
+      "source": "Prensa CH",
+      "source_id": "ch-press",
+      "source_type": "agencia",
+      "published_at": "2026-11-30T11:01:09.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "d9f501a087e4168c6c2382683cc0b43bf54aa408b772ab764c1f4a02e7806d74",
       "sha256": "d9f501a087e4168c6c2382683cc0b43bf54aa408b772ab764c1f4a02e7806d74",
       "title": "Foreign Exchange Intervention Operations (October 29, 2026 – November 26, 2026) : Ministry of Finance - 財務省",
@@ -23514,14 +23546,14 @@
       "z": null
     },
     {
-      "id": "956f26b8c614b7c9ce6cf2af4aac3aae0205a256d6f21cde4454da322a1a2580",
-      "sha256": "956f26b8c614b7c9ce6cf2af4aac3aae0205a256d6f21cde4454da322a1a2580",
+      "id": "e4cb4b509d30175624299965dc488170d56647ef5100d7217fcef83a09648e88",
+      "sha256": "e4cb4b509d30175624299965dc488170d56647ef5100d7217fcef83a09648e88",
       "title": "Zydus Lifesciences gains 2% on inking deal to acquire Swiss-based Sintetica - Business Standard",
-      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNOElvNm9rcC1HN3dpcGFuTGN2Zm1nQ2FSOVNJRUtHU3JKckVXVmNqOUE4VzhpX21xbEdsSnlrdnAwSTZCbWRzZ1pkdnFjdmpIRnBwcEhDTldVZVI1am04bjY4NV81Rk9NdHdkVGdGN0V1TkpwRmJnbWpHVWcwMWVQcmdjZkpXeEVUM1REMTVLS28xbm5mdjZaVUdkQ1FVYTk4eXRrZXAzRExyZmtnY3pEd1p4X0VET3lBVXR6RDllNm1lTTBucnQ0YUdVR0JOWEJX0gHWAUFVX3lxTE5RRjltY3JlNGctQ1p5UFdzbDJIM1FpZGplcFo4RzdsYV9zNGg1MHFEeXFFWGxGemllay1VQWtEd0JweE5hSFFvNWk1N01fdW9mQWNhejFCWTFYTmZVVmpIbzV1QjRfZ2s5OGNCOGVPZFd2anpTWWw4Um9zNHhoTFZqcVZkMzRGb3NpNUlUbW4xZ3IxRS1CMWhkUjFYZDZiUGhJQUZ5RWJ3NFlNa0tYZkVnY1p4ejJFNTJtbTZxMjJESjFJZFdTQzZoMmdCWUhlWFVkN2NzYnc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxONVo4bnRxNmpFWlBvVzVuUk9od3UtUFNSYk9xNDRmU09KQUJibWxOYlBkNDZtTGtIazFvMDN5UmVfd0hYQVl3OFhMZXZJQklpZG1IVzYtMzhlclFSZnNIdnNtVDRkUmVvdlA3UG0tZ2RMMVg1RXJCQklGYW5lTFBpRGY3NWI2eWtucy1nUjJCUGNOWHptNnN5cjltOTFKc0FvOGVSWkVZa0lBRmVQYklPcmM2Q2ZRZUlSNnBjeUdjelVfeTVjY29mTjVHb1c3YUk0NklCWDFNTknSAd4BQVVfeXFMUHBubzNsdEZGWTgzbkNMcnNicF9peFhBTmVNeDVxblV6Nk52cDJjdWFET29LZDR5V3NOMEpBcWJKdUFVYTQzODdVN1h3MHF2b01UTGVMU2dWRFJUTDNkSGNGcHRZeldPbDdEaEtlc29nVk43aGVvVmNHWVVzNEJoTlRxbWF6OGlxU1FlV1NrZWZrbC1qLVBDR21MZF9vZldvWGdvMDd5NFJyNVhpME50VDhPT1FWVHhqLUp6cWlTV2Y0aURmMjdDWTVuQzQ4MTZOZHRNaUxUeXoxUnFoTDZR?oc=5",
       "source": "Prensa CH",
       "source_id": "ch-press",
       "source_type": "agencia",
-      "published_at": "2026-11-30T09:18:09.000Z",
+      "published_at": "2026-11-30T09:18:33.000Z",
       "currencies": [
         "CHF"
       ],
@@ -23933,19 +23965,19 @@
       "z": null
     },
     {
-      "id": "43c310426d597e3bd67010d984045de8164b62322275e31e47fc497a328f20c4",
-      "sha256": "43c310426d597e3bd67010d984045de8164b62322275e31e47fc497a328f20c4",
-      "title": "US stocks set to rise at open as tech rebound continues",
-      "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
-      "source": "FT",
-      "source_id": "ft-markets",
+      "id": "f8928963178c7f9ab863041c1ab8fb2eab0eaa5b14d66268ffb3969168ceec68",
+      "sha256": "f8928963178c7f9ab863041c1ab8fb2eab0eaa5b14d66268ffb3969168ceec68",
+      "title": "Swiss Franc remains depressed as Swiss economy contracts in Q3 | FXStreet - شبكة تواصل الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hR2E5UXNXY3VkdjV0MmhEb0cta1dmYjZ1dkd5OUI1WDNCZ2RqZHFzWG91OXA3WGt1Z2J3Mm5QWkVsZm9nYlRsV2xuY3pOOG1Rbkgw?oc=5",
+      "source": "Prensa CH",
+      "source_id": "ch-press",
       "source_type": "agencia",
-      "published_at": "2026-11-30T08:41:24.000Z",
+      "published_at": "2026-11-30T08:46:02.000Z",
       "currencies": [
-        "USD"
+        "CHF"
       ],
       "divisas": [
-        "USD"
+        "CHF"
       ],
       "category": "BC",
       "categories": [
@@ -23963,19 +23995,19 @@
       "z": null
     },
     {
-      "id": "a79bfefc870f27ae8e4e3b787bb03ccc52814ff86f4a262a605be5c9f9b04dab",
-      "sha256": "a79bfefc870f27ae8e4e3b787bb03ccc52814ff86f4a262a605be5c9f9b04dab",
-      "title": "Swiss Franc remains depressed as Swiss economy contracts in Q3 - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaG15Y0IzbFAyT3pTem43MUZtMzROOURNbktEdGlsVDRZaFY5b3NURXNuRmU4M1c5X2l4d2xobW5BRjRMcWJGbGRfUEI3OGRxUDlTa1huNFEzUnc3YXNMQUhQQjhrRVYzamtZZ0tZZnl6U0JZSzMxU2lVcnFyc3NBeVdaQ1V0cXo0b2xROUtsTW9qd0VqQUlZdGJCT1laYk1aU0lXME9VOVE?oc=5",
-      "source": "Prensa CH",
-      "source_id": "ch-press",
+      "id": "43c310426d597e3bd67010d984045de8164b62322275e31e47fc497a328f20c4",
+      "sha256": "43c310426d597e3bd67010d984045de8164b62322275e31e47fc497a328f20c4",
+      "title": "US stocks set to rise at open as tech rebound continues",
+      "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
+      "source": "FT",
+      "source_id": "ft-markets",
       "source_type": "agencia",
-      "published_at": "2026-11-30T08:35:06.000Z",
+      "published_at": "2026-11-30T08:41:24.000Z",
       "currencies": [
-        "CHF"
+        "USD"
       ],
       "divisas": [
-        "CHF"
+        "USD"
       ],
       "category": "BC",
       "categories": [
@@ -25165,10 +25197,10 @@
       "z": null
     },
     {
-      "id": "7eaca5cb8c73e4b8128f437537ca4bc0032703ad2a524c1e4a81b96eea787cbe",
-      "sha256": "7eaca5cb8c73e4b8128f437537ca4bc0032703ad2a524c1e4a81b96eea787cbe",
-      "title": "Australia shares ends at two-week high; RBA's Bullock in focus - Investify",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMnBXMS1tMUYzRGk4Nm85ZEtJRjM4RnV4T1Q5cnRsNjlpbXJuV2VxSWNRbkl6WFh2THZ1czBVbFdfcXZaZ0didnUxYm5sQnVUOWN4RzFMMUpvSnNYR1RCRHlwZkZ1d1JWWERGMmhTek50TGpNWkQ5WTFNZzFUbkZnMjRjYWZLNEFPM3YycXlGMFY5WFFiRE5UV3BsZWdLMllXR2NYNEhFVQ?oc=5",
+      "id": "ecbfdd722a300ba840fcfb73ceea56596e16556d4cab2343fcab713ba39f74b3",
+      "sha256": "ecbfdd722a300ba840fcfb73ceea56596e16556d4cab2343fcab713ba39f74b3",
+      "title": "Australia shares ends at two-week high; RBA's Bullock in focus - Business Recorder",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRGthaVFrX3VzS3YxckQ0bklwRnJLN2lNajZuTXE0cjRpbjBNb2dtMEViVnAzaHNtMVZMQjBSUHUxMFY0QmJBUWhqdDE5NzFWSU5WVjBDdEJxTmlhekhidUJmUGU0aFFIT2RVSWxkaGZHb3lfMVZxcTkxUW1xejh2cWtKbkVsZjdWZTd5TFZ6QUpNcWh2TDRDWWdBWGxvYVY2c1HSAVZBVV95cUxPaXZ3NlRVa0dzeW1DY25pYUU0THV4SHVDQ3M4TWhWM1cxSXltc2ptMlpyV0lxdU4yWUdvTjNpenlBYlA2elRTNm9Mcm9uRTREakNLTHJjdw?oc=5",
       "source": "Prensa AU",
       "source_id": "au-press",
       "source_type": "agencia",
@@ -25195,10 +25227,10 @@
       "z": null
     },
     {
-      "id": "ecbfdd722a300ba840fcfb73ceea56596e16556d4cab2343fcab713ba39f74b3",
-      "sha256": "ecbfdd722a300ba840fcfb73ceea56596e16556d4cab2343fcab713ba39f74b3",
-      "title": "Australia shares ends at two-week high; RBA's Bullock in focus - Business Recorder",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRGthaVFrX3VzS3YxckQ0bklwRnJLN2lNajZuTXE0cjRpbjBNb2dtMEViVnAzaHNtMVZMQjBSUHUxMFY0QmJBUWhqdDE5NzFWSU5WVjBDdEJxTmlhekhidUJmUGU0aFFIT2RVSWxkaGZHb3lfMVZxcTkxUW1xejh2cWtKbkVsZjdWZTd5TFZ6QUpNcWh2TDRDWWdBWGxvYVY2c1HSAVZBVV95cUxPaXZ3NlRVa0dzeW1DY25pYUU0THV4SHVDQ3M4TWhWM1cxSXltc2ptMlpyV0lxdU4yWUdvTjNpenlBYlA2elRTNm9Mcm9uRTREakNLTHJjdw?oc=5",
+      "id": "7eaca5cb8c73e4b8128f437537ca4bc0032703ad2a524c1e4a81b96eea787cbe",
+      "sha256": "7eaca5cb8c73e4b8128f437537ca4bc0032703ad2a524c1e4a81b96eea787cbe",
+      "title": "Australia shares ends at two-week high; RBA's Bullock in focus - Investify",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNMnBXMS1tMUYzRGk4Nm85ZEtJRjM4RnV4T1Q5cnRsNjlpbXJuV2VxSWNRbkl6WFh2THZ1czBVbFdfcXZaZ0didnUxYm5sQnVUOWN4RzFMMUpvSnNYR1RCRHlwZkZ1d1JWWERGMmhTek50TGpNWkQ5WTFNZzFUbkZnMjRjYWZLNEFPM3YycXlGMFY5WFFiRE5UV3BsZWdLMllXR2NYNEhFVQ?oc=5",
       "source": "Prensa AU",
       "source_id": "au-press",
       "source_type": "agencia",
@@ -27756,10 +27788,10 @@
       "z": null
     },
     {
-      "id": "a8997c0b774455ea29b2f3e51640397b4d18cada17083a9438691e2799a3fbcb",
-      "sha256": "a8997c0b774455ea29b2f3e51640397b4d18cada17083a9438691e2799a3fbcb",
-      "title": "Operational Risk to Australian Financial System Rising, RBA Says - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOXVlQy0tUE16QlFxdUZaSmV2ZEVLVUQxaGVLeEZ5SldSZzBjdDhrVFBhaUFHTFhScVQ0eVNJYkZhcnFkZkVSX3ZpWWNoam1JRGFFb2JEZE9nelYtbzlYR1o4SWFzb1RRVGFWZFJ4RmdURDdKQXNGS1RTVlJOZnZjdGJBRXE3WW50dHZVUGNlZGljYUxTTVZ5dGtyN1Q3UmNKSUh4WEVMRmNYRTAtMXc?oc=5",
+      "id": "d44fbccc916c190f51f23e4c4852e65bcc5c728d9339a5105b44f00f28db03e6",
+      "sha256": "d44fbccc916c190f51f23e4c4852e65bcc5c728d9339a5105b44f00f28db03e6",
+      "title": "Operational Risk to Australian Financial System Rising, RBA Says - Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM19vdk9UUDZjMkktSFRna0p5ZVA4dWtKcjk0VnNqN0FqVWtUdUFobDBTZUVVRTRfYkhVaHJRcEZrYTVSM2IzUmx5ejhBYm9UVFczb2wybDZJSVVoYjRfOHBLVUJxRUFKMXc4bmI4dGxrVUpsajgwTjVCUzlBZ2pBR01ubWdXQUwwU29XVWJkNTZOS1dvQ3BwTS1ZVjBhaHNqOEx1UDNmTFRLNThpdUVudDYtbUM?oc=5",
       "source": "Prensa AU",
       "source_id": "au-press",
       "source_type": "agencia",
@@ -27786,10 +27818,10 @@
       "z": null
     },
     {
-      "id": "d44fbccc916c190f51f23e4c4852e65bcc5c728d9339a5105b44f00f28db03e6",
-      "sha256": "d44fbccc916c190f51f23e4c4852e65bcc5c728d9339a5105b44f00f28db03e6",
-      "title": "Operational Risk to Australian Financial System Rising, RBA Says - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPM19vdk9UUDZjMkktSFRna0p5ZVA4dWtKcjk0VnNqN0FqVWtUdUFobDBTZUVVRTRfYkhVaHJRcEZrYTVSM2IzUmx5ejhBYm9UVFczb2wybDZJSVVoYjRfOHBLVUJxRUFKMXc4bmI4dGxrVUpsajgwTjVCUzlBZ2pBR01ubWdXQUwwU29XVWJkNTZOS1dvQ3BwTS1ZVjBhaHNqOEx1UDNmTFRLNThpdUVudDYtbUM?oc=5",
+      "id": "a8997c0b774455ea29b2f3e51640397b4d18cada17083a9438691e2799a3fbcb",
+      "sha256": "a8997c0b774455ea29b2f3e51640397b4d18cada17083a9438691e2799a3fbcb",
+      "title": "Operational Risk to Australian Financial System Rising, RBA Says - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOOXVlQy0tUE16QlFxdUZaSmV2ZEVLVUQxaGVLeEZ5SldSZzBjdDhrVFBhaUFHTFhScVQ0eVNJYkZhcnFkZkVSX3ZpWWNoam1JRGFFb2JEZE9nelYtbzlYR1o4SWFzb1RRVGFWZFJ4RmdURDdKQXNGS1RTVlJOZnZjdGJBRXE3WW50dHZVUGNlZGljYUxTTVZ5dGtyN1Q3UmNKSUh4WEVMRmNYRTAtMXc?oc=5",
       "source": "Prensa AU",
       "source_id": "au-press",
       "source_type": "agencia",
@@ -29723,6 +29755,36 @@
       "actual": "57.0",
       "forecast": null,
       "previous": "52.5",
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "c9eda17c4e9b5fe34dc937776daf66dc9bce16f8deb3bae07c5750bf08684180",
+      "sha256": "c9eda17c4e9b5fe34dc937776daf66dc9bce16f8deb3bae07c5750bf08684180",
+      "title": "Convert 1 CHF (Swiss Franc) to HMSTR (Hamster Kombat) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHcnpXcUx2Mk9ucUZtNlRKNzBfTGNmbkVOOVNtcXRZQl8ySmpWWWVDeko2OWdmSUV0b0RERUVkYXZtSjVzRVRKcklqM1FDMFVndWZUMGk4Y18zU1ly?oc=5",
+      "source": "Prensa CH",
+      "source_id": "ch-press",
+      "source_type": "agencia",
+      "published_at": "2026-11-30T00:00:00.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
       "calendar_title": null,
       "z": null
     },
@@ -35199,42 +35261,10 @@
       "z": null
     },
     {
-      "id": "a98cede32cfdd1af7831b651216c12dcf7e2b3e835e65705f05c3a7cdb312147",
-      "sha256": "a98cede32cfdd1af7831b651216c12dcf7e2b3e835e65705f05c3a7cdb312147",
-      "title": "Cookies information - Office for National Statistics",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uUGtNYi1WaFpoYXpIeVdHaGt2NWpRODFKbnZSekFSRUprWE9VTkVPVFdXWFdTTVFxUUZXTnNZVkVOLTNsdlEtenpoSEVoWTJCX3BZMnhLb0ljMTg?oc=5",
-      "source": "HM Treasury / ONS",
-      "source_id": "uk-ons-hmt",
-      "source_type": "oficial",
-      "published_at": "2026-11-25T08:00:00.000Z",
-      "currencies": [
-        "GBP",
-        "USD"
-      ],
-      "divisas": [
-        "GBP",
-        "USD"
-      ],
-      "category": "Fiscal",
-      "categories": [
-        "Fiscal"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "039ac2a4c6de2255f5fd6c1697fad0add98c8dc419e0b47c3d0507f6544044a3",
-      "sha256": "039ac2a4c6de2255f5fd6c1697fad0add98c8dc419e0b47c3d0507f6544044a3",
-      "title": "Domestic abuse prevalence and victim characteristics - Office for National Statistics",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQkNsMkJua0Q1cTVpNGp3amVMbTNTRjFsRzRLNm9zVWxQVlc2R19qY2JnQWhRNDZyWkVNVm5zZmFxQVlOeXFSMXA4bGVaY2M5NmFBckg0T2VLd1p6Z0lURUdBOU82TVIzcFgtam9YZElrbFVhbktlalpTOXA1SHpseEw0SGlDcGozZ3oxWmVOX1V4VTZoT1dmbFdRYVZlZ0JoTTF5SEVmbTJNckpyNzkyT1JqMXNsQ1U1VWU3cDdFUzQtdE9lNUNDMHBrVi1VSV8yS05HVg?oc=5",
+      "id": "0b3becf4275cc36c7fe72713277cc512d5484b6e509e25931ded932d1d4b2374",
+      "sha256": "0b3becf4275cc36c7fe72713277cc512d5484b6e509e25931ded932d1d4b2374",
+      "title": "Domestic abuse in England and Wales – Data tool - Office for National Statistics",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWk5LYXY2TUdSMFNwdXZLdm9kQzVFcnJpd1JsODZTTlF4V0pkaWgzQWFEWVRMWnRCQ0tiekR3eTRuN3N1bmtPSmtWRVZRdVJRUENnZzNjSjdieE1xSFdlOUxfUzYwWGNidk5ZMmF4THMxY3pROHdydmNOZE5OaHJHLWE2VU9JSlpxX3dQRkE0X1MzekJZMEtOb3dPYmk0ekNKeEtRemFNeGEzcllyaGl2SDM4MWZWdw?oc=5",
       "source": "HM Treasury / ONS",
       "source_id": "uk-ons-hmt",
       "source_type": "oficial",
@@ -35295,10 +35325,42 @@
       "z": null
     },
     {
-      "id": "0b3becf4275cc36c7fe72713277cc512d5484b6e509e25931ded932d1d4b2374",
-      "sha256": "0b3becf4275cc36c7fe72713277cc512d5484b6e509e25931ded932d1d4b2374",
-      "title": "Domestic abuse in England and Wales – Data tool - Office for National Statistics",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWk5LYXY2TUdSMFNwdXZLdm9kQzVFcnJpd1JsODZTTlF4V0pkaWgzQWFEWVRMWnRCQ0tiekR3eTRuN3N1bmtPSmtWRVZRdVJRUENnZzNjSjdieE1xSFdlOUxfUzYwWGNidk5ZMmF4THMxY3pROHdydmNOZE5OaHJHLWE2VU9JSlpxX3dQRkE0X1MzekJZMEtOb3dPYmk0ekNKeEtRemFNeGEzcllyaGl2SDM4MWZWdw?oc=5",
+      "id": "a98cede32cfdd1af7831b651216c12dcf7e2b3e835e65705f05c3a7cdb312147",
+      "sha256": "a98cede32cfdd1af7831b651216c12dcf7e2b3e835e65705f05c3a7cdb312147",
+      "title": "Cookies information - Office for National Statistics",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9uUGtNYi1WaFpoYXpIeVdHaGt2NWpRODFKbnZSekFSRUprWE9VTkVPVFdXWFdTTVFxUUZXTnNZVkVOLTNsdlEtenpoSEVoWTJCX3BZMnhLb0ljMTg?oc=5",
+      "source": "HM Treasury / ONS",
+      "source_id": "uk-ons-hmt",
+      "source_type": "oficial",
+      "published_at": "2026-11-25T08:00:00.000Z",
+      "currencies": [
+        "GBP",
+        "USD"
+      ],
+      "divisas": [
+        "GBP",
+        "USD"
+      ],
+      "category": "Fiscal",
+      "categories": [
+        "Fiscal"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "039ac2a4c6de2255f5fd6c1697fad0add98c8dc419e0b47c3d0507f6544044a3",
+      "sha256": "039ac2a4c6de2255f5fd6c1697fad0add98c8dc419e0b47c3d0507f6544044a3",
+      "title": "Domestic abuse prevalence and victim characteristics - Office for National Statistics",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQkNsMkJua0Q1cTVpNGp3amVMbTNTRjFsRzRLNm9zVWxQVlc2R19qY2JnQWhRNDZyWkVNVm5zZmFxQVlOeXFSMXA4bGVaY2M5NmFBckg0T2VLd1p6Z0lURUdBOU82TVIzcFgtam9YZElrbFVhbktlalpTOXA1SHpseEw0SGlDcGozZ3oxWmVOX1V4VTZoT1dmbFdRYVZlZ0JoTTF5SEVmbTJNckpyNzkyT1JqMXNsQ1U1VWU3cDdFUzQtdE9lNUNDMHBrVi1VSV8yS05HVg?oc=5",
       "source": "HM Treasury / ONS",
       "source_id": "uk-ons-hmt",
       "source_type": "oficial",
@@ -36494,10 +36556,10 @@
       "z": null
     },
     {
-      "id": "75e1c7469b2732a79fed1347d089913c76a8e4497e0724cf3af017fb32a09895",
-      "sha256": "75e1c7469b2732a79fed1347d089913c76a8e4497e0724cf3af017fb32a09895",
-      "title": "[une_rt_m] Unemployment by sex and age - monthly data - European Commission",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQV19fRTE2MF8wMVhNa3hUS05WLTcyWkRGZjFCWXRMYTd0WnU3WXI5Yk9ObjJXZWpJRkoxXy1tZ3MtSHdMZmxDZHRSNlNtV05QRlZGNnhNcTEzZnRzdlBQVGxhQXZjckVJQjZQZzN1MTlPVTZ5dzFfckM1OWpudXJIamlFc3pqRnMwVnBjcVhtYksyVDdPVF96VA?oc=5",
+      "id": "71bb20e9b6f715b9271990bab539e3741197ea42ecb788c15df5f138442d8924",
+      "sha256": "71bb20e9b6f715b9271990bab539e3741197ea42ecb788c15df5f138442d8924",
+      "title": "[nama_10_a10] Gross value added and income by main industry (NACE Rev.2 ) - annual data - European Commission",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdTlET3JCSHprTVFqdWxoYmI0T0RuVEhQX2gwWXlQTkt5b09LejU1emN1ZkY2cEE0UVgtenFMVmNpbEMxWjVzY004NDB3eE9aTnJEZXB3MXpGQjN1M2pmeU44UTUwV3d5d0g0U0JFUFRRclVoVUlVRkRkVnU3c3VYMEtGVTF3cWd0UkNuVFo2QndVT0NsQ0dKWmtFRQ?oc=5",
       "source": "Eurostat",
       "source_id": "eurostat",
       "source_type": "oficial",
@@ -36508,9 +36570,9 @@
       "divisas": [
         "EUR"
       ],
-      "category": "Inflacion_Empleo",
+      "category": "BC",
       "categories": [
-        "Inflacion_Empleo"
+        "BC"
       ],
       "legacy_category": "otro",
       "ficha_v6": null,
@@ -36581,36 +36643,6 @@
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "71bb20e9b6f715b9271990bab539e3741197ea42ecb788c15df5f138442d8924",
-      "sha256": "71bb20e9b6f715b9271990bab539e3741197ea42ecb788c15df5f138442d8924",
-      "title": "[nama_10_a10] Gross value added and income by main industry (NACE Rev.2 ) - annual data - European Commission",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdTlET3JCSHprTVFqdWxoYmI0T0RuVEhQX2gwWXlQTkt5b09LejU1emN1ZkY2cEE0UVgtenFMVmNpbEMxWjVzY004NDB3eE9aTnJEZXB3MXpGQjN1M2pmeU44UTUwV3d5d0g0U0JFUFRRclVoVUlVRkRkVnU3c3VYMEtGVTF3cWd0UkNuVFo2QndVT0NsQ0dKWmtFRQ?oc=5",
-      "source": "Eurostat",
-      "source_id": "eurostat",
-      "source_type": "oficial",
-      "published_at": "2026-11-24T08:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "USUARIO_MONEDA",
       "impact": 2,
       "actual": null,
       "forecast": null,
@@ -38975,10 +39007,10 @@
       "z": null
     },
     {
-      "id": "edb2b8dcb59e28d3c317f6bac448ae6d3d106a42a12283134df42b5a89a177ed",
-      "sha256": "edb2b8dcb59e28d3c317f6bac448ae6d3d106a42a12283134df42b5a89a177ed",
-      "title": "Business insights and impact on the UK economy: 19 November 2026 - Office for National Statistics",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYlpmU0lXaXBJOG50QnBxX0E4ZGpBSXBNb3lnOXZSSGhPUy1OQ01kaE5weGt0dC1MYmZpYl9HekNWZHNTWXZVaUhSMmJzYUNLZWxnai1qNExkYldzcThidGlDUEZQRVAxeG4zSC16QTJSWWNJbFoxVlVFZGx6TnliZ1M5SkIzRk45enM4WjJtdHpOM0V4MlBCcXZGN0lPcThnamZOMTFUV0N3SE5Da25zbnVyMmY1N1lWNzA0OFJCMHg3VnM3aVRLVUpXQ1Y3M0ZkRV82SQ?oc=5",
+      "id": "a95ae2009eb312efde14756e838c9af614f6f997ae7778086ff071e89593512d",
+      "sha256": "a95ae2009eb312efde14756e838c9af614f6f997ae7778086ff071e89593512d",
+      "title": "Monthly Direct Debit failure rate and average transaction amount - Office for National Statistics",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPLUJ1NVk1UTBBT0t2V3J0bEViTnJDYXVHTVYwUGlHY0drZDhuN0Q0UTZuSFdzM09aZW8zNWRmVF9WMWVSaGhDOE41X0g3bXhoeHpTQjlQR1d0QlhIalhheEU2UEY1aFBldUItYURXd3hScEhJRGcydy1nUGVTeDg4ZWlZbzdOUlpwM3MzR3VjMTlKdzR0RDhPTU91UENYNDVocHpPNUlhbFBPV0lNbHduWUJKR0xkMVluR3VzbTVOV2FTeGNrc25yZzVWR1RfUQ?oc=5",
       "source": "HM Treasury / ONS",
       "source_id": "uk-ons-hmt",
       "source_type": "oficial",
@@ -39136,10 +39168,10 @@
       "z": null
     },
     {
-      "id": "a95ae2009eb312efde14756e838c9af614f6f997ae7778086ff071e89593512d",
-      "sha256": "a95ae2009eb312efde14756e838c9af614f6f997ae7778086ff071e89593512d",
-      "title": "Monthly Direct Debit failure rate and average transaction amount - Office for National Statistics",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPLUJ1NVk1UTBBT0t2V3J0bEViTnJDYXVHTVYwUGlHY0drZDhuN0Q0UTZuSFdzM09aZW8zNWRmVF9WMWVSaGhDOE41X0g3bXhoeHpTQjlQR1d0QlhIalhheEU2UEY1aFBldUItYURXd3hScEhJRGcydy1nUGVTeDg4ZWlZbzdOUlpwM3MzR3VjMTlKdzR0RDhPTU91UENYNDVocHpPNUlhbFBPV0lNbHduWUJKR0xkMVluR3VzbTVOV2FTeGNrc25yZzVWR1RfUQ?oc=5",
+      "id": "edb2b8dcb59e28d3c317f6bac448ae6d3d106a42a12283134df42b5a89a177ed",
+      "sha256": "edb2b8dcb59e28d3c317f6bac448ae6d3d106a42a12283134df42b5a89a177ed",
+      "title": "Business insights and impact on the UK economy: 19 November 2026 - Office for National Statistics",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPYlpmU0lXaXBJOG50QnBxX0E4ZGpBSXBNb3lnOXZSSGhPUy1OQ01kaE5weGt0dC1MYmZpYl9HekNWZHNTWXZVaUhSMmJzYUNLZWxnai1qNExkYldzcThidGlDUEZQRVAxeG4zSC16QTJSWWNJbFoxVlVFZGx6TnliZ1M5SkIzRk45enM4WjJtdHpOM0V4MlBCcXZGN0lPcThnamZOMTFUV0N3SE5Da25zbnVyMmY1N1lWNzA0OFJCMHg3VnM3aVRLVUpXQ1Y3M0ZkRV82SQ?oc=5",
       "source": "HM Treasury / ONS",
       "source_id": "uk-ons-hmt",
       "source_type": "oficial",
@@ -39978,6 +40010,36 @@
       "z": null
     },
     {
+      "id": "7243e09b27b12a208a625de782bd4cfd6df0f8eee1025083aa40dd084dc4166c",
+      "sha256": "7243e09b27b12a208a625de782bd4cfd6df0f8eee1025083aa40dd084dc4166c",
+      "title": "[une_rt_m] Unemployment by sex and age - monthly data - European Commission",
+      "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxPbjVyVm10OHB1Nkl1WXJva2JCd0hlZTJaSUR1UTFoSGhsUkZGaGVjdlgxeDNhVTlDdEpfS1h1SmtkMU02Z0Z5UWt6bkZTcGh4YVBQWWo5QmNKVnhLY0E5UHlLLXVlTW9nMnFhdzVEWEx4Y09PWVhuZGF4VXViQktteWdyZElNS21maExISkdnRU5Qcl8wYzhmQnNsRWMySHpYWmlhcThTZU5wR25oZmhXak5jbGxDeWJpNFNkS3QzUDFrTk1SUE9WRmlkb1UzX0hpTkRjck1SZ2pDbWw1UmNYbnZiODRxNm1fNzU2WUdrVFZOUkYyV0FQUVg2a3pVUmVwWGVDQi1selRhX3cya0R0WXo4UUNlcDg2TUJRdzFQZ3ZLOGtuU1E?oc=5",
+      "source": "Eurostat",
+      "source_id": "eurostat",
+      "source_type": "oficial",
+      "published_at": "2026-11-18T14:41:27.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "5394aaede52578f03c3bfdde6f7c92bd6c3e64f647a946f8aa863895d252b401",
       "sha256": "5394aaede52578f03c3bfdde6f7c92bd6c3e64f647a946f8aa863895d252b401",
       "title": "All data related to Private rent and house prices, UK: November 2026 - Office for National Statistics",
@@ -40197,10 +40259,10 @@
       "z": null
     },
     {
-      "id": "7f3122472d6e446f16ddc320e03af0575a752f5fa1e170a6bfe83bd3a3e333ee",
-      "sha256": "7f3122472d6e446f16ddc320e03af0575a752f5fa1e170a6bfe83bd3a3e333ee",
-      "title": "Annual inflation up to 4.0% in the euro area - European Commission",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aVWxKTTRTNVZoYlg0ZkhIWGF3Mm4zTUF1OURSbEZJd19nWTNpZ0JYNDNFSlNyTVhKNGdOa1hZNURnSGUwOU9SbkZwVkFhZ0NoblpJZzU1aFhTa2F1ZVN0Tnp0SFpGb2QtdXRUZFRQeWkyMmNtMEdIOUlLaXo4TGc?oc=5",
+      "id": "76d253e5546ca7682eb064bc52506b03c76334b8dca7fc1c56de080e318ac70a",
+      "sha256": "76d253e5546ca7682eb064bc52506b03c76334b8dca7fc1c56de080e318ac70a",
+      "title": "[fdms_avgdgp] Output gap relative to potential GDP - webgate.ec.europa.eu",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLTFRNFFfdmxSM0NLYi1NSUNqa3VJOFF5NjZhSWltUlhlNjB6SDU2UDJhMFU1ekpPbDhGNzBXeWliVkxpd29seWdiYzZtYncxQ0E3Ym43NVdqVkRzekpfRnFKR3lSZmx3dzFHSE9Xc0tHMjFQdndQTlpVdjkwcWt4RDZKM1lVc3NmTDNRUnMwOVktUXZzbklvaVcxNmt0dE8xTW5rTnJnb2JKckU5X1pWT21vZzM?oc=5",
       "source": "Eurostat",
       "source_id": "eurostat",
       "source_type": "oficial",
@@ -40215,37 +40277,7 @@
       "categories": [
         "Inflacion_Empleo"
       ],
-      "legacy_category": "otro",
-      "ficha_v6": "C2",
-      "mmt_lens": "INFLATION_PRINT",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "3d8d347eadaabb6ae673b21ac3271de85429dc2a3af2e6d7375baf3f3b1459d7",
-      "sha256": "3d8d347eadaabb6ae673b21ac3271de85429dc2a3af2e6d7375baf3f3b1459d7",
-      "title": "European Statistical Monitor: November edition - European Commission",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBsQm9DVkxXdndGVEtGcU0tVkE0T3hGenpTSy1CQTYzVk1sb1dVR2RuTWVPZm9vMTFfeXVsYU82bnU0M2RYY2hMU1FkRlBDRUtHWndTVW9mT3k1eWJZQlJfUnhnZS13aERsYVV6YTgybWxROE44b2ZhdDFNekZvdw?oc=5",
-      "source": "Eurostat",
-      "source_id": "eurostat",
-      "source_type": "oficial",
-      "published_at": "2026-11-18T08:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
+      "legacy_category": "dato_macro",
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "USUARIO_MONEDA",
@@ -40543,197 +40575,6 @@
       "ficha_v6": "C2",
       "mmt_lens": "INFLATION_PRINT",
       "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "ec8ac75d4d2b02c9958676a8e564c04ebc3eab805ddc0125ab0c8a9b00886a6f",
-      "sha256": "ec8ac75d4d2b02c9958676a8e564c04ebc3eab805ddc0125ab0c8a9b00886a6f",
-      "title": "Wage Price Index, Australia, September 2026 - Australian Bureau of Statistics",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcUl0bHMxM1cxNWNwNllSdlJFUmxXMk9Nd0hOcVNOSFdZSzRGSXkwUTU1ZE1PZEZlUnhYZFZnUXhSUDJNUjgzR0FvV2tZcy04OV9rLU5iS3B0TkhWQ09HbWpLU0t6RFFDeG9hWEZTdjdaV1Fhb2Vkcy1oNVBLWEs0M0gta3dEMi1tQUdxOWVfbWxlV2ZCUTdoQmtGMGI5S2FxTHBfa0hqQ0tjTlRNZ1E5LQ?oc=5",
-      "source": "ABS / Australian Treasury",
-      "source_id": "au-abs-treasury",
-      "source_type": "oficial",
-      "published_at": "2026-11-18T08:00:00.000Z",
-      "currencies": [
-        "AUD",
-        "USD"
-      ],
-      "divisas": [
-        "AUD",
-        "USD"
-      ],
-      "category": "Inflacion_Empleo",
-      "categories": [
-        "Inflacion_Empleo",
-        "Fiscal"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "1e9ff8974d8183e8cb0c85120db33daa051a1f2f2849cfd83b313c05e0bcfd58",
-      "sha256": "1e9ff8974d8183e8cb0c85120db33daa051a1f2f2849cfd83b313c05e0bcfd58",
-      "title": "Strengthening the annual superannuation performance test - Treasury.gov.au",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOekdqSkI2SGFGd0dlUDdmOVgyMWFmcGpUYXBhSVVKSTduMXBpM29pVnd4WkxFNTZORVlZNEZBa1gwVmZwc25CQzV0dzdnbWF6WnNvckt2UTRaR2FiQ21sMm9mTXlQNnpBaWY1NTdwckdUcTBvTnlsMkxCMC0ya3F5SXVwMGRTS0lSdmtZTlBpTTd4T1IzVzlETml4ZzFqcWZBYTJUdlVLZmVEVUVPZlB5cHpFMk01NXdYdHU2SmtHQ3hFZ0d4b3Zoak1tcnk?oc=5",
-      "source": "ABS / Australian Treasury",
-      "source_id": "au-abs-treasury",
-      "source_type": "oficial",
-      "published_at": "2026-11-18T08:00:00.000Z",
-      "currencies": [
-        "USD",
-        "AUD"
-      ],
-      "divisas": [
-        "USD",
-        "AUD"
-      ],
-      "category": "Fiscal",
-      "categories": [
-        "Fiscal"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "A12 / B10 / C3",
-      "mmt_lens": "FLUJO_FISCAL_NFA",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "c00d642543fa64332efa0f252d828e4a779ab2616a7de65c74d1a6f9330b9a44",
-      "sha256": "c00d642543fa64332efa0f252d828e4a779ab2616a7de65c74d1a6f9330b9a44",
-      "title": "Keynote address to Association of Superannuation Funds of Australia (ASFA) Conference, Melbourne - Treasury.gov.au",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdjNQQmY1QlZsaGM0U2l4WV9iSUNIVU9MdUtkbDljVGdnbXhVdVVQN24wbUFITjBOb2FXX2hGQ1dramRGMXBVd3EwYVBZVDhPUXdIcUhfR1pvaXFvZC01cHBsV0JkU2N0SWttdUdIbzU1cW1QXzNHSHZGUnI0UUVMV19fZnpONmFEdjdJc3JWVmMwOTJ6WENySWZad1NiQzlKVkctMFVHaWhFYWZDRXpERzN5SGZGYUpNZk84aE9ySHVvWHo2cG9J?oc=5",
-      "source": "ABS / Australian Treasury",
-      "source_id": "au-abs-treasury",
-      "source_type": "oficial",
-      "published_at": "2026-11-18T08:00:00.000Z",
-      "currencies": [
-        "USD",
-        "AUD"
-      ],
-      "divisas": [
-        "USD",
-        "AUD"
-      ],
-      "category": "Fiscal",
-      "categories": [
-        "Fiscal"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "A12 / B10 / C3",
-      "mmt_lens": "FLUJO_FISCAL_NFA",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "79f91db98fa670bd5141eef05e334f2162df7281db26574a5d7f3859c338ae50",
-      "sha256": "79f91db98fa670bd5141eef05e334f2162df7281db26574a5d7f3859c338ae50",
-      "title": "Interview with Steve Austin, Brisbane Mornings, ABC Radio - Treasury.gov.au",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcmFXcl9MVDNMVzBDbFJDRmNTUFRvUmJTMGxuTGk5T2FKRmNoS0cwd3RIaU8wMXV6WlpOTnFJUTdGQ2lIOEJrVnJ4d3hXY3RhZ1pDdDlLUjhHNUQwOHNuQ3hKdEZYTTJpb1hTbDlpYU1SbGZJN0JDNHpSRnBIYzhoSTBFdTBBcmVzMF90TlNFRmRVci1uTWlZTU1zRk9FV1RaWHk0Zi1oSWxkQk41QUVXblNJUXVzQTFreXJlMlgyY1BYdw?oc=5",
-      "source": "ABS / Australian Treasury",
-      "source_id": "au-abs-treasury",
-      "source_type": "oficial",
-      "published_at": "2026-11-18T08:00:00.000Z",
-      "currencies": [
-        "USD",
-        "AUD"
-      ],
-      "divisas": [
-        "USD",
-        "AUD"
-      ],
-      "category": "Fiscal",
-      "categories": [
-        "Fiscal"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "A12 / B10 / C3",
-      "mmt_lens": "FLUJO_FISCAL_NFA",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "39591fadf940494d4c90a59f534eb8f6c47e7d8e403a19eeb3e077a64ab85495",
-      "sha256": "39591fadf940494d4c90a59f534eb8f6c47e7d8e403a19eeb3e077a64ab85495",
-      "title": "Housing prices in Eastbourne - Office for National Statistics",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KMWtDMnFDYUw3ZDBpMGVWWHBDVTJMQ1Z6VkNLcnJJU1dCWXYwbWtkdU5qeEpMUkF3Ri1IcjN1cGRVdDEyNzZWT3pGWmR1QWQ5VEtIMm83WUJpZHpqU2tGRFQxTlV1Sk9TZE9vaTlCSVZCUXdqQkE?oc=5",
-      "source": "HM Treasury / ONS",
-      "source_id": "uk-ons-hmt",
-      "source_type": "oficial",
-      "published_at": "2026-11-18T08:00:00.000Z",
-      "currencies": [
-        "GBP",
-        "USD"
-      ],
-      "divisas": [
-        "GBP",
-        "USD"
-      ],
-      "category": "Fiscal",
-      "categories": [
-        "Fiscal"
-      ],
-      "legacy_category": "dato_macro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "76d253e5546ca7682eb064bc52506b03c76334b8dca7fc1c56de080e318ac70a",
-      "sha256": "76d253e5546ca7682eb064bc52506b03c76334b8dca7fc1c56de080e318ac70a",
-      "title": "[fdms_avgdgp] Output gap relative to potential GDP - webgate.ec.europa.eu",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLTFRNFFfdmxSM0NLYi1NSUNqa3VJOFF5NjZhSWltUlhlNjB6SDU2UDJhMFU1ekpPbDhGNzBXeWliVkxpd29seWdiYzZtYncxQ0E3Ym43NVdqVkRzekpfRnFKR3lSZmx3dzFHSE9Xc0tHMjFQdndQTlpVdjkwcWt4RDZKM1lVc3NmTDNRUnMwOVktUXZzbklvaVcxNmt0dE8xTW5rTnJnb2JKckU5X1pWT21vZzM?oc=5",
-      "source": "Eurostat",
-      "source_id": "eurostat",
-      "source_type": "oficial",
-      "published_at": "2026-11-18T08:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "Inflacion_Empleo",
-      "categories": [
-        "Inflacion_Empleo"
-      ],
-      "legacy_category": "dato_macro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "USUARIO_MONEDA",
       "impact": 2,
       "actual": null,
       "forecast": null,
@@ -41186,6 +41027,227 @@
       "ficha_v6": "EA-1",
       "mmt_lens": "TOT_COMMODITIES_EA1",
       "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "39591fadf940494d4c90a59f534eb8f6c47e7d8e403a19eeb3e077a64ab85495",
+      "sha256": "39591fadf940494d4c90a59f534eb8f6c47e7d8e403a19eeb3e077a64ab85495",
+      "title": "Housing prices in Eastbourne - Office for National Statistics",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9KMWtDMnFDYUw3ZDBpMGVWWHBDVTJMQ1Z6VkNLcnJJU1dCWXYwbWtkdU5qeEpMUkF3Ri1IcjN1cGRVdDEyNzZWT3pGWmR1QWQ5VEtIMm83WUJpZHpqU2tGRFQxTlV1Sk9TZE9vaTlCSVZCUXdqQkE?oc=5",
+      "source": "HM Treasury / ONS",
+      "source_id": "uk-ons-hmt",
+      "source_type": "oficial",
+      "published_at": "2026-11-18T08:00:00.000Z",
+      "currencies": [
+        "GBP",
+        "USD"
+      ],
+      "divisas": [
+        "GBP",
+        "USD"
+      ],
+      "category": "Fiscal",
+      "categories": [
+        "Fiscal"
+      ],
+      "legacy_category": "dato_macro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "ec8ac75d4d2b02c9958676a8e564c04ebc3eab805ddc0125ab0c8a9b00886a6f",
+      "sha256": "ec8ac75d4d2b02c9958676a8e564c04ebc3eab805ddc0125ab0c8a9b00886a6f",
+      "title": "Wage Price Index, Australia, September 2026 - Australian Bureau of Statistics",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPcUl0bHMxM1cxNWNwNllSdlJFUmxXMk9Nd0hOcVNOSFdZSzRGSXkwUTU1ZE1PZEZlUnhYZFZnUXhSUDJNUjgzR0FvV2tZcy04OV9rLU5iS3B0TkhWQ09HbWpLU0t6RFFDeG9hWEZTdjdaV1Fhb2Vkcy1oNVBLWEs0M0gta3dEMi1tQUdxOWVfbWxlV2ZCUTdoQmtGMGI5S2FxTHBfa0hqQ0tjTlRNZ1E5LQ?oc=5",
+      "source": "ABS / Australian Treasury",
+      "source_id": "au-abs-treasury",
+      "source_type": "oficial",
+      "published_at": "2026-11-18T08:00:00.000Z",
+      "currencies": [
+        "AUD",
+        "USD"
+      ],
+      "divisas": [
+        "AUD",
+        "USD"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo",
+        "Fiscal"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "1e9ff8974d8183e8cb0c85120db33daa051a1f2f2849cfd83b313c05e0bcfd58",
+      "sha256": "1e9ff8974d8183e8cb0c85120db33daa051a1f2f2849cfd83b313c05e0bcfd58",
+      "title": "Strengthening the annual superannuation performance test - Treasury.gov.au",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOekdqSkI2SGFGd0dlUDdmOVgyMWFmcGpUYXBhSVVKSTduMXBpM29pVnd4WkxFNTZORVlZNEZBa1gwVmZwc25CQzV0dzdnbWF6WnNvckt2UTRaR2FiQ21sMm9mTXlQNnpBaWY1NTdwckdUcTBvTnlsMkxCMC0ya3F5SXVwMGRTS0lSdmtZTlBpTTd4T1IzVzlETml4ZzFqcWZBYTJUdlVLZmVEVUVPZlB5cHpFMk01NXdYdHU2SmtHQ3hFZ0d4b3Zoak1tcnk?oc=5",
+      "source": "ABS / Australian Treasury",
+      "source_id": "au-abs-treasury",
+      "source_type": "oficial",
+      "published_at": "2026-11-18T08:00:00.000Z",
+      "currencies": [
+        "USD",
+        "AUD"
+      ],
+      "divisas": [
+        "USD",
+        "AUD"
+      ],
+      "category": "Fiscal",
+      "categories": [
+        "Fiscal"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "A12 / B10 / C3",
+      "mmt_lens": "FLUJO_FISCAL_NFA",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "c00d642543fa64332efa0f252d828e4a779ab2616a7de65c74d1a6f9330b9a44",
+      "sha256": "c00d642543fa64332efa0f252d828e4a779ab2616a7de65c74d1a6f9330b9a44",
+      "title": "Keynote address to Association of Superannuation Funds of Australia (ASFA) Conference, Melbourne - Treasury.gov.au",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdjNQQmY1QlZsaGM0U2l4WV9iSUNIVU9MdUtkbDljVGdnbXhVdVVQN24wbUFITjBOb2FXX2hGQ1dramRGMXBVd3EwYVBZVDhPUXdIcUhfR1pvaXFvZC01cHBsV0JkU2N0SWttdUdIbzU1cW1QXzNHSHZGUnI0UUVMV19fZnpONmFEdjdJc3JWVmMwOTJ6WENySWZad1NiQzlKVkctMFVHaWhFYWZDRXpERzN5SGZGYUpNZk84aE9ySHVvWHo2cG9J?oc=5",
+      "source": "ABS / Australian Treasury",
+      "source_id": "au-abs-treasury",
+      "source_type": "oficial",
+      "published_at": "2026-11-18T08:00:00.000Z",
+      "currencies": [
+        "USD",
+        "AUD"
+      ],
+      "divisas": [
+        "USD",
+        "AUD"
+      ],
+      "category": "Fiscal",
+      "categories": [
+        "Fiscal"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "A12 / B10 / C3",
+      "mmt_lens": "FLUJO_FISCAL_NFA",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "79f91db98fa670bd5141eef05e334f2162df7281db26574a5d7f3859c338ae50",
+      "sha256": "79f91db98fa670bd5141eef05e334f2162df7281db26574a5d7f3859c338ae50",
+      "title": "Interview with Steve Austin, Brisbane Mornings, ABC Radio - Treasury.gov.au",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOcmFXcl9MVDNMVzBDbFJDRmNTUFRvUmJTMGxuTGk5T2FKRmNoS0cwd3RIaU8wMXV6WlpOTnFJUTdGQ2lIOEJrVnJ4d3hXY3RhZ1pDdDlLUjhHNUQwOHNuQ3hKdEZYTTJpb1hTbDlpYU1SbGZJN0JDNHpSRnBIYzhoSTBFdTBBcmVzMF90TlNFRmRVci1uTWlZTU1zRk9FV1RaWHk0Zi1oSWxkQk41QUVXblNJUXVzQTFreXJlMlgyY1BYdw?oc=5",
+      "source": "ABS / Australian Treasury",
+      "source_id": "au-abs-treasury",
+      "source_type": "oficial",
+      "published_at": "2026-11-18T08:00:00.000Z",
+      "currencies": [
+        "USD",
+        "AUD"
+      ],
+      "divisas": [
+        "USD",
+        "AUD"
+      ],
+      "category": "Fiscal",
+      "categories": [
+        "Fiscal"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "A12 / B10 / C3",
+      "mmt_lens": "FLUJO_FISCAL_NFA",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "7f3122472d6e446f16ddc320e03af0575a752f5fa1e170a6bfe83bd3a3e333ee",
+      "sha256": "7f3122472d6e446f16ddc320e03af0575a752f5fa1e170a6bfe83bd3a3e333ee",
+      "title": "Annual inflation up to 4.0% in the euro area - European Commission",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1aVWxKTTRTNVZoYlg0ZkhIWGF3Mm4zTUF1OURSbEZJd19nWTNpZ0JYNDNFSlNyTVhKNGdOa1hZNURnSGUwOU9SbkZwVkFhZ0NoblpJZzU1aFhTa2F1ZVN0Tnp0SFpGb2QtdXRUZFRQeWkyMmNtMEdIOUlLaXo4TGc?oc=5",
+      "source": "Eurostat",
+      "source_id": "eurostat",
+      "source_type": "oficial",
+      "published_at": "2026-11-18T08:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "C2",
+      "mmt_lens": "INFLATION_PRINT",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "3d8d347eadaabb6ae673b21ac3271de85429dc2a3af2e6d7375baf3f3b1459d7",
+      "sha256": "3d8d347eadaabb6ae673b21ac3271de85429dc2a3af2e6d7375baf3f3b1459d7",
+      "title": "European Statistical Monitor: November edition - European Commission",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBsQm9DVkxXdndGVEtGcU0tVkE0T3hGenpTSy1CQTYzVk1sb1dVR2RuTWVPZm9vMTFfeXVsYU82bnU0M2RYY2hMU1FkRlBDRUtHWndTVW9mT3k1eWJZQlJfUnhnZS13aERsYVV6YTgybWxROE44b2ZhdDFNekZvdw?oc=5",
+      "source": "Eurostat",
+      "source_id": "eurostat",
+      "source_type": "oficial",
+      "published_at": "2026-11-18T08:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "USUARIO_MONEDA",
       "impact": 2,
       "actual": null,
       "forecast": null,
