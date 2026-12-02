@@ -3,7 +3,7 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-02T07:30:26.987Z",
+  "generated_at": "2026-12-02T07:31:33.528Z",
   "health": {
     "sources_active": 34,
     "sources_live": 34,
@@ -19,8 +19,8 @@
       "count_72h": 288,
       "count_official_45d": 471,
       "last_item_at": "2026-12-02T07:22:20.000Z",
-      "hours_since_last": 0.1,
-      "hours_since_last_business": 0.1,
+      "hours_since_last": 0.2,
+      "hours_since_last_business": 0.2,
       "silence": false
     },
     "EUR": {
@@ -43,24 +43,24 @@
       "count_72h": 104,
       "count_official_45d": 108,
       "last_item_at": "2026-12-02T06:45:49.000Z",
-      "hours_since_last": 0.7,
-      "hours_since_last_business": 0.7,
+      "hours_since_last": 0.8,
+      "hours_since_last_business": 0.8,
       "silence": false
     },
     "CHF": {
-      "count_72h": 91,
+      "count_72h": 93,
       "count_official_45d": 18,
-      "last_item_at": "2026-12-02T07:22:20.000Z",
-      "hours_since_last": 0.1,
-      "hours_since_last_business": 0.1,
+      "last_item_at": "2026-12-02T07:30:34.000Z",
+      "hours_since_last": 0,
+      "hours_since_last_business": 0,
       "silence": false
     },
     "CAD": {
       "count_72h": 23,
       "count_official_45d": 10,
       "last_item_at": "2026-12-02T06:45:49.000Z",
-      "hours_since_last": 0.7,
-      "hours_since_last_business": 0.7,
+      "hours_since_last": 0.8,
+      "hours_since_last_business": 0.8,
       "silence": false
     },
     "AUD": {
@@ -83,8 +83,8 @@
       "count_72h": 11,
       "count_official_45d": 0,
       "last_item_at": "2026-12-02T02:10:23.000Z",
-      "hours_since_last": 5.3,
-      "hours_since_last_business": 5.3
+      "hours_since_last": 5.4,
+      "hours_since_last_business": 5.4
     }
   },
   "risk_map": [
@@ -176,7 +176,7 @@
           "lock_class": "DISCURSO",
           "title": "ECB President Lagarde Speaks",
           "time": "2026-12-02T08:40:00.000Z",
-          "hours_until": 1.2,
+          "hours_until": 1.1,
           "retirar_limitadas": true
         },
         {
@@ -1547,7 +1547,7 @@
       "title": "CPI m/m",
       "event_at": "2026-12-02T07:30:00.000Z",
       "impact": "High",
-      "actual": null,
+      "actual": "-0.3%",
       "forecast": "-0.2%",
       "previous": "0.2%",
       "hours_from_now": 0,
@@ -1595,7 +1595,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 1.2,
+      "hours_from_now": 1.1,
       "window_status": "NO_AMPLIAR",
       "lock_class": "DISCURSO",
       "lock_level": "NO_AMPLIAR",
@@ -2583,6 +2583,66 @@
       "previous": null,
       "calendar_title": null,
       "z": null
+    },
+    {
+      "id": "a24fc1ad6c51cfe3d352ed7ce1ad72c7261c2d536b145636df1cc1f13ef2e6ec",
+      "sha256": "a24fc1ad6c51cfe3d352ed7ce1ad72c7261c2d536b145636df1cc1f13ef2e6ec",
+      "title": "‼ BREAKING: SWISS CPI YOY ACTUAL 1.4% (FORECAST 1.4%, PREVIOUS 1.5%) $MACRO",
+      "url": "https://t.me/FinancialJuice/150704",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-02T07:30:34.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "dato_macro",
+      "ficha_v6": "C2",
+      "mmt_lens": "INFLATION_PRINT",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 4,
+      "actual": "1.4%",
+      "forecast": "1.4%",
+      "previous": "1.5%",
+      "calendar_title": null,
+      "z": 0
+    },
+    {
+      "id": "9225440689ba07dabadb6581a3f21b679ae974789ec9946a6e9375f36962107d",
+      "sha256": "9225440689ba07dabadb6581a3f21b679ae974789ec9946a6e9375f36962107d",
+      "title": "❗ SWISS CPI MOM ACTUAL -0.3% (FORECAST -0.2%, PREVIOUS 0.2%) $MACRO",
+      "url": "https://t.me/FinancialJuice/150703",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-02T07:30:30.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "dato_macro",
+      "ficha_v6": "B2",
+      "mmt_lens": "INFLATION_PRINT",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 4,
+      "actual": "-0.3%",
+      "forecast": "-0.2%",
+      "previous": "0.2%",
+      "calendar_title": "CPI m/m",
+      "z": -0.7
     },
     {
       "id": "e810e9cfe453be16002920f1fd29e4b12e73b48c3659280eeeedd459c59e15e1",
@@ -29870,19 +29930,19 @@
       "z": null
     },
     {
-      "id": "f8928963178c7f9ab863041c1ab8fb2eab0eaa5b14d66268ffb3969168ceec68",
-      "sha256": "f8928963178c7f9ab863041c1ab8fb2eab0eaa5b14d66268ffb3969168ceec68",
-      "title": "Swiss Franc remains depressed as Swiss economy contracts in Q3 | FXStreet - شبكة تواصل الإخبارية",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9hR2E5UXNXY3VkdjV0MmhEb0cta1dmYjZ1dkd5OUI1WDNCZ2RqZHFzWG91OXA3WGt1Z2J3Mm5QWkVsZm9nYlRsV2xuY3pOOG1Rbkgw?oc=5",
-      "source": "Prensa CH",
-      "source_id": "ch-press",
+      "id": "43c310426d597e3bd67010d984045de8164b62322275e31e47fc497a328f20c4",
+      "sha256": "43c310426d597e3bd67010d984045de8164b62322275e31e47fc497a328f20c4",
+      "title": "US stocks set to rise at open as tech rebound continues",
+      "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
+      "source": "FT",
+      "source_id": "ft-markets",
       "source_type": "agencia",
-      "published_at": "2026-11-30T08:46:02.000Z",
+      "published_at": "2026-11-30T08:41:24.000Z",
       "currencies": [
-        "CHF"
+        "USD"
       ],
       "divisas": [
-        "CHF"
+        "USD"
       ],
       "category": "BC",
       "categories": [
@@ -29900,19 +29960,19 @@
       "z": null
     },
     {
-      "id": "43c310426d597e3bd67010d984045de8164b62322275e31e47fc497a328f20c4",
-      "sha256": "43c310426d597e3bd67010d984045de8164b62322275e31e47fc497a328f20c4",
-      "title": "US stocks set to rise at open as tech rebound continues",
-      "url": "https://www.ft.com/content/b6501c1e-5296-4214-925a-55032304816a?syn-25a6b1a6=1",
-      "source": "FT",
-      "source_id": "ft-markets",
+      "id": "a79bfefc870f27ae8e4e3b787bb03ccc52814ff86f4a262a605be5c9f9b04dab",
+      "sha256": "a79bfefc870f27ae8e4e3b787bb03ccc52814ff86f4a262a605be5c9f9b04dab",
+      "title": "Swiss Franc remains depressed as Swiss economy contracts in Q3 - FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaG15Y0IzbFAyT3pTem43MUZtMzROOURNbktEdGlsVDRZaFY5b3NURXNuRmU4M1c5X2l4d2xobW5BRjRMcWJGbGRfUEI3OGRxUDlTa1huNFEzUnc3YXNMQUhQQjhrRVYzamtZZ0tZZnl6U0JZSzMxU2lVcnFyc3NBeVdaQ1V0cXo0b2xROUtsTW9qd0VqQUlZdGJCT1laYk1aU0lXME9VOVE?oc=5",
+      "source": "Prensa CH",
+      "source_id": "ch-press",
       "source_type": "agencia",
-      "published_at": "2026-11-30T08:41:24.000Z",
+      "published_at": "2026-11-30T08:35:06.000Z",
       "currencies": [
-        "USD"
+        "CHF"
       ],
       "divisas": [
-        "USD"
+        "CHF"
       ],
       "category": "BC",
       "categories": [
