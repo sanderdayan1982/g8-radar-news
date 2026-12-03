@@ -1,44 +1,51 @@
 {
   "schema": "radar-status/v1",
-  "last_check_at": "2026-12-03T17:56:15.477Z",
-  "feed_generated_at": "2026-12-03T17:56:15.413Z",
+  "last_check_at": "2026-12-03T18:01:20.811Z",
+  "feed_generated_at": "2026-12-03T18:01:20.744Z",
   "wrote_full_feed": true,
-  "new_items": 6,
+  "new_items": 4,
   "sources": {
-    "ok": 31,
+    "ok": 30,
     "cached": 0,
-    "empty": 3,
-    "error": 1,
+    "empty": 2,
+    "error": 3,
     "total": 35
   },
   "failing_sources": [
-    {
-      "id": "boj",
-      "status": "empty_feed",
-      "last_error": "HTTP 200 con 0 titulares extraídos",
-      "last_success_at": "2026-12-03T17:51:07.208Z",
-      "consecutive_failures": 1
-    },
     {
       "id": "boc",
       "status": "error",
       "last_error": "HTTP 403",
       "last_success_at": "2026-12-03T16:27:16.889Z",
-      "consecutive_failures": 19
+      "consecutive_failures": 20
     },
     {
       "id": "nz-treasury",
       "status": "empty_feed",
       "last_error": "HTTP null con 0 titulares extraídos",
       "last_success_at": "2026-12-03T16:42:35.761Z",
-      "consecutive_failures": 16
+      "consecutive_failures": 17
     },
     {
       "id": "snb-bills",
       "status": "empty_feed",
       "last_error": "HTTP 200 con 0 titulares extraídos",
       "last_success_at": "2026-11-13T16:57:08.173Z",
-      "consecutive_failures": 5633
+      "consecutive_failures": 5634
+    },
+    {
+      "id": "us-bls-bea",
+      "status": "error",
+      "last_error": "HTTP 429",
+      "last_success_at": "2026-12-03T17:56:12.871Z",
+      "consecutive_failures": 1
+    },
+    {
+      "id": "jp-mof",
+      "status": "error",
+      "last_error": "HTTP 429",
+      "last_success_at": "2026-12-03T17:56:12.871Z",
+      "consecutive_failures": 1
     }
   ],
   "calendar_events": 100,
