@@ -1,14 +1,14 @@
 {
   "schema": "radar-status/v1",
-  "last_check_at": "2026-12-03T21:55:52.744Z",
-  "feed_generated_at": "2026-12-03T21:55:52.652Z",
+  "last_check_at": "2026-12-03T22:00:58.873Z",
+  "feed_generated_at": "2026-12-03T22:00:58.779Z",
   "wrote_full_feed": true,
-  "new_items": 4,
+  "new_items": 3,
   "sources": {
-    "ok": 33,
+    "ok": 31,
     "cached": 0,
     "empty": 1,
-    "error": 1,
+    "error": 3,
     "total": 35
   },
   "failing_sources": [
@@ -17,14 +17,28 @@
       "status": "error",
       "last_error": "HTTP 403",
       "last_success_at": "2026-12-03T16:27:16.889Z",
-      "consecutive_failures": 69
+      "consecutive_failures": 70
     },
     {
       "id": "snb-bills",
       "status": "empty_feed",
       "last_error": "HTTP 200 con 0 titulares extraídos",
       "last_success_at": "2026-11-13T16:57:08.173Z",
-      "consecutive_failures": 5683
+      "consecutive_failures": 5684
+    },
+    {
+      "id": "uk-ons-hmt",
+      "status": "error",
+      "last_error": "HTTP 429",
+      "last_success_at": "2026-12-03T21:55:46.754Z",
+      "consecutive_failures": 1
+    },
+    {
+      "id": "ch-press",
+      "status": "error",
+      "last_error": "HTTP 429",
+      "last_success_at": "2026-12-03T21:55:46.754Z",
+      "consecutive_failures": 1
     }
   ],
   "calendar_events": 100,
