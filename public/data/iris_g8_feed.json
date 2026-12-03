@@ -3,7 +3,7 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-03T14:38:20.428Z",
+  "generated_at": "2026-12-03T14:43:27.873Z",
   "health": {
     "sources_active": 34,
     "sources_live": 34,
@@ -18,31 +18,31 @@
     "USD": {
       "count_72h": 411,
       "count_official_45d": 509,
-      "last_item_at": "2026-12-03T14:35:43.000Z",
-      "hours_since_last": 0,
-      "hours_since_last_business": 0,
+      "last_item_at": "2026-12-03T14:39:00.000Z",
+      "hours_since_last": 0.1,
+      "hours_since_last_business": 0.1,
       "silence": false
     },
     "EUR": {
       "count_72h": 107,
       "count_official_45d": 274,
       "last_item_at": "2026-12-03T10:30:00.000Z",
-      "hours_since_last": 4.1,
-      "hours_since_last_business": 4.1,
+      "hours_since_last": 4.2,
+      "hours_since_last_business": 4.2,
       "silence": false
     },
     "GBP": {
-      "count_72h": 77,
+      "count_72h": 76,
       "count_official_45d": 204,
       "last_item_at": "2026-12-03T14:35:53.000Z",
-      "hours_since_last": 0,
-      "hours_since_last_business": 0,
+      "hours_since_last": 0.1,
+      "hours_since_last_business": 0.1,
       "silence": false
     },
     "JPY": {
-      "count_72h": 84,
+      "count_72h": 89,
       "count_official_45d": 114,
-      "last_item_at": "2026-12-03T14:36:55.000Z",
+      "last_item_at": "2026-12-03T14:42:53.000Z",
       "hours_since_last": 0,
       "hours_since_last_business": 0,
       "silence": false
@@ -51,24 +51,24 @@
       "count_72h": 124,
       "count_official_45d": 18,
       "last_item_at": "2026-12-03T14:17:35.000Z",
-      "hours_since_last": 0.3,
-      "hours_since_last_business": 0.3,
+      "hours_since_last": 0.4,
+      "hours_since_last_business": 0.4,
       "silence": false
     },
     "CAD": {
       "count_72h": 33,
       "count_official_45d": 12,
       "last_item_at": "2026-12-03T13:51:02.000Z",
-      "hours_since_last": 0.8,
-      "hours_since_last_business": 0.8,
+      "hours_since_last": 0.9,
+      "hours_since_last_business": 0.9,
       "silence": false
     },
     "AUD": {
       "count_72h": 196,
       "count_official_45d": 133,
       "last_item_at": "2026-12-03T13:55:00.000Z",
-      "hours_since_last": 0.7,
-      "hours_since_last_business": 0.7,
+      "hours_since_last": 0.8,
+      "hours_since_last_business": 0.8,
       "silence": false
     },
     "NZD": {
@@ -97,21 +97,21 @@
           "lock_class": "OTRO_HIGH",
           "title": "Average Hourly Earnings m/m",
           "time": "2026-12-04T13:30:00.000Z",
-          "hours_until": 22.9,
+          "hours_until": 22.8,
           "retirar_limitadas": false
         },
         {
           "lock_class": "TIER1_DATO",
           "title": "Non-Farm Employment Change",
           "time": "2026-12-04T13:30:00.000Z",
-          "hours_until": 22.9,
+          "hours_until": 22.8,
           "retirar_limitadas": false
         },
         {
           "lock_class": "TIER1_DATO",
           "title": "Unemployment Rate",
           "time": "2026-12-04T13:30:00.000Z",
-          "hours_until": 22.9,
+          "hours_until": 22.8,
           "retirar_limitadas": false
         }
       ],
@@ -290,7 +290,7 @@
     },
     {
       "currency": "JPY",
-      "risk_level": "BAJO",
+      "risk_level": "ALTO",
       "lock_level": "NINGUNO",
       "lock_events": [],
       "retirar_limitadas": false,
@@ -347,8 +347,10 @@
           "d24h_pp": 0.55
         }
       ],
-      "ea4_24h": false,
-      "reasons": []
+      "ea4_24h": true,
+      "reasons": [
+        "intervención en 24 h"
+      ]
     },
     {
       "currency": "CHF",
@@ -421,14 +423,14 @@
           "lock_class": "TIER1_DATO",
           "title": "Employment Change",
           "time": "2026-12-04T13:30:00.000Z",
-          "hours_until": 22.9,
+          "hours_until": 22.8,
           "retirar_limitadas": false
         },
         {
           "lock_class": "TIER1_DATO",
           "title": "Unemployment Rate",
           "time": "2026-12-04T13:30:00.000Z",
-          "hours_until": 22.9,
+          "hours_until": 22.8,
           "retirar_limitadas": false
         }
       ],
@@ -651,7 +653,8 @@
         "quote": "JPY"
       },
       "reasons": [
-        "dato de primer nivel en 24 h"
+        "dato de primer nivel en 24 h",
+        "intervención en 24 h"
       ]
     },
     {
@@ -714,13 +717,15 @@
     },
     {
       "pair": "EURJPY",
-      "risk_level": "BAJO",
+      "risk_level": "ALTO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "EUR",
         "quote": "JPY"
       },
-      "reasons": []
+      "reasons": [
+        "intervención en 24 h"
+      ]
     },
     {
       "pair": "EURCHF",
@@ -766,13 +771,15 @@
     },
     {
       "pair": "GBPJPY",
-      "risk_level": "BAJO",
+      "risk_level": "ALTO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "GBP",
         "quote": "JPY"
       },
-      "reasons": []
+      "reasons": [
+        "intervención en 24 h"
+      ]
     },
     {
       "pair": "GBPCHF",
@@ -818,13 +825,15 @@
     },
     {
       "pair": "AUDJPY",
-      "risk_level": "BAJO",
+      "risk_level": "ALTO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "AUD",
         "quote": "JPY"
       },
-      "reasons": []
+      "reasons": [
+        "intervención en 24 h"
+      ]
     },
     {
       "pair": "AUDCHF",
@@ -860,13 +869,15 @@
     },
     {
       "pair": "NZDJPY",
-      "risk_level": "BAJO",
+      "risk_level": "ALTO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "NZD",
         "quote": "JPY"
       },
-      "reasons": []
+      "reasons": [
+        "intervención en 24 h"
+      ]
     },
     {
       "pair": "NZDCHF",
@@ -899,7 +910,8 @@
         "quote": "JPY"
       },
       "reasons": [
-        "dato de primer nivel en 24 h"
+        "dato de primer nivel en 24 h",
+        "intervención en 24 h"
       ]
     },
     {
@@ -916,13 +928,15 @@
     },
     {
       "pair": "CHFJPY",
-      "risk_level": "BAJO",
+      "risk_level": "ALTO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "CHF",
         "quote": "JPY"
       },
-      "reasons": []
+      "reasons": [
+        "intervención en 24 h"
+      ]
     },
     {
       "pair": "XAUUSD",
@@ -947,7 +961,7 @@
       "actual": "53.8",
       "forecast": "54.5",
       "previous": "54.5",
-      "hours_from_now": -47.9,
+      "hours_from_now": -48,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -962,7 +976,7 @@
       "actual": "55.4",
       "forecast": "55.0",
       "previous": "55.5",
-      "hours_from_now": -47.6,
+      "hours_from_now": -47.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -977,7 +991,7 @@
       "actual": "7.739M",
       "forecast": "7.44M",
       "previous": "7.52M",
-      "hours_from_now": -47.6,
+      "hours_from_now": -47.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -992,7 +1006,7 @@
       "actual": "1.7%",
       "forecast": "0.7%",
       "previous": "-1.9%",
-      "hours_from_now": -47.6,
+      "hours_from_now": -47.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1007,7 +1021,7 @@
       "actual": "-1.1%",
       "forecast": null,
       "previous": "-7.9%",
-      "hours_from_now": -40.9,
+      "hours_from_now": -41,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1022,7 +1036,7 @@
       "actual": "-13.4%",
       "forecast": "-11.2%",
       "previous": "-13.6%",
-      "hours_from_now": -38.8,
+      "hours_from_now": -38.9,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1037,7 +1051,7 @@
       "actual": "0.3%",
       "forecast": "0.5%",
       "previous": "0.4%",
-      "hours_from_now": -38.1,
+      "hours_from_now": -38.2,
       "window_status": null,
       "lock_class": "TIER1_DATO",
       "lock_level": "NINGUNO",
@@ -1052,7 +1066,7 @@
       "actual": "34.5",
       "forecast": "34.6",
       "previous": "35.0",
-      "hours_from_now": -33.6,
+      "hours_from_now": -33.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1067,7 +1081,7 @@
       "actual": "-0.3%",
       "forecast": "-0.2%",
       "previous": "0.2%",
-      "hours_from_now": -31.1,
+      "hours_from_now": -31.2,
       "window_status": null,
       "lock_class": "TIER1_DATO",
       "lock_level": "NINGUNO",
@@ -1082,7 +1096,7 @@
       "actual": "-134.172B",
       "forecast": null,
       "previous": "-159.2B",
-      "hours_from_now": -30.9,
+      "hours_from_now": -31,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1097,7 +1111,7 @@
       "actual": "6.5%",
       "forecast": "6.3%",
       "previous": "6.3%",
-      "hours_from_now": -29.6,
+      "hours_from_now": -29.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1112,7 +1126,7 @@
       "actual": "6.6%",
       "forecast": "6.5%",
       "previous": "6.5%",
-      "hours_from_now": -28.6,
+      "hours_from_now": -28.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1127,7 +1141,7 @@
       "actual": "76K",
       "forecast": "80K",
       "previous": "86K",
-      "hours_from_now": -25.4,
+      "hours_from_now": -25.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1142,7 +1156,7 @@
       "actual": null,
       "forecast": "1.0M",
       "previous": "1.1M",
-      "hours_from_now": -23.1,
+      "hours_from_now": -23.2,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1157,7 +1171,7 @@
       "actual": null,
       "forecast": null,
       "previous": "0.6%",
-      "hours_from_now": -14.6,
+      "hours_from_now": -14.7,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1172,7 +1186,7 @@
       "actual": "1538B",
       "forecast": "1.55B",
       "previous": "2.83B",
-      "hours_from_now": -14.1,
+      "hours_from_now": -14.2,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1202,7 +1216,7 @@
       "actual": null,
       "forecast": "56.1",
       "previous": "57.2",
-      "hours_from_now": -6.4,
+      "hours_from_now": -6.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1217,7 +1231,7 @@
       "actual": null,
       "forecast": "51.8",
       "previous": "52.0",
-      "hours_from_now": -5.9,
+      "hours_from_now": -6,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1232,7 +1246,7 @@
       "actual": null,
       "forecast": "46.6",
       "previous": "46.6",
-      "hours_from_now": -5.8,
+      "hours_from_now": -5.9,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1247,7 +1261,7 @@
       "actual": null,
       "forecast": "54.0",
       "previous": "54.0",
-      "hours_from_now": -5.7,
+      "hours_from_now": -5.8,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1262,7 +1276,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -5.6,
+      "hours_from_now": -5.7,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1277,7 +1291,7 @@
       "actual": "54.5",
       "forecast": "51.2",
       "previous": "51.2",
-      "hours_from_now": -5.6,
+      "hours_from_now": -5.7,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1292,7 +1306,7 @@
       "actual": "53.3",
       "forecast": "52.0",
       "previous": "52.0",
-      "hours_from_now": -5.1,
+      "hours_from_now": -5.2,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1307,7 +1321,7 @@
       "actual": "1.7%",
       "forecast": "1.5%",
       "previous": "2.5%",
-      "hours_from_now": -4.6,
+      "hours_from_now": -4.7,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1322,7 +1336,7 @@
       "actual": null,
       "forecast": null,
       "previous": "-71.3%",
-      "hours_from_now": -4.1,
+      "hours_from_now": -4.2,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1337,7 +1351,7 @@
       "actual": "-0.6%",
       "forecast": "-0.3%",
       "previous": "1.0%",
-      "hours_from_now": -1.1,
+      "hours_from_now": -1.2,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1352,7 +1366,7 @@
       "actual": null,
       "forecast": "192K",
       "previous": "189K",
-      "hours_from_now": -1.1,
+      "hours_from_now": -1.2,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1367,7 +1381,7 @@
       "actual": null,
       "forecast": "54.7",
       "previous": "54.7",
-      "hours_from_now": 0.1,
+      "hours_from_now": 0,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1382,7 +1396,7 @@
       "actual": null,
       "forecast": "54.6",
       "previous": "54.5",
-      "hours_from_now": 0.4,
+      "hours_from_now": 0.3,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1397,7 +1411,7 @@
       "actual": null,
       "forecast": "0.4%",
       "previous": "1.8%",
-      "hours_from_now": 0.4,
+      "hours_from_now": 0.3,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1412,7 +1426,7 @@
       "actual": null,
       "forecast": "-22B",
       "previous": "-24B",
-      "hours_from_now": 0.9,
+      "hours_from_now": 0.8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1427,7 +1441,7 @@
       "actual": null,
       "forecast": "0.2%",
       "previous": "-0.5%",
-      "hours_from_now": 17.1,
+      "hours_from_now": 17,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1442,7 +1456,7 @@
       "actual": null,
       "forecast": "44.2",
       "previous": "43.6",
-      "hours_from_now": 18.9,
+      "hours_from_now": 18.8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1457,7 +1471,7 @@
       "actual": null,
       "forecast": "0.1%",
       "previous": "0.1%",
-      "hours_from_now": 19.4,
+      "hours_from_now": 19.3,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1472,7 +1486,7 @@
       "actual": null,
       "forecast": "0.3%",
       "previous": "-0.7%",
-      "hours_from_now": 19.4,
+      "hours_from_now": 19.3,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1487,7 +1501,7 @@
       "actual": null,
       "forecast": "19.2K",
       "previous": "-4.7K",
-      "hours_from_now": 22.9,
+      "hours_from_now": 22.8,
       "window_status": "TIER1",
       "lock_class": "TIER1_DATO",
       "lock_level": "TIER1",
@@ -1502,7 +1516,7 @@
       "actual": null,
       "forecast": "6.7%",
       "previous": "6.7%",
-      "hours_from_now": 22.9,
+      "hours_from_now": 22.8,
       "window_status": "TIER1",
       "lock_class": "TIER1_DATO",
       "lock_level": "TIER1",
@@ -1517,7 +1531,7 @@
       "actual": null,
       "forecast": "0.3%",
       "previous": "0.4%",
-      "hours_from_now": 22.9,
+      "hours_from_now": 22.8,
       "window_status": "AVISO",
       "lock_class": "OTRO_HIGH",
       "lock_level": "AVISO",
@@ -1532,7 +1546,7 @@
       "actual": null,
       "forecast": "92K",
       "previous": "165K",
-      "hours_from_now": 22.9,
+      "hours_from_now": 22.8,
       "window_status": "TIER1",
       "lock_class": "TIER1_DATO",
       "lock_level": "TIER1",
@@ -1547,7 +1561,7 @@
       "actual": null,
       "forecast": "4.1%",
       "previous": "4.1%",
-      "hours_from_now": 22.9,
+      "hours_from_now": 22.8,
       "window_status": "TIER1",
       "lock_class": "TIER1_DATO",
       "lock_level": "TIER1",
@@ -1562,7 +1576,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 23.9,
+      "hours_from_now": 23.8,
       "window_status": null,
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1577,7 +1591,7 @@
       "actual": null,
       "forecast": "57.5",
       "previous": "58.3",
-      "hours_from_now": 24.4,
+      "hours_from_now": 24.3,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1592,7 +1606,7 @@
       "actual": null,
       "forecast": "53.4",
       "previous": "51.0",
-      "hours_from_now": 24.4,
+      "hours_from_now": 24.3,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1607,7 +1621,7 @@
       "actual": null,
       "forecast": null,
       "previous": "4.3%",
-      "hours_from_now": 24.4,
+      "hours_from_now": 24.3,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -2187,6 +2201,158 @@
     }
   },
   "items": [
+    {
+      "id": "cd2e76deaff621101f63c69ecd38dfec38019f8250c6a3855a768377019d8397",
+      "sha256": "cd2e76deaff621101f63c69ecd38dfec38019f8250c6a3855a768377019d8397",
+      "title": "Japan's Fin. Min. Katayama: There is no discussion with Bessent on defence spending.",
+      "url": "https://t.me/FinancialJuice/151050",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-03T14:42:53.000Z",
+      "currencies": [
+        "JPY"
+      ],
+      "divisas": [
+        "JPY"
+      ],
+      "category": "Fiscal",
+      "categories": [
+        "Fiscal"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "788e821c023625c31ba34f62ae86197bec0a9a98a59af3bb42f9af4707afbf5d",
+      "sha256": "788e821c023625c31ba34f62ae86197bec0a9a98a59af3bb42f9af4707afbf5d",
+      "title": "Japan's Fin. Min. Katayama: We are going to take firm action if FX moves not in line with fundamentals.",
+      "url": "https://t.me/FinancialJuice/151049",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-03T14:41:43.000Z",
+      "currencies": [
+        "JPY"
+      ],
+      "divisas": [
+        "JPY"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "80d7e2e50243615196a4b1f23033acfcb149fe42a635bea62c2c1e280e5b8bf8",
+      "sha256": "80d7e2e50243615196a4b1f23033acfcb149fe42a635bea62c2c1e280e5b8bf8",
+      "title": "Japan's Fin. Min. Katayama: Bessent hasn't criticized Japan on fiscal issues.",
+      "url": "https://t.me/FinancialJuice/151048",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-03T14:39:55.000Z",
+      "currencies": [
+        "JPY"
+      ],
+      "divisas": [
+        "JPY"
+      ],
+      "category": "Fiscal",
+      "categories": [
+        "Fiscal"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "953f195acfaebe76e1e354772d486b4778bdb66a166b23410f3b2206a1fdd474",
+      "sha256": "953f195acfaebe76e1e354772d486b4778bdb66a166b23410f3b2206a1fdd474",
+      "title": "Japan's Fin. Min. Katayama: The US and Japan agreed on views about currency moves.",
+      "url": "https://t.me/FinancialJuice/151047",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-03T14:39:00.000Z",
+      "currencies": [
+        "USD",
+        "JPY"
+      ],
+      "divisas": [
+        "USD",
+        "JPY"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "c836fef05eb8eb23e045e6cb165d3390e29eb156f0ce1420018bb30ebd95fe49",
+      "sha256": "c836fef05eb8eb23e045e6cb165d3390e29eb156f0ce1420018bb30ebd95fe49",
+      "title": "❗ Japan's Fin. Min. Katayama: We will take bold action against rapid, one-sided forex moves.",
+      "url": "https://t.me/FinancialJuice/151046",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-03T14:38:09.000Z",
+      "currencies": [
+        "JPY"
+      ],
+      "divisas": [
+        "JPY"
+      ],
+      "category": "Intervencion_EA4",
+      "categories": [
+        "Intervencion_EA4"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "EA-4",
+      "mmt_lens": "INTERVENCION_SOBERANA_EA4",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
     {
       "id": "3b2fb56c023b92de09b0b7f8f23334d16c828293d1017bcc7ab05a44e531d0bc",
       "sha256": "3b2fb56c023b92de09b0b7f8f23334d16c828293d1017bcc7ab05a44e531d0bc",
@@ -18765,14 +18931,14 @@
       "z": null
     },
     {
-      "id": "c59654125a1ce437a247953b8e3c6d832ef81587e7fe8ddd4ced114ba711b1ef",
-      "sha256": "c59654125a1ce437a247953b8e3c6d832ef81587e7fe8ddd4ced114ba711b1ef",
+      "id": "f147f27c05922aaf80c5b181d9767df34edaee76c2c0d5f24552c4a0da097779",
+      "sha256": "f147f27c05922aaf80c5b181d9767df34edaee76c2c0d5f24552c4a0da097779",
       "title": "New Zealand Dollar defends 0.5400 and bounces off March 2009 lows vs retreating USD - www.tmgm.com",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNMEtvRjZ6bkhzVzN0Z1BXWUhCTW1pYUhzeDh2cUgwV0N2QzNaRDFjSlBsUy00MG1pREV2dWV3ZGZvcEJkZTYxS2ZIVUMxd1cxZTQ4SklCM0s3WnF5OGhWdmhZOW02V010eFd3ZUtCcm9PdGIxMkpkcl9KeTJOWXpzR2F1NXdUYjczRUkxeTBwWGhKaGFXZjBaY203T2w1ZzdFWWplS1VubzFxYnJiWlN0bWpSZVIyQzlsQi1jaHNNdFI5NDJOZGpmb3dkemMzUU84czVKRkpBQVRNWEFoV2M4UHJiWDRRZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNM2pnTnhoTHF0LW9nYTRIUDB4eEFzdDNDQ0pMX2hBMll5U2JPSEFtTi1EQ0VDdWprbE9jQWx1bHh1RDNzdjUtazZBMFRzYmpqRGVrM0RKUk1Gb2t5SG5jMXlIb05GZkNTa0JtYkN0d29ZWWRUTHVQTUFETERtbFYyQ2RlS2V5OFVvTUgzRjR0Y0JHTGxaRFBXQkU3QjY4YXZhVVVwSTFJRkZZb3pTclJmOERpX25lR2FscUlud29RM3lhZzBQZmVZMm8zb3RRUm8xckNIR0pvWXh0NmQzbXNuZEdn?oc=5",
       "source": "Prensa NZ",
       "source_id": "nz-press",
       "source_type": "agencia",
-      "published_at": "2026-12-02T09:26:09.000Z",
+      "published_at": "2026-12-02T09:32:09.000Z",
       "currencies": [
         "USD",
         "NZD"
@@ -19753,10 +19919,10 @@
       "z": null
     },
     {
-      "id": "094defc92fd2aa48d5ba21e3a8d4fe39fffbda1aab318fb0d6f5164004c6acbb",
-      "sha256": "094defc92fd2aa48d5ba21e3a8d4fe39fffbda1aab318fb0d6f5164004c6acbb",
-      "title": "Australia, NZ dollars lag as US yields climb, GDP disappoints - Investify",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU2xLYkR5UGRWUVNaTEpUOC1tNTJLd1J4U1RvUkhUaE00amFJZk80dXFOSHpKbDZyaGRkTVM2LVVTWnIwZjQ1NndlMlRfWjFxU0lFWk9GaWg2ZGNwN202WjhWSXJwV00yOUtmOFNQeVFEazVqZGVUaHdaajNmR2tmMzV5WHdFbE1DUmVwM1B5NE5Dd1dXSWF2RmpKZWh2VjJNVWRGRg?oc=5",
+      "id": "6d6c9076f5adfdc7664fbe22c6425b4750214e778b1eed38df2cd8bb74a3ea79",
+      "sha256": "6d6c9076f5adfdc7664fbe22c6425b4750214e778b1eed38df2cd8bb74a3ea79",
+      "title": "Australia, NZ dollars lag as US yields climb, GDP disappoints - Business Recorder",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZl9ianNFcVJpY2FRS09QSmZCZmRiY3VuVFp5VjhMLURxSXRITnBBcGZZRVdFTHRXc2dBMUI4cjVLZUY5NlZwcTM2Rnd2TnlYNmNPTW0xSEV4c2JoYVFyejBlWHZMR2o3OTFDZnppdEhqeEh1bm5SNThqMXdXNDhET25WZHlFRlF3S1FxVDZHSmtuLUg4RHNXZ3gzaG1VR0I20gFWQVVfeXFMTlA2YXExM1dzNXlGYWp1MUs5Z2t6ZDJ6TnlHUGswbjQzbXBMWXBTa2hnV2xlMG9XSlpEeWdubnJoUDR6NzNRTlEtbnRqZFEtZDJWNjFWTFE?oc=5",
       "source": "Prensa NZ",
       "source_id": "nz-press",
       "source_type": "agencia",
@@ -19788,10 +19954,10 @@
       "z": null
     },
     {
-      "id": "6d6c9076f5adfdc7664fbe22c6425b4750214e778b1eed38df2cd8bb74a3ea79",
-      "sha256": "6d6c9076f5adfdc7664fbe22c6425b4750214e778b1eed38df2cd8bb74a3ea79",
-      "title": "Australia, NZ dollars lag as US yields climb, GDP disappoints - Business Recorder",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZl9ianNFcVJpY2FRS09QSmZCZmRiY3VuVFp5VjhMLURxSXRITnBBcGZZRVdFTHRXc2dBMUI4cjVLZUY5NlZwcTM2Rnd2TnlYNmNPTW0xSEV4c2JoYVFyejBlWHZMR2o3OTFDZnppdEhqeEh1bm5SNThqMXdXNDhET25WZHlFRlF3S1FxVDZHSmtuLUg4RHNXZ3gzaG1VR0I20gFWQVVfeXFMTlA2YXExM1dzNXlGYWp1MUs5Z2t6ZDJ6TnlHUGswbjQzbXBMWXBTa2hnV2xlMG9XSlpEeWdubnJoUDR6NzNRTlEtbnRqZFEtZDJWNjFWTFE?oc=5",
+      "id": "094defc92fd2aa48d5ba21e3a8d4fe39fffbda1aab318fb0d6f5164004c6acbb",
+      "sha256": "094defc92fd2aa48d5ba21e3a8d4fe39fffbda1aab318fb0d6f5164004c6acbb",
+      "title": "Australia, NZ dollars lag as US yields climb, GDP disappoints - Investify",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPU2xLYkR5UGRWUVNaTEpUOC1tNTJLd1J4U1RvUkhUaE00amFJZk80dXFOSHpKbDZyaGRkTVM2LVVTWnIwZjQ1NndlMlRfWjFxU0lFWk9GaWg2ZGNwN202WjhWSXJwV00yOUtmOFNQeVFEazVqZGVUaHdaajNmR2tmMzV5WHdFbE1DUmVwM1B5NE5Dd1dXSWF2RmpKZWh2VjJNVWRGRg?oc=5",
       "source": "Prensa NZ",
       "source_id": "nz-press",
       "source_type": "agencia",
@@ -38360,6 +38526,36 @@
       "z": null
     },
     {
+      "id": "c9eda17c4e9b5fe34dc937776daf66dc9bce16f8deb3bae07c5750bf08684180",
+      "sha256": "c9eda17c4e9b5fe34dc937776daf66dc9bce16f8deb3bae07c5750bf08684180",
+      "title": "Convert 1 CHF (Swiss Franc) to HMSTR (Hamster Kombat) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHcnpXcUx2Mk9ucUZtNlRKNzBfTGNmbkVOOVNtcXRZQl8ySmpWWWVDeko2OWdmSUV0b0RERUVkYXZtSjVzRVRKcklqM1FDMFVndWZUMGk4Y18zU1ly?oc=5",
+      "source": "Prensa CH",
+      "source_id": "ch-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-01T00:00:00.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "06d4793ca8e6de797c4504d70e1f8fa9d2446fcf2f9120ea5ca3adf55c705853",
       "sha256": "06d4793ca8e6de797c4504d70e1f8fa9d2446fcf2f9120ea5ca3adf55c705853",
       "title": "Convert 50 CHF (Swiss Franc) to 0G (0G) - Bybit",
@@ -38454,36 +38650,6 @@
       "sha256": "f6c3b00b9a5e1acc000ceaba5e99471466367166dc03ed799ec011672d6e3f55",
       "title": "Convert 1 CHF (Swiss Franc) to BTC (Bitcoin) - Bybit",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1CRktVTE9YRDE4RTA1ZkcwSS11RXh4V0FmRW9oUlJTZFZid1dGVXk2SENWcmtZQjVmZ0VyZ0Y3ZlZERXBjdjlweUx6OEhjU2t0eHp1WXpvdVRXZw?oc=5",
-      "source": "Prensa CH",
-      "source_id": "ch-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-01T00:00:00.000Z",
-      "currencies": [
-        "CHF"
-      ],
-      "divisas": [
-        "CHF"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "c9eda17c4e9b5fe34dc937776daf66dc9bce16f8deb3bae07c5750bf08684180",
-      "sha256": "c9eda17c4e9b5fe34dc937776daf66dc9bce16f8deb3bae07c5750bf08684180",
-      "title": "Convert 1 CHF (Swiss Franc) to HMSTR (Hamster Kombat) - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHcnpXcUx2Mk9ucUZtNlRKNzBfTGNmbkVOOVNtcXRZQl8ySmpWWWVDeko2OWdmSUV0b0RERUVkYXZtSjVzRVRKcklqM1FDMFVndWZUMGk4Y18zU1ly?oc=5",
       "source": "Prensa CH",
       "source_id": "ch-press",
       "source_type": "agencia",
@@ -43929,118 +44095,6 @@
       "z": null
     },
     {
-      "id": "4156c27d7350965f1dd092002a3019bbdfe16d2fe41de912d19b33eeae82471a",
-      "sha256": "4156c27d7350965f1dd092002a3019bbdfe16d2fe41de912d19b33eeae82471a",
-      "title": "Rep. Mast: Jensen Huang likely had support within Commerce Dept. $NVDA",
-      "url": "https://t.me/FinancialJuice/150270",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-11-30T14:43:10.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "8a738d646d3cd1b48a5a48230f685f934b560871441cb9a9cfb0e207e02d562f",
-      "sha256": "8a738d646d3cd1b48a5a48230f685f934b560871441cb9a9cfb0e207e02d562f",
-      "title": "US House Foreign Affairs Committee Chair Rep. Mast: There will be many questions for Huang this week. $NVDA",
-      "url": "https://t.me/FinancialJuice/150269",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-11-30T14:43:05.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "f5e9d8420cc3b4d8ea3132c0b67aefe028fc948a157310fbc1cc712b3016824a",
-      "sha256": "f5e9d8420cc3b4d8ea3132c0b67aefe028fc948a157310fbc1cc712b3016824a",
-      "title": "House Foreign Affairs Committee Chair Rep. Mast: Jensen has done everything to get around export controls. $NVDA",
-      "url": "https://t.me/FinancialJuice/150268",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-11-30T14:42:42.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "Commodities_ToT",
-      "categories": [
-        "Commodities_ToT"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "EA-1",
-      "mmt_lens": "TOT_COMMODITIES_EA1",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "37a3295cce59120eedaaedb17fc59965435e2dfdd77c2c8791b1e0a6f13173ca",
-      "sha256": "37a3295cce59120eedaaedb17fc59965435e2dfdd77c2c8791b1e0a6f13173ca",
-      "title": "UK's PM Burnham: More AI-assisted cyber attacks in November vs prior 6 months.",
-      "url": "https://t.me/FinancialJuice/150267",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-11-30T14:39:49.000Z",
-      "currencies": [
-        "GBP"
-      ],
-      "divisas": [
-        "GBP"
-      ],
-      "category": "Riesgo_Sistemico",
-      "categories": [
-        "Riesgo_Sistemico"
-      ],
-      "legacy_category": "geopolitica",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "7a94a7ba6c8514598af39b9045b506b24eb9c8fbf56c9762ce057c933a84eeb8",
       "sha256": "7a94a7ba6c8514598af39b9045b506b24eb9c8fbf56c9762ce057c933a84eeb8",
       "title": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
@@ -45088,10 +45142,10 @@
       "z": null
     },
     {
-      "id": "37af5900e18f2fcb78260c86bebfee0bb05c2a2fe1c891783b60596d57d81c09",
-      "sha256": "37af5900e18f2fcb78260c86bebfee0bb05c2a2fe1c891783b60596d57d81c09",
-      "title": "Data Act - Shaping Europe’s digital future",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiMHJtOTlOT0ZWZHlCZlJINXZweXNMa2J0X1EwUlpXeUN5aEJQSmI2aTIxUmYwbWpoX1EwemRjeW5NVTRRNWdyNnJvakZOdFVsTnJVWkRIaWdlbmhKYTRKUVRiZE1nOTA0Z2c?oc=5",
+      "id": "a6f0a11505aac43c60683f82702ec4bd3eee68eac6448d21dec893d3e7a2ff01",
+      "sha256": "a6f0a11505aac43c60683f82702ec4bd3eee68eac6448d21dec893d3e7a2ff01",
+      "title": "Gross domestic product (GDP) and main components (output, expenditure and income) - annual data - European Commission",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNd2JORlVmc2QyQUxfaG85MDJwLXhWcHBfeFV1M0xydXZvR1JiMDJvc3JSc1ZzYURSWnVDVTlkN1l2RzExcXpWS2RXeWFqdFNwM1kwcUN6dnZ0dHYxOHViZ0s2QjlCQmhXUlhtWWE3OXpvblgwUGxuRHZfLW9QMjR5N0xkOUIzLThhclJ1cGFUNUpJQjQ?oc=5",
       "source": "Eurostat",
       "source_id": "eurostat",
       "source_type": "oficial",
@@ -45102,11 +45156,11 @@
       "divisas": [
         "EUR"
       ],
-      "category": "BC",
+      "category": "Inflacion_Empleo",
       "categories": [
-        "BC"
+        "Inflacion_Empleo"
       ],
-      "legacy_category": "otro",
+      "legacy_category": "dato_macro",
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "USUARIO_MONEDA",
@@ -45270,6 +45324,36 @@
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "37af5900e18f2fcb78260c86bebfee0bb05c2a2fe1c891783b60596d57d81c09",
+      "sha256": "37af5900e18f2fcb78260c86bebfee0bb05c2a2fe1c891783b60596d57d81c09",
+      "title": "Data Act - Shaping Europe’s digital future",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBiMHJtOTlOT0ZWZHlCZlJINXZweXNMa2J0X1EwUlpXeUN5aEJQSmI2aTIxUmYwbWpoX1EwemRjeW5NVTRRNWdyNnJvakZOdFVsTnJVWkRIaWdlbmhKYTRKUVRiZE1nOTA0Z2c?oc=5",
+      "source": "Eurostat",
+      "source_id": "eurostat",
+      "source_type": "oficial",
+      "published_at": "2026-11-27T08:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "USUARIO_MONEDA",
       "impact": 2,
       "actual": null,
       "forecast": null,
@@ -47386,6 +47470,36 @@
       "z": null
     },
     {
+      "id": "e2e763bff3c442cbdef4373ad72bf5bc4fa1f35a3389fea813d91e716592b4b0",
+      "sha256": "e2e763bff3c442cbdef4373ad72bf5bc4fa1f35a3389fea813d91e716592b4b0",
+      "title": "Personal Income and Outlays, October 2026 - U.S. Bureau of Economic Analysis (BEA) (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNRkZQa2pxcWxkY2QzQW4ybUFSSmRMSEc1dVdPeWhNSTR6Snd5R1RCWWZCNE5weXhlR0NybXJtOGZuZV9GQlVlRGlqYU44V2Foal83NjZFNFNsdENsenFZM2s5NHd2WjgtUXp6c0VQRGh4S2RSeEpfVVJR?oc=5",
+      "source": "BLS / BEA",
+      "source_id": "us-bls-bea",
+      "source_type": "oficial",
+      "published_at": "2026-11-25T08:00:00.000Z",
+      "currencies": [
+        "USD"
+      ],
+      "divisas": [
+        "USD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "a98cede32cfdd1af7831b651216c12dcf7e2b3e835e65705f05c3a7cdb312147",
       "sha256": "a98cede32cfdd1af7831b651216c12dcf7e2b3e835e65705f05c3a7cdb312147",
       "title": "Cookies information - Office for National Statistics",
@@ -47418,10 +47532,10 @@
       "z": null
     },
     {
-      "id": "039ac2a4c6de2255f5fd6c1697fad0add98c8dc419e0b47c3d0507f6544044a3",
-      "sha256": "039ac2a4c6de2255f5fd6c1697fad0add98c8dc419e0b47c3d0507f6544044a3",
-      "title": "Domestic abuse prevalence and victim characteristics - Office for National Statistics",
-      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQkNsMkJua0Q1cTVpNGp3amVMbTNTRjFsRzRLNm9zVWxQVlc2R19qY2JnQWhRNDZyWkVNVm5zZmFxQVlOeXFSMXA4bGVaY2M5NmFBckg0T2VLd1p6Z0lURUdBOU82TVIzcFgtam9YZElrbFVhbktlalpTOXA1SHpseEw0SGlDcGozZ3oxWmVOX1V4VTZoT1dmbFdRYVZlZ0JoTTF5SEVmbTJNckpyNzkyT1JqMXNsQ1U1VWU3cDdFUzQtdE9lNUNDMHBrVi1VSV8yS05HVg?oc=5",
+      "id": "0b3becf4275cc36c7fe72713277cc512d5484b6e509e25931ded932d1d4b2374",
+      "sha256": "0b3becf4275cc36c7fe72713277cc512d5484b6e509e25931ded932d1d4b2374",
+      "title": "Domestic abuse in England and Wales – Data tool - Office for National Statistics",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWk5LYXY2TUdSMFNwdXZLdm9kQzVFcnJpd1JsODZTTlF4V0pkaWgzQWFEWVRMWnRCQ0tiekR3eTRuN3N1bmtPSmtWRVZRdVJRUENnZzNjSjdieE1xSFdlOUxfUzYwWGNidk5ZMmF4THMxY3pROHdydmNOZE5OaHJHLWE2VU9JSlpxX3dQRkE0X1MzekJZMEtOb3dPYmk0ekNKeEtRemFNeGEzcllyaGl2SDM4MWZWdw?oc=5",
       "source": "HM Treasury / ONS",
       "source_id": "uk-ons-hmt",
       "source_type": "oficial",
@@ -47436,39 +47550,6 @@
       ],
       "category": "Fiscal",
       "categories": [
-        "Fiscal"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "d5fd31ddd7892292ac8e5ff4b9115fd8556d5726bb24308a737fe6b4cd327c8c",
-      "sha256": "d5fd31ddd7892292ac8e5ff4b9115fd8556d5726bb24308a737fe6b4cd327c8c",
-      "title": "Number and proportion of employee jobs with hourly pay below the living wage - Office for National Statistics",
-      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVGJBSll3bjNHVGNOcVg0eXgyTlM4bnV1bjNrY09RZVlSUEpLT3NiTnIxSlpmSWo0SUxKUkZocHZocnZwYkN6ckZ1WEJ0WGpBTjVNRHdKcHNFOUJxMFBybjN3ZXZwVlZ5dkVzTjlQRXY1Z0RHTFM5NGZ5RVlOOWJfdnN0RGNNQkY3YzJmbGpCakR2cVdCVUptZy1QVnVqY293WGREcklsM2FWNENfZEVUZmtDa2JBR1BhREs0c1lKMXhaTWx3WUowSTJUN1RxWWkzWGdLUmc5V2ZSbkFhTmRnbldYdGUxYWVMRDA5dWJLQ3g?oc=5",
-      "source": "HM Treasury / ONS",
-      "source_id": "uk-ons-hmt",
-      "source_type": "oficial",
-      "published_at": "2026-11-25T08:00:00.000Z",
-      "currencies": [
-        "GBP",
-        "USD"
-      ],
-      "divisas": [
-        "GBP",
-        "USD"
-      ],
-      "category": "Inflacion_Empleo",
-      "categories": [
-        "Inflacion_Empleo",
         "Fiscal"
       ],
       "legacy_category": "otro",
@@ -47547,40 +47628,10 @@
       "z": null
     },
     {
-      "id": "e2e763bff3c442cbdef4373ad72bf5bc4fa1f35a3389fea813d91e716592b4b0",
-      "sha256": "e2e763bff3c442cbdef4373ad72bf5bc4fa1f35a3389fea813d91e716592b4b0",
-      "title": "Personal Income and Outlays, October 2026 - U.S. Bureau of Economic Analysis (BEA) (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBNRkZQa2pxcWxkY2QzQW4ybUFSSmRMSEc1dVdPeWhNSTR6Snd5R1RCWWZCNE5weXhlR0NybXJtOGZuZV9GQlVlRGlqYU44V2Foal83NjZFNFNsdENsenFZM2s5NHd2WjgtUXp6c0VQRGh4S2RSeEpfVVJR?oc=5",
-      "source": "BLS / BEA",
-      "source_id": "us-bls-bea",
-      "source_type": "oficial",
-      "published_at": "2026-11-25T08:00:00.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "0b3becf4275cc36c7fe72713277cc512d5484b6e509e25931ded932d1d4b2374",
-      "sha256": "0b3becf4275cc36c7fe72713277cc512d5484b6e509e25931ded932d1d4b2374",
-      "title": "Domestic abuse in England and Wales – Data tool - Office for National Statistics",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOWk5LYXY2TUdSMFNwdXZLdm9kQzVFcnJpd1JsODZTTlF4V0pkaWgzQWFEWVRMWnRCQ0tiekR3eTRuN3N1bmtPSmtWRVZRdVJRUENnZzNjSjdieE1xSFdlOUxfUzYwWGNidk5ZMmF4THMxY3pROHdydmNOZE5OaHJHLWE2VU9JSlpxX3dQRkE0X1MzekJZMEtOb3dPYmk0ekNKeEtRemFNeGEzcllyaGl2SDM4MWZWdw?oc=5",
+      "id": "039ac2a4c6de2255f5fd6c1697fad0add98c8dc419e0b47c3d0507f6544044a3",
+      "sha256": "039ac2a4c6de2255f5fd6c1697fad0add98c8dc419e0b47c3d0507f6544044a3",
+      "title": "Domestic abuse prevalence and victim characteristics - Office for National Statistics",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPQkNsMkJua0Q1cTVpNGp3amVMbTNTRjFsRzRLNm9zVWxQVlc2R19qY2JnQWhRNDZyWkVNVm5zZmFxQVlOeXFSMXA4bGVaY2M5NmFBckg0T2VLd1p6Z0lURUdBOU82TVIzcFgtam9YZElrbFVhbktlalpTOXA1SHpseEw0SGlDcGozZ3oxWmVOX1V4VTZoT1dmbFdRYVZlZ0JoTTF5SEVmbTJNckpyNzkyT1JqMXNsQ1U1VWU3cDdFUzQtdE9lNUNDMHBrVi1VSV8yS05HVg?oc=5",
       "source": "HM Treasury / ONS",
       "source_id": "uk-ons-hmt",
       "source_type": "oficial",
@@ -47595,6 +47646,39 @@
       ],
       "category": "Fiscal",
       "categories": [
+        "Fiscal"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "d5fd31ddd7892292ac8e5ff4b9115fd8556d5726bb24308a737fe6b4cd327c8c",
+      "sha256": "d5fd31ddd7892292ac8e5ff4b9115fd8556d5726bb24308a737fe6b4cd327c8c",
+      "title": "Number and proportion of employee jobs with hourly pay below the living wage - Office for National Statistics",
+      "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOVGJBSll3bjNHVGNOcVg0eXgyTlM4bnV1bjNrY09RZVlSUEpLT3NiTnIxSlpmSWo0SUxKUkZocHZocnZwYkN6ckZ1WEJ0WGpBTjVNRHdKcHNFOUJxMFBybjN3ZXZwVlZ5dkVzTjlQRXY1Z0RHTFM5NGZ5RVlOOWJfdnN0RGNNQkY3YzJmbGpCakR2cVdCVUptZy1QVnVqY293WGREcklsM2FWNENfZEVUZmtDa2JBR1BhREs0c1lKMXhaTWx3WUowSTJUN1RxWWkzWGdLUmc5V2ZSbkFhTmRnbldYdGUxYWVMRDA5dWJLQ3g?oc=5",
+      "source": "HM Treasury / ONS",
+      "source_id": "uk-ons-hmt",
+      "source_type": "oficial",
+      "published_at": "2026-11-25T08:00:00.000Z",
+      "currencies": [
+        "GBP",
+        "USD"
+      ],
+      "divisas": [
+        "GBP",
+        "USD"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo",
         "Fiscal"
       ],
       "legacy_category": "otro",
@@ -48654,28 +48738,63 @@
       "z": null
     },
     {
-      "id": "3cd1eccdc19b3ebafc4457b64474a9cb1791af6a1384478873320255d2d2112a",
-      "sha256": "3cd1eccdc19b3ebafc4457b64474a9cb1791af6a1384478873320255d2d2112a",
-      "title": "Gross domestic product (GDP) and main components (output, expenditure and income) - annual data - European Commission",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZGVrZE9zUldJZXU4RnJOMWlERG9WNXcwTzhab3VtVWhoRWVOWG5lWDZoYk1PTTAzT21tVWs1aWJRd1o4S3JDUU9SLVlrNHJBXzk0MW40VGQ3NS1tWWRfSDYybERXVVM2WHljQk1kMnFQN2c2Tlk1M2FmMC1WNmkyTkNRRFI4YTdQdXgwVmlnc3pOLXM?oc=5",
-      "source": "Eurostat",
-      "source_id": "eurostat",
+      "id": "363497a4c62d917bde4e5656b53863d1ffd82cc0060269c7b01ad19d50f8f30c",
+      "sha256": "363497a4c62d917bde4e5656b53863d1ffd82cc0060269c7b01ad19d50f8f30c",
+      "title": "UK trade in services by industry, country and service type, imports - Office for National Statistics",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUGM2ekcyRnN4WlQyTFNLSUVWREtVQWNjdXBSa2FsX2I4YWt6NXBqa3RBQUh5ZmVkQUZFM204dFgwM1kyenRtWTFzTVd4YldlT29jSHZFT1psWkNVNWhQaXdRSnFuX1JxcEZxT3M0V18wSnV3YW1CM2ZVWFl0N01lV3E0eWhzak56WlYtcFEwVlE3dFhUeFlZZWRPNTlKRWNpdVluamxvLTlHWkxKNkF5aDNCcVhYTE5sT3RiUVBjNkMtUGF5UW9RRWh3?oc=5",
+      "source": "HM Treasury / ONS",
+      "source_id": "uk-ons-hmt",
       "source_type": "oficial",
       "published_at": "2026-11-24T08:00:00.000Z",
       "currencies": [
-        "EUR"
+        "GBP",
+        "USD"
       ],
       "divisas": [
-        "EUR"
+        "GBP",
+        "USD"
       ],
-      "category": "Inflacion_Empleo",
+      "category": "Commodities_ToT",
       "categories": [
-        "Inflacion_Empleo"
+        "Commodities_ToT",
+        "Fiscal"
       ],
-      "legacy_category": "dato_macro",
+      "legacy_category": "otro",
+      "ficha_v6": "EA-1",
+      "mmt_lens": "TOT_COMMODITIES_EA1",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "231f4376b285155efb14bd98043ac418b310388a0cd74dcf97bf17f6214f7063",
+      "sha256": "231f4376b285155efb14bd98043ac418b310388a0cd74dcf97bf17f6214f7063",
+      "title": "Subregional productivity: labour productivity indices by local authority district - Office for National Statistics",
+      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQNUhvd21KNzBKWUgtTS1aTi1nczR4c0dRQ3BVd2lIdzAwWWR5TkNXOUcwRWE3X0ZyWmd3RkVQSkFWN21yV0c0QmdMQlVsZ0d4MzRlRnNBODRLbFJuR1FwZ0FFQTduZkEyNmNmRVdsOFppeUZhSFFwVkU5TkdMRVUtd2xGWnI1Mmp0cVVYUTU3OTVQZG43bUE2eDVYTlF2Q2tTVzlla3lpUEVGTkJ5eUFuS1lTdDMzRTZpZXNMTXlialpzUDFEbVRJUUhuWjhBclNJVlNRZHVpQVdLdzE1OWw2OTdLTFhNRzlzV2NQemt6TkthZkNT?oc=5",
+      "source": "HM Treasury / ONS",
+      "source_id": "uk-ons-hmt",
+      "source_type": "oficial",
+      "published_at": "2026-11-24T08:00:00.000Z",
+      "currencies": [
+        "GBP",
+        "USD"
+      ],
+      "divisas": [
+        "GBP",
+        "USD"
+      ],
+      "category": "Fiscal",
+      "categories": [
+        "Fiscal"
+      ],
+      "legacy_category": "otro",
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "USUARIO_MONEDA",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 2,
       "actual": null,
       "forecast": null,
@@ -48796,71 +48915,6 @@
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "363497a4c62d917bde4e5656b53863d1ffd82cc0060269c7b01ad19d50f8f30c",
-      "sha256": "363497a4c62d917bde4e5656b53863d1ffd82cc0060269c7b01ad19d50f8f30c",
-      "title": "UK trade in services by industry, country and service type, imports - Office for National Statistics",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQUGM2ekcyRnN4WlQyTFNLSUVWREtVQWNjdXBSa2FsX2I4YWt6NXBqa3RBQUh5ZmVkQUZFM204dFgwM1kyenRtWTFzTVd4YldlT29jSHZFT1psWkNVNWhQaXdRSnFuX1JxcEZxT3M0V18wSnV3YW1CM2ZVWFl0N01lV3E0eWhzak56WlYtcFEwVlE3dFhUeFlZZWRPNTlKRWNpdVluamxvLTlHWkxKNkF5aDNCcVhYTE5sT3RiUVBjNkMtUGF5UW9RRWh3?oc=5",
-      "source": "HM Treasury / ONS",
-      "source_id": "uk-ons-hmt",
-      "source_type": "oficial",
-      "published_at": "2026-11-24T08:00:00.000Z",
-      "currencies": [
-        "GBP",
-        "USD"
-      ],
-      "divisas": [
-        "GBP",
-        "USD"
-      ],
-      "category": "Commodities_ToT",
-      "categories": [
-        "Commodities_ToT",
-        "Fiscal"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "EA-1",
-      "mmt_lens": "TOT_COMMODITIES_EA1",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "231f4376b285155efb14bd98043ac418b310388a0cd74dcf97bf17f6214f7063",
-      "sha256": "231f4376b285155efb14bd98043ac418b310388a0cd74dcf97bf17f6214f7063",
-      "title": "Subregional productivity: labour productivity indices by local authority district - Office for National Statistics",
-      "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQNUhvd21KNzBKWUgtTS1aTi1nczR4c0dRQ3BVd2lIdzAwWWR5TkNXOUcwRWE3X0ZyWmd3RkVQSkFWN21yV0c0QmdMQlVsZ0d4MzRlRnNBODRLbFJuR1FwZ0FFQTduZkEyNmNmRVdsOFppeUZhSFFwVkU5TkdMRVUtd2xGWnI1Mmp0cVVYUTU3OTVQZG43bUE2eDVYTlF2Q2tTVzlla3lpUEVGTkJ5eUFuS1lTdDMzRTZpZXNMTXlialpzUDFEbVRJUUhuWjhBclNJVlNRZHVpQVdLdzE1OWw2OTdLTFhNRzlzV2NQemt6TkthZkNT?oc=5",
-      "source": "HM Treasury / ONS",
-      "source_id": "uk-ons-hmt",
-      "source_type": "oficial",
-      "published_at": "2026-11-24T08:00:00.000Z",
-      "currencies": [
-        "GBP",
-        "USD"
-      ],
-      "divisas": [
-        "GBP",
-        "USD"
-      ],
-      "category": "Fiscal",
-      "categories": [
-        "Fiscal"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 2,
       "actual": null,
       "forecast": null,
@@ -50609,36 +50663,6 @@
       "z": null
     },
     {
-      "id": "c2e1bb9ffc154bdecde6f27db0c4933999bf443b8adc0085d8df4b9fa3e44731",
-      "sha256": "c2e1bb9ffc154bdecde6f27db0c4933999bf443b8adc0085d8df4b9fa3e44731",
-      "title": "CAP expenditure - agriculture.ec.europa.eu",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN2xWcVh3T0JnbW5IaWh1bjQtekNOOFUwN1JzOXc0ZThTX1pxWEVyNDktOW5KYjNMZ2U4RWdWOUxOeXRzRnFnX25qYjBLOXczbkxJdVkwdWNDWGljV1V4REoxQ01HSWVDVHdhRnprNU9YMVVwSFJSWnFfMjllaFg4SnpqMkFzQQ?oc=5",
-      "source": "Eurostat",
-      "source_id": "eurostat",
-      "source_type": "oficial",
-      "published_at": "2026-11-20T08:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "a712f734759bfc9792ceee1405189766dc488dfc5feb1c20b77a7df0dc9ff21d",
       "sha256": "a712f734759bfc9792ceee1405189766dc488dfc5feb1c20b77a7df0dc9ff21d",
       "title": "Public sector finances, UK: October 2026 - Office for National Statistics",
@@ -50800,10 +50824,10 @@
       "z": null
     },
     {
-      "id": "20b91558beed487b30ba9193d1f3075092c97a089aa68e27c99753cd1d373b76",
-      "sha256": "20b91558beed487b30ba9193d1f3075092c97a089aa68e27c99753cd1d373b76",
-      "title": "UK National Summary Data Page (NSDP) - Office for National Statistics",
-      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IUnFPN0oycGNZaGc1SXZBUGpYWEdKMHVqSGdmSkZRV245bDQxcnFQUGNWVTc5RkpZTDdIb2g1elk3M2J1RmZldDFScUJoTXc?oc=5",
+      "id": "2bf99232b13d353b1dcf9d447b149cec46aec93f51694574d0d6f420090bb883",
+      "sha256": "2bf99232b13d353b1dcf9d447b149cec46aec93f51694574d0d6f420090bb883",
+      "title": "Public sector classification guide and forward work plan - Office for National Statistics",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeU05cVNYa3hUZ2NlN2RFbXdZOGgtVDdhQWkwM2FsMDFxU0gtWHZGdUlDcHViTm5Zck1lQ0pvbC1fTWphSC1uWm1HTldYeWEwT3F2SlZNaFZtdEdMQ0ZoTlpSM2dzVThYQzV2Q0tfZTVUUlJSWVFYWUpsT2pPTmJZWUNRdmZPVldqRjNpYjNfcFl0VEN6ME13VXlpTER1dGVsUU5XcTNSRy1iTkFVUEgtREVKWGI4cUVIc3pmZ3plQ2Zsdzd4dzF6TzBVQVptNzRnZkdGd3NPSldtbTRk?oc=5",
       "source": "HM Treasury / ONS",
       "source_id": "uk-ons-hmt",
       "source_type": "oficial",
@@ -50864,10 +50888,40 @@
       "z": null
     },
     {
-      "id": "2bf99232b13d353b1dcf9d447b149cec46aec93f51694574d0d6f420090bb883",
-      "sha256": "2bf99232b13d353b1dcf9d447b149cec46aec93f51694574d0d6f420090bb883",
-      "title": "Public sector classification guide and forward work plan - Office for National Statistics",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPeU05cVNYa3hUZ2NlN2RFbXdZOGgtVDdhQWkwM2FsMDFxU0gtWHZGdUlDcHViTm5Zck1lQ0pvbC1fTWphSC1uWm1HTldYeWEwT3F2SlZNaFZtdEdMQ0ZoTlpSM2dzVThYQzV2Q0tfZTVUUlJSWVFYWUpsT2pPTmJZWUNRdmZPVldqRjNpYjNfcFl0VEN6ME13VXlpTER1dGVsUU5XcTNSRy1iTkFVUEgtREVKWGI4cUVIc3pmZ3plQ2Zsdzd4dzF6TzBVQVptNzRnZkdGd3NPSldtbTRk?oc=5",
+      "id": "c2e1bb9ffc154bdecde6f27db0c4933999bf443b8adc0085d8df4b9fa3e44731",
+      "sha256": "c2e1bb9ffc154bdecde6f27db0c4933999bf443b8adc0085d8df4b9fa3e44731",
+      "title": "CAP expenditure - agriculture.ec.europa.eu",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPN2xWcVh3T0JnbW5IaWh1bjQtekNOOFUwN1JzOXc0ZThTX1pxWEVyNDktOW5KYjNMZ2U4RWdWOUxOeXRzRnFnX25qYjBLOXczbkxJdVkwdWNDWGljV1V4REoxQ01HSWVDVHdhRnprNU9YMVVwSFJSWnFfMjllaFg4SnpqMkFzQQ?oc=5",
+      "source": "Eurostat",
+      "source_id": "eurostat",
+      "source_type": "oficial",
+      "published_at": "2026-11-20T08:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "20b91558beed487b30ba9193d1f3075092c97a089aa68e27c99753cd1d373b76",
+      "sha256": "20b91558beed487b30ba9193d1f3075092c97a089aa68e27c99753cd1d373b76",
+      "title": "UK National Summary Data Page (NSDP) - Office for National Statistics",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5IUnFPN0oycGNZaGc1SXZBUGpYWEdKMHVqSGdmSkZRV245bDQxcnFQUGNWVTc5RkpZTDdIb2g1elk3M2J1RmZldDFScUJoTXc?oc=5",
       "source": "HM Treasury / ONS",
       "source_id": "uk-ons-hmt",
       "source_type": "oficial",
