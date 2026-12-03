@@ -1,32 +1,32 @@
 {
   "schema": "radar-status/v1",
-  "last_check_at": "2026-12-03T10:59:46.529Z",
-  "feed_generated_at": "2026-12-03T10:59:46.471Z",
+  "last_check_at": "2026-12-03T11:00:38.256Z",
+  "feed_generated_at": "2026-12-03T11:00:38.164Z",
   "wrote_full_feed": true,
-  "new_items": 0,
+  "new_items": 1,
   "sources": {
     "ok": 33,
     "cached": 0,
-    "empty": 2,
-    "error": 0,
+    "empty": 1,
+    "error": 1,
     "total": 35
   },
   "failing_sources": [
     {
-      "id": "nz-treasury",
-      "status": "empty_feed",
-      "last_error": "HTTP null con 0 titulares extraídos",
-      "last_success_at": "2026-12-03T08:08:56.473Z",
-      "consecutive_failures": 36
+      "id": "fed",
+      "status": "error",
+      "last_error": "HTTP 404",
+      "last_success_at": "2026-12-03T10:59:44.428Z",
+      "consecutive_failures": 1
     },
     {
       "id": "snb-bills",
       "status": "empty_feed",
       "last_error": "HTTP 200 con 0 titulares extraídos",
       "last_success_at": "2026-11-13T16:57:08.173Z",
-      "consecutive_failures": 5545
+      "consecutive_failures": 5546
     }
   ],
-  "calendar_events": 101,
+  "calendar_events": 100,
   "cadence": "Hourly GitHub Actions trigger + self-clocked loop: every 5 min, every 60 s within 15 min of a High-impact event"
 }
