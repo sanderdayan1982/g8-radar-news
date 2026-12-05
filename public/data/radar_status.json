@@ -1,13 +1,13 @@
 {
   "schema": "radar-status/v1",
-  "last_check_at": "2026-12-05T05:47:24.204Z",
-  "feed_generated_at": "2026-12-05T05:47:24.112Z",
+  "last_check_at": "2026-12-05T05:48:16.204Z",
+  "feed_generated_at": "2026-12-05T05:48:16.125Z",
   "wrote_full_feed": true,
   "new_items": 3,
   "sources": {
-    "ok": 33,
+    "ok": 32,
     "cached": 0,
-    "empty": 1,
+    "empty": 2,
     "error": 1,
     "total": 35
   },
@@ -17,14 +17,21 @@
       "status": "error",
       "last_error": "HTTP 403",
       "last_success_at": "2026-12-03T16:27:16.889Z",
-      "consecutive_failures": 484
+      "consecutive_failures": 485
+    },
+    {
+      "id": "nz-treasury",
+      "status": "empty_feed",
+      "last_error": "HTTP null con 0 titulares extraídos",
+      "last_success_at": "2026-12-05T05:47:20.306Z",
+      "consecutive_failures": 1
     },
     {
       "id": "snb-bills",
       "status": "empty_feed",
       "last_error": "HTTP 200 con 0 titulares extraídos",
       "last_success_at": "2026-11-13T16:57:08.173Z",
-      "consecutive_failures": 6098
+      "consecutive_failures": 6099
     }
   ],
   "calendar_events": 100,
