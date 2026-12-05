@@ -3,23 +3,23 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-05T23:41:28.253Z",
+  "generated_at": "2026-12-05T23:46:47.246Z",
   "health": {
-    "sources_active": 32,
-    "sources_live": 32,
+    "sources_active": 23,
+    "sources_live": 23,
     "sources_cached": 0,
     "sources_total": 35,
     "sources_empty": 2,
-    "sources_error": 1,
+    "sources_error": 10,
     "agenda_events_count": 100,
-    "status": "DEGRADED"
+    "status": "CRITICAL"
   },
   "coverage": {
     "USD": {
-      "count_72h": 334,
+      "count_72h": 333,
       "count_official_45d": 565,
       "last_item_at": "2026-12-05T18:55:04.000Z",
-      "hours_since_last": 4.8,
+      "hours_since_last": 4.9,
       "hours_since_last_business": 0,
       "silence": false
     },
@@ -27,7 +27,7 @@
       "count_72h": 52,
       "count_official_45d": 279,
       "last_item_at": "2026-12-05T16:35:02.000Z",
-      "hours_since_last": 7.1,
+      "hours_since_last": 7.2,
       "hours_since_last_business": 0,
       "silence": false
     },
@@ -35,7 +35,7 @@
       "count_72h": 56,
       "count_official_45d": 228,
       "last_item_at": "2026-12-05T12:13:00.000Z",
-      "hours_since_last": 11.5,
+      "hours_since_last": 11.6,
       "hours_since_last_business": 0,
       "silence": false
     },
@@ -67,7 +67,7 @@
       "count_72h": 97,
       "count_official_45d": 149,
       "last_item_at": "2026-12-05T18:00:00.000Z",
-      "hours_since_last": 5.7,
+      "hours_since_last": 5.8,
       "hours_since_last_business": 0,
       "silence": false
     },
@@ -75,7 +75,7 @@
       "count_72h": 96,
       "count_official_45d": 91,
       "last_item_at": "2026-12-05T23:09:12.000Z",
-      "hours_since_last": 0.5,
+      "hours_since_last": 0.6,
       "hours_since_last_business": 0,
       "silence": false
     },
@@ -83,14 +83,14 @@
       "count_72h": 22,
       "count_official_45d": 3,
       "last_item_at": "2026-12-05T10:22:51.000Z",
-      "hours_since_last": 13.3,
+      "hours_since_last": 13.4,
       "hours_since_last_business": 0
     }
   },
   "risk_map": [
     {
       "currency": "USD",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "lock_events": [],
       "retirar_limitadas": false,
@@ -99,7 +99,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will the U.S. invade Iran before 2027?",
-          "d24h_pp": 0.05
+          "d24h_pp": 0.15
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -109,12 +109,12 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Israel x Iran ceasefire continues through December 31?",
-          "d24h_pp": -5
+          "d24h_pp": -4
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "US announces end of Iranian blockade by December 31, 2026?",
-          "d24h_pp": 0.75
+          "d24h_pp": 0.5
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -124,7 +124,7 @@
         {
           "theme": "WASHINGTON",
           "question": "Will Trump be impeached by December 31, 2026?",
-          "d24h_pp": -0.1
+          "d24h_pp": -0.05
         },
         {
           "theme": "WASHINGTON",
@@ -134,7 +134,7 @@
         {
           "theme": "WASHINGTON",
           "question": "Government shutdown by December 12?",
-          "d24h_pp": -4.5
+          "d24h_pp": -3.5
         },
         {
           "theme": "CHINA_TAIWAN",
@@ -159,17 +159,15 @@
         {
           "theme": "CHINA_TAIWAN",
           "question": "China x Japan military clash before 2027?",
-          "d24h_pp": 0.5
+          "d24h_pp": 0.45
         }
       ],
       "ea4_24h": false,
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 5 pp"
-      ]
+      "reasons": []
     },
     {
       "currency": "EUR",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "lock_events": [],
       "retirar_limitadas": false,
@@ -178,7 +176,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will the U.S. invade Iran before 2027?",
-          "d24h_pp": 0.05
+          "d24h_pp": 0.15
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -188,12 +186,12 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Israel x Iran ceasefire continues through December 31?",
-          "d24h_pp": -5
+          "d24h_pp": -4
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "US announces end of Iranian blockade by December 31, 2026?",
-          "d24h_pp": 0.75
+          "d24h_pp": 0.5
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -227,9 +225,7 @@
         }
       ],
       "ea4_24h": false,
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 5 pp"
-      ]
+      "reasons": []
     },
     {
       "currency": "GBP",
@@ -270,7 +266,7 @@
     },
     {
       "currency": "JPY",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "lock_events": [],
       "retirar_limitadas": false,
@@ -279,7 +275,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will the U.S. invade Iran before 2027?",
-          "d24h_pp": 0.05
+          "d24h_pp": 0.15
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -289,12 +285,12 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Israel x Iran ceasefire continues through December 31?",
-          "d24h_pp": -5
+          "d24h_pp": -4
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "US announces end of Iranian blockade by December 31, 2026?",
-          "d24h_pp": 0.75
+          "d24h_pp": 0.5
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -324,17 +320,15 @@
         {
           "theme": "CHINA_TAIWAN",
           "question": "China x Japan military clash before 2027?",
-          "d24h_pp": 0.5
+          "d24h_pp": 0.45
         }
       ],
       "ea4_24h": false,
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 5 pp"
-      ]
+      "reasons": []
     },
     {
       "currency": "CHF",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "lock_events": [],
       "retirar_limitadas": false,
@@ -343,7 +337,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will the U.S. invade Iran before 2027?",
-          "d24h_pp": 0.05
+          "d24h_pp": 0.15
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -353,12 +347,12 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Israel x Iran ceasefire continues through December 31?",
-          "d24h_pp": -5
+          "d24h_pp": -4
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "US announces end of Iranian blockade by December 31, 2026?",
-          "d24h_pp": 0.75
+          "d24h_pp": 0.5
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -392,13 +386,11 @@
         }
       ],
       "ea4_24h": false,
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 5 pp"
-      ]
+      "reasons": []
     },
     {
       "currency": "CAD",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "lock_events": [],
       "retirar_limitadas": false,
@@ -407,7 +399,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will the U.S. invade Iran before 2027?",
-          "d24h_pp": 0.05
+          "d24h_pp": 0.15
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -417,12 +409,12 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Israel x Iran ceasefire continues through December 31?",
-          "d24h_pp": -5
+          "d24h_pp": -4
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "US announces end of Iranian blockade by December 31, 2026?",
-          "d24h_pp": 0.75
+          "d24h_pp": 0.5
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -431,9 +423,7 @@
         }
       ],
       "ea4_24h": false,
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 5 pp"
-      ]
+      "reasons": []
     },
     {
       "currency": "AUD",
@@ -466,7 +456,7 @@
         {
           "theme": "CHINA_TAIWAN",
           "question": "China x Japan military clash before 2027?",
-          "d24h_pp": 0.5
+          "d24h_pp": 0.45
         }
       ],
       "ea4_24h": false,
@@ -503,7 +493,7 @@
         {
           "theme": "CHINA_TAIWAN",
           "question": "China x Japan military clash before 2027?",
-          "d24h_pp": 0.5
+          "d24h_pp": 0.45
         }
       ],
       "ea4_24h": false,
@@ -511,7 +501,7 @@
     },
     {
       "currency": "XAU",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "lock_events": [],
       "retirar_limitadas": false,
@@ -519,7 +509,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will the U.S. invade Iran before 2027?",
-          "d24h_pp": 0.05
+          "d24h_pp": 0.15
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -529,12 +519,12 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Israel x Iran ceasefire continues through December 31?",
-          "d24h_pp": -5
+          "d24h_pp": -4
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "US announces end of Iranian blockade by December 31, 2026?",
-          "d24h_pp": 0.75
+          "d24h_pp": 0.5
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -569,7 +559,7 @@
         {
           "theme": "WASHINGTON",
           "question": "Will Trump be impeached by December 31, 2026?",
-          "d24h_pp": -0.1
+          "d24h_pp": -0.05
         },
         {
           "theme": "WASHINGTON",
@@ -579,207 +569,173 @@
         {
           "theme": "WASHINGTON",
           "question": "Government shutdown by December 12?",
-          "d24h_pp": -4.5
+          "d24h_pp": -3.5
         }
       ],
       "ea4_24h": false,
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 5 pp"
-      ]
+      "reasons": []
     }
   ],
   "pair_risk": [
     {
       "pair": "EURUSD",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "EUR",
         "quote": "USD"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "GBPUSD",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "GBP",
         "quote": "USD"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "USDJPY",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "USD",
         "quote": "JPY"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "USDCHF",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "USD",
         "quote": "CHF"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "USDCAD",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "USD",
         "quote": "CAD"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "AUDUSD",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "AUD",
         "quote": "USD"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "NZDUSD",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "NZD",
         "quote": "USD"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "EURGBP",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "EUR",
         "quote": "GBP"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "EURJPY",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "EUR",
         "quote": "JPY"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "EURCHF",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "EUR",
         "quote": "CHF"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "EURCAD",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "EUR",
         "quote": "CAD"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "EURAUD",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "EUR",
         "quote": "AUD"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "EURNZD",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "EUR",
         "quote": "NZD"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "GBPJPY",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "GBP",
         "quote": "JPY"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "GBPCHF",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "GBP",
         "quote": "CHF"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "GBPCAD",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "GBP",
         "quote": "CAD"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "GBPAUD",
@@ -803,39 +759,33 @@
     },
     {
       "pair": "AUDJPY",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "AUD",
         "quote": "JPY"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "AUDCHF",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "AUD",
         "quote": "CHF"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "AUDCAD",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "AUD",
         "quote": "CAD"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "AUDNZD",
@@ -849,87 +799,73 @@
     },
     {
       "pair": "NZDJPY",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "NZD",
         "quote": "JPY"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "NZDCHF",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "NZD",
         "quote": "CHF"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "NZDCAD",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "NZD",
         "quote": "CAD"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "CADJPY",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "CAD",
         "quote": "JPY"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "CADCHF",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "CAD",
         "quote": "CHF"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "CHFJPY",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "CHF",
         "quote": "JPY"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "XAUUSD",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "XAU",
         "quote": "USD"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 5 pp"
-      ]
+      "reasons": []
     }
   ],
   "agenda_window": [
@@ -942,7 +878,7 @@
       "actual": "1.7%",
       "forecast": "0.2%",
       "previous": "-0.5%",
-      "hours_from_now": -39.9,
+      "hours_from_now": -40,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -957,7 +893,7 @@
       "actual": "43",
       "forecast": "44.2",
       "previous": "43.6",
-      "hours_from_now": -38.2,
+      "hours_from_now": -38.3,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -972,7 +908,7 @@
       "actual": "-0.20%",
       "forecast": "0.1%",
       "previous": "0.1%",
-      "hours_from_now": -37.7,
+      "hours_from_now": -37.8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -987,7 +923,7 @@
       "actual": "0.4%",
       "forecast": "0.3%",
       "previous": "-0.7%",
-      "hours_from_now": -37.7,
+      "hours_from_now": -37.8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1002,7 +938,7 @@
       "actual": "23.9K",
       "forecast": "19.2K",
       "previous": "-4.7K",
-      "hours_from_now": -34.2,
+      "hours_from_now": -34.3,
       "window_status": null,
       "lock_class": "TIER1_DATO",
       "lock_level": "NINGUNO",
@@ -1017,7 +953,7 @@
       "actual": "6.4%",
       "forecast": "6.7%",
       "previous": "6.7%",
-      "hours_from_now": -34.2,
+      "hours_from_now": -34.3,
       "window_status": null,
       "lock_class": "TIER1_DATO",
       "lock_level": "NINGUNO",
@@ -1032,7 +968,7 @@
       "actual": "-6%",
       "forecast": "4.1%",
       "previous": "4.1%",
-      "hours_from_now": -34.2,
+      "hours_from_now": -34.3,
       "window_status": null,
       "lock_class": "TIER1_DATO",
       "lock_level": "NINGUNO",
@@ -1047,7 +983,7 @@
       "actual": "55.8",
       "forecast": "57.5",
       "previous": "58.3",
-      "hours_from_now": -32.7,
+      "hours_from_now": -32.8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1062,7 +998,7 @@
       "actual": "3.2%",
       "forecast": null,
       "previous": "4.3%",
-      "hours_from_now": -32.7,
+      "hours_from_now": -32.8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1071,16 +1007,16 @@
   ],
   "polymarket_geo": {
     "status": "OK",
-    "updated_at": "2026-12-05T23:16:02.939Z",
+    "updated_at": "2026-12-05T23:46:31.263Z",
     "markets": [
       {
         "theme": "IRAN_ORIENTE_MEDIO",
         "event_title": "Will the U.S. invade Iran before 2027?",
         "question": "Will the U.S. invade Iran before 2027?",
-        "prob": 4.1,
-        "d24h_pp": 0.05,
-        "volume": 82767330.65,
-        "liquidity": 207938.38,
+        "prob": 4.2,
+        "d24h_pp": 0.15,
+        "volume": 82767429.65,
+        "liquidity": 191045,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/will-the-us-invade-iran-before-2027",
         "currencies": [
@@ -1099,7 +1035,7 @@
         "prob": 1.65,
         "d24h_pp": -0.05,
         "volume": 77937498.69,
-        "liquidity": 106565.39,
+        "liquidity": 110410.67,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/kharg-island-no-longer-under-iranian-control-by-march-31",
         "currencies": [
@@ -1115,10 +1051,10 @@
         "theme": "IRAN_ORIENTE_MEDIO",
         "event_title": "Israel x Iran ceasefire continues through...?",
         "question": "Israel x Iran ceasefire continues through December 31?",
-        "prob": 74.5,
-        "d24h_pp": -5,
-        "volume": 66512414.8,
-        "liquidity": 331777.2,
+        "prob": 75.5,
+        "d24h_pp": -4,
+        "volume": 66520704.52,
+        "liquidity": 392520.48,
         "end_date": "2026-12-31T20:29:00Z",
         "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
         "currencies": [
@@ -1134,10 +1070,10 @@
         "theme": "IRAN_ORIENTE_MEDIO",
         "event_title": "US announces end of Iranian blockade by...?",
         "question": "US announces end of Iranian blockade by December 31, 2026?",
-        "prob": 8.2,
-        "d24h_pp": 0.75,
-        "volume": 56731540.19,
-        "liquidity": 426405.24,
+        "prob": 7.95,
+        "d24h_pp": 0.5,
+        "volume": 56733016.29,
+        "liquidity": 452683.72,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
         "currencies": [
@@ -1155,8 +1091,8 @@
         "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?",
         "prob": 96.15,
         "d24h_pp": 0.2,
-        "volume": 41630913.5,
-        "liquidity": 2008339.33,
+        "volume": 41631363.54,
+        "liquidity": 1979823.34,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/iran-leader-end-of-2026",
         "currencies": [
@@ -1175,7 +1111,7 @@
         "prob": 1.15,
         "d24h_pp": 0.3,
         "volume": 33922295.48,
-        "liquidity": 496132.09,
+        "liquidity": 502404.07,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/putin-out-before-2027",
         "currencies": [
@@ -1192,7 +1128,7 @@
         "prob": 12,
         "d24h_pp": null,
         "volume": 14121508.63,
-        "liquidity": 48225.12,
+        "liquidity": 50407.53,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/nato-x-russia-military-clash-in-2025",
         "currencies": [
@@ -1208,8 +1144,8 @@
         "question": "Russia x Ukraine ceasefire agreement by December 31, 2026?",
         "prob": 5.5,
         "d24h_pp": 1,
-        "volume": 12173915.39,
-        "liquidity": 1455463.15,
+        "volume": 12173999.39,
+        "liquidity": 1455836.04,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-agreement-by",
         "currencies": [
@@ -1226,7 +1162,7 @@
         "prob": 0.95,
         "d24h_pp": 0.15,
         "volume": 6415198.38,
-        "liquidity": 80489.71,
+        "liquidity": 80489.65,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/will-us-withdraw-from-nato-before-2027",
         "currencies": [
@@ -1243,7 +1179,7 @@
         "prob": 1.15,
         "d24h_pp": 0.05,
         "volume": 6272166.21,
-        "liquidity": 35389.42,
+        "liquidity": 35051.71,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/russia-nuclear-test-by",
         "currencies": [
@@ -1257,10 +1193,10 @@
         "theme": "WASHINGTON",
         "event_title": "Will Trump be impeached by...?",
         "question": "Will Trump be impeached by December 31, 2026?",
-        "prob": 0.75,
-        "d24h_pp": -0.1,
-        "volume": 1513549.6,
-        "liquidity": 300336.09,
+        "prob": 0.8,
+        "d24h_pp": -0.05,
+        "volume": 1515471.49,
+        "liquidity": 288454.77,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/will-trump-be-impeached-by-december-31-2026",
         "currencies": [
@@ -1274,8 +1210,8 @@
         "question": "Pete Hegseth impeached by December 31, 2026?",
         "prob": 1.45,
         "d24h_pp": -0.35,
-        "volume": 1007466.76,
-        "liquidity": 96322.81,
+        "volume": 1007478.92,
+        "liquidity": 97199.27,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/pete-hegseth-impeached-by-june-30",
         "currencies": [
@@ -1287,10 +1223,10 @@
         "theme": "WASHINGTON",
         "event_title": "Government shutdown by...?",
         "question": "Government shutdown by December 12?",
-        "prob": 18,
-        "d24h_pp": -4.5,
+        "prob": 19,
+        "d24h_pp": -3.5,
         "volume": 385188.78,
-        "liquidity": 93974.42,
+        "liquidity": 100598.88,
         "end_date": "2026-12-13T04:59:00Z",
         "url": "https://polymarket.com/event/government-shutdown-by",
         "currencies": [
@@ -1305,7 +1241,7 @@
         "prob": 1.15,
         "d24h_pp": -0.1,
         "volume": 48219607.31,
-        "liquidity": 175892.46,
+        "liquidity": 179507.48,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/will-china-invade-taiwan-before-2027",
         "currencies": [
@@ -1321,8 +1257,8 @@
         "question": "Xi Jinping out before 2027?",
         "prob": 1.75,
         "d24h_pp": 0.3,
-        "volume": 18052538.99,
-        "liquidity": 283829.11,
+        "volume": 18053606.74,
+        "liquidity": 288782.22,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/xi-jinping-out-before-2027",
         "currencies": [
@@ -1338,8 +1274,8 @@
         "question": "Will China invade Taiwan by December 31, 2027?",
         "prob": 8.5,
         "d24h_pp": 0,
-        "volume": 4140497.6,
-        "liquidity": 226104.59,
+        "volume": 4140571.6,
+        "liquidity": 224376.08,
         "end_date": "2028-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/will-china-invade-taiwan-by-december-31-2027",
         "currencies": [
@@ -1356,7 +1292,7 @@
         "prob": 2,
         "d24h_pp": 0.75,
         "volume": 3596769.02,
-        "liquidity": 76185.79,
+        "liquidity": 76231.88,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/china-x-taiwan-military-clash-before-2027",
         "currencies": [
@@ -1370,10 +1306,10 @@
         "theme": "CHINA_TAIWAN",
         "event_title": "China x Japan military clash before 2027?",
         "question": "China x Japan military clash before 2027?",
-        "prob": 2.35,
-        "d24h_pp": 0.5,
+        "prob": 2.3,
+        "d24h_pp": 0.45,
         "volume": 1558931.53,
-        "liquidity": 33072.85,
+        "liquidity": 33033.37,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/china-x-japan-military-clash-before-2027",
         "currencies": [
@@ -35127,36 +35063,6 @@
       "published_at": "2026-12-02T23:48:31.000Z",
       "currencies": [],
       "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "6afbdc60343aa5c40cbbcd71a4ed672aab230453076f7e42125e43e9f04ac935",
-      "sha256": "6afbdc60343aa5c40cbbcd71a4ed672aab230453076f7e42125e43e9f04ac935",
-      "title": "US House foreign affairs chairman Mast: some statements by Nvidia's Teter conflicted with Huang",
-      "url": "https://t.me/FinancialJuice/150915",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-02T23:42:45.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
       "category": "BC",
       "categories": [
         "BC"
