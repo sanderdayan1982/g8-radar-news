@@ -3,7 +3,7 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-05T10:27:29.941Z",
+  "generated_at": "2026-12-05T10:32:36.720Z",
   "health": {
     "sources_active": 33,
     "sources_live": 33,
@@ -16,10 +16,10 @@
   },
   "coverage": {
     "USD": {
-      "count_72h": 425,
+      "count_72h": 424,
       "count_official_45d": 563,
       "last_item_at": "2026-12-05T10:25:18.000Z",
-      "hours_since_last": 0,
+      "hours_since_last": 0.1,
       "hours_since_last_business": 0,
       "silence": false
     },
@@ -35,7 +35,7 @@
       "count_72h": 63,
       "count_official_45d": 228,
       "last_item_at": "2026-12-05T08:45:39.000Z",
-      "hours_since_last": 1.7,
+      "hours_since_last": 1.8,
       "hours_since_last_business": 0,
       "silence": false
     },
@@ -43,15 +43,15 @@
       "count_72h": 78,
       "count_official_45d": 118,
       "last_item_at": "2026-12-05T10:25:18.000Z",
-      "hours_since_last": 0,
+      "hours_since_last": 0.1,
       "hours_since_last_business": 0,
       "silence": false
     },
     "CHF": {
-      "count_72h": 124,
+      "count_72h": 123,
       "count_official_45d": 18,
       "last_item_at": "2026-12-05T10:25:18.000Z",
-      "hours_since_last": 0,
+      "hours_since_last": 0.1,
       "hours_since_last_business": 0,
       "silence": false
     },
@@ -64,15 +64,15 @@
       "silence": false
     },
     "AUD": {
-      "count_72h": 116,
+      "count_72h": 115,
       "count_official_45d": 148,
       "last_item_at": "2026-12-05T07:34:39.000Z",
-      "hours_since_last": 2.9,
+      "hours_since_last": 3,
       "hours_since_last_business": 0,
       "silence": false
     },
     "NZD": {
-      "count_72h": 107,
+      "count_72h": 108,
       "count_official_45d": 92,
       "last_item_at": "2026-12-05T08:00:10.000Z",
       "hours_since_last": 2.5,
@@ -80,10 +80,10 @@
       "silence": false
     },
     "XAU": {
-      "count_72h": 25,
+      "count_72h": 26,
       "count_official_45d": 3,
       "last_item_at": "2026-12-05T10:22:51.000Z",
-      "hours_since_last": 0.1,
+      "hours_since_last": 0.2,
       "hours_since_last_business": 0
     }
   },
@@ -913,7 +913,7 @@
       "actual": "53.8",
       "forecast": "54.7",
       "previous": "54.7",
-      "hours_from_now": -43.7,
+      "hours_from_now": -43.8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -943,7 +943,7 @@
       "actual": "1.7%",
       "forecast": "0.2%",
       "previous": "-0.5%",
-      "hours_from_now": -26.7,
+      "hours_from_now": -26.8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -4470,6 +4470,42 @@
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "e8d0b019807c67ed25476c33fe4ad430f04fade0dba311609d059a791c28b37e",
+      "sha256": "e8d0b019807c67ed25476c33fe4ad430f04fade0dba311609d059a791c28b37e",
+      "title": "Gold’s recovery faces a critical test as the Fed and inflation take center stage - Kitco",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNTV9PN0Q3QVI0RFJOSTN4QXd1cTBwUEpRckdaY2d6cGVrMzc3U254SFFsM1NvQzNoNGtHRmNuZEtmTkdyeXZtZUU0R0hLWVlIV3VfYzVGWVdFbGY2Z3Y4TEE5S3F4eW9oc3hBdGt6ZHRYM2E2bVA1Wkd2YmdFZ2UwVGxpRWhQQU05ek9vWWRXRlYwVS1yWWd6V3l4SENuWERod2JrVVdyd0RyeE5zZDBuZGNzU25EdDA?oc=5",
+      "source": "Prensa NZ",
+      "source_id": "nz-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-04T21:18:59.000Z",
+      "currencies": [
+        "USD",
+        "NZD",
+        "XAU"
+      ],
+      "divisas": [
+        "USD",
+        "NZD",
+        "XAU"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Inflacion_Empleo",
+        "Commodities_ToT"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "C2",
+      "mmt_lens": "INFLATION_PRINT",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
       "actual": null,
       "forecast": null,
       "previous": null,
@@ -42039,70 +42075,6 @@
       "legacy_category": "geopolitica",
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "46678a11cc8a55b2028f6bddf9fe35561231ad5a3062184d5565eeebcb66966c",
-      "sha256": "46678a11cc8a55b2028f6bddf9fe35561231ad5a3062184d5565eeebcb66966c",
-      "title": "Swiss Franc: Could weaken further against US Dollar – UOB - www.tmgm.com",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNN2k4bjRGaWU2ZzRhTDg1RDhZa3dDZmYzSnVxTFo5TXhOWWxkTHI5N3d2b3RjQmlFNEdra0ZVVG1VS2tSUU1vRmRCRTljNWlWdnY3ZDQyWjhQeExlWlNKZDNBWlV4SzNTWDFCY3U4NDgwOGJpZldiOWlab0xGcHNnWko3Z1dkRC1GVGJ1WXJIMF9sMXloYlBSRGxqcXJvWWNnclBRWURnT2UweS1BNTBHaWEtaHNHSXlYOE44SA?oc=5",
-      "source": "Prensa CH",
-      "source_id": "ch-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-02T10:30:59.000Z",
-      "currencies": [
-        "USD",
-        "CHF"
-      ],
-      "divisas": [
-        "USD",
-        "CHF"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "01e02e11c73ba25ed26756a56f000523328e1ac481142b6a7bea702d42007505",
-      "sha256": "01e02e11c73ba25ed26756a56f000523328e1ac481142b6a7bea702d42007505",
-      "title": "Australian Dollar: Slower growth may curb further RBA rate hikes - MUFG - www.tmgm.com",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxON1I4YUw5SzZYdjNxRldSZE5FaTRZX0NVNUNkRU9jV2ZnVGpmcm9wV2F1Yi1TLVJrLUR1QnFxSDUtMEt2TTRyZ1Q3c1BySEhfUEFRU1o1aXlHUnctcTFteGtkVXlGU3RGOG4tX1V2U3lzbklQbHMteEhDZ3ZCenVkdDEyLXo2c2doLXhVSGw4NWY1bGRGNEJZMkVXYmhzR2xKQVhmS20zM1ZfcXdSOU9senh0YWhBaU1XTjFQRUNtYnpINmYtNWR1QlptZWpKNG8?oc=5",
-      "source": "Prensa AU",
-      "source_id": "au-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-02T10:30:54.000Z",
-      "currencies": [
-        "USD",
-        "AUD"
-      ],
-      "divisas": [
-        "USD",
-        "AUD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 3,
       "actual": null,
