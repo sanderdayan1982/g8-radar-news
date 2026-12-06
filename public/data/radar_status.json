@@ -1,14 +1,14 @@
 {
   "schema": "radar-status/v1",
-  "last_check_at": "2026-12-06T13:06:32.102Z",
-  "feed_generated_at": "2026-12-06T13:06:31.949Z",
+  "last_check_at": "2026-12-06T13:11:37.576Z",
+  "feed_generated_at": "2026-12-06T13:11:37.508Z",
   "wrote_full_feed": true,
-  "new_items": 2,
+  "new_items": 4,
   "sources": {
-    "ok": 32,
+    "ok": 33,
     "cached": 0,
     "empty": 1,
-    "error": 2,
+    "error": 1,
     "total": 35
   },
   "failing_sources": [
@@ -17,21 +17,14 @@
       "status": "error",
       "last_error": "HTTP 403",
       "last_success_at": "2026-12-03T16:27:16.889Z",
-      "consecutive_failures": 869
+      "consecutive_failures": 870
     },
     {
       "id": "snb-bills",
       "status": "empty_feed",
       "last_error": "HTTP 200 con 0 titulares extraídos",
       "last_success_at": "2026-11-13T16:57:08.173Z",
-      "consecutive_failures": 6483
-    },
-    {
-      "id": "us-treasury",
-      "status": "error",
-      "last_error": "HTTP 429",
-      "last_success_at": "2026-12-06T13:01:22.668Z",
-      "consecutive_failures": 1
+      "consecutive_failures": 6484
     }
   ],
   "calendar_events": 95,
