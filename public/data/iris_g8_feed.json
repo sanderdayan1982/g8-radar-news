@@ -3,7 +3,7 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-07T18:58:27.552Z",
+  "generated_at": "2026-12-07T19:03:34.644Z",
   "health": {
     "sources_active": 33,
     "sources_live": 33,
@@ -16,83 +16,105 @@
   },
   "coverage": {
     "USD": {
-      "count_72h": 236,
-      "count_official_45d": 577,
-      "last_item_at": "2026-12-07T18:54:10.000Z",
-      "hours_since_last": 0.1,
-      "hours_since_last_business": 0.1,
+      "count_72h": 237,
+      "count_official_45d": 575,
+      "last_item_at": "2026-12-07T19:02:15.000Z",
+      "hours_since_last": 0,
+      "hours_since_last_business": 0,
       "silence": false
     },
     "EUR": {
       "count_72h": 80,
       "count_official_45d": 281,
       "last_item_at": "2026-12-07T18:27:07.000Z",
-      "hours_since_last": 0.5,
-      "hours_since_last_business": 0.5,
+      "hours_since_last": 0.6,
+      "hours_since_last_business": 0.6,
       "silence": false
     },
     "GBP": {
       "count_72h": 26,
       "count_official_45d": 237,
       "last_item_at": "2026-12-07T18:54:10.000Z",
-      "hours_since_last": 0.1,
-      "hours_since_last_business": 0.1,
+      "hours_since_last": 0.2,
+      "hours_since_last_business": 0.2,
       "silence": false
     },
     "JPY": {
       "count_72h": 54,
       "count_official_45d": 122,
       "last_item_at": "2026-12-07T18:27:43.000Z",
-      "hours_since_last": 0.5,
-      "hours_since_last_business": 0.5,
+      "hours_since_last": 0.6,
+      "hours_since_last_business": 0.6,
       "silence": false
     },
     "CHF": {
       "count_72h": 111,
       "count_official_45d": 19,
       "last_item_at": "2026-12-07T18:27:43.000Z",
-      "hours_since_last": 0.5,
-      "hours_since_last_business": 0.5,
+      "hours_since_last": 0.6,
+      "hours_since_last_business": 0.6,
       "silence": false
     },
     "CAD": {
       "count_72h": 28,
       "count_official_45d": 12,
       "last_item_at": "2026-12-07T18:27:43.000Z",
-      "hours_since_last": 0.5,
-      "hours_since_last_business": 0.5,
+      "hours_since_last": 0.6,
+      "hours_since_last_business": 0.6,
       "silence": false
     },
     "AUD": {
       "count_72h": 88,
       "count_official_45d": 150,
       "last_item_at": "2026-12-07T18:48:26.000Z",
-      "hours_since_last": 0.2,
-      "hours_since_last_business": 0.2,
+      "hours_since_last": 0.3,
+      "hours_since_last_business": 0.3,
       "silence": false
     },
     "NZD": {
       "count_72h": 95,
-      "count_official_45d": 87,
+      "count_official_45d": 85,
       "last_item_at": "2026-12-07T18:47:22.000Z",
-      "hours_since_last": 0.2,
-      "hours_since_last_business": 0.2,
+      "hours_since_last": 0.3,
+      "hours_since_last_business": 0.3,
       "silence": false
     },
     "XAU": {
       "count_72h": 12,
       "count_official_45d": 3,
       "last_item_at": "2026-12-07T18:35:16.000Z",
-      "hours_since_last": 0.4,
-      "hours_since_last_business": 0.4
+      "hours_since_last": 0.5,
+      "hours_since_last_business": 0.5
     }
   },
   "risk_map": [
     {
       "currency": "USD",
-      "risk_level": "BAJO",
-      "lock_level": "NINGUNO",
-      "lock_events": [],
+      "risk_level": "ALTO",
+      "lock_level": "TOTAL",
+      "lock_events": [
+        {
+          "lock_class": "DECISION_BC",
+          "title": "Federal Funds Rate",
+          "time": "2026-12-09T19:00:00.000Z",
+          "hours_until": 47.9,
+          "retirar_limitadas": false
+        },
+        {
+          "lock_class": "OTRO_HIGH",
+          "title": "FOMC Economic Projections",
+          "time": "2026-12-09T19:00:00.000Z",
+          "hours_until": 47.9,
+          "retirar_limitadas": false
+        },
+        {
+          "lock_class": "DECISION_BC",
+          "title": "FOMC Statement",
+          "time": "2026-12-09T19:00:00.000Z",
+          "hours_until": 47.9,
+          "retirar_limitadas": false
+        }
+      ],
       "retirar_limitadas": false,
       "silence": false,
       "polymarket": [
@@ -163,7 +185,9 @@
         }
       ],
       "ea4_24h": false,
-      "reasons": []
+      "reasons": [
+        "decisión de tipos"
+      ]
     },
     {
       "currency": "EUR",
@@ -174,7 +198,7 @@
           "lock_class": "DISCURSO",
           "title": "ECB President Lagarde Speaks",
           "time": "2026-12-09T09:10:00.000Z",
-          "hours_until": 38.2,
+          "hours_until": 38.1,
           "retirar_limitadas": false
         }
       ],
@@ -407,21 +431,21 @@
           "lock_class": "DECISION_BC",
           "title": "BOC Rate Statement",
           "time": "2026-12-09T14:45:00.000Z",
-          "hours_until": 43.8,
+          "hours_until": 43.7,
           "retirar_limitadas": false
         },
         {
           "lock_class": "DECISION_BC",
           "title": "Overnight Rate",
           "time": "2026-12-09T14:45:00.000Z",
-          "hours_until": 43.8,
+          "hours_until": 43.7,
           "retirar_limitadas": false
         },
         {
           "lock_class": "DECISION_BC",
           "title": "BOC Press Conference",
           "time": "2026-12-09T15:30:00.000Z",
-          "hours_until": 44.5,
+          "hours_until": 44.4,
           "retirar_limitadas": false
         }
       ],
@@ -468,21 +492,21 @@
           "lock_class": "DECISION_BC",
           "title": "Cash Rate",
           "time": "2026-12-08T03:30:00.000Z",
-          "hours_until": 8.5,
+          "hours_until": 8.4,
           "retirar_limitadas": false
         },
         {
           "lock_class": "DECISION_BC",
           "title": "RBA Rate Statement",
           "time": "2026-12-08T03:30:00.000Z",
-          "hours_until": 8.5,
+          "hours_until": 8.4,
           "retirar_limitadas": false
         },
         {
           "lock_class": "DECISION_BC",
           "title": "RBA Press Conference",
           "time": "2026-12-08T04:30:00.000Z",
-          "hours_until": 9.5,
+          "hours_until": 9.4,
           "retirar_limitadas": false
         }
       ],
@@ -529,28 +553,28 @@
           "lock_class": "DECISION_BC",
           "title": "Official Cash Rate",
           "time": "2026-12-09T01:00:00.000Z",
-          "hours_until": 30,
+          "hours_until": 29.9,
           "retirar_limitadas": false
         },
         {
           "lock_class": "DECISION_BC",
           "title": "RBNZ Monetary Policy Statement",
           "time": "2026-12-09T01:00:00.000Z",
-          "hours_until": 30,
+          "hours_until": 29.9,
           "retirar_limitadas": false
         },
         {
           "lock_class": "DECISION_BC",
           "title": "RBNZ Rate Statement",
           "time": "2026-12-09T01:00:00.000Z",
-          "hours_until": 30,
+          "hours_until": 29.9,
           "retirar_limitadas": false
         },
         {
           "lock_class": "DECISION_BC",
           "title": "RBNZ Press Conference",
           "time": "2026-12-09T02:00:00.000Z",
-          "hours_until": 31,
+          "hours_until": 30.9,
           "retirar_limitadas": false
         }
       ],
@@ -668,45 +692,52 @@
   "pair_risk": [
     {
       "pair": "EURUSD",
-      "risk_level": "MEDIO",
-      "lock_level": "NO_AMPLIAR",
+      "risk_level": "ALTO",
+      "lock_level": "TOTAL",
       "legs": {
         "base": "EUR",
         "quote": "USD"
       },
       "reasons": [
-        "discurso"
+        "discurso",
+        "decisión de tipos"
       ]
     },
     {
       "pair": "GBPUSD",
-      "risk_level": "BAJO",
-      "lock_level": "NINGUNO",
+      "risk_level": "ALTO",
+      "lock_level": "TOTAL",
       "legs": {
         "base": "GBP",
         "quote": "USD"
       },
-      "reasons": []
+      "reasons": [
+        "decisión de tipos"
+      ]
     },
     {
       "pair": "USDJPY",
-      "risk_level": "BAJO",
-      "lock_level": "NINGUNO",
+      "risk_level": "ALTO",
+      "lock_level": "TOTAL",
       "legs": {
         "base": "USD",
         "quote": "JPY"
       },
-      "reasons": []
+      "reasons": [
+        "decisión de tipos"
+      ]
     },
     {
       "pair": "USDCHF",
-      "risk_level": "BAJO",
-      "lock_level": "NINGUNO",
+      "risk_level": "ALTO",
+      "lock_level": "TOTAL",
       "legs": {
         "base": "USD",
         "quote": "CHF"
       },
-      "reasons": []
+      "reasons": [
+        "decisión de tipos"
+      ]
     },
     {
       "pair": "USDCAD",
@@ -995,13 +1026,15 @@
     },
     {
       "pair": "XAUUSD",
-      "risk_level": "BAJO",
-      "lock_level": "NINGUNO",
+      "risk_level": "ALTO",
+      "lock_level": "TOTAL",
       "legs": {
         "base": "XAU",
         "quote": "USD"
       },
-      "reasons": []
+      "reasons": [
+        "decisión de tipos"
+      ]
     }
   ],
   "agenda_window": [
@@ -1014,7 +1047,7 @@
       "actual": null,
       "forecast": null,
       "previous": "2.2%",
-      "hours_from_now": -18.5,
+      "hours_from_now": -18.6,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1029,7 +1062,7 @@
       "actual": null,
       "forecast": "117.0%",
       "previous": "116.4%",
-      "hours_from_now": -14,
+      "hours_from_now": -14.1,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1044,7 +1077,7 @@
       "actual": "-3.1%",
       "forecast": "0.9%",
       "previous": "4.4%",
-      "hours_from_now": -12,
+      "hours_from_now": -12.1,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1059,7 +1092,7 @@
       "actual": null,
       "forecast": "0.2%",
       "previous": "-0.6%",
-      "hours_from_now": -11.9,
+      "hours_from_now": -12,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1074,7 +1107,7 @@
       "actual": null,
       "forecast": null,
       "previous": "759B",
-      "hours_from_now": -11,
+      "hours_from_now": -11.1,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1089,7 +1122,7 @@
       "actual": "3.1%",
       "forecast": "3.1%",
       "previous": "3.1%",
-      "hours_from_now": -11,
+      "hours_from_now": -11.1,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1104,7 +1137,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -9.7,
+      "hours_from_now": -9.8,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1119,7 +1152,7 @@
       "actual": "0.7",
       "forecast": "1.9",
       "previous": "2.4",
-      "hours_from_now": -9.5,
+      "hours_from_now": -9.6,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1134,7 +1167,7 @@
       "actual": "0%",
       "forecast": "0.0%",
       "previous": "0.0%",
-      "hours_from_now": -9,
+      "hours_from_now": -9.1,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1149,7 +1182,7 @@
       "actual": "0.4%",
       "forecast": "0.4%",
       "previous": "0.4%",
-      "hours_from_now": -9,
+      "hours_from_now": -9.1,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1164,7 +1197,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -8.5,
+      "hours_from_now": -8.6,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1179,7 +1212,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -7.5,
+      "hours_from_now": -7.6,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1194,7 +1227,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -5.5,
+      "hours_from_now": -5.6,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1209,7 +1242,7 @@
       "actual": null,
       "forecast": "12.6B",
       "previous": "27.8B",
-      "hours_from_now": 1,
+      "hours_from_now": 0.9,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1224,7 +1257,7 @@
       "actual": null,
       "forecast": null,
       "previous": "3.1%",
-      "hours_from_now": 2.8,
+      "hours_from_now": 2.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1239,7 +1272,7 @@
       "actual": null,
       "forecast": "3.8%",
       "previous": "4.6%",
-      "hours_from_now": 4.5,
+      "hours_from_now": 4.4,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1254,7 +1287,7 @@
       "actual": null,
       "forecast": "-2.1%",
       "previous": "-6.8%",
-      "hours_from_now": 4.5,
+      "hours_from_now": 4.4,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1269,7 +1302,7 @@
       "actual": null,
       "forecast": "5.2%",
       "previous": "5.2%",
-      "hours_from_now": 4.9,
+      "hours_from_now": 4.8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1284,7 +1317,7 @@
       "actual": null,
       "forecast": "2.32T",
       "previous": "1.82T",
-      "hours_from_now": 4.9,
+      "hours_from_now": 4.8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1299,7 +1332,7 @@
       "actual": null,
       "forecast": "2.4%",
       "previous": "2.4%",
-      "hours_from_now": 4.9,
+      "hours_from_now": 4.8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1314,7 +1347,7 @@
       "actual": null,
       "forecast": "0.0%",
       "previous": "0.0%",
-      "hours_from_now": 4.9,
+      "hours_from_now": 4.8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1344,7 +1377,7 @@
       "actual": null,
       "forecast": null,
       "previous": "-15",
-      "hours_from_now": 5.5,
+      "hours_from_now": 5.4,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1359,7 +1392,7 @@
       "actual": null,
       "forecast": "4.85%",
       "previous": "4.85%",
-      "hours_from_now": 8.5,
+      "hours_from_now": 8.4,
       "window_status": "TOTAL",
       "lock_class": "DECISION_BC",
       "lock_level": "TOTAL",
@@ -1374,7 +1407,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 8.5,
+      "hours_from_now": 8.4,
       "window_status": "TOTAL",
       "lock_class": "DECISION_BC",
       "lock_level": "TOTAL",
@@ -1389,7 +1422,7 @@
       "actual": null,
       "forecast": null,
       "previous": "3.85|3.4",
-      "hours_from_now": 8.6,
+      "hours_from_now": 8.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1404,7 +1437,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 9.5,
+      "hours_from_now": 9.4,
       "window_status": "TOTAL",
       "lock_class": "DECISION_BC",
       "lock_level": "TOTAL",
@@ -1419,7 +1452,7 @@
       "actual": null,
       "forecast": "45.7",
       "previous": "46.1",
-      "hours_from_now": 10,
+      "hours_from_now": 9.9,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1434,7 +1467,7 @@
       "actual": null,
       "forecast": "-0.1%",
       "previous": "0.7%",
-      "hours_from_now": 12,
+      "hours_from_now": 11.9,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1449,7 +1482,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 12.1,
+      "hours_from_now": 12,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1464,7 +1497,7 @@
       "actual": null,
       "forecast": "-6.4B",
       "previous": "-7.3B",
-      "hours_from_now": 12.8,
+      "hours_from_now": 12.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1479,7 +1512,7 @@
       "actual": null,
       "forecast": null,
       "previous": "5.27|3.4",
-      "hours_from_now": 15.6,
+      "hours_from_now": 15.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1494,7 +1527,7 @@
       "actual": null,
       "forecast": "98.0",
       "previous": "97.8",
-      "hours_from_now": 16,
+      "hours_from_now": 15.9,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1509,7 +1542,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 18.3,
+      "hours_from_now": 18.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1524,7 +1557,7 @@
       "actual": null,
       "forecast": "4.9B",
       "previous": "5.4B",
-      "hours_from_now": 18.5,
+      "hours_from_now": 18.4,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1539,7 +1572,7 @@
       "actual": null,
       "forecast": "4.5%",
       "previous": "3.6%",
-      "hours_from_now": 18.5,
+      "hours_from_now": 18.4,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1554,7 +1587,7 @@
       "actual": null,
       "forecast": "-1.4%",
       "previous": "-0.7%",
-      "hours_from_now": 18.5,
+      "hours_from_now": 18.4,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1569,7 +1602,7 @@
       "actual": null,
       "forecast": "-119.3B",
       "previous": "-105.0B",
-      "hours_from_now": 18.5,
+      "hours_from_now": 18.4,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1599,7 +1632,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 26.5,
+      "hours_from_now": 26.4,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1614,7 +1647,7 @@
       "actual": null,
       "forecast": "1.7%",
       "previous": "1.7%",
-      "hours_from_now": 28.9,
+      "hours_from_now": 28.8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1629,7 +1662,7 @@
       "actual": null,
       "forecast": "3.00%",
       "previous": "2.75%",
-      "hours_from_now": 30,
+      "hours_from_now": 29.9,
       "window_status": "TOTAL",
       "lock_class": "DECISION_BC",
       "lock_level": "TOTAL",
@@ -1644,7 +1677,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 30,
+      "hours_from_now": 29.9,
       "window_status": "TOTAL",
       "lock_class": "DECISION_BC",
       "lock_level": "TOTAL",
@@ -1659,7 +1692,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 30,
+      "hours_from_now": 29.9,
       "window_status": "TOTAL",
       "lock_class": "DECISION_BC",
       "lock_level": "TOTAL",
@@ -1674,7 +1707,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 31,
+      "hours_from_now": 30.9,
       "window_status": "TOTAL",
       "lock_class": "DECISION_BC",
       "lock_level": "TOTAL",
@@ -1689,7 +1722,7 @@
       "actual": null,
       "forecast": null,
       "previous": "42.5%",
-      "hours_from_now": 35,
+      "hours_from_now": 34.9,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1704,7 +1737,7 @@
       "actual": null,
       "forecast": "16.7B",
       "previous": "15.6B",
-      "hours_from_now": 36,
+      "hours_from_now": 35.9,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1719,7 +1752,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 38.2,
+      "hours_from_now": 38.1,
       "window_status": "NO_AMPLIAR",
       "lock_class": "DISCURSO",
       "lock_level": "NO_AMPLIAR",
@@ -1734,7 +1767,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 39,
+      "hours_from_now": 38.9,
       "window_status": null,
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1749,7 +1782,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 43.8,
+      "hours_from_now": 43.7,
       "window_status": "TOTAL",
       "lock_class": "DECISION_BC",
       "lock_level": "TOTAL",
@@ -1764,7 +1797,7 @@
       "actual": null,
       "forecast": "2.75%",
       "previous": "2.50%",
-      "hours_from_now": 43.8,
+      "hours_from_now": 43.7,
       "window_status": "TOTAL",
       "lock_class": "DECISION_BC",
       "lock_level": "TOTAL",
@@ -1779,7 +1812,7 @@
       "actual": null,
       "forecast": "3.65B",
       "previous": "3.75M",
-      "hours_from_now": 44,
+      "hours_from_now": 43.9,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1794,7 +1827,7 @@
       "actual": null,
       "forecast": "0.8%",
       "previous": "0.9%",
-      "hours_from_now": 44,
+      "hours_from_now": 43.9,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1809,7 +1842,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 44.5,
+      "hours_from_now": 44.4,
       "window_status": "TOTAL",
       "lock_class": "DECISION_BC",
       "lock_level": "TOTAL",
@@ -1824,7 +1857,7 @@
       "actual": null,
       "forecast": null,
       "previous": "3.3M",
-      "hours_from_now": 44.5,
+      "hours_from_now": 44.4,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1839,10 +1872,55 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 47,
+      "hours_from_now": 46.9,
       "window_status": null,
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
+      "retirar_limitadas": false
+    },
+    {
+      "id": "5e9451d82b262345",
+      "currency": "USD",
+      "title": "Federal Funds Rate",
+      "event_at": "2026-12-09T19:00:00.000Z",
+      "impact": "High",
+      "actual": null,
+      "forecast": "4.25%",
+      "previous": "4.00%",
+      "hours_from_now": 47.9,
+      "window_status": "TOTAL",
+      "lock_class": "DECISION_BC",
+      "lock_level": "TOTAL",
+      "retirar_limitadas": false
+    },
+    {
+      "id": "256e73cbfc42b6d8",
+      "currency": "USD",
+      "title": "FOMC Economic Projections",
+      "event_at": "2026-12-09T19:00:00.000Z",
+      "impact": "High",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "hours_from_now": 47.9,
+      "window_status": "AVISO",
+      "lock_class": "OTRO_HIGH",
+      "lock_level": "AVISO",
+      "retirar_limitadas": false
+    },
+    {
+      "id": "ffdd045ebfc2f895",
+      "currency": "USD",
+      "title": "FOMC Statement",
+      "event_at": "2026-12-09T19:00:00.000Z",
+      "impact": "High",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "hours_from_now": 47.9,
+      "window_status": "TOTAL",
+      "lock_class": "DECISION_BC",
+      "lock_level": "TOTAL",
       "retirar_limitadas": false
     }
   ],
@@ -2408,6 +2486,36 @@
     }
   },
   "items": [
+    {
+      "id": "ee73befd85079e6379488cb96d7766cc6c9beafc6f96f31e63df861fe5ac550a",
+      "sha256": "ee73befd85079e6379488cb96d7766cc6c9beafc6f96f31e63df861fe5ac550a",
+      "title": "Iran's Foreign Minister Araghchi: Iran ready for IAEA steps if US nuclear talks resume",
+      "url": "https://t.me/FinancialJuice/151899",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-07T19:02:15.000Z",
+      "currencies": [
+        "USD"
+      ],
+      "divisas": [
+        "USD"
+      ],
+      "category": "Riesgo_Sistemico",
+      "categories": [
+        "Riesgo_Sistemico"
+      ],
+      "legacy_category": "geopolitica",
+      "ficha_v6": "A6 / B5 / B15",
+      "mmt_lens": "SAFE_HAVEN_A6",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
     {
       "id": "dbbf981efb506c6eae6024bc0ccfc819aa6b976c9dae431187aa4339fc372865",
       "sha256": "dbbf981efb506c6eae6024bc0ccfc819aa6b976c9dae431187aa4339fc372865",
@@ -57442,70 +57550,6 @@
       ],
       "divisas": [
         "GBP",
-        "USD"
-      ],
-      "category": "Fiscal",
-      "categories": [
-        "Fiscal"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "fe5ddc7fbfe61f30fac152d5d726f0a69c9e9cdb099a3f86aa35d1c00ef22e41",
-      "sha256": "fe5ddc7fbfe61f30fac152d5d726f0a69c9e9cdb099a3f86aa35d1c00ef22e41",
-      "title": "Refocused group to support Tairāwhiti land-use transition",
-      "url": "https://www.beehive.govt.nz/release/refocused-group-support-tairawhiti-land-use-transition",
-      "source": "NZ Treasury",
-      "source_id": "nz-treasury",
-      "source_type": "oficial",
-      "published_at": "2026-10-23T19:00:00.000Z",
-      "currencies": [
-        "NZD",
-        "USD"
-      ],
-      "divisas": [
-        "NZD",
-        "USD"
-      ],
-      "category": "Fiscal",
-      "categories": [
-        "Fiscal"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "16484886b88becb5b26e713d8c62ab26a6c2de109499642ee5c5729fd6f29729",
-      "sha256": "16484886b88becb5b26e713d8c62ab26a6c2de109499642ee5c5729fd6f29729",
-      "title": "Government and council work together to support Tairāwhiti forestry jobs",
-      "url": "https://www.beehive.govt.nz/release/government-and-council-work-together-support-tairawhiti-forestry-jobs",
-      "source": "NZ Treasury",
-      "source_id": "nz-treasury",
-      "source_type": "oficial",
-      "published_at": "2026-10-23T19:00:00.000Z",
-      "currencies": [
-        "NZD",
-        "USD"
-      ],
-      "divisas": [
-        "NZD",
         "USD"
       ],
       "category": "Fiscal",
