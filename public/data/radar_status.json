@@ -1,14 +1,14 @@
 {
   "schema": "radar-status/v1",
-  "last_check_at": "2026-12-08T09:41:08.479Z",
-  "feed_generated_at": "2026-12-08T09:41:08.397Z",
+  "last_check_at": "2026-12-08T09:46:15.225Z",
+  "feed_generated_at": "2026-12-08T09:46:15.141Z",
   "wrote_full_feed": true,
-  "new_items": 5,
+  "new_items": 3,
   "sources": {
-    "ok": 32,
+    "ok": 33,
     "cached": 0,
     "empty": 1,
-    "error": 2,
+    "error": 1,
     "total": 35
   },
   "failing_sources": [
@@ -17,21 +17,14 @@
       "status": "error",
       "last_error": "HTTP 403",
       "last_success_at": "2026-12-03T16:27:16.889Z",
-      "consecutive_failures": 1478
+      "consecutive_failures": 1479
     },
     {
       "id": "snb-bills",
       "status": "empty_feed",
       "last_error": "HTTP 200 con 0 titulares extraídos",
       "last_success_at": "2026-11-13T16:57:08.173Z",
-      "consecutive_failures": 7092
-    },
-    {
-      "id": "au-abs-treasury",
-      "status": "error",
-      "last_error": "HTTP 429",
-      "last_success_at": "2026-12-08T09:35:58.589Z",
-      "consecutive_failures": 1
+      "consecutive_failures": 7093
     }
   ],
   "calendar_events": 96,
