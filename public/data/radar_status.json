@@ -1,14 +1,14 @@
 {
   "schema": "radar-status/v1",
-  "last_check_at": "2026-12-08T13:41:02.030Z",
-  "feed_generated_at": "2026-12-08T13:40:09.161Z",
-  "wrote_full_feed": false,
-  "new_items": 0,
+  "last_check_at": "2026-12-08T13:46:08.212Z",
+  "feed_generated_at": "2026-12-08T13:46:07.958Z",
+  "wrote_full_feed": true,
+  "new_items": 4,
   "sources": {
-    "ok": 33,
+    "ok": 31,
     "cached": 0,
     "empty": 1,
-    "error": 1,
+    "error": 3,
     "total": 35
   },
   "failing_sources": [
@@ -25,6 +25,20 @@
       "last_error": "HTTP 200 con 0 titulares extraídos",
       "last_success_at": "2026-11-13T16:57:08.173Z",
       "consecutive_failures": 7143
+    },
+    {
+      "id": "jp-mof",
+      "status": "error",
+      "last_error": "HTTP 429",
+      "last_success_at": "2026-12-08T13:40:05.771Z",
+      "consecutive_failures": 1
+    },
+    {
+      "id": "ch-press",
+      "status": "error",
+      "last_error": "HTTP 429",
+      "last_success_at": "2026-12-08T13:40:05.771Z",
+      "consecutive_failures": 1
     }
   ],
   "calendar_events": 96,
