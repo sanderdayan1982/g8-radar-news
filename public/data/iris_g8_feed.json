@@ -3,32 +3,32 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-09T13:30:37.644Z",
+  "generated_at": "2026-12-09T13:31:40.074Z",
   "health": {
-    "sources_active": 33,
-    "sources_live": 33,
+    "sources_active": 32,
+    "sources_live": 32,
     "sources_cached": 0,
     "sources_total": 35,
-    "sources_empty": 1,
+    "sources_empty": 2,
     "sources_error": 1,
     "agenda_events_count": 97,
     "status": "DEGRADED"
   },
   "coverage": {
     "USD": {
-      "count_72h": 445,
+      "count_72h": 446,
       "count_official_45d": 594,
-      "last_item_at": "2026-12-09T13:24:16.000Z",
-      "hours_since_last": 0.1,
-      "hours_since_last_business": 0.1,
+      "last_item_at": "2026-12-09T13:30:29.000Z",
+      "hours_since_last": 0,
+      "hours_since_last_business": 0,
       "silence": false
     },
     "EUR": {
       "count_72h": 124,
       "count_official_45d": 285,
       "last_item_at": "2026-12-09T13:09:38.000Z",
-      "hours_since_last": 0.3,
-      "hours_since_last_business": 0.3,
+      "hours_since_last": 0.4,
+      "hours_since_last_business": 0.4,
       "silence": false
     },
     "GBP": {
@@ -40,35 +40,35 @@
       "silence": false
     },
     "JPY": {
-      "count_72h": 100,
+      "count_72h": 101,
       "count_official_45d": 127,
-      "last_item_at": "2026-12-09T11:25:39.000Z",
-      "hours_since_last": 2.1,
-      "hours_since_last_business": 2.1,
+      "last_item_at": "2026-12-09T13:30:29.000Z",
+      "hours_since_last": 0,
+      "hours_since_last_business": 0,
       "silence": false
     },
     "CHF": {
-      "count_72h": 102,
+      "count_72h": 103,
       "count_official_45d": 19,
-      "last_item_at": "2026-12-09T12:19:49.000Z",
-      "hours_since_last": 1.2,
-      "hours_since_last_business": 1.2,
+      "last_item_at": "2026-12-09T13:30:29.000Z",
+      "hours_since_last": 0,
+      "hours_since_last_business": 0,
       "silence": false
     },
     "CAD": {
-      "count_72h": 32,
+      "count_72h": 33,
       "count_official_45d": 12,
-      "last_item_at": "2026-12-09T13:10:08.000Z",
-      "hours_since_last": 0.3,
-      "hours_since_last_business": 0.3,
+      "last_item_at": "2026-12-09T13:30:29.000Z",
+      "hours_since_last": 0,
+      "hours_since_last_business": 0,
       "silence": false
     },
     "AUD": {
       "count_72h": 428,
       "count_official_45d": 157,
       "last_item_at": "2026-12-09T12:22:30.000Z",
-      "hours_since_last": 1.1,
-      "hours_since_last_business": 1.1,
+      "hours_since_last": 1.2,
+      "hours_since_last_business": 1.2,
       "silence": false
     },
     "NZD": {
@@ -83,8 +83,8 @@
       "count_72h": 21,
       "count_official_45d": 4,
       "last_item_at": "2026-12-09T12:10:07.000Z",
-      "hours_since_last": 1.3,
-      "hours_since_last_business": 1.3
+      "hours_since_last": 1.4,
+      "hours_since_last_business": 1.4
     }
   },
   "risk_map": [
@@ -1543,7 +1543,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -4.3,
+      "hours_from_now": -4.4,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -2768,6 +2768,42 @@
     }
   },
   "items": [
+    {
+      "id": "fb51eb39349cece0485d0ff39d8eebfcf062a66d1381df6d91d037e8433a7a52",
+      "sha256": "fb51eb39349cece0485d0ff39d8eebfcf062a66d1381df6d91d037e8433a7a52",
+      "title": "Iran claims tanker hit mine in eastern Hormuz on Wednesday - Mehr.",
+      "url": "https://t.me/FinancialJuice/152409",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-09T13:30:29.000Z",
+      "currencies": [
+        "USD",
+        "JPY",
+        "CHF",
+        "CAD"
+      ],
+      "divisas": [
+        "USD",
+        "JPY",
+        "CHF",
+        "CAD"
+      ],
+      "category": "Riesgo_Sistemico",
+      "categories": [
+        "Riesgo_Sistemico"
+      ],
+      "legacy_category": "geopolitica",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
     {
       "id": "5e4f32c24e8e03a74c432c2e52c9fa2de6d33f7e8115398fbc74d1510625dcf6",
       "sha256": "5e4f32c24e8e03a74c432c2e52c9fa2de6d33f7e8115398fbc74d1510625dcf6",
@@ -4229,32 +4265,6 @@
       "z": null
     },
     {
-      "id": "fb8b386a896b17f5d65506e4cf2ba7de94b8a78b41dd9a4532d254e28651bce7",
-      "sha256": "fb8b386a896b17f5d65506e4cf2ba7de94b8a78b41dd9a4532d254e28651bce7",
-      "title": "Stryker on 90-day positive catalyst watch at Citi",
-      "url": "https://t.me/FinancialJuice/152389",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-09T10:14:24.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "c4f8eece7dce30e69977fe9ab0563b7266ff8a60fd99df04a8edc7e4b0ee6358",
       "sha256": "c4f8eece7dce30e69977fe9ab0563b7266ff8a60fd99df04a8edc7e4b0ee6358",
       "title": "Hong Kong passes ‘game-changing’ tax cuts for asset managers",
@@ -4272,6 +4282,32 @@
       "legacy_category": "otro",
       "ficha_v6": "A1 / B2",
       "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "fb8b386a896b17f5d65506e4cf2ba7de94b8a78b41dd9a4532d254e28651bce7",
+      "sha256": "fb8b386a896b17f5d65506e4cf2ba7de94b8a78b41dd9a4532d254e28651bce7",
+      "title": "Stryker on 90-day positive catalyst watch at Citi",
+      "url": "https://t.me/FinancialJuice/152389",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-09T10:14:24.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 1,
       "actual": null,
