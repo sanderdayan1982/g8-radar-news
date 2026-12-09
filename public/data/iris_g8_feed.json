@@ -3,7 +3,7 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-09T18:59:14.598Z",
+  "generated_at": "2026-12-09T19:00:20.337Z",
   "health": {
     "sources_active": 33,
     "sources_live": 33,
@@ -16,11 +16,11 @@
   },
   "coverage": {
     "USD": {
-      "count_72h": 492,
-      "count_official_45d": 596,
-      "last_item_at": "2026-12-09T18:54:14.000Z",
-      "hours_since_last": 0.1,
-      "hours_since_last_business": 0.1,
+      "count_72h": 493,
+      "count_official_45d": 597,
+      "last_item_at": "2026-12-09T19:00:00.000Z",
+      "hours_since_last": 0,
+      "hours_since_last_business": 0,
       "silence": false
     },
     "EUR": {
@@ -72,7 +72,7 @@
       "silence": false
     },
     "NZD": {
-      "count_72h": 327,
+      "count_72h": 326,
       "count_official_45d": 90,
       "last_item_at": "2026-12-09T18:37:02.000Z",
       "hours_since_last": 0.4,
@@ -93,27 +93,6 @@
       "risk_level": "ALTO",
       "lock_level": "TOTAL",
       "lock_events": [
-        {
-          "lock_class": "DECISION_BC",
-          "title": "Federal Funds Rate",
-          "time": "2026-12-09T19:00:00.000Z",
-          "hours_until": 0,
-          "retirar_limitadas": false
-        },
-        {
-          "lock_class": "OTRO_HIGH",
-          "title": "FOMC Economic Projections",
-          "time": "2026-12-09T19:00:00.000Z",
-          "hours_until": 0,
-          "retirar_limitadas": false
-        },
-        {
-          "lock_class": "DECISION_BC",
-          "title": "FOMC Statement",
-          "time": "2026-12-09T19:00:00.000Z",
-          "hours_until": 0,
-          "retirar_limitadas": false
-        },
         {
           "lock_class": "DECISION_BC",
           "title": "FOMC Press Conference",
@@ -147,6 +126,13 @@
           "title": "CPI y/y",
           "time": "2026-12-10T13:30:00.000Z",
           "hours_until": 18.5,
+          "retirar_limitadas": false
+        },
+        {
+          "lock_class": "DISCURSO",
+          "title": "FOMC Member Waller Speaks",
+          "time": "2026-12-11T19:00:00.000Z",
+          "hours_until": 48,
           "retirar_limitadas": false
         }
       ],
@@ -1035,7 +1021,7 @@
       "actual": "0%",
       "forecast": null,
       "previous": "3.1%",
-      "hours_from_now": -45.2,
+      "hours_from_now": -45.3,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1215,7 +1201,7 @@
       "actual": "-7.70B",
       "forecast": "-6.4B",
       "previous": "-7.3B",
-      "hours_from_now": -35.2,
+      "hours_from_now": -35.3,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1470,7 +1456,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -4.2,
+      "hours_from_now": -4.3,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DECISION_BC",
       "lock_level": "NINGUNO",
@@ -1485,7 +1471,7 @@
       "actual": null,
       "forecast": "2.75%",
       "previous": "2.50%",
-      "hours_from_now": -4.2,
+      "hours_from_now": -4.3,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DECISION_BC",
       "lock_level": "NINGUNO",
@@ -1576,9 +1562,9 @@
       "forecast": "4.25%",
       "previous": "4.00%",
       "hours_from_now": 0,
-      "window_status": "TOTAL",
+      "window_status": "✓ POST-EVENTO",
       "lock_class": "DECISION_BC",
-      "lock_level": "TOTAL",
+      "lock_level": "NINGUNO",
       "retirar_limitadas": false
     },
     {
@@ -1591,9 +1577,9 @@
       "forecast": null,
       "previous": null,
       "hours_from_now": 0,
-      "window_status": "AVISO",
+      "window_status": "✓ POST-EVENTO",
       "lock_class": "OTRO_HIGH",
-      "lock_level": "AVISO",
+      "lock_level": "NINGUNO",
       "retirar_limitadas": false
     },
     {
@@ -1606,9 +1592,9 @@
       "forecast": null,
       "previous": null,
       "hours_from_now": 0,
-      "window_status": "TOTAL",
+      "window_status": "✓ POST-EVENTO",
       "lock_class": "DECISION_BC",
-      "lock_level": "TOTAL",
+      "lock_level": "NINGUNO",
       "retirar_limitadas": false
     },
     {
@@ -1635,7 +1621,7 @@
       "actual": null,
       "forecast": null,
       "previous": "2.6%",
-      "hours_from_now": 2.8,
+      "hours_from_now": 2.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1755,7 +1741,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 15.3,
+      "hours_from_now": 15.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1905,7 +1891,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 29.1,
+      "hours_from_now": 29,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -2010,7 +1996,7 @@
       "actual": null,
       "forecast": "-0.7%",
       "previous": "-0.7%",
-      "hours_from_now": 36.8,
+      "hours_from_now": 36.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -2070,7 +2056,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 39.3,
+      "hours_from_now": 39.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -2134,6 +2120,21 @@
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
+      "retirar_limitadas": false
+    },
+    {
+      "id": "42ebeedc5da30c8b",
+      "currency": "USD",
+      "title": "FOMC Member Waller Speaks",
+      "event_at": "2026-12-11T19:00:00.000Z",
+      "impact": "Medium",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "hours_from_now": 48,
+      "window_status": "NO_AMPLIAR",
+      "lock_class": "DISCURSO",
+      "lock_level": "NO_AMPLIAR",
       "retirar_limitadas": false
     }
   ],
@@ -2710,6 +2711,66 @@
     }
   },
   "items": [
+    {
+      "id": "c18d65a38656fc5eeb2b6828d10cc16600a5fe3cf80a579ddc0bdba643516da4",
+      "sha256": "c18d65a38656fc5eeb2b6828d10cc16600a5fe3cf80a579ddc0bdba643516da4",
+      "title": "Federal Reserve issues FOMC statement",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "source": "Fed",
+      "source_id": "fed",
+      "source_type": "oficial",
+      "published_at": "2026-12-09T19:00:00.000Z",
+      "currencies": [
+        "USD"
+      ],
+      "divisas": [
+        "USD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "5de3ba74d7d46f7413627322064e0a93558490934ac815c4bbdfc10116eeea74",
+      "sha256": "5de3ba74d7d46f7413627322064e0a93558490934ac815c4bbdfc10116eeea74",
+      "title": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "source": "Fed",
+      "source_id": "fed",
+      "source_type": "oficial",
+      "published_at": "2026-12-09T19:00:00.000Z",
+      "currencies": [
+        "USD"
+      ],
+      "divisas": [
+        "USD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
     {
       "id": "5c1dbd23507489f36057a19862d1e5ba86a0178ceafffb875849b461cc09a940",
       "sha256": "5c1dbd23507489f36057a19862d1e5ba86a0178ceafffb875849b461cc09a940",
@@ -57579,38 +57640,6 @@
       "z": null
     },
     {
-      "id": "5ec0dc68e61f509f6f5ee6cf7a60693cb44f8625b5de584e1c3653dbe4a8241d",
-      "sha256": "5ec0dc68e61f509f6f5ee6cf7a60693cb44f8625b5de584e1c3653dbe4a8241d",
-      "title": "The reasons why the NZ dollar has plunged to new lows - Interest.co.nz",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPblBWTzdLdS13cjZWb0xKbk95SXZvbUViWGhHLXdacTVVLTVqY0RtT2hXYVVxcWlHT2NyVGJTeW5JdktiS2daWjhLTDNXbXlybVhCLXBwOWtfdjlnZzE1cFhYMnB0RDJVanYyM3BVWExNZWpIenk1VFJaNlh5R1J6eXEtOXhFTXhKaHQ0NjhBSDZRb1BSLXVzWHdnMEE1YnkweE9lRWo2R3FwRlNkTnFUcXp0cnRsQnhHVm84UQ?oc=5",
-      "source": "Prensa NZ",
-      "source_id": "nz-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-06T19:00:00.000Z",
-      "currencies": [
-        "USD",
-        "NZD"
-      ],
-      "divisas": [
-        "USD",
-        "NZD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "704dd0ef8b02cb0865839eec06d98e1679948f8b0dbcccb92a952f0bed46cf63",
       "sha256": "704dd0ef8b02cb0865839eec06d98e1679948f8b0dbcccb92a952f0bed46cf63",
       "title": "Portfolios of outgoing ministers to be reallocated",
@@ -65541,10 +65570,10 @@
       "z": null
     },
     {
-      "id": "fdae9631f1ed4ad74d57e128c133e01695168380dd800cfe76e786a9f025f7c0",
-      "sha256": "fdae9631f1ed4ad74d57e128c133e01695168380dd800cfe76e786a9f025f7c0",
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "id": "c92c3a5b73348996a8612a3384610c86d915608a8e25a75de53dba3119652fb3",
+      "sha256": "c92c3a5b73348996a8612a3384610c86d915608a8e25a75de53dba3119652fb3",
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
       "source": "Fed",
       "source_id": "fed",
       "source_type": "oficial",
@@ -65571,10 +65600,10 @@
       "z": null
     },
     {
-      "id": "c92c3a5b73348996a8612a3384610c86d915608a8e25a75de53dba3119652fb3",
-      "sha256": "c92c3a5b73348996a8612a3384610c86d915608a8e25a75de53dba3119652fb3",
-      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "id": "fdae9631f1ed4ad74d57e128c133e01695168380dd800cfe76e786a9f025f7c0",
+      "sha256": "fdae9631f1ed4ad74d57e128c133e01695168380dd800cfe76e786a9f025f7c0",
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
       "source": "Fed",
       "source_id": "fed",
       "source_type": "oficial",
@@ -89429,36 +89458,6 @@
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "19761a2e3ba64fcb627ac277408de95ddfba0c9fd01e532430ab5b3289a3ffae",
-      "sha256": "19761a2e3ba64fcb627ac277408de95ddfba0c9fd01e532430ab5b3289a3ffae",
-      "title": "Federal Reserve issues FOMC statement",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
-      "source": "Fed",
-      "source_id": "fed",
-      "source_type": "oficial",
-      "published_at": "2026-10-28T18:00:00.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
       "actual": null,
       "forecast": null,
       "previous": null,
