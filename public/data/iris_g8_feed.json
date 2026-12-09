@@ -3,7 +3,7 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-09T19:27:57.695Z",
+  "generated_at": "2026-12-09T19:30:08.422Z",
   "health": {
     "sources_active": 33,
     "sources_live": 33,
@@ -64,7 +64,7 @@
       "silence": false
     },
     "AUD": {
-      "count_72h": 427,
+      "count_72h": 426,
       "count_official_45d": 157,
       "last_item_at": "2026-12-09T19:15:26.000Z",
       "hours_since_last": 0.2,
@@ -91,15 +91,8 @@
     {
       "currency": "USD",
       "risk_level": "ALTO",
-      "lock_level": "TOTAL",
+      "lock_level": "TIER1",
       "lock_events": [
-        {
-          "lock_class": "DECISION_BC",
-          "title": "FOMC Press Conference",
-          "time": "2026-12-09T19:30:00.000Z",
-          "hours_until": 0,
-          "retirar_limitadas": false
-        },
         {
           "lock_class": "TIER1_DATO",
           "title": "Core CPI m/m",
@@ -207,7 +200,6 @@
       ],
       "ea4_24h": false,
       "reasons": [
-        "decisión de tipos",
         "dato de primer nivel en 24 h"
       ]
     },
@@ -660,40 +652,37 @@
     {
       "pair": "EURUSD",
       "risk_level": "ALTO",
-      "lock_level": "TOTAL",
+      "lock_level": "TIER1",
       "legs": {
         "base": "EUR",
         "quote": "USD"
       },
       "reasons": [
-        "decisión de tipos",
         "dato de primer nivel en 24 h"
       ]
     },
     {
       "pair": "GBPUSD",
       "risk_level": "ALTO",
-      "lock_level": "TOTAL",
+      "lock_level": "TIER1",
       "legs": {
         "base": "GBP",
         "quote": "USD"
       },
       "reasons": [
         "dato de primer nivel entre 24 y 48 h",
-        "decisión de tipos",
         "dato de primer nivel en 24 h"
       ]
     },
     {
       "pair": "USDJPY",
       "risk_level": "ALTO",
-      "lock_level": "TOTAL",
+      "lock_level": "TIER1",
       "legs": {
         "base": "USD",
         "quote": "JPY"
       },
       "reasons": [
-        "decisión de tipos",
         "dato de primer nivel en 24 h"
       ]
     },
@@ -706,46 +695,43 @@
         "quote": "CHF"
       },
       "reasons": [
-        "decisión de tipos",
-        "dato de primer nivel en 24 h"
+        "dato de primer nivel en 24 h",
+        "decisión de tipos"
       ]
     },
     {
       "pair": "USDCAD",
       "risk_level": "ALTO",
-      "lock_level": "TOTAL",
+      "lock_level": "TIER1",
       "legs": {
         "base": "USD",
         "quote": "CAD"
       },
       "reasons": [
-        "decisión de tipos",
         "dato de primer nivel en 24 h"
       ]
     },
     {
       "pair": "AUDUSD",
       "risk_level": "ALTO",
-      "lock_level": "TOTAL",
+      "lock_level": "TIER1",
       "legs": {
         "base": "AUD",
         "quote": "USD"
       },
       "reasons": [
-        "decisión de tipos",
         "dato de primer nivel en 24 h"
       ]
     },
     {
       "pair": "NZDUSD",
       "risk_level": "ALTO",
-      "lock_level": "TOTAL",
+      "lock_level": "TIER1",
       "legs": {
         "base": "NZD",
         "quote": "USD"
       },
       "reasons": [
-        "decisión de tipos",
         "dato de primer nivel en 24 h"
       ]
     },
@@ -985,13 +971,12 @@
     {
       "pair": "XAUUSD",
       "risk_level": "ALTO",
-      "lock_level": "TOTAL",
+      "lock_level": "TIER1",
       "legs": {
         "base": "XAU",
         "quote": "USD"
       },
       "reasons": [
-        "decisión de tipos",
         "dato de primer nivel en 24 h"
       ]
     }
@@ -1021,7 +1006,7 @@
       "actual": "0%",
       "forecast": null,
       "previous": "3.1%",
-      "hours_from_now": -45.7,
+      "hours_from_now": -45.8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1066,7 +1051,7 @@
       "actual": "5.1%",
       "forecast": "5.2%",
       "previous": "5.2%",
-      "hours_from_now": -43.6,
+      "hours_from_now": -43.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1081,7 +1066,7 @@
       "actual": "1903.4T",
       "forecast": "2.32T",
       "previous": "1.82T",
-      "hours_from_now": -43.6,
+      "hours_from_now": -43.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1096,7 +1081,7 @@
       "actual": "2.5%",
       "forecast": "2.4%",
       "previous": "2.4%",
-      "hours_from_now": -43.6,
+      "hours_from_now": -43.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1111,7 +1096,7 @@
       "actual": "-0.8%",
       "forecast": "0.0%",
       "previous": "0.0%",
-      "hours_from_now": -43.6,
+      "hours_from_now": -43.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1126,7 +1111,7 @@
       "actual": "0.2%",
       "forecast": "1.3%",
       "previous": "1.1%",
-      "hours_from_now": -43.4,
+      "hours_from_now": -43.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1201,7 +1186,7 @@
       "actual": "-7.70B",
       "forecast": "-6.4B",
       "previous": "-7.3B",
-      "hours_from_now": -35.7,
+      "hours_from_now": -35.8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1231,7 +1216,7 @@
       "actual": "9K",
       "forecast": null,
       "previous": "21.0K",
-      "hours_from_now": -30.2,
+      "hours_from_now": -30.3,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1321,7 +1306,7 @@
       "actual": null,
       "forecast": "1.7%",
       "previous": "1.7%",
-      "hours_from_now": -19.6,
+      "hours_from_now": -19.7,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1456,7 +1441,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -4.7,
+      "hours_from_now": -4.8,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DECISION_BC",
       "lock_level": "NINGUNO",
@@ -1471,7 +1456,7 @@
       "actual": null,
       "forecast": "2.75%",
       "previous": "2.50%",
-      "hours_from_now": -4.7,
+      "hours_from_now": -4.8,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DECISION_BC",
       "lock_level": "NINGUNO",
@@ -1607,9 +1592,9 @@
       "forecast": null,
       "previous": null,
       "hours_from_now": 0,
-      "window_status": "TOTAL",
+      "window_status": "✓ POST-EVENTO",
       "lock_class": "DECISION_BC",
-      "lock_level": "TOTAL",
+      "lock_level": "NINGUNO",
       "retirar_limitadas": false
     },
     {
@@ -1621,7 +1606,7 @@
       "actual": null,
       "forecast": null,
       "previous": "2.6%",
-      "hours_from_now": 2.3,
+      "hours_from_now": 2.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1636,7 +1621,7 @@
       "actual": null,
       "forecast": "8.2",
       "previous": "7.6",
-      "hours_from_now": 4.4,
+      "hours_from_now": 4.3,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1651,7 +1636,7 @@
       "actual": null,
       "forecast": "7.1%",
       "previous": "7.1%",
-      "hours_from_now": 4.4,
+      "hours_from_now": 4.3,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1666,7 +1651,7 @@
       "actual": null,
       "forecast": "-37%",
       "previous": "-36%",
-      "hours_from_now": 4.6,
+      "hours_from_now": 4.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1741,7 +1726,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 14.8,
+      "hours_from_now": 14.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1846,7 +1831,7 @@
       "actual": null,
       "forecast": null,
       "previous": "5.44|2.4",
-      "hours_from_now": 22.6,
+      "hours_from_now": 22.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1891,7 +1876,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 28.6,
+      "hours_from_now": 28.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1996,7 +1981,7 @@
       "actual": null,
       "forecast": "-0.7%",
       "previous": "-0.7%",
-      "hours_from_now": 36.3,
+      "hours_from_now": 36.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -2056,7 +2041,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 38.8,
+      "hours_from_now": 38.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -2146,7 +2131,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 47.8,
+      "hours_from_now": 47.7,
       "window_status": null,
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -18765,10 +18750,10 @@
       "z": null
     },
     {
-      "id": "76a0080d441cce9395964b62d1cbd3bb96f51aab6f8b97a3ad693fdb0e8ba658",
-      "sha256": "76a0080d441cce9395964b62d1cbd3bb96f51aab6f8b97a3ad693fdb0e8ba658",
-      "title": "Convert 1 CHF (Swiss Franc) to USDT (Tether USDT) - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lNDBmZGktWWliajU0RV9nMmlzRXNZOFA0eVRUU3F1X1lKNW5xclVnZ3hFeUVyaG5iMEstUXBMU0RUMlhtQzRUOGk3YUNqTGNVWnhSNXlCdkx6blk?oc=5",
+      "id": "eb13c10ff942e56020855b3775bbe312fa19d0701585ebd85e5dd4c14db1ebd6",
+      "sha256": "eb13c10ff942e56020855b3775bbe312fa19d0701585ebd85e5dd4c14db1ebd6",
+      "title": "Convert 100 CHF (Swiss Franc) to VET (VeChain) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uQUkzVU5GSlNSbGI5RWNwcFBCV2lBVkdOWk9vRU8zSUxkQzNVTE9XX0I2bU1iN1Ztck9NVVE3M2JiU21TT1VGVGlRNTY5eTEwSDBkRDVxZG9LRkI1?oc=5",
       "source": "Prensa CH",
       "source_id": "ch-press",
       "source_type": "agencia",
@@ -26828,6 +26813,36 @@
       "z": null
     },
     {
+      "id": "b8f26b4cd592c9774973dc9ae0c6e1ca2fa3425ad8be40a9276f6f72c6cde60a",
+      "sha256": "b8f26b4cd592c9774973dc9ae0c6e1ca2fa3425ad8be40a9276f6f72c6cde60a",
+      "title": "Convert 1 SOL (Solana) to CHF (Swiss Franc) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB4MzliY2RjSFFFZHRkNWdoUHUybW9qY0U4eUVKeE9TMV9BT01PTURrVFowLVBDWHhrdXFtOGZqbW12ZmlUOGltVEtIaHlpSVoxU1I3TEc3aw?oc=5",
+      "source": "Prensa CH",
+      "source_id": "ch-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-08T12:39:39.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "a876da556f8d807c16127313c65d90e7bb47da022cf42e456b1cfbd994d057d6",
       "sha256": "a876da556f8d807c16127313c65d90e7bb47da022cf42e456b1cfbd994d057d6",
       "title": "SNB logs negotiated deal worth SAR17.6 M - Argaam",
@@ -28207,6 +28222,36 @@
       "z": null
     },
     {
+      "id": "3e050431e2ce723071101c07b22d17afa20ddae73b217b51cb0a3ece32989e0e",
+      "sha256": "3e050431e2ce723071101c07b22d17afa20ddae73b217b51cb0a3ece32989e0e",
+      "title": "Convert 1 CHF (Swiss Franc) to USDT (Tether USDT) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NaUZoSUM3ckpZSkZVU00xc0RCdGU4QlJpOXR2bXhjRllOTFotSGRyN2c2WVpaNkxkdFRBMnlWVjl3TEFMcGl5MEllV0c1MENfYlM1MFFWMVQ?oc=5",
+      "source": "Prensa CH",
+      "source_id": "ch-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-08T08:43:18.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "646f891de178199ca14a64f3dd41a30930ef3adc1ac118eb74c39dc3fa0b9b0b",
       "sha256": "646f891de178199ca14a64f3dd41a30930ef3adc1ac118eb74c39dc3fa0b9b0b",
       "title": "Hold the festive cheer on the RBA’s interest rates decision. There’s more work to be done to tackle inflation - The Guardian",
@@ -29341,36 +29386,6 @@
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "19cd917e52308644b7724a0aa29bedb812d6f627556bde02b9087c2dee142a31",
-      "sha256": "19cd917e52308644b7724a0aa29bedb812d6f627556bde02b9087c2dee142a31",
-      "title": "Convert 1 BNB (Binance Coin) to CHF (Swiss Franc) - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5GaG5QOE1vdXlYdDV3LVp4S2RDbWlxSDg0TTh6N0twYzVZcl9xT3RKMEpTR2Y4VEZucHZES0ZEdXhPb21NbENDbDRvRzlTMjFOQlk3NkxKTQ?oc=5",
-      "source": "Prensa CH",
-      "source_id": "ch-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-08T07:09:37.000Z",
-      "currencies": [
-        "CHF"
-      ],
-      "divisas": [
-        "CHF"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 1,
       "actual": null,
       "forecast": null,
@@ -48456,36 +48471,6 @@
       "z": null
     },
     {
-      "id": "b8f26b4cd592c9774973dc9ae0c6e1ca2fa3425ad8be40a9276f6f72c6cde60a",
-      "sha256": "b8f26b4cd592c9774973dc9ae0c6e1ca2fa3425ad8be40a9276f6f72c6cde60a",
-      "title": "Convert 1 SOL (Solana) to CHF (Swiss Franc) - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFB4MzliY2RjSFFFZHRkNWdoUHUybW9qY0U4eUVKeE9TMV9BT01PTURrVFowLVBDWHhrdXFtOGZqbW12ZmlUOGltVEtIaHlpSVoxU1I3TEc3aw?oc=5",
-      "source": "Prensa CH",
-      "source_id": "ch-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-07T15:11:28.000Z",
-      "currencies": [
-        "CHF"
-      ],
-      "divisas": [
-        "CHF"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "dd13b795306d23b2ecf0a1f9402fe4222a347e7788ae2eff1333b61ee12143a5",
       "sha256": "dd13b795306d23b2ecf0a1f9402fe4222a347e7788ae2eff1333b61ee12143a5",
       "title": "US removes some Iran-linked vessels from sanctions list.",
@@ -55107,6 +55092,36 @@
       "z": null
     },
     {
+      "id": "19cd917e52308644b7724a0aa29bedb812d6f627556bde02b9087c2dee142a31",
+      "sha256": "19cd917e52308644b7724a0aa29bedb812d6f627556bde02b9087c2dee142a31",
+      "title": "Convert 1 BNB (Binance Coin) to CHF (Swiss Franc) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5GaG5QOE1vdXlYdDV3LVp4S2RDbWlxSDg0TTh6N0twYzVZcl9xT3RKMEpTR2Y4VEZucHZES0ZEdXhPb21NbENDbDRvRzlTMjFOQlk3NkxKTQ?oc=5",
+      "source": "Prensa CH",
+      "source_id": "ch-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-07T02:46:50.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "ebe50e18a143fee34347596b7d806211013b274c429e70acd3fc3b9db222a954",
       "sha256": "ebe50e18a143fee34347596b7d806211013b274c429e70acd3fc3b9db222a954",
       "title": "Cruel Summer? - BNZ",
@@ -56561,36 +56576,6 @@
       "legacy_category": "otro",
       "ficha_v6": "B2",
       "mmt_lens": "CONTRACCION_REAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "eb13c10ff942e56020855b3775bbe312fa19d0701585ebd85e5dd4c14db1ebd6",
-      "sha256": "eb13c10ff942e56020855b3775bbe312fa19d0701585ebd85e5dd4c14db1ebd6",
-      "title": "Convert 100 CHF (Swiss Franc) to VET (VeChain) - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uQUkzVU5GSlNSbGI5RWNwcFBCV2lBVkdOWk9vRU8zSUxkQzNVTE9XX0I2bU1iN1Ztck9NVVE3M2JiU21TT1VGVGlRNTY5eTEwSDBkRDVxZG9LRkI1?oc=5",
-      "source": "Prensa CH",
-      "source_id": "ch-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-07T00:00:00.000Z",
-      "currencies": [
-        "CHF"
-      ],
-      "divisas": [
-        "CHF"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 1,
       "actual": null,
@@ -58447,36 +58432,6 @@
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "ffea5871270498790f9ac6664c416ae4a7bdda2595ff95378e7eac255491516e",
-      "sha256": "ffea5871270498790f9ac6664c416ae4a7bdda2595ff95378e7eac255491516e",
-      "title": "‘Nail in the coffin’: Brokers weigh RBA rate risks - Broker Daily",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQX0FFS1NnNlJacm03OElnT2pPVkhETXFYMWgxeTlPTHVIU1ZtRjl3dDUyYmRsNzNxZFpKUU8wN2FBcnNPS3hUbWlnTkdxSmNpbXJFWFl3NnVNTmYtMnhDdmdVVkFBcWg0Q0JoM19hVjFrYVh6MmptczB1NDlzdnozVVNwem1iWHd4WGItTktXV1pLUQ?oc=5",
-      "source": "Prensa AU",
-      "source_id": "au-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-06T19:30:04.000Z",
-      "currencies": [
-        "AUD"
-      ],
-      "divisas": [
-        "AUD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
       "actual": null,
       "forecast": null,
       "previous": null,
@@ -62861,6 +62816,38 @@
       "z": null
     },
     {
+      "id": "23870d9b859cc5598581a8147ac54c1b6bccfe7b36cf4cef09992e689252b0a9",
+      "sha256": "23870d9b859cc5598581a8147ac54c1b6bccfe7b36cf4cef09992e689252b0a9",
+      "title": "Population estimates by output areas, electoral, health and other geographies, England and Wales: mid-2025, revised mid-2022 to mid-2024 - Office for National Statistics",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSlY3YUU2X09GQ3VoM3pLZEh3T3RvT3pOUzQ0RE9KdmpjbGdDa1JHaEJzempWUTFsaFJhUzFGNmJtNG9tYWliNmJNcTJROVlicWg1cnB4bThBUUxQdFZsLUg1TXpUUEs3NExsVHZPTjJ2REdjdGJldlBRbUFhSE1ncW90UkVId0lnYU1tN0c1cGdvV01YY0dNaEJCVFEwWkdIc2R0a19kTVgxOFJzR0NrejJRN2NyVWh4MFpSQg?oc=5",
+      "source": "HM Treasury / ONS",
+      "source_id": "uk-ons-hmt",
+      "source_type": "oficial",
+      "published_at": "2026-12-01T08:00:00.000Z",
+      "currencies": [
+        "GBP",
+        "USD"
+      ],
+      "divisas": [
+        "GBP",
+        "USD"
+      ],
+      "category": "Fiscal",
+      "categories": [
+        "Fiscal"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "53c6f0dbfd6b831ebbc99c2f34fc92a8bac7ad1b67247e1a05396de14470baf8",
       "sha256": "53c6f0dbfd6b831ebbc99c2f34fc92a8bac7ad1b67247e1a05396de14470baf8",
       "title": "Total Value of Dwellings, September Quarter 2026 - Australian Bureau of Statistics",
@@ -62907,38 +62894,6 @@
       ],
       "divisas": [
         "AUD",
-        "USD"
-      ],
-      "category": "Fiscal",
-      "categories": [
-        "Fiscal"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "23870d9b859cc5598581a8147ac54c1b6bccfe7b36cf4cef09992e689252b0a9",
-      "sha256": "23870d9b859cc5598581a8147ac54c1b6bccfe7b36cf4cef09992e689252b0a9",
-      "title": "Population estimates by output areas, electoral, health and other geographies, England and Wales: mid-2025, revised mid-2022 to mid-2024 - Office for National Statistics",
-      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSlY3YUU2X09GQ3VoM3pLZEh3T3RvT3pOUzQ0RE9KdmpjbGdDa1JHaEJzempWUTFsaFJhUzFGNmJtNG9tYWliNmJNcTJROVlicWg1cnB4bThBUUxQdFZsLUg1TXpUUEs3NExsVHZPTjJ2REdjdGJldlBRbUFhSE1ncW90UkVId0lnYU1tN0c1cGdvV01YY0dNaEJCVFEwWkdIc2R0a19kTVgxOFJzR0NrejJRN2NyVWh4MFpSQg?oc=5",
-      "source": "HM Treasury / ONS",
-      "source_id": "uk-ons-hmt",
-      "source_type": "oficial",
-      "published_at": "2026-12-01T08:00:00.000Z",
-      "currencies": [
-        "GBP",
-        "USD"
-      ],
-      "divisas": [
-        "GBP",
         "USD"
       ],
       "category": "Fiscal",
@@ -63792,6 +63747,38 @@
       "z": null
     },
     {
+      "id": "93b816ea0ad43bd62dc7b0e2b02dc869fdaa847e34be5bf38baf0ec19fbce4b0",
+      "sha256": "93b816ea0ad43bd62dc7b0e2b02dc869fdaa847e34be5bf38baf0ec19fbce4b0",
+      "title": "Monthly Household Spending Indicator, October 2026 - Australian Bureau of Statistics",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVjlXOVNBTVhxVVA3eHJGVVNZUll4YWg0ejI3N3IxQzBkTGgxOU0zemZTY3hxTGJMLVVXMmdWQlVYX0tWdTBYNmVabnJ2LW1TN290RzJnaEdjalNzVml1RzJjbWtDdlZyM0plN3RBZXBhb1hEdldTV1NxdzZLZ2xkZ0tXb0s5dXo5TlNZR3hWdVROYjJ3UGZ5NG82OTVIeUtwdmVr?oc=5",
+      "source": "ABS / Australian Treasury",
+      "source_id": "au-abs-treasury",
+      "source_type": "oficial",
+      "published_at": "2026-11-30T08:00:00.000Z",
+      "currencies": [
+        "AUD",
+        "USD"
+      ],
+      "divisas": [
+        "AUD",
+        "USD"
+      ],
+      "category": "Fiscal",
+      "categories": [
+        "Fiscal"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "25be166bda115f53dfefb546d054f81e2a47e0db95dc836c42d6eab86e07789e",
       "sha256": "25be166bda115f53dfefb546d054f81e2a47e0db95dc836c42d6eab86e07789e",
       "title": "Exposure draft legislation to support tax reform - Treasury.gov.au",
@@ -64031,38 +64018,6 @@
       "mmt_lens": "REPRICING_MONETARIO",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "93b816ea0ad43bd62dc7b0e2b02dc869fdaa847e34be5bf38baf0ec19fbce4b0",
-      "sha256": "93b816ea0ad43bd62dc7b0e2b02dc869fdaa847e34be5bf38baf0ec19fbce4b0",
-      "title": "Monthly Household Spending Indicator, October 2026 - Australian Bureau of Statistics",
-      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVjlXOVNBTVhxVVA3eHJGVVNZUll4YWg0ejI3N3IxQzBkTGgxOU0zemZTY3hxTGJMLVVXMmdWQlVYX0tWdTBYNmVabnJ2LW1TN290RzJnaEdjalNzVml1RzJjbWtDdlZyM0plN3RBZXBhb1hEdldTV1NxdzZLZ2xkZ0tXb0s5dXo5TlNZR3hWdVROYjJ3UGZ5NG82OTVIeUtwdmVr?oc=5",
-      "source": "ABS / Australian Treasury",
-      "source_id": "au-abs-treasury",
-      "source_type": "oficial",
-      "published_at": "2026-11-30T00:30:00.000Z",
-      "currencies": [
-        "AUD",
-        "USD"
-      ],
-      "divisas": [
-        "AUD",
-        "USD"
-      ],
-      "category": "Fiscal",
-      "categories": [
-        "Fiscal"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
       "actual": null,
       "forecast": null,
       "previous": null,
