@@ -3,32 +3,32 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-10T09:06:37.097Z",
+  "generated_at": "2026-12-10T09:07:43.228Z",
   "health": {
-    "sources_active": 32,
-    "sources_live": 32,
+    "sources_active": 33,
+    "sources_live": 33,
     "sources_cached": 0,
     "sources_total": 35,
     "sources_empty": 1,
-    "sources_error": 2,
+    "sources_error": 1,
     "agenda_events_count": 97,
     "status": "DEGRADED"
   },
   "coverage": {
     "USD": {
-      "count_72h": 587,
+      "count_72h": 586,
       "count_official_45d": 603,
       "last_item_at": "2026-12-10T09:03:44.000Z",
-      "hours_since_last": 0,
-      "hours_since_last_business": 0,
+      "hours_since_last": 0.1,
+      "hours_since_last_business": 0.1,
       "silence": false
     },
     "EUR": {
       "count_72h": 135,
       "count_official_45d": 287,
       "last_item_at": "2026-12-10T08:10:35.000Z",
-      "hours_since_last": 0.9,
-      "hours_since_last_business": 0.9,
+      "hours_since_last": 1,
+      "hours_since_last_business": 1,
       "silence": false
     },
     "GBP": {
@@ -50,9 +50,9 @@
     "CHF": {
       "count_72h": 180,
       "count_official_45d": 21,
-      "last_item_at": "2026-12-10T09:03:53.000Z",
-      "hours_since_last": 0,
-      "hours_since_last_business": 0,
+      "last_item_at": "2026-12-10T09:03:54.000Z",
+      "hours_since_last": 0.1,
+      "hours_since_last_business": 0.1,
       "silence": false
     },
     "CAD": {
@@ -64,7 +64,7 @@
       "silence": false
     },
     "AUD": {
-      "count_72h": 414,
+      "count_72h": 413,
       "count_official_45d": 161,
       "last_item_at": "2026-12-10T08:01:09.000Z",
       "hours_since_last": 1.1,
@@ -72,7 +72,7 @@
       "silence": false
     },
     "NZD": {
-      "count_72h": 323,
+      "count_72h": 325,
       "count_official_45d": 91,
       "last_item_at": "2026-12-10T08:42:46.000Z",
       "hours_since_last": 0.4,
@@ -1143,7 +1143,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -23.9,
+      "hours_from_now": -24,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1803,7 +1803,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 29.6,
+      "hours_from_now": 29.5,
       "window_status": null,
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1818,7 +1818,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 29.6,
+      "hours_from_now": 29.5,
       "window_status": null,
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -2470,6 +2470,36 @@
       "z": null
     },
     {
+      "id": "1a114fe4b252136c1fbdd8653091607228629e25480260185a544b1c27fb82a5",
+      "sha256": "1a114fe4b252136c1fbdd8653091607228629e25480260185a544b1c27fb82a5",
+      "title": "SNB's Tschudin says Swiss growth is solid, flags exchange rate risk - www.marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeDZRcjRjdE5TZVVVbGVLdE9DVnE1d0loTzA0N3RwMnVRUEdqQkxya0VzUEF3aUpFTF9EM09DWDZ5YzhYNzd2ZWhmRzBkSlcwdGNHWmNXcGFvckFfcjVMSWI4Vi1EaHhTWHY1UVdkVnhfMHpTRUstMDA2aTlob21RSi05ODQya2tCeU0yTWcwQmxrZjRpeVA2X3RUREtkdGd0VkpQRW5VMmdWWjVRWl9QdE1iZlJ0Tjhlc3U0?oc=5",
+      "source": "Prensa CH",
+      "source_id": "ch-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-10T09:03:54.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "c382e1742dc58bb8fda37dc07b8aad6c6cd896d8b45e4ee8c3a8a95ca0b69af3",
       "sha256": "c382e1742dc58bb8fda37dc07b8aad6c6cd896d8b45e4ee8c3a8a95ca0b69af3",
       "title": "SNB sees elevated inflation ahead, moderate global growth - Investing.com",
@@ -2477,7 +2507,7 @@
       "source": "Prensa CH",
       "source_id": "ch-press",
       "source_type": "agencia",
-      "published_at": "2026-12-10T09:03:53.000Z",
+      "published_at": "2026-12-10T09:03:51.000Z",
       "currencies": [
         "CHF"
       ],
@@ -4264,6 +4294,38 @@
       "z": null
     },
     {
+      "id": "8cc856343cad0871ae0183c01626672621953d4805da86c3231f905f0b4f4d4e",
+      "sha256": "8cc856343cad0871ae0183c01626672621953d4805da86c3231f905f0b4f4d4e",
+      "title": "New Zealand Central Bank Raises Rates to 3% as Fed Also Hikes on Dec. 9 - Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPOHhPYWlseHp0X0RIN2ZHN1drTjloZkRxcUctb2JWdjNYMlNyNllBZXBVWHRWUGhrbGVIMGZ1VlhzZVNpMV9aWWNnb2xOdTRxX0JydElvUnBSblQxUHNrRjk2TWllSDFpRVpoeGo1VWhfb0lRTmdqNVhlem5VSHZGeFN6cw?oc=5",
+      "source": "Prensa NZ",
+      "source_id": "nz-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-10T07:30:00.000Z",
+      "currencies": [
+        "USD",
+        "NZD"
+      ],
+      "divisas": [
+        "USD",
+        "NZD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO_A1",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "30ba5f46619b3b69623917a82789ed5e80be9f901cfbdd023e70863eb2a14c8b",
       "sha256": "30ba5f46619b3b69623917a82789ed5e80be9f901cfbdd023e70863eb2a14c8b",
       "title": "India’s Modi kicks off global trade diplomacy tour",
@@ -5046,36 +5108,6 @@
       "z": null
     },
     {
-      "id": "47388fa60d2f2f25704af2a777733560d917667626fd163381768f192e781b27",
-      "sha256": "47388fa60d2f2f25704af2a777733560d917667626fd163381768f192e781b27",
-      "title": "Swiss Franc rises ahead of expected SNB hold despite rate-gap headwinds | FXStreet - شبكة تواصل الإخبارية",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9ha0J2Y2xHV2d6V01WREIwd1NVUDZ5LU80SGlzUlZxN0FrUXc0NVdjeWRMS0dyclBSdnRLMEk2dURBOXJSSHdTay1EQTh5NzBGLTc4?oc=5",
-      "source": "Prensa CH",
-      "source_id": "ch-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-10T05:46:58.000Z",
-      "currencies": [
-        "CHF"
-      ],
-      "divisas": [
-        "CHF"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "2d24c036316b54e18671cd139619b77f6a4472c58073e0339418396a83713a16",
       "sha256": "2d24c036316b54e18671cd139619b77f6a4472c58073e0339418396a83713a16",
       "title": "Appointments to the Payments System Board",
@@ -5469,6 +5501,36 @@
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "e7a832a68df5912feb8f24fee10f472e59d253baf6abd4948493e8ea2bf4c320",
+      "sha256": "e7a832a68df5912feb8f24fee10f472e59d253baf6abd4948493e8ea2bf4c320",
+      "title": "Swiss Franc rises ahead of expected SNB hold despite rate-gap headwinds - FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQWHhMZGl0cE90aVFEajBCTWY3S2hyMHV5TlpjT3FQV0w1R1NDdVFQMDg5T3JrRHBkVGdRWnhjMlk1d1V1aVUwTHJ0VHFUZ01jYi1TTVdXVHRTS1lGNk05dFRlZ0lJZk1TV1QyR3RHdjRoZXcwOEFBd3FKTmlSNDI3QWZaeU1pR0d4ZGczeGJXcVlGOXNzRDZBNDVveGRNXzRGRWNuOWRhcEl0ank3Y054UlRnckc?oc=5",
+      "source": "Prensa CH",
+      "source_id": "ch-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-10T04:58:28.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
       "actual": null,
       "forecast": null,
       "previous": null,
@@ -6729,6 +6791,36 @@
       "z": null
     },
     {
+      "id": "219683d414eea0ed97ac3d697d6a2cd5cd46e53f45a525b84b90aa79af9235af",
+      "sha256": "219683d414eea0ed97ac3d697d6a2cd5cd46e53f45a525b84b90aa79af9235af",
+      "title": "RBNZ Lifts OCR to 3.00%: Corporate Debt and NZD Outlook - JournalArta",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPejNkSXV2ZWswS0NEMWRDRmpJQnVMZVNsc0lmMlZrYklEbHZVeGxDXzQtQTNSUzFmTFZnTnM3RGFJT3BVbXhoeUNib2Q1T3hmVExiX3hOTlc3UUNpVXJNNUNfOXI3NEt6ZlBWS2stZ1UxTjFPZXBxUDhHZmlBS1g2MkZkV01ZQ3ZDN2NLUHNCWVlBWDFQT3lCX09saw?oc=5",
+      "source": "Prensa NZ",
+      "source_id": "nz-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-09T23:57:23.000Z",
+      "currencies": [
+        "NZD"
+      ],
+      "divisas": [
+        "NZD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "4fbdbbbbc0b10c8927b0410bfc64646cdd9e195638a65dc95cdc3571e033a139",
       "sha256": "4fbdbbbbc0b10c8927b0410bfc64646cdd9e195638a65dc95cdc3571e033a139",
       "title": "Is wall street doing the fed s job for it four views on tighter financial conditions",
@@ -7949,40 +8041,6 @@
       "legacy_category": "banco_central",
       "ficha_v6": "A1 / B2",
       "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "4d207d0c9515e89df163ea764ec2433440644ac04e1b243936c4093fd84aba51",
-      "sha256": "4d207d0c9515e89df163ea764ec2433440644ac04e1b243936c4093fd84aba51",
-      "title": "US dollar jumps against yen after Fed delivers hawkish rate hike - Reuters",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdDlwSVd3aVRlamIwZjlnU3ZZcktfRFR6UmZoeVdnbjVlSDN0Wndxd2tjYnpvYmUzX3NieUtPeGN1VGNVNnU3bzIxVFl2WU9leGhkYTl0VWNnaDlseS1RYzJNV2swNnVRR1BUVWFXWG4tMWxMNUZ1LWpsLU56Q0xTbVBKcFgxcTMxZG9WZm1LNG1rTkhSbmQ5Wjl1NjkwWF9lNDRJRzJ6NFBPdTlsanNVMmJGZWYyRG8?oc=5",
-      "source": "Prensa NZ",
-      "source_id": "nz-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-09T21:42:17.000Z",
-      "currencies": [
-        "USD",
-        "JPY",
-        "NZD"
-      ],
-      "divisas": [
-        "USD",
-        "JPY",
-        "NZD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO_A1",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 3,
       "actual": null,
@@ -24423,6 +24481,40 @@
       "z": null
     },
     {
+      "id": "4d207d0c9515e89df163ea764ec2433440644ac04e1b243936c4093fd84aba51",
+      "sha256": "4d207d0c9515e89df163ea764ec2433440644ac04e1b243936c4093fd84aba51",
+      "title": "US dollar jumps against yen after Fed delivers hawkish rate hike - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdDlwSVd3aVRlamIwZjlnU3ZZcktfRFR6UmZoeVdnbjVlSDN0Wndxd2tjYnpvYmUzX3NieUtPeGN1VGNVNnU3bzIxVFl2WU9leGhkYTl0VWNnaDlseS1RYzJNV2swNnVRR1BUVWFXWG4tMWxMNUZ1LWpsLU56Q0xTbVBKcFgxcTMxZG9WZm1LNG1rTkhSbmQ5Wjl1NjkwWF9lNDRJRzJ6NFBPdTlsanNVMmJGZWYyRG8?oc=5",
+      "source": "Prensa NZ",
+      "source_id": "nz-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-09T01:40:00.000Z",
+      "currencies": [
+        "USD",
+        "JPY",
+        "NZD"
+      ],
+      "divisas": [
+        "USD",
+        "JPY",
+        "NZD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO_A1",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "0dfda8c248456f2c4f2ca8087670cdfda6d3a9f6ec29e7719834a2154839ac46",
       "sha256": "0dfda8c248456f2c4f2ca8087670cdfda6d3a9f6ec29e7719834a2154839ac46",
       "title": "RBNZ raises rates as inflation risks persist, signals further tightening ahead By Investing.com - Investing.com South Africa",
@@ -27238,38 +27330,6 @@
       "z": null
     },
     {
-      "id": "883374347530b7c85020081e113d20ff7aa5e967e921ada65672c0ede99c71d6",
-      "sha256": "883374347530b7c85020081e113d20ff7aa5e967e921ada65672c0ede99c71d6",
-      "title": "Convert 100 CHF (Swiss Franc) to USDC (USD Coin) - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wZFRLQUlkV1B2NW0xTFpfRHJENVUtcThhbWxFMzFzVFZFMExlaFJSY1R4QjI3QkRXNEw5cF8xbzQ4RnI4S3BsMVNIS0ZGa1FzWUZ2TldJVnhJNFQ1bnc?oc=5",
-      "source": "Prensa CH",
-      "source_id": "ch-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-09T00:00:00.000Z",
-      "currencies": [
-        "USD",
-        "CHF"
-      ],
-      "divisas": [
-        "USD",
-        "CHF"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "eb13c10ff942e56020855b3775bbe312fa19d0701585ebd85e5dd4c14db1ebd6",
       "sha256": "eb13c10ff942e56020855b3775bbe312fa19d0701585ebd85e5dd4c14db1ebd6",
       "title": "Convert 100 CHF (Swiss Franc) to VET (VeChain) - Bybit",
@@ -27330,10 +27390,10 @@
       "z": null
     },
     {
-      "id": "3309303d2349b8a332267c3ee2f94b06a12f5a9fc2c81daa289b4a875f1fb8c2",
-      "sha256": "3309303d2349b8a332267c3ee2f94b06a12f5a9fc2c81daa289b4a875f1fb8c2",
-      "title": "Convert 100 CHF (Swiss Franc) to ZBT (Zerobase) - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iaFJFWEdKWVZrVE5IaE4xNnZXMVdEcGhvOVgyMkpxd2VNQW5oRnpWRDNibjJYWmhPcnVYYjJVNU55NlNVMkpZRXpHbFItMnpxNmJYbFN4clBBTWtv?oc=5",
+      "id": "c9eda17c4e9b5fe34dc937776daf66dc9bce16f8deb3bae07c5750bf08684180",
+      "sha256": "c9eda17c4e9b5fe34dc937776daf66dc9bce16f8deb3bae07c5750bf08684180",
+      "title": "Convert 1 CHF (Swiss Franc) to HMSTR (Hamster Kombat) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHcnpXcUx2Mk9ucUZtNlRKNzBfTGNmbkVOOVNtcXRZQl8ySmpWWWVDeko2OWdmSUV0b0RERUVkYXZtSjVzRVRKcklqM1FDMFVndWZUMGk4Y18zU1ly?oc=5",
       "source": "Prensa CH",
       "source_id": "ch-press",
       "source_type": "agencia",
@@ -27360,10 +27420,40 @@
       "z": null
     },
     {
-      "id": "605c5722441ebb614ea0c38e7e9bd814dac93e26fb42ce44191e9c67ccdad233",
-      "sha256": "605c5722441ebb614ea0c38e7e9bd814dac93e26fb42ce44191e9c67ccdad233",
-      "title": "Convert 1 CHF (Swiss Franc) to RECALL (RECALL) - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2U3NwV2w4ZkF1Ty1nSmg1YjZPaThvWFhyWHZZZ3hORk1OMG1TMzI0Y20yWkdadGFtQktHZ1JkeGQ2UnJxT0l6WTlmUFlyR2tyNFR1eVJtc2dCU0E?oc=5",
+      "id": "49bbe44dea68cfeab1071a032c2a5c35b72ff7c85528900c04d01780b3ef93a4",
+      "sha256": "49bbe44dea68cfeab1071a032c2a5c35b72ff7c85528900c04d01780b3ef93a4",
+      "title": "Convert 100 LINEA (Linea) to CHF (Swiss Franc) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVRXNWUmE4b2Vqa044Vnh5YUowX0NsRHNkWnhxSDJ4bWo1SVVxd0g5ZkpBMkdZbDhPc0dhdmR5U3NjY01MSk02OXNjdXRDeklEN3Z2c1pldW1qdlVsR1pv?oc=5",
+      "source": "Prensa CH",
+      "source_id": "ch-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-09T00:00:00.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "539157bef6ea906e440a8c4197ce57391b612cb01f6de73ca82ddcea47380a99",
+      "sha256": "539157bef6ea906e440a8c4197ce57391b612cb01f6de73ca82ddcea47380a99",
+      "title": "Convert 1 CHF (Swiss Franc) to PYBOBO (Capybobo) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUYTVQODJUUnN2NnlCUUkwOUNfclhIQ1NXQzlDLVJOWlBtZTNqZEYyd295VUVGZWx3d19CaVFJTGJVTkNFRUg0WEdLbnpOaEhxR1dUOHFQS1hCQWs?oc=5",
       "source": "Prensa CH",
       "source_id": "ch-press",
       "source_type": "agencia",
@@ -27420,10 +27510,10 @@
       "z": null
     },
     {
-      "id": "c9eda17c4e9b5fe34dc937776daf66dc9bce16f8deb3bae07c5750bf08684180",
-      "sha256": "c9eda17c4e9b5fe34dc937776daf66dc9bce16f8deb3bae07c5750bf08684180",
-      "title": "Convert 1 CHF (Swiss Franc) to HMSTR (Hamster Kombat) - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHcnpXcUx2Mk9ucUZtNlRKNzBfTGNmbkVOOVNtcXRZQl8ySmpWWWVDeko2OWdmSUV0b0RERUVkYXZtSjVzRVRKcklqM1FDMFVndWZUMGk4Y18zU1ly?oc=5",
+      "id": "3309303d2349b8a332267c3ee2f94b06a12f5a9fc2c81daa289b4a875f1fb8c2",
+      "sha256": "3309303d2349b8a332267c3ee2f94b06a12f5a9fc2c81daa289b4a875f1fb8c2",
+      "title": "Convert 100 CHF (Swiss Franc) to ZBT (Zerobase) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iaFJFWEdKWVZrVE5IaE4xNnZXMVdEcGhvOVgyMkpxd2VNQW5oRnpWRDNibjJYWmhPcnVYYjJVNU55NlNVMkpZRXpHbFItMnpxNmJYbFN4clBBTWtv?oc=5",
       "source": "Prensa CH",
       "source_id": "ch-press",
       "source_type": "agencia",
@@ -27450,10 +27540,10 @@
       "z": null
     },
     {
-      "id": "49bbe44dea68cfeab1071a032c2a5c35b72ff7c85528900c04d01780b3ef93a4",
-      "sha256": "49bbe44dea68cfeab1071a032c2a5c35b72ff7c85528900c04d01780b3ef93a4",
-      "title": "Convert 100 LINEA (Linea) to CHF (Swiss Franc) - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBVRXNWUmE4b2Vqa044Vnh5YUowX0NsRHNkWnhxSDJ4bWo1SVVxd0g5ZkpBMkdZbDhPc0dhdmR5U3NjY01MSk02OXNjdXRDeklEN3Z2c1pldW1qdlVsR1pv?oc=5",
+      "id": "605c5722441ebb614ea0c38e7e9bd814dac93e26fb42ce44191e9c67ccdad233",
+      "sha256": "605c5722441ebb614ea0c38e7e9bd814dac93e26fb42ce44191e9c67ccdad233",
+      "title": "Convert 1 CHF (Swiss Franc) to RECALL (RECALL) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB2U3NwV2w4ZkF1Ty1nSmg1YjZPaThvWFhyWHZZZ3hORk1OMG1TMzI0Y20yWkdadGFtQktHZ1JkeGQ2UnJxT0l6WTlmUFlyR2tyNFR1eVJtc2dCU0E?oc=5",
       "source": "Prensa CH",
       "source_id": "ch-press",
       "source_type": "agencia",
@@ -38464,6 +38554,38 @@
       "z": null
     },
     {
+      "id": "883374347530b7c85020081e113d20ff7aa5e967e921ada65672c0ede99c71d6",
+      "sha256": "883374347530b7c85020081e113d20ff7aa5e967e921ada65672c0ede99c71d6",
+      "title": "Convert 100 CHF (Swiss Franc) to USDC (USD Coin) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8wZFRLQUlkV1B2NW0xTFpfRHJENVUtcThhbWxFMzFzVFZFMExlaFJSY1R4QjI3QkRXNEw5cF8xbzQ4RnI4S3BsMVNIS0ZGa1FzWUZ2TldJVnhJNFQ1bnc?oc=5",
+      "source": "Prensa CH",
+      "source_id": "ch-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-08T06:56:17.000Z",
+      "currencies": [
+        "USD",
+        "CHF"
+      ],
+      "divisas": [
+        "USD",
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "a56315b7b77ea77296e1c0c7dbc6b6bbfe5c620c257d8c738d00ff0dcb058c7e",
       "sha256": "a56315b7b77ea77296e1c0c7dbc6b6bbfe5c620c257d8c738d00ff0dcb058c7e",
       "title": "Swiss Franc: Evidence of SNB intervention remains inconclusive - Commerzbank - FXStreet",
@@ -39191,9 +39313,9 @@
       "z": 0
     },
     {
-      "id": "82b85d6284a5b76aad786437725e800108e49624c5ea23f0dc8e5c1a47a2299f",
-      "sha256": "82b85d6284a5b76aad786437725e800108e49624c5ea23f0dc8e5c1a47a2299f",
-      "title": "Australian Bond Yields Signal Growing Bets on 2027 RBA Rate Cuts - Bloomberg.com",
+      "id": "421e2bd3d3d39c0fadfafd513cb245dee7e897a9b8b20602b7f1a7eda545d809",
+      "sha256": "421e2bd3d3d39c0fadfafd513cb245dee7e897a9b8b20602b7f1a7eda545d809",
+      "title": "Australian Bond Yields Signal Growing Bets on 2027 RBA Rate Cuts - Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVWFGU2hGNTNWOXpnNmgwRFF2TnpBeXE1TDFIRHFBT3d5Ti1seE0taDFUVmRWQURONjlycU45Z0lVVUlFRnFXYklaZlNyR0RWWHVWcFFhbGhNY1FmN0ZzMS1XSlZmRXR1ZER0T0NTRGRaUGk1dGExamh6OTBtTnlCNTFzRDNKQUQtRkdLcmdKX3FBWnZweEo1SGFucjEwUnVuR090X3EwZkhrV241NHJFUg?oc=5",
       "source": "Prensa AU",
       "source_id": "au-press",
@@ -39222,9 +39344,9 @@
       "z": null
     },
     {
-      "id": "421e2bd3d3d39c0fadfafd513cb245dee7e897a9b8b20602b7f1a7eda545d809",
-      "sha256": "421e2bd3d3d39c0fadfafd513cb245dee7e897a9b8b20602b7f1a7eda545d809",
-      "title": "Australian Bond Yields Signal Growing Bets on 2027 RBA Rate Cuts - Bloomberg",
+      "id": "82b85d6284a5b76aad786437725e800108e49624c5ea23f0dc8e5c1a47a2299f",
+      "sha256": "82b85d6284a5b76aad786437725e800108e49624c5ea23f0dc8e5c1a47a2299f",
+      "title": "Australian Bond Yields Signal Growing Bets on 2027 RBA Rate Cuts - Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPVWFGU2hGNTNWOXpnNmgwRFF2TnpBeXE1TDFIRHFBT3d5Ti1seE0taDFUVmRWQURONjlycU45Z0lVVUlFRnFXYklaZlNyR0RWWHVWcFFhbGhNY1FmN0ZzMS1XSlZmRXR1ZER0T0NTRGRaUGk1dGExamh6OTBtTnlCNTFzRDNKQUQtRkdLcmdKX3FBWnZweEo1SGFucjEwUnVuR090X3EwZkhrV241NHJFUg?oc=5",
       "source": "Prensa AU",
       "source_id": "au-press",
@@ -48330,6 +48452,114 @@
       "z": null
     },
     {
+      "id": "8c9dcb431b5ac5df110a288a99faa78a860a2b28b50a431b8df8fafbab962175",
+      "sha256": "8c9dcb431b5ac5df110a288a99faa78a860a2b28b50a431b8df8fafbab962175",
+      "title": "Expanding opportunity through Islamic finance",
+      "url": "https://www.bis.org/speeches/20261208-expanding-opportunity-through-islamic-finance",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-08T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "eee391e37f276a8d11122f8cf492f885d39afd4a81ef8331733e059fa131d90f",
+      "sha256": "eee391e37f276a8d11122f8cf492f885d39afd4a81ef8331733e059fa131d90f",
+      "title": "Global financial imbalances - looking back, taking stock, and priorities ahead",
+      "url": "https://www.bis.org/speeches/20261208-global-financial-imbalances-looking-back-taking-stock-and-priorities-ahead",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-08T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "e17212aa719e92e67a1cfbc1b6e42df69b7d7782dabd16b043ed27a8aa93a5a8",
+      "sha256": "e17212aa719e92e67a1cfbc1b6e42df69b7d7782dabd16b043ed27a8aa93a5a8",
+      "title": "Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
+      "url": "https://www.bis.org/speeches/20261208-hearing-committee-economic-and-monetary-affairs-european-parliament",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-08T00:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "e16441f02d677e778d2a5017067e92f487f24685d0b1a3fdfd074e582d297091",
+      "sha256": "e16441f02d677e778d2a5017067e92f487f24685d0b1a3fdfd074e582d297091",
+      "title": "MSMEs as catalysts for building a resilient and inclusive economy",
+      "url": "https://www.bis.org/speeches/20261208-msmes-catalysts-building-resilient-and-inclusive-economy",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-08T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "1866b7bf3613cc7f02c162944fd3719833f818c0f1823c24c78f733a5aad9761",
       "sha256": "1866b7bf3613cc7f02c162944fd3719833f818c0f1823c24c78f733a5aad9761",
       "title": "Supervision and regulation",
@@ -48469,114 +48699,6 @@
       "z": null
     },
     {
-      "id": "8c9dcb431b5ac5df110a288a99faa78a860a2b28b50a431b8df8fafbab962175",
-      "sha256": "8c9dcb431b5ac5df110a288a99faa78a860a2b28b50a431b8df8fafbab962175",
-      "title": "Expanding opportunity through Islamic finance",
-      "url": "https://www.bis.org/speeches/20261208-expanding-opportunity-through-islamic-finance",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-08T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "eee391e37f276a8d11122f8cf492f885d39afd4a81ef8331733e059fa131d90f",
-      "sha256": "eee391e37f276a8d11122f8cf492f885d39afd4a81ef8331733e059fa131d90f",
-      "title": "Global financial imbalances - looking back, taking stock, and priorities ahead",
-      "url": "https://www.bis.org/speeches/20261208-global-financial-imbalances-looking-back-taking-stock-and-priorities-ahead",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-08T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "e17212aa719e92e67a1cfbc1b6e42df69b7d7782dabd16b043ed27a8aa93a5a8",
-      "sha256": "e17212aa719e92e67a1cfbc1b6e42df69b7d7782dabd16b043ed27a8aa93a5a8",
-      "title": "Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-      "url": "https://www.bis.org/speeches/20261208-hearing-committee-economic-and-monetary-affairs-european-parliament",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-08T00:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "e16441f02d677e778d2a5017067e92f487f24685d0b1a3fdfd074e582d297091",
-      "sha256": "e16441f02d677e778d2a5017067e92f487f24685d0b1a3fdfd074e582d297091",
-      "title": "MSMEs as catalysts for building a resilient and inclusive economy",
-      "url": "https://www.bis.org/speeches/20261208-msmes-catalysts-building-resilient-and-inclusive-economy",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-08T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "ec8f9bdf25a97de210ee0ea8cfbdcab039192adcffb11d919654f6b2a9aba673",
       "sha256": "ec8f9bdf25a97de210ee0ea8cfbdcab039192adcffb11d919654f6b2a9aba673",
       "title": "Convert 100 CHF (Swiss Franc) to PYUSD (PayPal USD) - Bybit",
@@ -48643,36 +48765,6 @@
       "sha256": "30a49108cab262f8bb0f87da5bcbee884816b9d9ac031cfe25af84e4f7491029",
       "title": "Convert 5 HMSTR (Hamster Kombat) to CHF (Swiss Franc) - Bybit",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBNQzB3RWt3cHliSFBuUFRKbk9GdnlSVThJLXBoOUF1MTY5ZkMzd2JacDZ2cndyQlNRUGp1R3lIWWMwNmRLWDZfcmpfTTkxR2gwVVVxX01VX0ljTFRR?oc=5",
-      "source": "Prensa CH",
-      "source_id": "ch-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-08T00:00:00.000Z",
-      "currencies": [
-        "CHF"
-      ],
-      "divisas": [
-        "CHF"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "539157bef6ea906e440a8c4197ce57391b612cb01f6de73ca82ddcea47380a99",
-      "sha256": "539157bef6ea906e440a8c4197ce57391b612cb01f6de73ca82ddcea47380a99",
-      "title": "Convert 1 CHF (Swiss Franc) to PYBOBO (Capybobo) - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUYTVQODJUUnN2NnlCUUkwOUNfclhIQ1NXQzlDLVJOWlBtZTNqZEYyd295VUVGZWx3d19CaVFJTGJVTkNFRUg0WEdLbnpOaEhxR1dUOHFQS1hCQWs?oc=5",
       "source": "Prensa CH",
       "source_id": "ch-press",
       "source_type": "agencia",
@@ -57753,36 +57845,6 @@
       "z": null
     },
     {
-      "id": "76d6c319736373ac46c1892a5ee6ddf10f47c947544d4ab959c25521dc107887",
-      "sha256": "76d6c319736373ac46c1892a5ee6ddf10f47c947544d4ab959c25521dc107887",
-      "title": "French PM: to add 60,000 extra posts in higher education, of which 30,000 will be in 2027.",
-      "url": "https://t.me/FinancialJuice/151796",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-07T14:44:37.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "8be2eac105fa462d0d3d2a96fe1bea1279b71a1c6318d2c1a2a66912a0e4e2f9",
       "sha256": "8be2eac105fa462d0d3d2a96fe1bea1279b71a1c6318d2c1a2a66912a0e4e2f9",
       "title": "Diverging Fed and SNB policy paths weigh on Swiss Franc - www.tmgm.com",
@@ -59288,70 +59350,6 @@
       "mmt_lens": "REPRICING_MONETARIO",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "75abafb42fb742c90f26d09fbca3eb61d6a0c7091d72ee99ae5f05c00262a2c0",
-      "sha256": "75abafb42fb742c90f26d09fbca3eb61d6a0c7091d72ee99ae5f05c00262a2c0",
-      "title": "Australian Dollar: Prolonged RBA hold expected to provide modest support – BBH - www.tmgm.com",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQY3lkY0plWHZxTDA2NjUtdi11cUsxaFo5bFlJSTVZa0lLNWxRQ2VHN0FzMEJKdjRKUmE1dEEwT2xXZ1hhZG9xLUZRcko4MjJsalZPLXBESUdTZlNvTUJ2bnZ1QTVIRzdpWjBtYkRaV0hsa3hHV1kzUXVDV1ZjQlg3UXVWTkprUWpqRzZLR0FMNEJERDExU2N6eDZxUTZXVVRSWWFGdGNkbXJZSVFwNENZZTU1S181Tzc1U0lqZV90UDQ2Q3dxbl9hMWJCbjlhQTQ?oc=5",
-      "source": "Prensa AU",
-      "source_id": "au-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-07T09:07:09.000Z",
-      "currencies": [
-        "USD",
-        "AUD"
-      ],
-      "divisas": [
-        "USD",
-        "AUD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "b4a4f190635f4db6744128e4abb7977b4b8553439a19ebfbab667d5923c9314c",
-      "sha256": "b4a4f190635f4db6744128e4abb7977b4b8553439a19ebfbab667d5923c9314c",
-      "title": "Swiss Franc: Downside risks persist against US Dollar – UOB - www.tmgm.com",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQYlN3X2NhZ2R0a1Z1dy1ZVTJYTmF0MlV2Y3h5VGVaSGFmUGhIbEZFM01sU2Y1dS02S2F1dWJvbG5yNFZXOGhCQ2xkUndmQ2RyZGktbWJXOHByMUtBUzhUeEhCNUxNMFAzWkc3eEdWMFE5eUd0ZlBROWJJZk5uNm93RV9hVkpwTlp4dk1BSTFYSkNFQ2FVV2FDemxzcTUxS01vSEZmR2REa0ZkUDJrVUgzTkotbGRxaHJXa2lBQ1d5bV91SGc?oc=5",
-      "source": "Prensa CH",
-      "source_id": "ch-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-07T09:07:08.000Z",
-      "currencies": [
-        "USD",
-        "CHF"
-      ],
-      "divisas": [
-        "USD",
-        "CHF"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
       "actual": null,
       "forecast": null,
       "previous": null,
@@ -61804,6 +61802,111 @@
       "z": null
     },
     {
+      "id": "ee3a9ecf062baf96630cd91dd5846046abb8f7d5f38e26c1b64fd942f42d03c6",
+      "sha256": "ee3a9ecf062baf96630cd91dd5846046abb8f7d5f38e26c1b64fd942f42d03c6",
+      "title": "Purpose-driven talent, unlocking opportunities in Islamic finance",
+      "url": "https://www.bis.org/speeches/20261202-purpose-driven-talent-unlocking-opportunities-islamic-finance",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-03T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "e900e4f28c376f06a7ecf2910ad0126bf336824011ad5b9edf7a16ab5417182c",
+      "sha256": "e900e4f28c376f06a7ecf2910ad0126bf336824011ad5b9edf7a16ab5417182c",
+      "title": "Keynote Speech - Bloomberg Global Regulatory Forum 2026",
+      "url": "https://www.bis.org/speeches/20261203-keynote-speech-bloomberg-global-regulatory-forum-2026",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-03T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "277e4bda09bf8a241bab821b72126c0e655bd46d50dd1be3e48a2bfcdd5c36c9",
+      "sha256": "277e4bda09bf8a241bab821b72126c0e655bd46d50dd1be3e48a2bfcdd5c36c9",
+      "title": "Resilience in an age of shocks - lessons from central and eastern Europe",
+      "url": "https://www.bis.org/speeches/20261203-resilience-age-shocks-lessons-central-and-eastern-europe",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-03T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "f19a6f8de416a76b58d9355ba6e5029261facf5b93b3bbe41a28730bea176746",
+      "sha256": "f19a6f8de416a76b58d9355ba6e5029261facf5b93b3bbe41a28730bea176746",
+      "title": "Government securities market: deepening liquidity, broadening participation and strengthening resilience - the expanding role of primary dealers",
+      "url": "https://www.bis.org/speeches/20261203-government-securities-market-deepening-liquidity-broadening-participation-and-strengthening-resilience-expanding-role",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-03T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Riesgo_Sistemico"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "3ed8e719a8853461624006b6792ad6a600372460c210c51162aabe8da96922ee",
       "sha256": "3ed8e719a8853461624006b6792ad6a600372460c210c51162aabe8da96922ee",
       "title": "The economic mixdown",
@@ -61998,111 +62101,6 @@
       "category": "BC",
       "categories": [
         "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "ee3a9ecf062baf96630cd91dd5846046abb8f7d5f38e26c1b64fd942f42d03c6",
-      "sha256": "ee3a9ecf062baf96630cd91dd5846046abb8f7d5f38e26c1b64fd942f42d03c6",
-      "title": "Purpose-driven talent, unlocking opportunities in Islamic finance",
-      "url": "https://www.bis.org/speeches/20261202-purpose-driven-talent-unlocking-opportunities-islamic-finance",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-03T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "e900e4f28c376f06a7ecf2910ad0126bf336824011ad5b9edf7a16ab5417182c",
-      "sha256": "e900e4f28c376f06a7ecf2910ad0126bf336824011ad5b9edf7a16ab5417182c",
-      "title": "Keynote Speech - Bloomberg Global Regulatory Forum 2026",
-      "url": "https://www.bis.org/speeches/20261203-keynote-speech-bloomberg-global-regulatory-forum-2026",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-03T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "277e4bda09bf8a241bab821b72126c0e655bd46d50dd1be3e48a2bfcdd5c36c9",
-      "sha256": "277e4bda09bf8a241bab821b72126c0e655bd46d50dd1be3e48a2bfcdd5c36c9",
-      "title": "Resilience in an age of shocks - lessons from central and eastern Europe",
-      "url": "https://www.bis.org/speeches/20261203-resilience-age-shocks-lessons-central-and-eastern-europe",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-03T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "f19a6f8de416a76b58d9355ba6e5029261facf5b93b3bbe41a28730bea176746",
-      "sha256": "f19a6f8de416a76b58d9355ba6e5029261facf5b93b3bbe41a28730bea176746",
-      "title": "Government securities market: deepening liquidity, broadening participation and strengthening resilience - the expanding role of primary dealers",
-      "url": "https://www.bis.org/speeches/20261203-government-securities-market-deepening-liquidity-broadening-participation-and-strengthening-resilience-expanding-role",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-03T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC",
-        "Riesgo_Sistemico"
       ],
       "legacy_category": "otro",
       "ficha_v6": null,
@@ -67247,6 +67245,119 @@
       "z": null
     },
     {
+      "id": "8225afeab8f4470403750ec46c2abd50af1350be6b35315425597c85a8d394e0",
+      "sha256": "8225afeab8f4470403750ec46c2abd50af1350be6b35315425597c85a8d394e0",
+      "title": "Advancing the future of finance - from foundation to scale",
+      "url": "https://www.bis.org/speeches/20261126-advancing-future-finance-foundation-scale",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-11-26T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "4fdfd656ec8c7303060f034e9abd6f7263fc475ce242299663cfa56a82fdb2be",
+      "sha256": "4fdfd656ec8c7303060f034e9abd6f7263fc475ce242299663cfa56a82fdb2be",
+      "title": "Opening remarks - Productivity and Jobs Task Force Conference",
+      "url": "https://www.bis.org/speeches/20261126-opening-remarks-productivity-and-jobs-task-force-conference",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-11-26T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "geopolitica",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "cc1042261f9a1554cc63993505fc1cc91c338d594c6867f32278469beffcc492",
+      "sha256": "cc1042261f9a1554cc63993505fc1cc91c338d594c6867f32278469beffcc492",
+      "title": "Monetary policy amid frequent and complex shocks",
+      "url": "https://www.bis.org/speeches/20261126-monetary-policy-amid-frequent-and-complex-shocks",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-11-26T00:00:00.000Z",
+      "currencies": [
+        "USD"
+      ],
+      "divisas": [
+        "USD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "C2",
+      "mmt_lens": "INFLATION_PRINT",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "3a5cf512c15b99f02694a9f1538cf2cd2070de57280916808f5b260f438ce425",
+      "sha256": "3a5cf512c15b99f02694a9f1538cf2cd2070de57280916808f5b260f438ce425",
+      "title": "Europe and China - a changing relationship in a changing world",
+      "url": "https://www.bis.org/speeches/20261126-europe-and-china-changing-relationship-changing-world",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-11-26T00:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "ccebd19cf76f5344978eb18df04a802a2db7fd51536724321a99b7167d4fd3ac",
       "sha256": "ccebd19cf76f5344978eb18df04a802a2db7fd51536724321a99b7167d4fd3ac",
       "title": "The Bank of Japan's Semiannual Report on Currency and Monetary Control",
@@ -67447,119 +67558,6 @@
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "8225afeab8f4470403750ec46c2abd50af1350be6b35315425597c85a8d394e0",
-      "sha256": "8225afeab8f4470403750ec46c2abd50af1350be6b35315425597c85a8d394e0",
-      "title": "Advancing the future of finance - from foundation to scale",
-      "url": "https://www.bis.org/speeches/20261126-advancing-future-finance-foundation-scale",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-11-26T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "4fdfd656ec8c7303060f034e9abd6f7263fc475ce242299663cfa56a82fdb2be",
-      "sha256": "4fdfd656ec8c7303060f034e9abd6f7263fc475ce242299663cfa56a82fdb2be",
-      "title": "Opening remarks - Productivity and Jobs Task Force Conference",
-      "url": "https://www.bis.org/speeches/20261126-opening-remarks-productivity-and-jobs-task-force-conference",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-11-26T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "geopolitica",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "cc1042261f9a1554cc63993505fc1cc91c338d594c6867f32278469beffcc492",
-      "sha256": "cc1042261f9a1554cc63993505fc1cc91c338d594c6867f32278469beffcc492",
-      "title": "Monetary policy amid frequent and complex shocks",
-      "url": "https://www.bis.org/speeches/20261126-monetary-policy-amid-frequent-and-complex-shocks",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-11-26T00:00:00.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC",
-        "Inflacion_Empleo"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "C2",
-      "mmt_lens": "INFLATION_PRINT",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "3a5cf512c15b99f02694a9f1538cf2cd2070de57280916808f5b260f438ce425",
-      "sha256": "3a5cf512c15b99f02694a9f1538cf2cd2070de57280916808f5b260f438ce425",
-      "title": "Europe and China - a changing relationship in a changing world",
-      "url": "https://www.bis.org/speeches/20261126-europe-and-china-changing-relationship-changing-world",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-11-26T00:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 2,
       "actual": null,
       "forecast": null,
       "previous": null,
@@ -73154,6 +73152,89 @@
       "z": null
     },
     {
+      "id": "e6a871529d17641ba8fbea79896c5f0cdd44a6db59384c6ae1be5b2aceafa20c",
+      "sha256": "e6a871529d17641ba8fbea79896c5f0cdd44a6db59384c6ae1be5b2aceafa20c",
+      "title": "Some potential financial stability implications of Artificial Intelligence",
+      "url": "https://www.bis.org/speeches/20261119-some-potential-financial-stability-implications-artificial-intelligence",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-11-19T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Riesgo_Sistemico"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "b6b16961571cd7cb1982fa9da2a91e678286b786cf9bc8bb6125751ace3ac15c",
+      "sha256": "b6b16961571cd7cb1982fa9da2a91e678286b786cf9bc8bb6125751ace3ac15c",
+      "title": "Can sustainable finance save the planet?",
+      "url": "https://www.bis.org/speeches/20261119-can-sustainable-finance-save-planet",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-11-19T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "e39aab5113df45207e8aac5cb3634326f430bf08d6b24373100721c28c739196",
+      "sha256": "e39aab5113df45207e8aac5cb3634326f430bf08d6b24373100721c28c739196",
+      "title": "Industrial policy - redux or renewal?",
+      "url": "https://www.bis.org/speeches/20261119-industrial-policy-redux-or-renewal",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-11-19T00:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "89ad4bfbcecdfd31bbfab2c4a16011d0d1c66ba968b6c1309d528a60fc26bd3a",
       "sha256": "89ad4bfbcecdfd31bbfab2c4a16011d0d1c66ba968b6c1309d528a60fc26bd3a",
       "title": "AI forecasts GDP as well as economists",
@@ -73432,89 +73513,6 @@
       "mmt_lens": "REPRICING_MONETARIO",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "e6a871529d17641ba8fbea79896c5f0cdd44a6db59384c6ae1be5b2aceafa20c",
-      "sha256": "e6a871529d17641ba8fbea79896c5f0cdd44a6db59384c6ae1be5b2aceafa20c",
-      "title": "Some potential financial stability implications of Artificial Intelligence",
-      "url": "https://www.bis.org/speeches/20261119-some-potential-financial-stability-implications-artificial-intelligence",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-11-19T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC",
-        "Riesgo_Sistemico"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "b6b16961571cd7cb1982fa9da2a91e678286b786cf9bc8bb6125751ace3ac15c",
-      "sha256": "b6b16961571cd7cb1982fa9da2a91e678286b786cf9bc8bb6125751ace3ac15c",
-      "title": "Can sustainable finance save the planet?",
-      "url": "https://www.bis.org/speeches/20261119-can-sustainable-finance-save-planet",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-11-19T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "e39aab5113df45207e8aac5cb3634326f430bf08d6b24373100721c28c739196",
-      "sha256": "e39aab5113df45207e8aac5cb3634326f430bf08d6b24373100721c28c739196",
-      "title": "Industrial policy - redux or renewal?",
-      "url": "https://www.bis.org/speeches/20261119-industrial-policy-redux-or-renewal",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-11-19T00:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 2,
       "actual": null,
       "forecast": null,
       "previous": null,
@@ -80949,6 +80947,128 @@
       "z": null
     },
     {
+      "id": "8fe4712480e5bbb0e896536cae7d2044e5270299a54f7c9d2046326085af87f1",
+      "sha256": "8fe4712480e5bbb0e896536cae7d2044e5270299a54f7c9d2046326085af87f1",
+      "title": "The science and practice of monetary policy communication - the European Central Bank experience",
+      "url": "https://www.bis.org/speeches/20261112-science-and-practice-monetary-policy-communication-european-central-bank-experience",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-11-12T00:00:00.000Z",
+      "currencies": [
+        "GBP",
+        "EUR"
+      ],
+      "divisas": [
+        "GBP",
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "39614157f4cbbc56230a94170c4e84721c1e3ffa8b4ac09578c21ffcf12206fa",
+      "sha256": "39614157f4cbbc56230a94170c4e84721c1e3ffa8b4ac09578c21ffcf12206fa",
+      "title": "One policy, many realities - why differences matter for monetary policy",
+      "url": "https://www.bis.org/speeches/20261112-one-policy-many-realities-why-differences-matter-monetary-policy",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-11-12T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "1a4dc208dec3df6d083d9c18f2a1818cd1ab42cdf2804fa2fb809ac1d6521218",
+      "sha256": "1a4dc208dec3df6d083d9c18f2a1818cd1ab42cdf2804fa2fb809ac1d6521218",
+      "title": "The economic outlook and some thoughts on labor market dynamism",
+      "url": "https://www.bis.org/speeches/20261112-economic-outlook-and-some-thoughts-labor-market-dynamism",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-11-12T00:00:00.000Z",
+      "currencies": [
+        "GBP",
+        "USD"
+      ],
+      "divisas": [
+        "GBP",
+        "USD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "analisis",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "ff67ff1be76dad37b4055d8a47455712ed9cd141990ad98d031e78cb4914475c",
+      "sha256": "ff67ff1be76dad37b4055d8a47455712ed9cd141990ad98d031e78cb4914475c",
+      "title": "The low-gear labour market",
+      "url": "https://www.bis.org/speeches/20261112-low-gear-labour-market",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-11-12T00:00:00.000Z",
+      "currencies": [
+        "GBP"
+      ],
+      "divisas": [
+        "GBP"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "db640763ed142bea5f8da3775d7888a0b4482cdcf2b79e1cda3f261ac37271ff",
       "sha256": "db640763ed142bea5f8da3775d7888a0b4482cdcf2b79e1cda3f261ac37271ff",
       "title": "Competitiveness and resilience in the financial sector - oxymoron or complementarity?",
@@ -81084,128 +81204,6 @@
       "mmt_lens": "REPRICING_MONETARIO",
       "sovereignty_mmt": "USUARIO_MONEDA",
       "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "8fe4712480e5bbb0e896536cae7d2044e5270299a54f7c9d2046326085af87f1",
-      "sha256": "8fe4712480e5bbb0e896536cae7d2044e5270299a54f7c9d2046326085af87f1",
-      "title": "The science and practice of monetary policy communication - the European Central Bank experience",
-      "url": "https://www.bis.org/speeches/20261112-science-and-practice-monetary-policy-communication-european-central-bank-experience",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-11-12T00:00:00.000Z",
-      "currencies": [
-        "GBP",
-        "EUR"
-      ],
-      "divisas": [
-        "GBP",
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "39614157f4cbbc56230a94170c4e84721c1e3ffa8b4ac09578c21ffcf12206fa",
-      "sha256": "39614157f4cbbc56230a94170c4e84721c1e3ffa8b4ac09578c21ffcf12206fa",
-      "title": "One policy, many realities - why differences matter for monetary policy",
-      "url": "https://www.bis.org/speeches/20261112-one-policy-many-realities-why-differences-matter-monetary-policy",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-11-12T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "1a4dc208dec3df6d083d9c18f2a1818cd1ab42cdf2804fa2fb809ac1d6521218",
-      "sha256": "1a4dc208dec3df6d083d9c18f2a1818cd1ab42cdf2804fa2fb809ac1d6521218",
-      "title": "The economic outlook and some thoughts on labor market dynamism",
-      "url": "https://www.bis.org/speeches/20261112-economic-outlook-and-some-thoughts-labor-market-dynamism",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-11-12T00:00:00.000Z",
-      "currencies": [
-        "GBP",
-        "USD"
-      ],
-      "divisas": [
-        "GBP",
-        "USD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC",
-        "Inflacion_Empleo"
-      ],
-      "legacy_category": "analisis",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "ff67ff1be76dad37b4055d8a47455712ed9cd141990ad98d031e78cb4914475c",
-      "sha256": "ff67ff1be76dad37b4055d8a47455712ed9cd141990ad98d031e78cb4914475c",
-      "title": "The low-gear labour market",
-      "url": "https://www.bis.org/speeches/20261112-low-gear-labour-market",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-11-12T00:00:00.000Z",
-      "currencies": [
-        "GBP"
-      ],
-      "divisas": [
-        "GBP"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC",
-        "Inflacion_Empleo"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
       "actual": null,
       "forecast": null,
       "previous": null,
