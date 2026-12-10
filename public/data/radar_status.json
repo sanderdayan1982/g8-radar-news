@@ -1,14 +1,14 @@
 {
   "schema": "radar-status/v1",
-  "last_check_at": "2026-12-10T15:56:21.008Z",
-  "feed_generated_at": "2026-12-10T15:56:20.930Z",
+  "last_check_at": "2026-12-10T16:01:26.995Z",
+  "feed_generated_at": "2026-12-10T16:01:26.923Z",
   "wrote_full_feed": true,
-  "new_items": 4,
+  "new_items": 0,
   "sources": {
-    "ok": 32,
+    "ok": 30,
     "cached": 0,
     "empty": 2,
-    "error": 1,
+    "error": 3,
     "total": 35
   },
   "failing_sources": [
@@ -17,21 +17,35 @@
       "status": "error",
       "last_error": "HTTP 403",
       "last_success_at": "2026-12-03T16:27:16.889Z",
-      "consecutive_failures": 2303
+      "consecutive_failures": 2304
     },
     {
       "id": "nz-treasury",
       "status": "empty_feed",
       "last_error": "HTTP null con 0 titulares extraídos",
       "last_success_at": "2026-12-10T15:09:15.529Z",
-      "consecutive_failures": 10
+      "consecutive_failures": 11
     },
     {
       "id": "snb-bills",
       "status": "empty_feed",
       "last_error": "HTTP 200 con 0 titulares extraídos",
       "last_success_at": "2026-11-13T16:57:08.173Z",
-      "consecutive_failures": 7917
+      "consecutive_failures": 7918
+    },
+    {
+      "id": "au-abs-treasury",
+      "status": "error",
+      "last_error": "HTTP 429",
+      "last_success_at": "2026-12-10T15:56:18.612Z",
+      "consecutive_failures": 1
+    },
+    {
+      "id": "nz-press",
+      "status": "error",
+      "last_error": "HTTP 429",
+      "last_success_at": "2026-12-10T15:56:18.612Z",
+      "consecutive_failures": 1
     }
   ],
   "calendar_events": 97,
