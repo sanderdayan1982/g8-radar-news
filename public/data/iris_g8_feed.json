@@ -3,14 +3,14 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-10T08:31:18.277Z",
+  "generated_at": "2026-12-10T08:32:24.703Z",
   "health": {
-    "sources_active": 32,
-    "sources_live": 32,
+    "sources_active": 33,
+    "sources_live": 33,
     "sources_cached": 0,
     "sources_total": 35,
     "sources_empty": 1,
-    "sources_error": 2,
+    "sources_error": 1,
     "agenda_events_count": 97,
     "status": "DEGRADED"
   },
@@ -27,8 +27,8 @@
       "count_72h": 135,
       "count_official_45d": 287,
       "last_item_at": "2026-12-10T08:10:35.000Z",
-      "hours_since_last": 0.3,
-      "hours_since_last_business": 0.3,
+      "hours_since_last": 0.4,
+      "hours_since_last_business": 0.4,
       "silence": false
     },
     "GBP": {
@@ -48,9 +48,9 @@
       "silence": false
     },
     "CHF": {
-      "count_72h": 137,
+      "count_72h": 144,
       "count_official_45d": 20,
-      "last_item_at": "2026-12-10T08:30:27.000Z",
+      "last_item_at": "2026-12-10T08:31:24.000Z",
       "hours_since_last": 0,
       "hours_since_last_business": 0,
       "silence": false
@@ -442,9 +442,10 @@
           "d24h_pp": null
         }
       ],
-      "ea4_24h": false,
+      "ea4_24h": true,
       "reasons": [
-        "decisión de tipos"
+        "decisión de tipos",
+        "intervención en 24 h"
       ]
     },
     {
@@ -688,7 +689,8 @@
       "reasons": [
         "dato de primer nivel en 24 h",
         "geopolítica WASHINGTON 7 pp",
-        "decisión de tipos"
+        "decisión de tipos",
+        "intervención en 24 h"
       ]
     },
     {
@@ -761,7 +763,8 @@
         "quote": "CHF"
       },
       "reasons": [
-        "decisión de tipos"
+        "decisión de tipos",
+        "intervención en 24 h"
       ]
     },
     {
@@ -816,7 +819,8 @@
       },
       "reasons": [
         "dato de primer nivel en 24 h",
-        "decisión de tipos"
+        "decisión de tipos",
+        "intervención en 24 h"
       ]
     },
     {
@@ -874,7 +878,8 @@
         "quote": "CHF"
       },
       "reasons": [
-        "decisión de tipos"
+        "decisión de tipos",
+        "intervención en 24 h"
       ]
     },
     {
@@ -916,7 +921,8 @@
         "quote": "CHF"
       },
       "reasons": [
-        "decisión de tipos"
+        "decisión de tipos",
+        "intervención en 24 h"
       ]
     },
     {
@@ -948,7 +954,8 @@
         "quote": "CHF"
       },
       "reasons": [
-        "decisión de tipos"
+        "decisión de tipos",
+        "intervención en 24 h"
       ]
     },
     {
@@ -960,7 +967,8 @@
         "quote": "JPY"
       },
       "reasons": [
-        "decisión de tipos"
+        "decisión de tipos",
+        "intervención en 24 h"
       ]
     },
     {
@@ -2408,6 +2416,189 @@
   },
   "items": [
     {
+      "id": "a66b57c4de6e53f793604781131fd70f0eae7d3ee345230011ef4a9ac7ae301e",
+      "sha256": "a66b57c4de6e53f793604781131fd70f0eae7d3ee345230011ef4a9ac7ae301e",
+      "title": "SNB sees Q3 2029 inflation at +1.1%",
+      "url": "https://t.me/FinancialJuice/152638",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-10T08:31:24.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "C2",
+      "mmt_lens": "INFLATION_PRINT",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "5eccff5294144aeab17ebacdce893b90782b127c2997d77072f1fcf2b594f73a",
+      "sha256": "5eccff5294144aeab17ebacdce893b90782b127c2997d77072f1fcf2b594f73a",
+      "title": "SNB: Willing to be active in the foreign exchange market as necessary",
+      "url": "https://t.me/FinancialJuice/152637",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-10T08:31:18.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "aeb56f2ea25cbd27a7596179ab2099def0e2e72d0e33157d0e93c9508b41c486",
+      "sha256": "aeb56f2ea25cbd27a7596179ab2099def0e2e72d0e33157d0e93c9508b41c486",
+      "title": "SNB Rate Statement",
+      "url": "https://t.me/FinancialJuice/152636",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-10T08:31:08.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "109a5c93a7bc73b86d8506b0e05e72f1c1466192e02dfbbbbcddb0504b3b0bd1",
+      "sha256": "109a5c93a7bc73b86d8506b0e05e72f1c1466192e02dfbbbbcddb0504b3b0bd1",
+      "title": "SNB: Prepared to intervene in currency markets if needed",
+      "url": "https://t.me/FinancialJuice/152635",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-10T08:31:05.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "f40c07fa623442f6aa30f51e236e8f5652fe4f36de9c0623fdcbce8a3fb431e4",
+      "sha256": "f40c07fa623442f6aa30f51e236e8f5652fe4f36de9c0623fdcbce8a3fb431e4",
+      "title": "SNB sees 2026 inflation at 0.7% (previous forecast was for 0.7%)",
+      "url": "https://t.me/FinancialJuice/152634",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-10T08:30:53.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "C2",
+      "mmt_lens": "INFLATION_PRINT",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "4d938c4b07a173892b9e8f00e2fbccba94676b2904a5deaec2acef4639fba25c",
+      "sha256": "4d938c4b07a173892b9e8f00e2fbccba94676b2904a5deaec2acef4639fba25c",
+      "title": "SNB: Sight deposits will be remunerated at the policy rate up to a certain threshold",
+      "url": "https://t.me/FinancialJuice/152633",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-10T08:30:43.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "Intervencion_EA4",
+      "categories": [
+        "Intervencion_EA4",
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "EA-4",
+      "mmt_lens": "INTERVENCION_SOBERANA_EA4",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "5da8f47bb334cbca2c7e27dde54484538ef8baab82fe3381625fde3764c6df18",
       "sha256": "5da8f47bb334cbca2c7e27dde54484538ef8baab82fe3381625fde3764c6df18",
       "title": "‼ BREAKING: SWISS INTEREST RATE ACTUAL 0% (FORECAST 0%, PREVIOUS 0.00%) $MACRO",
@@ -2525,6 +2716,36 @@
       "mmt_lens": "REPRICING_MONETARIO",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "c08bece2802257c06ba16d1478ccffb5c072ffa92883bea15500f6aee73a5b31",
+      "sha256": "c08bece2802257c06ba16d1478ccffb5c072ffa92883bea15500f6aee73a5b31",
+      "title": "Swiss National Bank holds interest rate at 0% - Breakingthenews.net",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTmFMbF90N2xvRWk5c2RXdHZKRk1mUzMwR0VwWnp5UEpSN2p2YWxRSzNTN2N2Tzh6MVIzMWpaRmRWc0VmVlZmQjZrNnhGdGkzbVc0V3VJRlpLbVcyQWNFalgxU1hUV3c5cWJyVzdfMld4d0dWcEp1S05kNENPbW5ZTW9nbWp6eTRTTkVjeE5FM0xkODg?oc=5",
+      "source": "Prensa CH",
+      "source_id": "ch-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-10T08:30:00.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
       "actual": null,
       "forecast": null,
       "previous": null,
@@ -2784,7 +3005,7 @@
       "id": "6b50d07222b337f8d3ecd25a66b85c4478691ff037c60fe179d9f0ae88e42904",
       "sha256": "6b50d07222b337f8d3ecd25a66b85c4478691ff037c60fe179d9f0ae88e42904",
       "title": "Basic Figures on Fails (Nov.)",
-      "url": "http://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf",
+      "url": "https://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -4597,7 +4818,7 @@
       "id": "7ce4c4449d8ec4f0e19c8333ce7d42a54e597000015753df68f9f2ce04adb240",
       "sha256": "7ce4c4449d8ec4f0e19c8333ce7d42a54e597000015753df68f9f2ce04adb240",
       "title": "(Research Paper) IMES DPS: Estimating the Effects of Bank Lending Attitude on Corporate Credit: A Machine Learning Approach",
-      "url": "http://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
+      "url": "https://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -4627,7 +4848,7 @@
       "id": "87b29d69eae72623ad206748fb9102e210dd477617fa83ad252fda618de439cf",
       "sha256": "87b29d69eae72623ad206748fb9102e210dd477617fa83ad252fda618de439cf",
       "title": "(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases",
-      "url": "http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
+      "url": "https://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -5636,7 +5857,7 @@
       "id": "8d381a2563fe67f628cadbc557a802b8e1e8abe9558a3d0b6b930c8f8df51132",
       "sha256": "8d381a2563fe67f628cadbc557a802b8e1e8abe9558a3d0b6b930c8f8df51132",
       "title": "Corporate Goods Price Index (Nov.)",
-      "url": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
+      "url": "https://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -20426,7 +20647,7 @@
       "id": "98182d3d93e5f40fd68afc13cbadead86d900c4a85a3275ed93ed1f776aee59c",
       "sha256": "98182d3d93e5f40fd68afc13cbadead86d900c4a85a3275ed93ed1f776aee59c",
       "title": "Trends in the Money Market in Japan",
-      "url": "http://www.boj.or.jp/en/paym/market/market2612.htm",
+      "url": "https://www.boj.or.jp/en/paym/market/market2612.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -25875,36 +26096,6 @@
       "z": null
     },
     {
-      "id": "c9eda17c4e9b5fe34dc937776daf66dc9bce16f8deb3bae07c5750bf08684180",
-      "sha256": "c9eda17c4e9b5fe34dc937776daf66dc9bce16f8deb3bae07c5750bf08684180",
-      "title": "Convert 1 CHF (Swiss Franc) to HMSTR (Hamster Kombat) - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHcnpXcUx2Mk9ucUZtNlRKNzBfTGNmbkVOOVNtcXRZQl8ySmpWWWVDeko2OWdmSUV0b0RERUVkYXZtSjVzRVRKcklqM1FDMFVndWZUMGk4Y18zU1ly?oc=5",
-      "source": "Prensa CH",
-      "source_id": "ch-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-09T00:00:00.000Z",
-      "currencies": [
-        "CHF"
-      ],
-      "divisas": [
-        "CHF"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "605c5722441ebb614ea0c38e7e9bd814dac93e26fb42ce44191e9c67ccdad233",
       "sha256": "605c5722441ebb614ea0c38e7e9bd814dac93e26fb42ce44191e9c67ccdad233",
       "title": "Convert 1 CHF (Swiss Franc) to RECALL (RECALL) - Bybit",
@@ -25935,10 +26126,10 @@
       "z": null
     },
     {
-      "id": "539157bef6ea906e440a8c4197ce57391b612cb01f6de73ca82ddcea47380a99",
-      "sha256": "539157bef6ea906e440a8c4197ce57391b612cb01f6de73ca82ddcea47380a99",
-      "title": "Convert 1 CHF (Swiss Franc) to PYBOBO (Capybobo) - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUYTVQODJUUnN2NnlCUUkwOUNfclhIQ1NXQzlDLVJOWlBtZTNqZEYyd295VUVGZWx3d19CaVFJTGJVTkNFRUg0WEdLbnpOaEhxR1dUOHFQS1hCQWs?oc=5",
+      "id": "76a0080d441cce9395964b62d1cbd3bb96f51aab6f8b97a3ad693fdb0e8ba658",
+      "sha256": "76a0080d441cce9395964b62d1cbd3bb96f51aab6f8b97a3ad693fdb0e8ba658",
+      "title": "Convert 1 CHF (Swiss Franc) to USDT (Tether USDT) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lNDBmZGktWWliajU0RV9nMmlzRXNZOFA0eVRUU3F1X1lKNW5xclVnZ3hFeUVyaG5iMEstUXBMU0RUMlhtQzRUOGk3YUNqTGNVWnhSNXlCdkx6blk?oc=5",
       "source": "Prensa CH",
       "source_id": "ch-press",
       "source_type": "agencia",
@@ -25965,10 +26156,10 @@
       "z": null
     },
     {
-      "id": "76a0080d441cce9395964b62d1cbd3bb96f51aab6f8b97a3ad693fdb0e8ba658",
-      "sha256": "76a0080d441cce9395964b62d1cbd3bb96f51aab6f8b97a3ad693fdb0e8ba658",
-      "title": "Convert 1 CHF (Swiss Franc) to USDT (Tether USDT) - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lNDBmZGktWWliajU0RV9nMmlzRXNZOFA0eVRUU3F1X1lKNW5xclVnZ3hFeUVyaG5iMEstUXBMU0RUMlhtQzRUOGk3YUNqTGNVWnhSNXlCdkx6blk?oc=5",
+      "id": "c9eda17c4e9b5fe34dc937776daf66dc9bce16f8deb3bae07c5750bf08684180",
+      "sha256": "c9eda17c4e9b5fe34dc937776daf66dc9bce16f8deb3bae07c5750bf08684180",
+      "title": "Convert 1 CHF (Swiss Franc) to HMSTR (Hamster Kombat) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHcnpXcUx2Mk9ucUZtNlRKNzBfTGNmbkVOOVNtcXRZQl8ySmpWWWVDeko2OWdmSUV0b0RERUVkYXZtSjVzRVRKcklqM1FDMFVndWZUMGk4Y18zU1ly?oc=5",
       "source": "Prensa CH",
       "source_id": "ch-press",
       "source_type": "agencia",
@@ -26058,7 +26249,7 @@
       "id": "f00522ce9f8b5e7113af279737b0e5aa6400eddd11ff1dc4ece2a6e35548ac7a",
       "sha256": "f00522ce9f8b5e7113af279737b0e5aa6400eddd11ff1dc4ece2a6e35548ac7a",
       "title": "Money Stock (Nov.)",
-      "url": "http://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
+      "url": "https://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -45831,7 +46022,7 @@
       "id": "9e5697239960e314f531e26b712ffc05be60d47aab2d7b80ab1900eddf77fc8f",
       "sha256": "9e5697239960e314f531e26b712ffc05be60d47aab2d7b80ab1900eddf77fc8f",
       "title": "Warning against Scams Using the Bank of Japan's Name",
-      "url": "http://www.boj.or.jp/en/about/organization/notice/index.htm",
+      "url": "https://www.boj.or.jp/en/about/organization/notice/index.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -47214,6 +47405,36 @@
       "z": null
     },
     {
+      "id": "539157bef6ea906e440a8c4197ce57391b612cb01f6de73ca82ddcea47380a99",
+      "sha256": "539157bef6ea906e440a8c4197ce57391b612cb01f6de73ca82ddcea47380a99",
+      "title": "Convert 1 CHF (Swiss Franc) to PYBOBO (Capybobo) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUYTVQODJUUnN2NnlCUUkwOUNfclhIQ1NXQzlDLVJOWlBtZTNqZEYyd295VUVGZWx3d19CaVFJTGJVTkNFRUg0WEdLbnpOaEhxR1dUOHFQS1hCQWs?oc=5",
+      "source": "Prensa CH",
+      "source_id": "ch-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-08T00:00:00.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "6b718963cae5f240efb748ac8f4cd188d8dbb7a588c68918ff1d7424d3a73994",
       "sha256": "6b718963cae5f240efb748ac8f4cd188d8dbb7a588c68918ff1d7424d3a73994",
       "title": "Convert 10000 CHF (Swiss Franc) to USDT (Tether USDT) - Bybit",
@@ -47724,7 +47945,7 @@
       "id": "245f4ea13f02be00c79e3ab5976c8f87e9d74c12ecb3fba3c0e836f8fe024624",
       "sha256": "245f4ea13f02be00c79e3ab5976c8f87e9d74c12ecb3fba3c0e836f8fe024624",
       "title": "Principal Figures of Financial Institutions (Nov.)",
-      "url": "http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
+      "url": "https://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -57367,36 +57588,6 @@
       "z": null
     },
     {
-      "id": "0471c591d5ae0bfd8d1a1a3f5ffa3d84ad8758f32e556fbe5dd2e4f6a56d5c48",
-      "sha256": "0471c591d5ae0bfd8d1a1a3f5ffa3d84ad8758f32e556fbe5dd2e4f6a56d5c48",
-      "title": "ECB President nominee De Cos: Europe must remove barriers to single market",
-      "url": "https://t.me/FinancialJuice/151764",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-07T13:46:33.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "edf631393a7028b2c76eb911ff0841b7024426e730f1aa52772605bfff00a5db",
       "sha256": "edf631393a7028b2c76eb911ff0841b7024426e730f1aa52772605bfff00a5db",
       "title": "Australian Dollar gets little support against US Dollar from RBA stance – ING - www.tmgm.com",
@@ -57422,178 +57613,6 @@
       "mmt_lens": "REPRICING_MONETARIO",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "3585622e48a4497d6a8a88407f264f993b29b5f4ca156ca812d50ea54fe855a2",
-      "sha256": "3585622e48a4497d6a8a88407f264f993b29b5f4ca156ca812d50ea54fe855a2",
-      "title": "ECB President nominee De Cos: AI could deliver the largest boost to productivity",
-      "url": "https://t.me/FinancialJuice/151763",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-07T13:44:56.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "401ca4d85e1402e1ace4661ab27806aa500e3b4842e635652a2ed5e5bdbab469",
-      "sha256": "401ca4d85e1402e1ace4661ab27806aa500e3b4842e635652a2ed5e5bdbab469",
-      "title": "Ecb's De Cos: Other forces such as competition, AI push in the opposite direction",
-      "url": "https://t.me/FinancialJuice/151762",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-07T13:44:45.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "1a90fe1c3b36b35dc0b419b5e3bda9b7d5e001036e411a8de30e2176100a35ee",
-      "sha256": "1a90fe1c3b36b35dc0b419b5e3bda9b7d5e001036e411a8de30e2176100a35ee",
-      "title": "ECB's De Cos: Supply shocks becoming larger, more frequent",
-      "url": "https://t.me/FinancialJuice/151761",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-07T13:44:03.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "21f2f4ea01864918db9eab7b2776c4f3adc31c23aba653b08e2ae73929f34a86",
-      "sha256": "21f2f4ea01864918db9eab7b2776c4f3adc31c23aba653b08e2ae73929f34a86",
-      "title": "ECB's De Cos: Monetary policy can't ignore interplay with other policy",
-      "url": "https://t.me/FinancialJuice/151760",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-07T13:43:51.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "34447a9a463c2732507e9af366d1ffe34227e8eaa9b2a6fe13280ab36f117e1f",
-      "sha256": "34447a9a463c2732507e9af366d1ffe34227e8eaa9b2a6fe13280ab36f117e1f",
-      "title": "CoreWeave expects over $1.50 bln in additional customer prepayment from new customer; still sees FY capex $37B to $39B, est. $33.13B $CRWV",
-      "url": "https://t.me/FinancialJuice/151759",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-07T13:41:29.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "8eacd6f13b0e69a59f0db11969d616a970e43ca96a00c770739a20b4428ed8b5",
-      "sha256": "8eacd6f13b0e69a59f0db11969d616a970e43ca96a00c770739a20b4428ed8b5",
-      "title": "CoreWeave prices $4.30 bln delayed draw term loan facility $CRWV",
-      "url": "https://t.me/FinancialJuice/151758",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-07T13:40:30.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
       "actual": null,
       "forecast": null,
       "previous": null,
@@ -59396,7 +59415,7 @@
       "id": "e8992bc6262c2a84d25ee1156abf4345d366ad23dcb3bdd373de2d9a0fc3b3f4",
       "sha256": "e8992bc6262c2a84d25ee1156abf4345d366ad23dcb3bdd373de2d9a0fc3b3f4",
       "title": "Amounts Outstanding in the Call Money Market (Nov.)",
-      "url": "http://www.boj.or.jp/en/statistics/market/short/call/call.xlsx",
+      "url": "https://www.boj.or.jp/en/statistics/market/short/call/call.xlsx",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -59426,7 +59445,7 @@
       "id": "78dae62664edf58560c8068ef90550e498d1392168fa404b5c0731220ce2be6d",
       "sha256": "78dae62664edf58560c8068ef90550e498d1392168fa404b5c0731220ce2be6d",
       "title": "Consumption Activity Index",
-      "url": "http://www.boj.or.jp/en/research/research_data/cai/index.htm",
+      "url": "https://www.boj.or.jp/en/research/research_data/cai/index.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -59488,7 +59507,7 @@
       "id": "7be648170d2fcdc38b21c91c6f5f77cd5231115791c5930f3a71cba8ee7d71b5",
       "sha256": "7be648170d2fcdc38b21c91c6f5f77cd5231115791c5930f3a71cba8ee7d71b5",
       "title": "Monetary Base and the Bank of Japan's Transactions (Nov.)",
-      "url": "http://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
+      "url": "https://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -59518,7 +59537,7 @@
       "id": "9e7c38ae64ffb73e70114bf1b9cb9ea2947ba419b147604d0c8d0ae6decc52b2",
       "sha256": "9e7c38ae64ffb73e70114bf1b9cb9ea2947ba419b147604d0c8d0ae6decc52b2",
       "title": "Bank of Japan's Transactions with the Government (Nov.)",
-      "url": "http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
+      "url": "https://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -59548,7 +59567,7 @@
       "id": "e68f94a7ca5ed5dc6bfdea8cfa8074de60f1f9392e0ce0522362bb22b42de864",
       "sha256": "e68f94a7ca5ed5dc6bfdea8cfa8074de60f1f9392e0ce0522362bb22b42de864",
       "title": "Market Operations by the Bank of Japan (Nov.)",
-      "url": "http://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+      "url": "https://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -60290,7 +60309,7 @@
       "id": "3e6a7fbf4340ef8165685faaeb401761803ba109acae7b5d4b54b4a973caf592",
       "sha256": "3e6a7fbf4340ef8165685faaeb401761803ba109acae7b5d4b54b4a973caf592",
       "title": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
-      "url": "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
+      "url": "https://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -62061,7 +62080,7 @@
       "id": "cb57d494c81fe92ba2d56900877b76da9f65cef22acf80ba419aa50adac12343",
       "sha256": "cb57d494c81fe92ba2d56900877b76da9f65cef22acf80ba419aa50adac12343",
       "title": "Sources of Changes in Current Account Balances (Projections for Dec.)",
-      "url": "http://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx",
+      "url": "https://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -62785,7 +62804,7 @@
       "id": "2fb13fa0aece8690f1ada1513011803e20815b316a1c5748be295ed60d3522ce",
       "sha256": "2fb13fa0aece8690f1ada1513011803e20815b316a1c5748be295ed60d3522ce",
       "title": "Japanese Government Bonds Held by the Bank of Japan",
-      "url": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261130.xlsx",
+      "url": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261130.xlsx",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -62815,7 +62834,7 @@
       "id": "f3395f201193386be686f048317b60918b6085b16ad1b42ba1926d3c3ea45688",
       "sha256": "f3395f201193386be686f048317b60918b6085b16ad1b42ba1926d3c3ea45688",
       "title": "Collateral Accepted by the Bank of Japan (End of Nov.)",
-      "url": "http://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx",
+      "url": "https://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -63157,7 +63176,7 @@
       "id": "80a2178d3fc395253b07157468c13a6e1cec0bbdbcf107437e52c0304951d975",
       "sha256": "80a2178d3fc395253b07157468c13a6e1cec0bbdbcf107437e52c0304951d975",
       "title": "Bank of Japan Accounts (November 30)",
-      "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm",
+      "url": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -63315,7 +63334,7 @@
       "id": "566fd804da2e4ab5cb8742c62a93c6d69e789806faac5681fd29737093ee8ade",
       "sha256": "566fd804da2e4ab5cb8742c62a93c6d69e789806faac5681fd29737093ee8ade",
       "title": "Average Contract Interest Rates on Loans and Discounts (Oct.)",
-      "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf",
+      "url": "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -63345,7 +63364,7 @@
       "id": "349b955e0f01bef8c66a966bdd67f2af6b567533ac3abd44c826eae0e8b40dd6",
       "sha256": "349b955e0f01bef8c66a966bdd67f2af6b567533ac3abd44c826eae0e8b40dd6",
       "title": "Monetary Base (Nov.)",
-      "url": "http://www.boj.or.jp/en/statistics/boj/other/mb/mb.htm",
+      "url": "https://www.boj.or.jp/en/statistics/boj/other/mb/mb.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -64243,7 +64262,7 @@
       "id": "5602eea38c984d999de9f17ce857dd1e6c89fd8ef1050dcd0ae3ddfc6e9d93e6",
       "sha256": "5602eea38c984d999de9f17ce857dd1e6c89fd8ef1050dcd0ae3ddfc6e9d93e6",
       "title": "Bond Market Survey (November 2026)",
-      "url": "http://www.boj.or.jp/en/paym/bond/bond_list/bond2611.pdf",
+      "url": "https://www.boj.or.jp/en/paym/bond/bond_list/bond2611.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -64273,7 +64292,7 @@
       "id": "40ce3de78f22ad1c5edf5b3ca7f3bb5e8d2cbd8bf5576d328d7f9cd5ab499cd8",
       "sha256": "40ce3de78f22ad1c5edf5b3ca7f3bb5e8d2cbd8bf5576d328d7f9cd5ab499cd8",
       "title": "Renewal of Bilateral Swap Arrangement between Japan and Korea",
-      "url": "http://www.boj.or.jp/en/intl_finance/cooperate/coop261201a.pdf",
+      "url": "https://www.boj.or.jp/en/intl_finance/cooperate/coop261201a.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -64303,7 +64322,7 @@
       "id": "c11f525015fa9a229c04b4b320163e81062fc2152f0870795c303179c34acf26",
       "sha256": "c11f525015fa9a229c04b4b320163e81062fc2152f0870795c303179c34acf26",
       "title": "Sources of Changes in Current Account Balances and Market Operations (Nov.)",
-      "url": "http://www.boj.or.jp/en/statistics/boj/fm/juqf/juqf11.xlsx",
+      "url": "https://www.boj.or.jp/en/statistics/boj/fm/juqf/juqf11.xlsx",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -64921,7 +64940,7 @@
       "id": "242959115914d9d43fe1bfe26b46b0ee480a07736fa798327582be44fd2ec4af",
       "sha256": "242959115914d9d43fe1bfe26b46b0ee480a07736fa798327582be44fd2ec4af",
       "title": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (October-December 2026)(Schedule Updates)",
-      "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261130a.pdf",
+      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261130a.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -65232,7 +65251,7 @@
       "id": "19dad94d604437e6efebef74f7a255e4ece555478d276f4c184b24342c1f8551",
       "sha256": "19dad94d604437e6efebef74f7a255e4ece555478d276f4c184b24342c1f8551",
       "title": "Payment and Settlement Statistics (Oct.)",
-      "url": "http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2610.pdf",
+      "url": "https://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2610.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -66224,7 +66243,7 @@
       "id": "930009d580586f86f36942a9359b7210fa13c351841e07b1fe8418525461d2e0",
       "sha256": "930009d580586f86f36942a9359b7210fa13c351841e07b1fe8418525461d2e0",
       "title": "(BOJ Review) Developments in JGB Market-Making Business by Securities Companies",
-      "url": "http://www.boj.or.jp/en/research/wps_rev/rev_2026/rev26e14.htm",
+      "url": "https://www.boj.or.jp/en/research/wps_rev/rev_2026/rev26e14.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -68783,7 +68802,7 @@
       "id": "c238f36f3a2b16f4417d31fc1d93c689ce721d4eca4ba86331e02bdfc736e0c8",
       "sha256": "c238f36f3a2b16f4417d31fc1d93c689ce721d4eca4ba86331e02bdfc736e0c8",
       "title": "Indicators for Core CPI",
-      "url": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
+      "url": "https://www.boj.or.jp/en/research/research_data/cpi/index.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -68912,7 +68931,7 @@
       "id": "bfc9632319c784b91710c2e5528e99fdb808c60fb7bbcf196ddb3c816b247596",
       "sha256": "bfc9632319c784b91710c2e5528e99fdb808c60fb7bbcf196ddb3c816b247596",
       "title": "Bank of Japan Accounts (November 20)",
-      "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261120.htm",
+      "url": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261120.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -68968,7 +68987,7 @@
       "id": "d4bcec4df85c598f20e88357c57c8ee1a888971bb74b90977b1e56c0dce2810c",
       "sha256": "d4bcec4df85c598f20e88357c57c8ee1a888971bb74b90977b1e56c0dce2810c",
       "title": "Average Contract Interest Rates on Loans and Discounts (Sept.)",
-      "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2609.pdf",
+      "url": "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2609.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -68998,7 +69017,7 @@
       "id": "b78e6255207247946ac734d770862c44896c9af2493d67e70f14f849ad19c9c4",
       "sha256": "b78e6255207247946ac734d770862c44896c9af2493d67e70f14f849ad19c9c4",
       "title": "Services Producer Price Index (Oct.)",
-      "url": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2610.pdf",
+      "url": "https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2610.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -70040,7 +70059,7 @@
       "id": "215d1176d27bcff662d77164eeace19e556571d8f61d2b7cd3fae5de2e20b866",
       "sha256": "215d1176d27bcff662d77164eeace19e556571d8f61d2b7cd3fae5de2e20b866",
       "title": "Statistics on Securities Financing Transactions in Japan",
-      "url": "http://www.boj.or.jp/en/statistics/bis/repo/index.htm",
+      "url": "https://www.boj.or.jp/en/statistics/bis/repo/index.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -72245,7 +72264,7 @@
       "id": "558f6fa52dd5cf6bf93f6d804fd2d1756969950883cc6d3e2d28cd5809ceb309",
       "sha256": "558f6fa52dd5cf6bf93f6d804fd2d1756969950883cc6d3e2d28cd5809ceb309",
       "title": "Monetary and Economic Studies (2026)",
-      "url": "http://www.boj.or.jp/en/research/imes/mes/mes26.htm",
+      "url": "https://www.boj.or.jp/en/research/imes/mes/mes26.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -72909,7 +72928,7 @@
       "id": "067d08d81162986fab0281f4666f48001d5616e5ab252c808e6be7f299e7f21f",
       "sha256": "067d08d81162986fab0281f4666f48001d5616e5ab252c808e6be7f299e7f21f",
       "title": "Developments in Real Exports and Real Imports",
-      "url": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
+      "url": "https://www.boj.or.jp/en/research/research_data/reri/index.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -77376,7 +77395,7 @@
       "id": "ea8501124139b9e72d3a6859f70953f1329e9c6f42fa6a83577e9c6bdaa0526f",
       "sha256": "ea8501124139b9e72d3a6859f70953f1329e9c6f42fa6a83577e9c6bdaa0526f",
       "title": "Release of Latest \"Loans and Bills Discounted by Sector\" and \"Loans to Households\" Data",
-      "url": "http://www.boj.or.jp/en/statistics/outline/notice_2026/not261117a.htm",
+      "url": "https://www.boj.or.jp/en/statistics/outline/notice_2026/not261117a.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -77869,7 +77888,7 @@
       "id": "c4d59b11c62a77b31bfa9e005c1a54bb47ecea28f1415014fe3a896970e83242",
       "sha256": "c4d59b11c62a77b31bfa9e005c1a54bb47ecea28f1415014fe3a896970e83242",
       "title": "Highlights of the Outlook for Economic Activity and Prices (October 2026)",
-      "url": "http://www.boj.or.jp/en/mopo/outlook/highlight/ten202610.htm",
+      "url": "https://www.boj.or.jp/en/mopo/outlook/highlight/ten202610.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -77899,7 +77918,7 @@
       "id": "18cc5d467af4d83e10c54e59c0c087c2ecb87d4bcec18e0fb883191b99905c12",
       "sha256": "18cc5d467af4d83e10c54e59c0c087c2ecb87d4bcec18e0fb883191b99905c12",
       "title": "BOJ Current Account Balances by Sector (Oct.)",
-      "url": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+      "url": "https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -80702,7 +80721,7 @@
       "id": "268d8eeadbaa6e05b166c03324a92d7a6eebc7bb0983c2b64cdc2850123e4faf",
       "sha256": "268d8eeadbaa6e05b166c03324a92d7a6eebc7bb0983c2b64cdc2850123e4faf",
       "title": "Basic Figures on Fails (Oct.)",
-      "url": "http://www.boj.or.jp/en/statistics/set/bffail/sjgb2610.pdf",
+      "url": "https://www.boj.or.jp/en/statistics/set/bffail/sjgb2610.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -80864,7 +80883,7 @@
       "id": "8babba9d78ce4e47e950c7f853866d485cdc265700109488587821d756bce59a",
       "sha256": "8babba9d78ce4e47e950c7f853866d485cdc265700109488587821d756bce59a",
       "title": "Bank of Japan Accounts (November 10)",
-      "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261110.htm",
+      "url": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261110.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -81251,7 +81270,7 @@
       "id": "da3c8840f588aacdc2bedec186b82496d005508bc0dfefd22867a8e05de116ef",
       "sha256": "da3c8840f588aacdc2bedec186b82496d005508bc0dfefd22867a8e05de116ef",
       "title": "Corporate Goods Price Index (Oct.)",
-      "url": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2610.pdf",
+      "url": "https://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2610.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -81281,7 +81300,7 @@
       "id": "0fb6e9ae188fdfd4d4630d284c16d838b03e5e2d2fcf4df1967daa950c201964",
       "sha256": "0fb6e9ae188fdfd4d4630d284c16d838b03e5e2d2fcf4df1967daa950c201964",
       "title": "Release of Latest \"Amounts Outstanding of Deposits by Depositor\" Data",
-      "url": "http://www.boj.or.jp/en/statistics/outline/notice_2026/not261112a.htm",
+      "url": "https://www.boj.or.jp/en/statistics/outline/notice_2026/not261112a.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -81871,7 +81890,7 @@
       "id": "e6ffc4173dbd6e2704c9beb9f058a7a920601175836aced22eff92c88a993cb7",
       "sha256": "e6ffc4173dbd6e2704c9beb9f058a7a920601175836aced22eff92c88a993cb7",
       "title": "Money Stock (Oct.)",
-      "url": "http://www.boj.or.jp/en/statistics/money/ms/ms2610.pdf",
+      "url": "https://www.boj.or.jp/en/statistics/money/ms/ms2610.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -83420,7 +83439,7 @@
       "id": "a3f9f8b1d92b218bb708626598ad33ec587864182b53bcef7cd19bd77974fdac",
       "sha256": "a3f9f8b1d92b218bb708626598ad33ec587864182b53bcef7cd19bd77974fdac",
       "title": "Principal Figures of Financial Institutions (Oct.)",
-      "url": "http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2610.pdf",
+      "url": "https://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2610.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -83450,7 +83469,7 @@
       "id": "610fa2a4b2af1ab514b7c6fe0745258a031aea4dda4c38a92752e1cf92673609",
       "sha256": "610fa2a4b2af1ab514b7c6fe0745258a031aea4dda4c38a92752e1cf92673609",
       "title": "Summary of Opinions at the Monetary Policy Meeting on October 29 and 30, 2026",
-      "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261030.pdf",
+      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261030.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -84173,7 +84192,7 @@
       "id": "b9b7f7c872701b0314ff7aa57fbc5657635e18e9aae3a3e7d710aaa460b3d6f2",
       "sha256": "b9b7f7c872701b0314ff7aa57fbc5657635e18e9aae3a3e7d710aaa460b3d6f2",
       "title": "Market Operations by the Bank of Japan (Oct.)",
-      "url": "http://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2610.xlsx",
+      "url": "https://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2610.xlsx",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -84203,7 +84222,7 @@
       "id": "ae32e24cc6e9dd19850adaaa470b93a1912d254cfb159d23173ff65b5dfbb8e8",
       "sha256": "ae32e24cc6e9dd19850adaaa470b93a1912d254cfb159d23173ff65b5dfbb8e8",
       "title": "Monetary Base and the Bank of Japan's Transactions (Oct.)",
-      "url": "http://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2610.pdf",
+      "url": "https://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2610.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -84233,7 +84252,7 @@
       "id": "5a016016cd55d665014a453e0264df37fc4c8e3c8459797dcb8aabf0d37ab470",
       "sha256": "5a016016cd55d665014a453e0264df37fc4c8e3c8459797dcb8aabf0d37ab470",
       "title": "Bank of Japan's Transactions with the Government (Oct.)",
-      "url": "http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2610.pdf",
+      "url": "https://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2610.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
