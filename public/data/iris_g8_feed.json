@@ -3,7 +3,7 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-11T20:11:01.182Z",
+  "generated_at": "2026-12-11T20:16:08.894Z",
   "health": {
     "sources_active": 32,
     "sources_live": 32,
@@ -16,43 +16,43 @@
   },
   "coverage": {
     "USD": {
-      "count_72h": 662,
+      "count_72h": 663,
       "count_official_45d": 626,
       "last_item_at": "2026-12-11T20:03:19.000Z",
-      "hours_since_last": 0.1,
-      "hours_since_last_business": 0.1,
+      "hours_since_last": 0.2,
+      "hours_since_last_business": 0.2,
       "silence": false
     },
     "EUR": {
       "count_72h": 78,
       "count_official_45d": 290,
       "last_item_at": "2026-12-11T18:11:20.000Z",
-      "hours_since_last": 2,
-      "hours_since_last_business": 2,
+      "hours_since_last": 2.1,
+      "hours_since_last_business": 2.1,
       "silence": false
     },
     "GBP": {
       "count_72h": 54,
       "count_official_45d": 254,
       "last_item_at": "2026-12-11T18:00:06.000Z",
-      "hours_since_last": 2.2,
-      "hours_since_last_business": 2.2,
+      "hours_since_last": 2.3,
+      "hours_since_last_business": 2.3,
       "silence": false
     },
     "JPY": {
       "count_72h": 86,
       "count_official_45d": 133,
       "last_item_at": "2026-12-11T18:20:58.000Z",
-      "hours_since_last": 1.8,
-      "hours_since_last_business": 1.8,
+      "hours_since_last": 1.9,
+      "hours_since_last_business": 1.9,
       "silence": false
     },
     "CHF": {
       "count_72h": 278,
       "count_official_45d": 24,
       "last_item_at": "2026-12-11T17:02:30.000Z",
-      "hours_since_last": 3.1,
-      "hours_since_last_business": 3.1,
+      "hours_since_last": 3.2,
+      "hours_since_last_business": 3.2,
       "silence": false
     },
     "CAD": {
@@ -67,30 +67,30 @@
       "count_72h": 161,
       "count_official_45d": 169,
       "last_item_at": "2026-12-11T14:01:00.000Z",
-      "hours_since_last": 6.2,
-      "hours_since_last_business": 6.2,
+      "hours_since_last": 6.3,
+      "hours_since_last_business": 6.3,
       "silence": false
     },
     "NZD": {
-      "count_72h": 348,
+      "count_72h": 349,
       "count_official_45d": 92,
-      "last_item_at": "2026-12-11T18:57:06.000Z",
-      "hours_since_last": 1.2,
-      "hours_since_last_business": 1.2,
+      "last_item_at": "2026-12-11T20:11:54.000Z",
+      "hours_since_last": 0.1,
+      "hours_since_last_business": 0.1,
       "silence": false
     },
     "XAU": {
       "count_72h": 13,
       "count_official_45d": 4,
       "last_item_at": "2026-12-11T09:10:22.000Z",
-      "hours_since_last": 11,
-      "hours_since_last_business": 11
+      "hours_since_last": 11.1,
+      "hours_since_last_business": 11.1
     }
   },
   "risk_map": [
     {
       "currency": "USD",
-      "risk_level": "BAJO",
+      "risk_level": "MEDIO",
       "lock_level": "NINGUNO",
       "lock_events": [],
       "retirar_limitadas": false,
@@ -99,7 +99,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will the U.S. invade Iran before 2027?",
-          "d24h_pp": -0.7
+          "d24h_pp": -0.65
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -114,7 +114,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "US announces end of Iranian blockade by December 31, 2026?",
-          "d24h_pp": 0.6
+          "d24h_pp": 0.55
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -129,7 +129,7 @@
         {
           "theme": "WASHINGTON",
           "question": "Government shutdown by December 12?",
-          "d24h_pp": 4.35
+          "d24h_pp": 5.4
         },
         {
           "theme": "WASHINGTON",
@@ -163,7 +163,9 @@
         }
       ],
       "ea4_24h": false,
-      "reasons": []
+      "reasons": [
+        "geopolítica WASHINGTON 5.4 pp"
+      ]
     },
     {
       "currency": "EUR",
@@ -176,7 +178,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will the U.S. invade Iran before 2027?",
-          "d24h_pp": -0.7
+          "d24h_pp": -0.65
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -191,7 +193,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "US announces end of Iranian blockade by December 31, 2026?",
-          "d24h_pp": 0.6
+          "d24h_pp": 0.55
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -206,12 +208,12 @@
         {
           "theme": "RUSIA_UCRANIA",
           "question": "NATO x Russia military clash by December 31, 2026?",
-          "d24h_pp": 0.65
+          "d24h_pp": 1.05
         },
         {
           "theme": "RUSIA_UCRANIA",
           "question": "Russia x Ukraine ceasefire agreement by December 31, 2026?",
-          "d24h_pp": 81.5
+          "d24h_pp": 77
         },
         {
           "theme": "RUSIA_UCRANIA",
@@ -226,7 +228,7 @@
       ],
       "ea4_24h": false,
       "reasons": [
-        "geopolítica RUSIA_UCRANIA 81.5 pp"
+        "geopolítica RUSIA_UCRANIA 77 pp"
       ]
     },
     {
@@ -245,12 +247,12 @@
         {
           "theme": "RUSIA_UCRANIA",
           "question": "NATO x Russia military clash by December 31, 2026?",
-          "d24h_pp": 0.65
+          "d24h_pp": 1.05
         },
         {
           "theme": "RUSIA_UCRANIA",
           "question": "Russia x Ukraine ceasefire agreement by December 31, 2026?",
-          "d24h_pp": 81.5
+          "d24h_pp": 77
         },
         {
           "theme": "RUSIA_UCRANIA",
@@ -265,7 +267,7 @@
       ],
       "ea4_24h": false,
       "reasons": [
-        "geopolítica RUSIA_UCRANIA 81.5 pp"
+        "geopolítica RUSIA_UCRANIA 77 pp"
       ]
     },
     {
@@ -279,7 +281,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will the U.S. invade Iran before 2027?",
-          "d24h_pp": -0.7
+          "d24h_pp": -0.65
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -294,7 +296,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "US announces end of Iranian blockade by December 31, 2026?",
-          "d24h_pp": 0.6
+          "d24h_pp": 0.55
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -341,7 +343,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will the U.S. invade Iran before 2027?",
-          "d24h_pp": -0.7
+          "d24h_pp": -0.65
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -356,7 +358,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "US announces end of Iranian blockade by December 31, 2026?",
-          "d24h_pp": 0.6
+          "d24h_pp": 0.55
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -371,12 +373,12 @@
         {
           "theme": "RUSIA_UCRANIA",
           "question": "NATO x Russia military clash by December 31, 2026?",
-          "d24h_pp": 0.65
+          "d24h_pp": 1.05
         },
         {
           "theme": "RUSIA_UCRANIA",
           "question": "Russia x Ukraine ceasefire agreement by December 31, 2026?",
-          "d24h_pp": 81.5
+          "d24h_pp": 77
         },
         {
           "theme": "RUSIA_UCRANIA",
@@ -391,7 +393,7 @@
       ],
       "ea4_24h": false,
       "reasons": [
-        "geopolítica RUSIA_UCRANIA 81.5 pp"
+        "geopolítica RUSIA_UCRANIA 77 pp"
       ]
     },
     {
@@ -405,7 +407,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will the U.S. invade Iran before 2027?",
-          "d24h_pp": -0.7
+          "d24h_pp": -0.65
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -420,7 +422,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "US announces end of Iranian blockade by December 31, 2026?",
-          "d24h_pp": 0.6
+          "d24h_pp": 0.55
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -515,7 +517,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will the U.S. invade Iran before 2027?",
-          "d24h_pp": -0.7
+          "d24h_pp": -0.65
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -530,7 +532,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "US announces end of Iranian blockade by December 31, 2026?",
-          "d24h_pp": 0.6
+          "d24h_pp": 0.55
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -545,12 +547,12 @@
         {
           "theme": "RUSIA_UCRANIA",
           "question": "NATO x Russia military clash by December 31, 2026?",
-          "d24h_pp": 0.65
+          "d24h_pp": 1.05
         },
         {
           "theme": "RUSIA_UCRANIA",
           "question": "Russia x Ukraine ceasefire agreement by December 31, 2026?",
-          "d24h_pp": 81.5
+          "d24h_pp": 77
         },
         {
           "theme": "RUSIA_UCRANIA",
@@ -570,7 +572,7 @@
         {
           "theme": "WASHINGTON",
           "question": "Government shutdown by December 12?",
-          "d24h_pp": 4.35
+          "d24h_pp": 5.4
         },
         {
           "theme": "WASHINGTON",
@@ -580,7 +582,8 @@
       ],
       "ea4_24h": false,
       "reasons": [
-        "geopolítica RUSIA_UCRANIA 81.5 pp"
+        "geopolítica RUSIA_UCRANIA 77 pp",
+        "geopolítica WASHINGTON 5.4 pp"
       ]
     }
   ],
@@ -594,7 +597,8 @@
         "quote": "USD"
       },
       "reasons": [
-        "geopolítica RUSIA_UCRANIA 81.5 pp"
+        "geopolítica RUSIA_UCRANIA 77 pp",
+        "geopolítica WASHINGTON 5.4 pp"
       ]
     },
     {
@@ -606,18 +610,21 @@
         "quote": "USD"
       },
       "reasons": [
-        "geopolítica RUSIA_UCRANIA 81.5 pp"
+        "geopolítica RUSIA_UCRANIA 77 pp",
+        "geopolítica WASHINGTON 5.4 pp"
       ]
     },
     {
       "pair": "USDJPY",
-      "risk_level": "BAJO",
+      "risk_level": "MEDIO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "USD",
         "quote": "JPY"
       },
-      "reasons": []
+      "reasons": [
+        "geopolítica WASHINGTON 5.4 pp"
+      ]
     },
     {
       "pair": "USDCHF",
@@ -628,38 +635,45 @@
         "quote": "CHF"
       },
       "reasons": [
-        "geopolítica RUSIA_UCRANIA 81.5 pp"
+        "geopolítica WASHINGTON 5.4 pp",
+        "geopolítica RUSIA_UCRANIA 77 pp"
       ]
     },
     {
       "pair": "USDCAD",
-      "risk_level": "BAJO",
+      "risk_level": "MEDIO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "USD",
         "quote": "CAD"
       },
-      "reasons": []
+      "reasons": [
+        "geopolítica WASHINGTON 5.4 pp"
+      ]
     },
     {
       "pair": "AUDUSD",
-      "risk_level": "BAJO",
+      "risk_level": "MEDIO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "AUD",
         "quote": "USD"
       },
-      "reasons": []
+      "reasons": [
+        "geopolítica WASHINGTON 5.4 pp"
+      ]
     },
     {
       "pair": "NZDUSD",
-      "risk_level": "BAJO",
+      "risk_level": "MEDIO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "NZD",
         "quote": "USD"
       },
-      "reasons": []
+      "reasons": [
+        "geopolítica WASHINGTON 5.4 pp"
+      ]
     },
     {
       "pair": "EURGBP",
@@ -670,7 +684,7 @@
         "quote": "GBP"
       },
       "reasons": [
-        "geopolítica RUSIA_UCRANIA 81.5 pp"
+        "geopolítica RUSIA_UCRANIA 77 pp"
       ]
     },
     {
@@ -682,7 +696,7 @@
         "quote": "JPY"
       },
       "reasons": [
-        "geopolítica RUSIA_UCRANIA 81.5 pp"
+        "geopolítica RUSIA_UCRANIA 77 pp"
       ]
     },
     {
@@ -694,7 +708,7 @@
         "quote": "CHF"
       },
       "reasons": [
-        "geopolítica RUSIA_UCRANIA 81.5 pp"
+        "geopolítica RUSIA_UCRANIA 77 pp"
       ]
     },
     {
@@ -706,7 +720,7 @@
         "quote": "CAD"
       },
       "reasons": [
-        "geopolítica RUSIA_UCRANIA 81.5 pp"
+        "geopolítica RUSIA_UCRANIA 77 pp"
       ]
     },
     {
@@ -718,7 +732,7 @@
         "quote": "AUD"
       },
       "reasons": [
-        "geopolítica RUSIA_UCRANIA 81.5 pp"
+        "geopolítica RUSIA_UCRANIA 77 pp"
       ]
     },
     {
@@ -730,7 +744,7 @@
         "quote": "NZD"
       },
       "reasons": [
-        "geopolítica RUSIA_UCRANIA 81.5 pp"
+        "geopolítica RUSIA_UCRANIA 77 pp"
       ]
     },
     {
@@ -742,7 +756,7 @@
         "quote": "JPY"
       },
       "reasons": [
-        "geopolítica RUSIA_UCRANIA 81.5 pp"
+        "geopolítica RUSIA_UCRANIA 77 pp"
       ]
     },
     {
@@ -754,7 +768,7 @@
         "quote": "CHF"
       },
       "reasons": [
-        "geopolítica RUSIA_UCRANIA 81.5 pp"
+        "geopolítica RUSIA_UCRANIA 77 pp"
       ]
     },
     {
@@ -766,7 +780,7 @@
         "quote": "CAD"
       },
       "reasons": [
-        "geopolítica RUSIA_UCRANIA 81.5 pp"
+        "geopolítica RUSIA_UCRANIA 77 pp"
       ]
     },
     {
@@ -778,7 +792,7 @@
         "quote": "AUD"
       },
       "reasons": [
-        "geopolítica RUSIA_UCRANIA 81.5 pp"
+        "geopolítica RUSIA_UCRANIA 77 pp"
       ]
     },
     {
@@ -790,7 +804,7 @@
         "quote": "NZD"
       },
       "reasons": [
-        "geopolítica RUSIA_UCRANIA 81.5 pp"
+        "geopolítica RUSIA_UCRANIA 77 pp"
       ]
     },
     {
@@ -812,7 +826,7 @@
         "quote": "CHF"
       },
       "reasons": [
-        "geopolítica RUSIA_UCRANIA 81.5 pp"
+        "geopolítica RUSIA_UCRANIA 77 pp"
       ]
     },
     {
@@ -854,7 +868,7 @@
         "quote": "CHF"
       },
       "reasons": [
-        "geopolítica RUSIA_UCRANIA 81.5 pp"
+        "geopolítica RUSIA_UCRANIA 77 pp"
       ]
     },
     {
@@ -886,7 +900,7 @@
         "quote": "CHF"
       },
       "reasons": [
-        "geopolítica RUSIA_UCRANIA 81.5 pp"
+        "geopolítica RUSIA_UCRANIA 77 pp"
       ]
     },
     {
@@ -898,7 +912,7 @@
         "quote": "JPY"
       },
       "reasons": [
-        "geopolítica RUSIA_UCRANIA 81.5 pp"
+        "geopolítica RUSIA_UCRANIA 77 pp"
       ]
     },
     {
@@ -910,7 +924,8 @@
         "quote": "USD"
       },
       "reasons": [
-        "geopolítica RUSIA_UCRANIA 81.5 pp"
+        "geopolítica RUSIA_UCRANIA 77 pp",
+        "geopolítica WASHINGTON 5.4 pp"
       ]
     }
   ],
@@ -924,7 +939,7 @@
       "actual": "7.7%",
       "forecast": "7.1%",
       "previous": "7.1%",
-      "hours_from_now": -44.3,
+      "hours_from_now": -44.4,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -939,7 +954,7 @@
       "actual": "2023,%",
       "forecast": "-37%",
       "previous": "-36%",
-      "hours_from_now": -44.2,
+      "hours_from_now": -44.3,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -954,7 +969,7 @@
       "actual": "-0.5%",
       "forecast": "-0.5%",
       "previous": "-0.5%",
-      "hours_from_now": -37.2,
+      "hours_from_now": -37.3,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -969,7 +984,7 @@
       "actual": "0.2%",
       "forecast": "0.2%",
       "previous": "0.3%",
-      "hours_from_now": -30.7,
+      "hours_from_now": -30.8,
       "window_status": null,
       "lock_class": "TIER1_DATO",
       "lock_level": "NINGUNO",
@@ -984,7 +999,7 @@
       "actual": "2.9%",
       "forecast": "2.9%",
       "previous": "2.6%",
-      "hours_from_now": -30.7,
+      "hours_from_now": -30.8,
       "window_status": null,
       "lock_class": "TIER1_DATO",
       "lock_level": "NINGUNO",
@@ -999,7 +1014,7 @@
       "actual": "-0.1%",
       "forecast": "-0.1%",
       "previous": "0.4%",
-      "hours_from_now": -30.7,
+      "hours_from_now": -30.8,
       "window_status": null,
       "lock_class": "TIER1_DATO",
       "lock_level": "NINGUNO",
@@ -1014,7 +1029,7 @@
       "actual": "3.7%",
       "forecast": "3.7%",
       "previous": "3.7%",
-      "hours_from_now": -30.7,
+      "hours_from_now": -30.8,
       "window_status": null,
       "lock_class": "TIER1_DATO",
       "lock_level": "NINGUNO",
@@ -1029,7 +1044,7 @@
       "actual": "-183.00B",
       "forecast": "-264.7B",
       "previous": "-404.1B",
-      "hours_from_now": -25.2,
+      "hours_from_now": -25.3,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1044,7 +1059,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -22.7,
+      "hours_from_now": -22.8,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1059,7 +1074,7 @@
       "actual": null,
       "forecast": null,
       "previous": "54.9",
-      "hours_from_now": -22.7,
+      "hours_from_now": -22.8,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1074,7 +1089,7 @@
       "actual": "0.6%",
       "forecast": "0.1%",
       "previous": "0.2%",
-      "hours_from_now": -13.2,
+      "hours_from_now": -13.3,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "TIER1_DATO",
       "lock_level": "NINGUNO",
@@ -1089,7 +1104,7 @@
       "actual": "0.7%",
       "forecast": "-0.3%",
       "previous": "0.8%",
-      "hours_from_now": -13.2,
+      "hours_from_now": -13.3,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1104,7 +1119,7 @@
       "actual": "-9.772B",
       "forecast": "-21.0B",
       "previous": "-22.3B",
-      "hours_from_now": -13.2,
+      "hours_from_now": -13.3,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1119,7 +1134,7 @@
       "actual": null,
       "forecast": "0.6%",
       "previous": "0.9%",
-      "hours_from_now": -13.2,
+      "hours_from_now": -13.3,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1134,7 +1149,7 @@
       "actual": null,
       "forecast": "-0.1%",
       "previous": "0.3%",
-      "hours_from_now": -13.2,
+      "hours_from_now": -13.3,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1149,7 +1164,7 @@
       "actual": null,
       "forecast": "0.0%",
       "previous": "0.7%",
-      "hours_from_now": -13.2,
+      "hours_from_now": -13.3,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1164,7 +1179,7 @@
       "actual": "-0.7%",
       "forecast": "-0.7%",
       "previous": "-0.7%",
-      "hours_from_now": -12.4,
+      "hours_from_now": -12.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1179,7 +1194,7 @@
       "actual": "0.2%",
       "forecast": "-0.2%",
       "previous": "1.2%",
-      "hours_from_now": -11.2,
+      "hours_from_now": -11.3,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1194,7 +1209,7 @@
       "actual": null,
       "forecast": null,
       "previous": "3.2%",
-      "hours_from_now": -10.7,
+      "hours_from_now": -10.8,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1209,7 +1224,7 @@
       "actual": null,
       "forecast": "5.6%",
       "previous": "5.6%",
-      "hours_from_now": -10.2,
+      "hours_from_now": -10.3,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1224,7 +1239,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -9.9,
+      "hours_from_now": -10,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1239,7 +1254,7 @@
       "actual": "9%",
       "forecast": "1.3%",
       "previous": "-4.1%",
-      "hours_from_now": -6.7,
+      "hours_from_now": -6.8,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1254,7 +1269,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -5.5,
+      "hours_from_now": -5.6,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1269,7 +1284,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -5.5,
+      "hours_from_now": -5.6,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1284,7 +1299,7 @@
       "actual": null,
       "forecast": null,
       "previous": "0.0%",
-      "hours_from_now": -4.7,
+      "hours_from_now": -4.8,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1299,7 +1314,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -1.2,
+      "hours_from_now": -1.3,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1314,7 +1329,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -0.9,
+      "hours_from_now": -1,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1323,16 +1338,16 @@
   ],
   "polymarket_geo": {
     "status": "OK",
-    "updated_at": "2026-12-11T19:44:29.322Z",
+    "updated_at": "2026-12-11T20:16:04.636Z",
     "markets": [
       {
         "theme": "IRAN_ORIENTE_MEDIO",
         "event_title": "Will the U.S. invade Iran before 2027?",
         "question": "Will the U.S. invade Iran before 2027?",
-        "prob": 2.1,
-        "d24h_pp": -0.7,
-        "volume": 83589379.51,
-        "liquidity": 326338.18,
+        "prob": 2.15,
+        "d24h_pp": -0.65,
+        "volume": 83589429.51,
+        "liquidity": 324595.92,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/will-the-us-invade-iran-before-2027",
         "currencies": [
@@ -1351,7 +1366,7 @@
         "prob": 0.75,
         "d24h_pp": -0.25,
         "volume": 78078023.02,
-        "liquidity": 164279.1,
+        "liquidity": 163893.81,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/kharg-island-no-longer-under-iranian-control-by-march-31",
         "currencies": [
@@ -1369,8 +1384,8 @@
         "question": "Israel x Iran ceasefire continues through December 31?",
         "prob": 90.5,
         "d24h_pp": 2.5,
-        "volume": 68277346.75,
-        "liquidity": 602755.59,
+        "volume": 68278876.61,
+        "liquidity": 585949.35,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
         "currencies": [
@@ -1386,10 +1401,10 @@
         "theme": "IRAN_ORIENTE_MEDIO",
         "event_title": "US announces end of Iranian blockade by...?",
         "question": "US announces end of Iranian blockade by December 31, 2026?",
-        "prob": 5.15,
-        "d24h_pp": 0.6,
-        "volume": 57598300.96,
-        "liquidity": 553690.26,
+        "prob": 5.1,
+        "d24h_pp": 0.55,
+        "volume": 57599978.52,
+        "liquidity": 524268.37,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
         "currencies": [
@@ -1408,7 +1423,7 @@
         "prob": 97.75,
         "d24h_pp": 0.4,
         "volume": 41869589.24,
-        "liquidity": 2300366.14,
+        "liquidity": 2316066.56,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/iran-leader-end-of-2026",
         "currencies": [
@@ -1426,8 +1441,8 @@
         "question": "Putin out as President of Russia by December 31, 2026?",
         "prob": 0.5,
         "d24h_pp": -0.25,
-        "volume": 34269949.91,
-        "liquidity": 550817.08,
+        "volume": 34270068.01,
+        "liquidity": 543427.8,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/putin-out-before-2027",
         "currencies": [
@@ -1441,10 +1456,10 @@
         "theme": "RUSIA_UCRANIA",
         "event_title": "NATO x Russia military clash by...?",
         "question": "NATO x Russia military clash by December 31, 2026?",
-        "prob": 5.5,
-        "d24h_pp": 0.65,
+        "prob": 5.9,
+        "d24h_pp": 1.05,
         "volume": 14290369.19,
-        "liquidity": 70296.16,
+        "liquidity": 65691.27,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/nato-x-russia-military-clash-in-2025",
         "currencies": [
@@ -1458,10 +1473,10 @@
         "theme": "RUSIA_UCRANIA",
         "event_title": "Russia x Ukraine ceasefire agreement by...?",
         "question": "Russia x Ukraine ceasefire agreement by December 31, 2026?",
-        "prob": 86,
-        "d24h_pp": 81.5,
-        "volume": 13032860.74,
-        "liquidity": 1480591.14,
+        "prob": 81.5,
+        "d24h_pp": 77,
+        "volume": 13080377.32,
+        "liquidity": 1462509.43,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-agreement-by",
         "currencies": [
@@ -1478,7 +1493,7 @@
         "prob": 0.95,
         "d24h_pp": -0.25,
         "volume": 6415999.35,
-        "liquidity": 66869.37,
+        "liquidity": 67037.37,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/will-us-withdraw-from-nato-before-2027",
         "currencies": [
@@ -1495,7 +1510,7 @@
         "prob": 1.05,
         "d24h_pp": -0.15,
         "volume": 6275267.14,
-        "liquidity": 44764.18,
+        "liquidity": 44576.72,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/russia-nuclear-test-by",
         "currencies": [
@@ -1512,7 +1527,7 @@
         "prob": 0.5,
         "d24h_pp": -0.15,
         "volume": 1541428.05,
-        "liquidity": 247940.44,
+        "liquidity": 245272.18,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/will-trump-be-impeached-by-december-31-2026",
         "currencies": [
@@ -1524,10 +1539,10 @@
         "theme": "WASHINGTON",
         "event_title": "Government shutdown by...?",
         "question": "Government shutdown by December 12?",
-        "prob": 11.35,
-        "d24h_pp": 4.35,
-        "volume": 1087999.26,
-        "liquidity": 154785.32,
+        "prob": 12.4,
+        "d24h_pp": 5.4,
+        "volume": 1107813.81,
+        "liquidity": 158255.42,
         "end_date": "2026-12-13T04:59:00Z",
         "url": "https://polymarket.com/event/government-shutdown-by",
         "currencies": [
@@ -1541,8 +1556,8 @@
         "question": "Pete Hegseth impeached by December 31, 2026?",
         "prob": 1.1,
         "d24h_pp": 0,
-        "volume": 1016363.45,
-        "liquidity": 98116.29,
+        "volume": 1016363.91,
+        "liquidity": 98922.92,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/pete-hegseth-impeached-by-june-30",
         "currencies": [
@@ -1557,7 +1572,7 @@
         "prob": 0.5,
         "d24h_pp": -0.05,
         "volume": 48635145.35,
-        "liquidity": 270438.66,
+        "liquidity": 270356.05,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/will-china-invade-taiwan-before-2027",
         "currencies": [
@@ -1574,7 +1589,7 @@
         "prob": 0.45,
         "d24h_pp": 0,
         "volume": 18660721.13,
-        "liquidity": 564151.15,
+        "liquidity": 571826.7,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/xi-jinping-out-before-2027",
         "currencies": [
@@ -1591,7 +1606,7 @@
         "prob": 7.5,
         "d24h_pp": 0,
         "volume": 4186634.83,
-        "liquidity": 260922.94,
+        "liquidity": 245730.08,
         "end_date": "2028-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/will-china-invade-taiwan-by-december-31-2027",
         "currencies": [
@@ -1608,7 +1623,7 @@
         "prob": 0.95,
         "d24h_pp": 0,
         "volume": 3611697.11,
-        "liquidity": 59293.39,
+        "liquidity": 59266.35,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/china-x-taiwan-military-clash-before-2027",
         "currencies": [
@@ -1625,7 +1640,7 @@
         "prob": 86.65,
         "d24h_pp": 0.1,
         "volume": 2324096.2,
-        "liquidity": 1194899.2,
+        "liquidity": 1200899.48,
         "end_date": "2028-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/next-general-secretary-of-the-chinese-communist-party",
         "currencies": [
@@ -1883,6 +1898,36 @@
     }
   },
   "items": [
+    {
+      "id": "091e5827aea506f9458819443544b1768d94cb45b4c6015c7cd279cea1341720",
+      "sha256": "091e5827aea506f9458819443544b1768d94cb45b4c6015c7cd279cea1341720",
+      "title": "New Zealand Reserve Bank pulls website to address vulnerabilities - TechTarget",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSUtLTmptZWxmcXk4NkxVRHdMWXVodGlFamFLTEROMkxkczdPYkExWWpXZ3JWM041R1huM2RUY3pGMkN2VlZJcnhORGtCU0JodmJHVWF6Qm1QR29SbnRxUUV4Sy0td0d5TzI1cGRUd29HM29TNlR6VlJmLUJlcVQybTlhM3JaY2Z6bWF0QzVLRjl4bjJFRXNuMDV3X3kyc3kzVTk0WEpDVG4?oc=5",
+      "source": "Prensa NZ",
+      "source_id": "nz-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-11T20:11:54.000Z",
+      "currencies": [
+        "NZD"
+      ],
+      "divisas": [
+        "NZD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
     {
       "id": "ecfd5de50bb97ed58f4940eb6214bad69ee26a22a1d5ee50bdd3fc44a7012b50",
       "sha256": "ecfd5de50bb97ed58f4940eb6214bad69ee26a22a1d5ee50bdd3fc44a7012b50",
@@ -26005,6 +26050,36 @@
       "z": null
     },
     {
+      "id": "dfc075c968d5b82fdfbf1809e82947ff0bcb34f402e338458483172446af22c7",
+      "sha256": "dfc075c968d5b82fdfbf1809e82947ff0bcb34f402e338458483172446af22c7",
+      "title": "MORE SNB: SNB REPEATS THAT IT IS WILLING TO BE ACTIVE IN THE FOREIGN EXCHANGE MARKET TO ENSURE APPROP[RIATE MONETARY CONDITIONS - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPVmlPUWRDU3hoWTVGYlEwWG5YVHd4eVVsSER1WHZNbzBKS1dJeEtOdEpjOWkwMWZDRHc0QmJyd3ZZOGppaDRCd3UzX1dhX1hid0xhN2dUNDhiajRuYm5GQVpOeU8xMEdnN0cwdl9PRTM4YjJyd2phTUgwQksxX0E3bGVJNXBua2pZM2F5YkNuNTdRLTVkajRKY3J5R1R1VmFXYU9icml0SUtoV0djYmhQcGZ5cU5taENNTy1DNXlGdGtobVUzUnVrQWxRSF9jNGVhQmZBeG9qOTl5ZkxKVEV6LVZLTEIzTWlwZUp0eHljQVkyS2dQVXMtQlA4NVZ0TFo4VXVpTktlckQ5N2hhUjNkSS05RQ?oc=5",
+      "source": "Prensa CH",
+      "source_id": "ch-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-10T09:00:00.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "abd5993977a98e4f324d784b63e5e1e91d64815b86a94a2f022b750c9d149558",
       "sha256": "abd5993977a98e4f324d784b63e5e1e91d64815b86a94a2f022b750c9d149558",
       "title": "SWISS NATIONAL BANK LEAVES POLICY RATE UNCHANGED AT 0.0% AS EXPECTED - TradingView",
@@ -26057,36 +26132,6 @@
       "legacy_category": "banco_central",
       "ficha_v6": "C2",
       "mmt_lens": "INFLATION_PRINT",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "dfc075c968d5b82fdfbf1809e82947ff0bcb34f402e338458483172446af22c7",
-      "sha256": "dfc075c968d5b82fdfbf1809e82947ff0bcb34f402e338458483172446af22c7",
-      "title": "MORE SNB: SNB REPEATS THAT IT IS WILLING TO BE ACTIVE IN THE FOREIGN EXCHANGE MARKET TO ENSURE APPROP[RIATE MONETARY CONDITIONS - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPVmlPUWRDU3hoWTVGYlEwWG5YVHd4eVVsSER1WHZNbzBKS1dJeEtOdEpjOWkwMWZDRHc0QmJyd3ZZOGppaDRCd3UzX1dhX1hid0xhN2dUNDhiajRuYm5GQVpOeU8xMEdnN0cwdl9PRTM4YjJyd2phTUgwQksxX0E3bGVJNXBua2pZM2F5YkNuNTdRLTVkajRKY3J5R1R1VmFXYU9icml0SUtoV0djYmhQcGZ5cU5taENNTy1DNXlGdGtobVUzUnVrQWxRSF9jNGVhQmZBeG9qOTl5ZkxKVEV6LVZLTEIzTWlwZUp0eHljQVkyS2dQVXMtQlA4NVZ0TFo4VXVpTktlckQ5N2hhUjNkSS05RQ?oc=5",
-      "source": "Prensa CH",
-      "source_id": "ch-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-10T09:00:00.000Z",
-      "currencies": [
-        "CHF"
-      ],
-      "divisas": [
-        "CHF"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 3,
       "actual": null,
@@ -42054,6 +42099,38 @@
       "z": null
     },
     {
+      "id": "3e8e1baf80da1ce9fd146cec3606658df684f5185a8ca8e63c4fa5824c622c11",
+      "sha256": "3e8e1baf80da1ce9fd146cec3606658df684f5185a8ca8e63c4fa5824c622c11",
+      "title": "New Zealand Dollar: RBNZ signals measured tightening – TD Securities | FXStreet - شبكة تواصل الإخبارية",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10eFFjVnk0TDZsMlh6d3owbzZ0R2d4cDZ5RjJ0ZVJtWjFPY2hkWmh1UWlqYjZGUThTcWJSdHN4WlREa1lZbEhSemxXZGpQOWZ6WEFF?oc=5",
+      "source": "Prensa NZ",
+      "source_id": "nz-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-09T11:46:49.000Z",
+      "currencies": [
+        "USD",
+        "NZD"
+      ],
+      "divisas": [
+        "USD",
+        "NZD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO_A1",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "4fada8b0e18466477bf444d1bc48df365282493f3ab1685e9198675e95e85900",
       "sha256": "4fada8b0e18466477bf444d1bc48df365282493f3ab1685e9198675e95e85900",
       "title": "RBNZ Raises Cash Rate to 3.00% and Signals More Hikes as the Kiwi Firms - JournalArta",
@@ -42075,38 +42152,6 @@
       "legacy_category": "banco_central",
       "ficha_v6": "A1 / B2",
       "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "774023dc7f75b1e62ece1568c62ebf83cf30bec4ab05539ccae0174d310fd643",
-      "sha256": "774023dc7f75b1e62ece1568c62ebf83cf30bec4ab05539ccae0174d310fd643",
-      "title": "New Zealand Dollar: RBNZ signals measured tightening - TD Securities - FXStreet",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaHlCRnluT0d3dGZ1QTUxSUdTWElabGNfZk94RzVtTFJFTFhtaWtwVnBVTEtDbExuRUZnaC1DTHRwVldaOUdoN25DVmdQci1palVKNzJXX3pTQW1wSHd0NnJhdUlyVDBhNUZNTVFQbWs0UnRTTHlSaV9yOS1ndFR0VElzM2hfOW13clg3YV8zVWtRbzQ4ZGpyMXUyaUQ3Y0NnZVlYUG9yVDZhZnE1?oc=5",
-      "source": "Prensa NZ",
-      "source_id": "nz-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-09T11:43:12.000Z",
-      "currencies": [
-        "USD",
-        "NZD"
-      ],
-      "divisas": [
-        "USD",
-        "NZD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO_A1",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 3,
       "actual": null,
@@ -49227,6 +49272,38 @@
       "z": null
     },
     {
+      "id": "852ad4396fc7be4180619318664cedbc2cdc81b59c047f4cd9abbe8ae88721cb",
+      "sha256": "852ad4396fc7be4180619318664cedbc2cdc81b59c047f4cd9abbe8ae88721cb",
+      "title": "Interview with Patricia Karvelas, Afternoon Briefing, ABC - Treasury.gov.au",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOOGxQYnZJRzZCeUZrVkpJeFdqU2NjcDM4RW95VUNQYUg4em10SzJ4b0VTc1hLYjFpLVlKMVJyN3BzMzRBaEdJRWsyRDdrekttZzY2WndwU3pYMTFzX2RRSWNfTjMwTVJ2cWQzUy1pRUVFeWJOb1FvNjd2cUQ4TXFfUHdrOUFvYXFDaFI5bVp2QnlHZkhwN3k0cnNGZDAzRHhPZkhaLXRPbFBkX3EtMzJ3ei1laG5uWVFlUlBlNERsUy1teDdiOVRN?oc=5",
+      "source": "ABS / Australian Treasury",
+      "source_id": "au-abs-treasury",
+      "source_type": "oficial",
+      "published_at": "2026-12-09T01:44:48.000Z",
+      "currencies": [
+        "USD",
+        "AUD"
+      ],
+      "divisas": [
+        "USD",
+        "AUD"
+      ],
+      "category": "Fiscal",
+      "categories": [
+        "Fiscal"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "A12 / B10 / C3",
+      "mmt_lens": "FLUJO_FISCAL_NFA",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "8a8ed9992ef2d6c392792b9e7ef0634499101a4853a34180a564bca2a69c868e",
       "sha256": "8a8ed9992ef2d6c392792b9e7ef0634499101a4853a34180a564bca2a69c868e",
       "title": "New Zealand central bank raises cash rate 25 basis points to 3.0%, flags further hikes - KLSE Screener",
@@ -55562,114 +55639,6 @@
       "z": null
     },
     {
-      "id": "ab5470c27823ccae9dd4f2fb2451b37faf4f7650ee8e6d67d32c21fa5be63666",
-      "sha256": "ab5470c27823ccae9dd4f2fb2451b37faf4f7650ee8e6d67d32c21fa5be63666",
-      "title": "Apple pushes to launch its AI-powered tabletop robot next year $AAPL",
-      "url": "https://t.me/FinancialJuice/152248",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-08T20:13:30.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "2a833f7f7f09f43ef8f80134f9b3cc3b25f7595ef415274df74fe582211d71dc",
-      "sha256": "2a833f7f7f09f43ef8f80134f9b3cc3b25f7595ef415274df74fe582211d71dc",
-      "title": "Apple aims for consumer release of higher-end HomeView in 2027 $AAPL",
-      "url": "https://t.me/FinancialJuice/152247",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-08T20:13:19.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "9540c364dda8d7fbda62f93078a3cdfd0b93088ee2874c29bad67a4bde5102dc",
-      "sha256": "9540c364dda8d7fbda62f93078a3cdfd0b93088ee2874c29bad67a4bde5102dc",
-      "title": "Apple engineers working to resolve software and hardware snags. $AAPL",
-      "url": "https://t.me/FinancialJuice/152246",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-08T20:13:08.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "3231306dd6bd5784e79d442685257207bb4c847fee86595597239d1a931e28cb",
-      "sha256": "3231306dd6bd5784e79d442685257207bb4c847fee86595597239d1a931e28cb",
-      "title": "‘Threat actors have powerful new tools’: Tony Burke issues warning after fresh cyber incidents - Crikey",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWWhPQmR5RkxrWWNEMklncE5iMDZldklWSklRNGRfZFV2WURCVUFzRmw2dm9OX0J0ZFZBSnphMVNvcXhEd2s1Ulc4Z0tOVFNWMnJ4RGhHZE1pWks5aW9WWjRKZk9YeWxwblNoQXVmVWZ6MEw1ZW12akVHcEV4eVRqYjRtRGpxWlZHNmtDRjRaTWZDcmxKQmlObzQtZndKTU5XTUJDd20xNmhRcWZSZkdJ?oc=5",
-      "source": "Prensa AU",
-      "source_id": "au-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-08T20:11:21.000Z",
-      "currencies": [
-        "AUD"
-      ],
-      "divisas": [
-        "AUD"
-      ],
-      "category": "Riesgo_Sistemico",
-      "categories": [
-        "Riesgo_Sistemico"
-      ],
-      "legacy_category": "geopolitica",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "f8bde8c943ca5a8bebf17be754062230f954b8d7cffc4afff5fa49d6aa1abcd7",
       "sha256": "f8bde8c943ca5a8bebf17be754062230f954b8d7cffc4afff5fa49d6aa1abcd7",
       "title": "U.S. import prices up 1.1 percent in October, same as September, 2026 - Bureau of Labor Statistics (.gov)",
@@ -56404,38 +56373,6 @@
       "legacy_category": "otro",
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "cb1a86dd38c35473ad969bc81974130d4f2739082659af0975822c3f89776204",
-      "sha256": "cb1a86dd38c35473ad969bc81974130d4f2739082659af0975822c3f89776204",
-      "title": "Interview with Patricia Karvelas, Afternoon Briefing, ABC - Treasury.gov.au",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdzdBaU1UbU8tUm92MFg3ZGV2NGlURGQ1d1ZkeW15Q3FzU0xack4wdWxudWcycks3a2RHZmpZRTVmY1MweElNWXQ3XzROZEF6UENvYVpxWVVOWTJGY3dUeEtMSmtBZ05ILWZWSzBmZXZGVHN6ZFo1VlVUTlpVT1BMOHAtSmlmYVZGd050SXItSUtPMUpNN2l6cmUyXzVSWGpLLWRDN3U0VkZCb2Q3eXppNzk4cVJ3Z0laeGV6OWdabGFJQXRYU2c?oc=5",
-      "source": "ABS / Australian Treasury",
-      "source_id": "au-abs-treasury",
-      "source_type": "oficial",
-      "published_at": "2026-12-07T23:49:52.000Z",
-      "currencies": [
-        "USD",
-        "AUD"
-      ],
-      "divisas": [
-        "USD",
-        "AUD"
-      ],
-      "category": "Fiscal",
-      "categories": [
-        "Fiscal"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "A12 / B10 / C3",
-      "mmt_lens": "FLUJO_FISCAL_NFA",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 2,
       "actual": null,
@@ -60331,6 +60268,36 @@
       "z": null
     },
     {
+      "id": "0e793c4a20dd82d2eec7fc77c8b9a2478dd635cf19c839ed1f8520c48a8248af",
+      "sha256": "0e793c4a20dd82d2eec7fc77c8b9a2478dd635cf19c839ed1f8520c48a8248af",
+      "title": "Gross domestic product (GDP) and main components (output, expenditure and income) - annual data - European Commission",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMXVYYmZ6RjIwWjhla3lIUWVFUkp0MmZEc0tZTzg2YU5YbldPUnAyXy1JSFlnRnlwODNuR2lWc05JMjJQcnNDNHQ2TDZtTHA2djdfUVIzeXMtNHJOREpxTGptUXlCeFFJYjhVMDBaSzhDQUlKM0dJb2tQVkJ5WE1OUGNEUDRZbl9XV3FNRDZKR1ZKR0xBd3c?oc=5",
+      "source": "Eurostat",
+      "source_id": "eurostat",
+      "source_type": "oficial",
+      "published_at": "2026-12-02T08:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "dato_macro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "e0bf07d703c0417296a638b91d1eb7d3fe7f4e88772f13cbcd8b2a883a131f69",
       "sha256": "e0bf07d703c0417296a638b91d1eb7d3fe7f4e88772f13cbcd8b2a883a131f69",
       "title": "[ei_lmhr_m] Unemployment rate (%) - monthly data - European Commission",
@@ -60609,36 +60576,6 @@
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "0e793c4a20dd82d2eec7fc77c8b9a2478dd635cf19c839ed1f8520c48a8248af",
-      "sha256": "0e793c4a20dd82d2eec7fc77c8b9a2478dd635cf19c839ed1f8520c48a8248af",
-      "title": "Gross domestic product (GDP) and main components (output, expenditure and income) - annual data - European Commission",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMXVYYmZ6RjIwWjhla3lIUWVFUkp0MmZEc0tZTzg2YU5YbldPUnAyXy1JSFlnRnlwODNuR2lWc05JMjJQcnNDNHQ2TDZtTHA2djdfUVIzeXMtNHJOREpxTGptUXlCeFFJYjhVMDBaSzhDQUlKM0dJb2tQVkJ5WE1OUGNEUDRZbl9XV3FNRDZKR1ZKR0xBd3c?oc=5",
-      "source": "Eurostat",
-      "source_id": "eurostat",
-      "source_type": "oficial",
-      "published_at": "2026-12-02T08:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "Inflacion_Empleo",
-      "categories": [
-        "Inflacion_Empleo"
-      ],
-      "legacy_category": "dato_macro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "USUARIO_MONEDA",
       "impact": 2,
       "actual": null,
       "forecast": null,
