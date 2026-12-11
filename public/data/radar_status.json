@@ -1,14 +1,14 @@
 {
   "schema": "radar-status/v1",
-  "last_check_at": "2026-12-11T06:41:24.732Z",
-  "feed_generated_at": "2026-12-11T06:41:24.600Z",
+  "last_check_at": "2026-12-11T06:46:31.281Z",
+  "feed_generated_at": "2026-12-11T06:46:31.179Z",
   "wrote_full_feed": true,
-  "new_items": 3,
+  "new_items": 4,
   "sources": {
-    "ok": 32,
+    "ok": 30,
     "cached": 0,
     "empty": 1,
-    "error": 2,
+    "error": 4,
     "total": 35
   },
   "failing_sources": [
@@ -17,21 +17,35 @@
       "status": "error",
       "last_error": "HTTP 403",
       "last_success_at": "2026-12-03T16:27:16.889Z",
-      "consecutive_failures": 2488
+      "consecutive_failures": 2489
     },
     {
       "id": "rbnz",
       "status": "error",
       "last_error": "HTTP 403",
       "last_success_at": "2026-12-11T00:31:44.978Z",
-      "consecutive_failures": 77
+      "consecutive_failures": 78
     },
     {
       "id": "snb-bills",
       "status": "empty_feed",
       "last_error": "HTTP 200 con 0 titulares extraídos",
       "last_success_at": "2026-11-13T16:57:08.173Z",
-      "consecutive_failures": 8102
+      "consecutive_failures": 8103
+    },
+    {
+      "id": "jp-mof",
+      "status": "error",
+      "last_error": "HTTP 429",
+      "last_success_at": "2026-12-11T06:41:18.052Z",
+      "consecutive_failures": 1
+    },
+    {
+      "id": "ch-press",
+      "status": "error",
+      "last_error": "HTTP 429",
+      "last_success_at": "2026-12-11T06:41:18.052Z",
+      "consecutive_failures": 1
     }
   ],
   "calendar_events": 97,
