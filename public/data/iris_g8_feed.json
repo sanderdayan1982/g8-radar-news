@@ -3,7 +3,7 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-11T16:53:43.633Z",
+  "generated_at": "2026-12-11T16:58:50.839Z",
   "health": {
     "sources_active": 32,
     "sources_live": 32,
@@ -16,7 +16,7 @@
   },
   "coverage": {
     "USD": {
-      "count_72h": 624,
+      "count_72h": 623,
       "count_official_45d": 626,
       "last_item_at": "2026-12-11T16:26:28.000Z",
       "hours_since_last": 0.5,
@@ -24,11 +24,11 @@
       "silence": false
     },
     "EUR": {
-      "count_72h": 74,
+      "count_72h": 75,
       "count_official_45d": 290,
-      "last_item_at": "2026-12-11T15:58:59.000Z",
-      "hours_since_last": 0.9,
-      "hours_since_last_business": 0.9,
+      "last_item_at": "2026-12-11T16:52:38.000Z",
+      "hours_since_last": 0.1,
+      "hours_since_last_business": 0.1,
       "silence": false
     },
     "GBP": {
@@ -43,36 +43,36 @@
       "count_72h": 86,
       "count_official_45d": 133,
       "last_item_at": "2026-12-11T15:31:30.000Z",
-      "hours_since_last": 1.4,
-      "hours_since_last_business": 1.4,
+      "hours_since_last": 1.5,
+      "hours_since_last_business": 1.5,
       "silence": false
     },
     "CHF": {
       "count_72h": 277,
       "count_official_45d": 24,
       "last_item_at": "2026-12-11T16:45:00.000Z",
-      "hours_since_last": 0.1,
-      "hours_since_last_business": 0.1,
+      "hours_since_last": 0.2,
+      "hours_since_last_business": 0.2,
       "silence": false
     },
     "CAD": {
-      "count_72h": 60,
+      "count_72h": 59,
       "count_official_45d": 12,
       "last_item_at": "2026-12-11T15:18:18.000Z",
-      "hours_since_last": 1.6,
-      "hours_since_last_business": 1.6,
+      "hours_since_last": 1.7,
+      "hours_since_last_business": 1.7,
       "silence": false
     },
     "AUD": {
       "count_72h": 173,
       "count_official_45d": 169,
       "last_item_at": "2026-12-11T14:01:00.000Z",
-      "hours_since_last": 2.9,
-      "hours_since_last_business": 2.9,
+      "hours_since_last": 3,
+      "hours_since_last_business": 3,
       "silence": false
     },
     "NZD": {
-      "count_72h": 353,
+      "count_72h": 352,
       "count_official_45d": 92,
       "last_item_at": "2026-12-11T15:44:24.000Z",
       "hours_since_last": 1.2,
@@ -83,8 +83,8 @@
       "count_72h": 13,
       "count_official_45d": 4,
       "last_item_at": "2026-12-11T09:10:22.000Z",
-      "hours_since_last": 7.7,
-      "hours_since_last_business": 7.7
+      "hours_since_last": 7.8,
+      "hours_since_last_business": 7.8
     }
   },
   "risk_map": [
@@ -97,7 +97,7 @@
           "lock_class": "DISCURSO",
           "title": "FOMC Member Waller Speaks",
           "time": "2026-12-11T19:00:00.000Z",
-          "hours_until": 2.1,
+          "hours_until": 2,
           "retirar_limitadas": false
         }
       ],
@@ -107,7 +107,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will the U.S. invade Iran before 2027?",
-          "d24h_pp": -0.7
+          "d24h_pp": -0.65
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -117,12 +117,12 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Israel x Iran ceasefire continues through December 31?",
-          "d24h_pp": 6.5
+          "d24h_pp": 4
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "US announces end of Iranian blockade by December 31, 2026?",
-          "d24h_pp": -0.3
+          "d24h_pp": 0.65
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -132,12 +132,12 @@
         {
           "theme": "WASHINGTON",
           "question": "Will Trump be impeached by December 31, 2026?",
-          "d24h_pp": 0
+          "d24h_pp": -0.1
         },
         {
           "theme": "WASHINGTON",
           "question": "Government shutdown by December 12?",
-          "d24h_pp": -1.7
+          "d24h_pp": -2.7
         },
         {
           "theme": "WASHINGTON",
@@ -162,7 +162,7 @@
         {
           "theme": "CHINA_TAIWAN",
           "question": "China x Taiwan military clash before 2027?",
-          "d24h_pp": 0.05
+          "d24h_pp": 0
         },
         {
           "theme": "CHINA_TAIWAN",
@@ -172,13 +172,12 @@
       ],
       "ea4_24h": false,
       "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 6.5 pp",
         "discurso"
       ]
     },
     {
       "currency": "EUR",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "lock_events": [],
       "retirar_limitadas": false,
@@ -187,7 +186,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will the U.S. invade Iran before 2027?",
-          "d24h_pp": -0.7
+          "d24h_pp": -0.65
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -197,12 +196,12 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Israel x Iran ceasefire continues through December 31?",
-          "d24h_pp": 6.5
+          "d24h_pp": 4
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "US announces end of Iranian blockade by December 31, 2026?",
-          "d24h_pp": -0.3
+          "d24h_pp": 0.65
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -236,9 +235,7 @@
         }
       ],
       "ea4_24h": false,
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 6.5 pp"
-      ]
+      "reasons": []
     },
     {
       "currency": "GBP",
@@ -279,7 +276,7 @@
     },
     {
       "currency": "JPY",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "lock_events": [],
       "retirar_limitadas": false,
@@ -288,7 +285,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will the U.S. invade Iran before 2027?",
-          "d24h_pp": -0.7
+          "d24h_pp": -0.65
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -298,12 +295,12 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Israel x Iran ceasefire continues through December 31?",
-          "d24h_pp": 6.5
+          "d24h_pp": 4
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "US announces end of Iranian blockade by December 31, 2026?",
-          "d24h_pp": -0.3
+          "d24h_pp": 0.65
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -328,7 +325,7 @@
         {
           "theme": "CHINA_TAIWAN",
           "question": "China x Taiwan military clash before 2027?",
-          "d24h_pp": 0.05
+          "d24h_pp": 0
         },
         {
           "theme": "CHINA_TAIWAN",
@@ -337,13 +334,11 @@
         }
       ],
       "ea4_24h": false,
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 6.5 pp"
-      ]
+      "reasons": []
     },
     {
       "currency": "CHF",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "lock_events": [],
       "retirar_limitadas": false,
@@ -352,7 +347,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will the U.S. invade Iran before 2027?",
-          "d24h_pp": -0.7
+          "d24h_pp": -0.65
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -362,12 +357,12 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Israel x Iran ceasefire continues through December 31?",
-          "d24h_pp": 6.5
+          "d24h_pp": 4
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "US announces end of Iranian blockade by December 31, 2026?",
-          "d24h_pp": -0.3
+          "d24h_pp": 0.65
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -401,13 +396,11 @@
         }
       ],
       "ea4_24h": false,
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 6.5 pp"
-      ]
+      "reasons": []
     },
     {
       "currency": "CAD",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "lock_events": [],
       "retirar_limitadas": false,
@@ -416,7 +409,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will the U.S. invade Iran before 2027?",
-          "d24h_pp": -0.7
+          "d24h_pp": -0.65
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -426,12 +419,12 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Israel x Iran ceasefire continues through December 31?",
-          "d24h_pp": 6.5
+          "d24h_pp": 4
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "US announces end of Iranian blockade by December 31, 2026?",
-          "d24h_pp": -0.3
+          "d24h_pp": 0.65
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -440,9 +433,7 @@
         }
       ],
       "ea4_24h": false,
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 6.5 pp"
-      ]
+      "reasons": []
     },
     {
       "currency": "AUD",
@@ -470,7 +461,7 @@
         {
           "theme": "CHINA_TAIWAN",
           "question": "China x Taiwan military clash before 2027?",
-          "d24h_pp": 0.05
+          "d24h_pp": 0
         },
         {
           "theme": "CHINA_TAIWAN",
@@ -507,7 +498,7 @@
         {
           "theme": "CHINA_TAIWAN",
           "question": "China x Taiwan military clash before 2027?",
-          "d24h_pp": 0.05
+          "d24h_pp": 0
         },
         {
           "theme": "CHINA_TAIWAN",
@@ -520,7 +511,7 @@
     },
     {
       "currency": "XAU",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "lock_events": [],
       "retirar_limitadas": false,
@@ -528,7 +519,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will the U.S. invade Iran before 2027?",
-          "d24h_pp": -0.7
+          "d24h_pp": -0.65
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -538,12 +529,12 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Israel x Iran ceasefire continues through December 31?",
-          "d24h_pp": 6.5
+          "d24h_pp": 4
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "US announces end of Iranian blockade by December 31, 2026?",
-          "d24h_pp": -0.3
+          "d24h_pp": 0.65
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -578,12 +569,12 @@
         {
           "theme": "WASHINGTON",
           "question": "Will Trump be impeached by December 31, 2026?",
-          "d24h_pp": 0
+          "d24h_pp": -0.1
         },
         {
           "theme": "WASHINGTON",
           "question": "Government shutdown by December 12?",
-          "d24h_pp": -1.7
+          "d24h_pp": -2.7
         },
         {
           "theme": "WASHINGTON",
@@ -592,9 +583,7 @@
         }
       ],
       "ea4_24h": false,
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 6.5 pp"
-      ]
+      "reasons": []
     }
   ],
   "pair_risk": [
@@ -607,7 +596,6 @@
         "quote": "USD"
       },
       "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 6.5 pp",
         "discurso"
       ]
     },
@@ -620,7 +608,6 @@
         "quote": "USD"
       },
       "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 6.5 pp",
         "discurso"
       ]
     },
@@ -633,7 +620,6 @@
         "quote": "JPY"
       },
       "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 6.5 pp",
         "discurso"
       ]
     },
@@ -646,7 +632,6 @@
         "quote": "CHF"
       },
       "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 6.5 pp",
         "discurso"
       ]
     },
@@ -659,7 +644,6 @@
         "quote": "CAD"
       },
       "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 6.5 pp",
         "discurso"
       ]
     },
@@ -672,7 +656,6 @@
         "quote": "USD"
       },
       "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 6.5 pp",
         "discurso"
       ]
     },
@@ -685,117 +668,98 @@
         "quote": "USD"
       },
       "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 6.5 pp",
         "discurso"
       ]
     },
     {
       "pair": "EURGBP",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "EUR",
         "quote": "GBP"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 6.5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "EURJPY",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "EUR",
         "quote": "JPY"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 6.5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "EURCHF",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "EUR",
         "quote": "CHF"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 6.5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "EURCAD",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "EUR",
         "quote": "CAD"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 6.5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "EURAUD",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "EUR",
         "quote": "AUD"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 6.5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "EURNZD",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "EUR",
         "quote": "NZD"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 6.5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "GBPJPY",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "GBP",
         "quote": "JPY"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 6.5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "GBPCHF",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "GBP",
         "quote": "CHF"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 6.5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "GBPCAD",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "GBP",
         "quote": "CAD"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 6.5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "GBPAUD",
@@ -819,39 +783,33 @@
     },
     {
       "pair": "AUDJPY",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "AUD",
         "quote": "JPY"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 6.5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "AUDCHF",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "AUD",
         "quote": "CHF"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 6.5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "AUDCAD",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "AUD",
         "quote": "CAD"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 6.5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "AUDNZD",
@@ -865,75 +823,63 @@
     },
     {
       "pair": "NZDJPY",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "NZD",
         "quote": "JPY"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 6.5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "NZDCHF",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "NZD",
         "quote": "CHF"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 6.5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "NZDCAD",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "NZD",
         "quote": "CAD"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 6.5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "CADJPY",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "CAD",
         "quote": "JPY"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 6.5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "CADCHF",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "CAD",
         "quote": "CHF"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 6.5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "CHFJPY",
-      "risk_level": "MEDIO",
+      "risk_level": "BAJO",
       "lock_level": "NINGUNO",
       "legs": {
         "base": "CHF",
         "quote": "JPY"
       },
-      "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 6.5 pp"
-      ]
+      "reasons": []
     },
     {
       "pair": "XAUUSD",
@@ -944,7 +890,6 @@
         "quote": "USD"
       },
       "reasons": [
-        "geopolítica IRAN_ORIENTE_MEDIO 6.5 pp",
         "discurso"
       ]
     }
@@ -959,7 +904,7 @@
       "actual": "8%",
       "forecast": "4.25%",
       "previous": "4.00%",
-      "hours_from_now": -45.9,
+      "hours_from_now": -46,
       "window_status": null,
       "lock_class": "DECISION_BC",
       "lock_level": "NINGUNO",
@@ -989,7 +934,7 @@
       "actual": "2023,%",
       "forecast": "-37%",
       "previous": "-36%",
-      "hours_from_now": -40.9,
+      "hours_from_now": -41,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1004,7 +949,7 @@
       "actual": "-0.5%",
       "forecast": "-0.5%",
       "previous": "-0.5%",
-      "hours_from_now": -33.9,
+      "hours_from_now": -34,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1019,7 +964,7 @@
       "actual": "0.2%",
       "forecast": "0.2%",
       "previous": "0.3%",
-      "hours_from_now": -27.4,
+      "hours_from_now": -27.5,
       "window_status": null,
       "lock_class": "TIER1_DATO",
       "lock_level": "NINGUNO",
@@ -1034,7 +979,7 @@
       "actual": "2.9%",
       "forecast": "2.9%",
       "previous": "2.6%",
-      "hours_from_now": -27.4,
+      "hours_from_now": -27.5,
       "window_status": null,
       "lock_class": "TIER1_DATO",
       "lock_level": "NINGUNO",
@@ -1049,7 +994,7 @@
       "actual": "-0.1%",
       "forecast": "-0.1%",
       "previous": "0.4%",
-      "hours_from_now": -27.4,
+      "hours_from_now": -27.5,
       "window_status": null,
       "lock_class": "TIER1_DATO",
       "lock_level": "NINGUNO",
@@ -1064,7 +1009,7 @@
       "actual": "3.7%",
       "forecast": "3.7%",
       "previous": "3.7%",
-      "hours_from_now": -27.4,
+      "hours_from_now": -27.5,
       "window_status": null,
       "lock_class": "TIER1_DATO",
       "lock_level": "NINGUNO",
@@ -1079,7 +1024,7 @@
       "actual": null,
       "forecast": null,
       "previous": "5.44|2.4",
-      "hours_from_now": -22.9,
+      "hours_from_now": -23,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1094,7 +1039,7 @@
       "actual": "-183.00B",
       "forecast": "-264.7B",
       "previous": "-404.1B",
-      "hours_from_now": -21.9,
+      "hours_from_now": -22,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1109,7 +1054,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -19.4,
+      "hours_from_now": -19.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1124,7 +1069,7 @@
       "actual": null,
       "forecast": null,
       "previous": "54.9",
-      "hours_from_now": -19.4,
+      "hours_from_now": -19.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1139,7 +1084,7 @@
       "actual": "0.6%",
       "forecast": "0.1%",
       "previous": "0.2%",
-      "hours_from_now": -9.9,
+      "hours_from_now": -10,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "TIER1_DATO",
       "lock_level": "NINGUNO",
@@ -1154,7 +1099,7 @@
       "actual": "0.7%",
       "forecast": "-0.3%",
       "previous": "0.8%",
-      "hours_from_now": -9.9,
+      "hours_from_now": -10,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1169,7 +1114,7 @@
       "actual": "-9.772B",
       "forecast": "-21.0B",
       "previous": "-22.3B",
-      "hours_from_now": -9.9,
+      "hours_from_now": -10,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1184,7 +1129,7 @@
       "actual": null,
       "forecast": "0.6%",
       "previous": "0.9%",
-      "hours_from_now": -9.9,
+      "hours_from_now": -10,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1199,7 +1144,7 @@
       "actual": null,
       "forecast": "-0.1%",
       "previous": "0.3%",
-      "hours_from_now": -9.9,
+      "hours_from_now": -10,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1214,7 +1159,7 @@
       "actual": null,
       "forecast": "0.0%",
       "previous": "0.7%",
-      "hours_from_now": -9.9,
+      "hours_from_now": -10,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1229,7 +1174,7 @@
       "actual": "-0.7%",
       "forecast": "-0.7%",
       "previous": "-0.7%",
-      "hours_from_now": -9.1,
+      "hours_from_now": -9.2,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1244,7 +1189,7 @@
       "actual": "0.2%",
       "forecast": "-0.2%",
       "previous": "1.2%",
-      "hours_from_now": -7.9,
+      "hours_from_now": -8,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1259,7 +1204,7 @@
       "actual": null,
       "forecast": null,
       "previous": "3.2%",
-      "hours_from_now": -7.4,
+      "hours_from_now": -7.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1274,7 +1219,7 @@
       "actual": null,
       "forecast": "5.6%",
       "previous": "5.6%",
-      "hours_from_now": -6.9,
+      "hours_from_now": -7,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1289,7 +1234,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -6.6,
+      "hours_from_now": -6.7,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1304,7 +1249,7 @@
       "actual": "9%",
       "forecast": "1.3%",
       "previous": "-4.1%",
-      "hours_from_now": -3.4,
+      "hours_from_now": -3.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1319,7 +1264,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -2.2,
+      "hours_from_now": -2.3,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1334,7 +1279,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -2.2,
+      "hours_from_now": -2.3,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1349,7 +1294,7 @@
       "actual": null,
       "forecast": null,
       "previous": "0.0%",
-      "hours_from_now": -1.4,
+      "hours_from_now": -1.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1364,7 +1309,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 2.1,
+      "hours_from_now": 2,
       "window_status": "NO_AMPLIAR",
       "lock_class": "DISCURSO",
       "lock_level": "NO_AMPLIAR",
@@ -1379,7 +1324,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 2.4,
+      "hours_from_now": 2.3,
       "window_status": null,
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1395,7 +1340,7 @@
         "event_title": "Will the U.S. invade Iran before 2027?",
         "question": "Will the U.S. invade Iran before 2027?",
         "prob": 2.3,
-        "d24h_pp": -0.7,
+        "d24h_pp": -0.65,
         "volume": 83562381.77,
         "liquidity": 381628.63,
         "end_date": "2027-01-01T04:59:00Z",
@@ -1433,7 +1378,7 @@
         "event_title": "Israel x Iran ceasefire continues through...?",
         "question": "Israel x Iran ceasefire continues through December 31?",
         "prob": 90.5,
-        "d24h_pp": 6.5,
+        "d24h_pp": 4,
         "volume": 68111667.45,
         "liquidity": 735510.73,
         "end_date": "2027-01-01T04:59:00Z",
@@ -1452,7 +1397,7 @@
         "event_title": "US announces end of Iranian blockade by...?",
         "question": "US announces end of Iranian blockade by December 31, 2026?",
         "prob": 4.85,
-        "d24h_pp": -0.3,
+        "d24h_pp": 0.65,
         "volume": 57580922.16,
         "liquidity": 542710.11,
         "end_date": "2027-01-01T04:59:00Z",
@@ -1575,7 +1520,7 @@
         "event_title": "Will Trump be impeached by...?",
         "question": "Will Trump be impeached by December 31, 2026?",
         "prob": 0.5,
-        "d24h_pp": 0,
+        "d24h_pp": -0.1,
         "volume": 1540587.69,
         "liquidity": 244379.45,
         "end_date": "2027-01-01T04:59:00Z",
@@ -1590,7 +1535,7 @@
         "event_title": "Government shutdown by...?",
         "question": "Government shutdown by December 12?",
         "prob": 6.3,
-        "d24h_pp": -1.7,
+        "d24h_pp": -2.7,
         "volume": 1024971.44,
         "liquidity": 162559.38,
         "end_date": "2026-12-13T04:59:00Z",
@@ -1671,7 +1616,7 @@
         "event_title": "China x Taiwan military clash before 2027?",
         "question": "China x Taiwan military clash before 2027?",
         "prob": 0.95,
-        "d24h_pp": 0.05,
+        "d24h_pp": 0,
         "volume": 3611697.11,
         "liquidity": 63931.61,
         "end_date": "2027-01-01T04:59:00Z",
@@ -1948,6 +1893,62 @@
     }
   },
   "items": [
+    {
+      "id": "b6f5eb2c7c3d3874648d93625560d47553635f9ccd0574dec551b92b8bb063dc",
+      "sha256": "b6f5eb2c7c3d3874648d93625560d47553635f9ccd0574dec551b92b8bb063dc",
+      "title": "The bi partisan battle for affordability will pay a generational dividend if you look in the right places",
+      "url": "",
+      "source": "InvestingLive",
+      "source_id": "investinglive",
+      "source_type": "agencia",
+      "published_at": "2026-12-11T16:55:05.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "463e636a6ed7f7e964cefba586ac3407946b501bfb3bd8a77f952ab5f8e14a5a",
+      "sha256": "463e636a6ed7f7e964cefba586ac3407946b501bfb3bd8a77f952ab5f8e14a5a",
+      "title": "French PM Lecornu: We have avoided, for now, risk of a financial crisis.",
+      "url": "https://t.me/FinancialJuice/152945",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-11T16:52:38.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
     {
       "id": "d680f63251102461f241ae1af19e6dfe87007d2826842b67a0429c1c2d0f374e",
       "sha256": "d680f63251102461f241ae1af19e6dfe87007d2826842b67a0429c1c2d0f374e",
@@ -10971,36 +10972,6 @@
       "z": null
     },
     {
-      "id": "c883966835674077d2936d9d8dfe3daf9679827c7fb66f074ac2dd0d82c88b4b",
-      "sha256": "c883966835674077d2936d9d8dfe3daf9679827c7fb66f074ac2dd0d82c88b4b",
-      "title": "Innovation in payments and finance",
-      "url": "https://www.bis.org/speeches/20261211-innovation-payments-and-finance",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-11T00:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "4b1a093f5ec9519495f93ff65ff7d89e90759f17410c652357d3908c1d903f1d",
       "sha256": "4b1a093f5ec9519495f93ff65ff7d89e90759f17410c652357d3908c1d903f1d",
       "title": "Launch of IPSA, Albania’s instant payments system",
@@ -11061,6 +11032,36 @@
       "sha256": "d6edf6b61a8065ea230f6746e0c3ce013c81cb5053261867afe2d5c07f0330fc",
       "title": "Closing remarks - “The quantum transition”",
       "url": "https://www.bis.org/speeches/20261211-closing-remarks-quantum-transition",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-11T00:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "c883966835674077d2936d9d8dfe3daf9679827c7fb66f074ac2dd0d82c88b4b",
+      "sha256": "c883966835674077d2936d9d8dfe3daf9679827c7fb66f074ac2dd0d82c88b4b",
+      "title": "Innovation in payments and finance",
+      "url": "https://www.bis.org/speeches/20261211-innovation-payments-and-finance",
       "source": "BIS",
       "source_id": "bis-speeches",
       "source_type": "oficial",
@@ -11754,10 +11755,10 @@
       "z": null
     },
     {
-      "id": "4e9965059012f473bace62782eeb9b088af37dc2528bcbf780a5e801fc3fa5c2",
-      "sha256": "4e9965059012f473bace62782eeb9b088af37dc2528bcbf780a5e801fc3fa5c2",
+      "id": "800cd98213b18fd919c2bca404167ba2addc629d353be6fac136507603aa49d9",
+      "sha256": "800cd98213b18fd919c2bca404167ba2addc629d353be6fac136507603aa49d9",
       "title": "Open an account with a second bank, Reserve Bank urges, amid surge in cyber attacks - Stuff",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSzJXVmw1WDd6U1dHWGtlOWFxeHF2VkhwMTYyQWtfalA3bDBWalFDc3NpYlFmeF9FLVV2clByWE1YYzlXLTBSQjNiWWYySnE1dWxhRHBfcWhOVDExenVzcHg4ZnFVbkhDN3A3TUZGZURQZ2MzQUxGemhTU1RhZ1R0Qy1UOTA2VTVsQkJDMHY3V0pic2NzTTZ4TzVtYV9uRmtrZTFpQV91QjlJZFB0MUZCTQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNW5hZHdaaUNxY1M0ZjdraGh5WjVwRlpZTnhlQmJ1YTNxcGUwbmFuV1lfbjFsSUxvSEhBVFlpaE9qY3NZXzhNd1V6UkhXNWxoMlNUZjd5WkNON3VldGVrOWROWndRa2xtSkMxcHVHX3g5THdYOEo2ZmdjMTJvWVhGZEEwb0ZfVjA3TjRyMmNhQTZvTzNRZmhpdmx0eEVWTXd3YktkdHFlUmJJOGd1Rnc?oc=5",
       "source": "Prensa NZ",
       "source_id": "nz-press",
       "source_type": "agencia",
@@ -28379,36 +28380,6 @@
       "z": null
     },
     {
-      "id": "b9bbc978dee11767c5ec17d230039962ef6e5a1793a3f933f3eec044d7798d0f",
-      "sha256": "b9bbc978dee11767c5ec17d230039962ef6e5a1793a3f933f3eec044d7798d0f",
-      "title": "Credit (and equity) where it’s due? The evolving financing landscape for Irish businesses",
-      "url": "https://www.bis.org/speeches/20261210-credit-and-equity-where-its-due-evolving-financing-landscape-irish-businesses",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-10T00:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "4b7f5904ece1dd921e12dd5f31f9c14e6178b6fef3fcd8ba80d3c8b3b8c23348",
       "sha256": "4b7f5904ece1dd921e12dd5f31f9c14e6178b6fef3fcd8ba80d3c8b3b8c23348",
       "title": "Can central banks say too much?",
@@ -28747,6 +28718,36 @@
       "sha256": "a1779c9e812927d179cee3c536ec9b42f81b88c8fa25e9bf7d0db0137113ade9",
       "title": "Artificial Intelligence - opportunity, trust and digital sovereignty",
       "url": "https://www.bis.org/speeches/20261210-artificial-intelligence-opportunity-trust-and-digital-sovereignty",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "b9bbc978dee11767c5ec17d230039962ef6e5a1793a3f933f3eec044d7798d0f",
+      "sha256": "b9bbc978dee11767c5ec17d230039962ef6e5a1793a3f933f3eec044d7798d0f",
+      "title": "Credit (and equity) where it’s due? The evolving financing landscape for Irish businesses",
+      "url": "https://www.bis.org/speeches/20261210-credit-and-equity-where-its-due-evolving-financing-landscape-irish-businesses",
       "source": "BIS",
       "source_id": "bis-speeches",
       "source_type": "oficial",
@@ -53403,9 +53404,9 @@
       "z": null
     },
     {
-      "id": "e783cdbc10e08fc481925526a519e52de3f7614a9b054a48d5618d0efc311a2d",
-      "sha256": "e783cdbc10e08fc481925526a519e52de3f7614a9b054a48d5618d0efc311a2d",
-      "title": "Australia in Grip of Stagflation-Like Forces, Testing RBA Policy - Bloomberg",
+      "id": "a687b6c528888aa4703fde74bb08e3d0bb8df32820ed51fce0af5bd3de0863da",
+      "sha256": "a687b6c528888aa4703fde74bb08e3d0bb8df32820ed51fce0af5bd3de0863da",
+      "title": "Australia in Grip of Stagflation-Like Forces, Testing RBA Policy - Bloomberg.com",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORktoenMtekJZQW5ndWFPYVZxdzQ4UjIyVzBZb1ZPZ01fSi02d2p1V2xocGEwWmVQOXppRTlhemFPRDlaNHRfRXF4REUtWld3NlNKa2I3OGZNY2Q2d3NCcnR0d1RDV1FwQzlNS3ZVWFJNeWZsdFI2QnZhbUJmdmhaVll4ZzU2OEZKNm4zRWo3U0oxS21kMFY3YkJFYXlvWU1ZNFRaSXRWdHVHX0JKd1BDcmRYVEg?oc=5",
       "source": "Prensa AU",
       "source_id": "au-press",
@@ -53433,9 +53434,9 @@
       "z": null
     },
     {
-      "id": "a687b6c528888aa4703fde74bb08e3d0bb8df32820ed51fce0af5bd3de0863da",
-      "sha256": "a687b6c528888aa4703fde74bb08e3d0bb8df32820ed51fce0af5bd3de0863da",
-      "title": "Australia in Grip of Stagflation-Like Forces, Testing RBA Policy - Bloomberg.com",
+      "id": "e783cdbc10e08fc481925526a519e52de3f7614a9b054a48d5618d0efc311a2d",
+      "sha256": "e783cdbc10e08fc481925526a519e52de3f7614a9b054a48d5618d0efc311a2d",
+      "title": "Australia in Grip of Stagflation-Like Forces, Testing RBA Policy - Bloomberg",
       "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORktoenMtekJZQW5ndWFPYVZxdzQ4UjIyVzBZb1ZPZ01fSi02d2p1V2xocGEwWmVQOXppRTlhemFPRDlaNHRfRXF4REUtWld3NlNKa2I3OGZNY2Q2d3NCcnR0d1RDV1FwQzlNS3ZVWFJNeWZsdFI2QnZhbUJmdmhaVll4ZzU2OEZKNm4zRWo3U0oxS21kMFY3YkJFYXlvWU1ZNFRaSXRWdHVHX0JKd1BDcmRYVEg?oc=5",
       "source": "Prensa AU",
       "source_id": "au-press",
@@ -55105,92 +55106,6 @@
       "z": null
     },
     {
-      "id": "fd1389ea116690bee504d4d86a7c7db9176339e1ceae9d8707827dabbd71621d",
-      "sha256": "fd1389ea116690bee504d4d86a7c7db9176339e1ceae9d8707827dabbd71621d",
-      "title": "ByteDance CEO Takes Direct Control of AI Division Amid Push to Catch Up With Rivals - The Information",
-      "url": "https://t.me/FinancialJuice/152208",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-08T16:54:47.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "c56b6383f23ea950711160d8e311b37cf178b2509c5525bbe8492c35646e0819",
-      "sha256": "c56b6383f23ea950711160d8e311b37cf178b2509c5525bbe8492c35646e0819",
-      "title": "ByteDance CEO takes direct control of AI division - The Information.",
-      "url": "https://t.me/FinancialJuice/152207",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-08T16:54:33.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "3d13dafeb76029a5a8a971a07ce5f256cf92b9cb339c4411062ed7849fe80b54",
-      "sha256": "3d13dafeb76029a5a8a971a07ce5f256cf92b9cb339c4411062ed7849fe80b54",
-      "title": "Bank of Canada and RBNZ Set Policy Calls for Fed Day: Implications for Invesco CurrencyShares Canadian Dollar Trust (NYSEARCA:FXC) - kalkine.ca",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNRElVSUtGRGFaTFN4a1Q1MEh4S2NjZndnZmUzdnNKdzBESlhMVlpkeHcwSk1UZGZnY3pCZG9vY2pYU0t3VTVIWF83T1FMWkZreHo1bTgyVHplNFRfdHBURU5sc3lrN2dPdlloclVzLWd1ZzhOX2NBbWFLc0ZpUV9tSG1VNVFVUXRMS0dNVXZyeUloRF85SlFudjNqVkd1ZnUzeUhhQndIUFk1TVFfdlBiVFZUMzluR190YThza2RhSXF2N2lYWDZZRl9HajRQV3F6Q3I0N3FYVE1OcHY4WlVIRWp0akpkNHVCbWtkYWc0YmlmMzFnbDBV?oc=5",
-      "source": "Prensa NZ",
-      "source_id": "nz-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-08T16:54:00.000Z",
-      "currencies": [
-        "USD",
-        "CAD",
-        "NZD"
-      ],
-      "divisas": [
-        "USD",
-        "CAD",
-        "NZD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "f8bde8c943ca5a8bebf17be754062230f954b8d7cffc4afff5fa49d6aa1abcd7",
       "sha256": "f8bde8c943ca5a8bebf17be754062230f954b8d7cffc4afff5fa49d6aa1abcd7",
       "title": "U.S. import prices up 1.1 percent in October, same as September, 2026 - Bureau of Labor Statistics (.gov)",
@@ -55687,62 +55602,6 @@
       "z": null
     },
     {
-      "id": "e16441f02d677e778d2a5017067e92f487f24685d0b1a3fdfd074e582d297091",
-      "sha256": "e16441f02d677e778d2a5017067e92f487f24685d0b1a3fdfd074e582d297091",
-      "title": "MSMEs as catalysts for building a resilient and inclusive economy",
-      "url": "https://www.bis.org/speeches/20261208-msmes-catalysts-building-resilient-and-inclusive-economy",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-08T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "1866b7bf3613cc7f02c162944fd3719833f818c0f1823c24c78f733a5aad9761",
-      "sha256": "1866b7bf3613cc7f02c162944fd3719833f818c0f1823c24c78f733a5aad9761",
-      "title": "Supervision and regulation",
-      "url": "https://www.bis.org/speeches/20261208-supervision-and-regulation",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-08T00:00:00.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "98db9ff444916ffed2c0c7397c44e33f6cd97f3edb6fbf275684bcd5e61c92fd",
       "sha256": "98db9ff444916ffed2c0c7397c44e33f6cd97f3edb6fbf275684bcd5e61c92fd",
       "title": "Sparks catching and damp squibs - where could we be really wrong?",
@@ -55888,6 +55747,62 @@
       "published_at": "2026-12-08T00:00:00.000Z",
       "currencies": [],
       "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "e16441f02d677e778d2a5017067e92f487f24685d0b1a3fdfd074e582d297091",
+      "sha256": "e16441f02d677e778d2a5017067e92f487f24685d0b1a3fdfd074e582d297091",
+      "title": "MSMEs as catalysts for building a resilient and inclusive economy",
+      "url": "https://www.bis.org/speeches/20261208-msmes-catalysts-building-resilient-and-inclusive-economy",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-08T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "1866b7bf3613cc7f02c162944fd3719833f818c0f1823c24c78f733a5aad9761",
+      "sha256": "1866b7bf3613cc7f02c162944fd3719833f818c0f1823c24c78f733a5aad9761",
+      "title": "Supervision and regulation",
+      "url": "https://www.bis.org/speeches/20261208-supervision-and-regulation",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-08T00:00:00.000Z",
+      "currencies": [
+        "USD"
+      ],
+      "divisas": [
+        "USD"
+      ],
       "category": "BC",
       "categories": [
         "BC"
@@ -58756,63 +58671,6 @@
       "z": null
     },
     {
-      "id": "f19a6f8de416a76b58d9355ba6e5029261facf5b93b3bbe41a28730bea176746",
-      "sha256": "f19a6f8de416a76b58d9355ba6e5029261facf5b93b3bbe41a28730bea176746",
-      "title": "Government securities market: deepening liquidity, broadening participation and strengthening resilience - the expanding role of primary dealers",
-      "url": "https://www.bis.org/speeches/20261203-government-securities-market-deepening-liquidity-broadening-participation-and-strengthening-resilience-expanding-role",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-03T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC",
-        "Riesgo_Sistemico"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "3ed8e719a8853461624006b6792ad6a600372460c210c51162aabe8da96922ee",
-      "sha256": "3ed8e719a8853461624006b6792ad6a600372460c210c51162aabe8da96922ee",
-      "title": "The economic mixdown",
-      "url": "https://www.bis.org/speeches/20261203-economic-mixdown",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-03T00:00:00.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "cd2b83e972b43dcaa1df7825497a54248409afa0a494d7cc222db839781327ad",
       "sha256": "cd2b83e972b43dcaa1df7825497a54248409afa0a494d7cc222db839781327ad",
       "title": "Modernizing banking supervision - a shared agenda for the Americas",
@@ -59059,6 +58917,63 @@
       "legacy_category": "otro",
       "ficha_v6": "A1 / B2",
       "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "f19a6f8de416a76b58d9355ba6e5029261facf5b93b3bbe41a28730bea176746",
+      "sha256": "f19a6f8de416a76b58d9355ba6e5029261facf5b93b3bbe41a28730bea176746",
+      "title": "Government securities market: deepening liquidity, broadening participation and strengthening resilience - the expanding role of primary dealers",
+      "url": "https://www.bis.org/speeches/20261203-government-securities-market-deepening-liquidity-broadening-participation-and-strengthening-resilience-expanding-role",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-03T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Riesgo_Sistemico"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "3ed8e719a8853461624006b6792ad6a600372460c210c51162aabe8da96922ee",
+      "sha256": "3ed8e719a8853461624006b6792ad6a600372460c210c51162aabe8da96922ee",
+      "title": "The economic mixdown",
+      "url": "https://www.bis.org/speeches/20261203-economic-mixdown",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-03T00:00:00.000Z",
+      "currencies": [
+        "USD"
+      ],
+      "divisas": [
+        "USD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 2,
       "actual": null,
@@ -64199,36 +64114,6 @@
       "z": null
     },
     {
-      "id": "3a5cf512c15b99f02694a9f1538cf2cd2070de57280916808f5b260f438ce425",
-      "sha256": "3a5cf512c15b99f02694a9f1538cf2cd2070de57280916808f5b260f438ce425",
-      "title": "Europe and China - a changing relationship in a changing world",
-      "url": "https://www.bis.org/speeches/20261126-europe-and-china-changing-relationship-changing-world",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-11-26T00:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "ccebd19cf76f5344978eb18df04a802a2db7fd51536724321a99b7167d4fd3ac",
       "sha256": "ccebd19cf76f5344978eb18df04a802a2db7fd51536724321a99b7167d4fd3ac",
       "title": "The Bank of Japan's Semiannual Report on Currency and Monetary Control",
@@ -64512,6 +64397,36 @@
       "mmt_lens": "INFLATION_PRINT",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "3a5cf512c15b99f02694a9f1538cf2cd2070de57280916808f5b260f438ce425",
+      "sha256": "3a5cf512c15b99f02694a9f1538cf2cd2070de57280916808f5b260f438ce425",
+      "title": "Europe and China - a changing relationship in a changing world",
+      "url": "https://www.bis.org/speeches/20261126-europe-and-china-changing-relationship-changing-world",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-11-26T00:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
       "actual": null,
       "forecast": null,
       "previous": null,
