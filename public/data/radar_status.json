@@ -1,14 +1,14 @@
 {
   "schema": "radar-status/v1",
-  "last_check_at": "2026-12-11T11:56:36.602Z",
-  "feed_generated_at": "2026-12-11T11:56:36.504Z",
+  "last_check_at": "2026-12-11T12:01:43.643Z",
+  "feed_generated_at": "2026-12-11T12:01:43.538Z",
   "wrote_full_feed": true,
   "new_items": 2,
   "sources": {
-    "ok": 32,
+    "ok": 31,
     "cached": 0,
     "empty": 1,
-    "error": 2,
+    "error": 3,
     "total": 35
   },
   "failing_sources": [
@@ -17,21 +17,28 @@
       "status": "error",
       "last_error": "HTTP 403",
       "last_success_at": "2026-12-03T16:27:16.889Z",
-      "consecutive_failures": 2571
+      "consecutive_failures": 2572
     },
     {
       "id": "rbnz",
       "status": "error",
       "last_error": "HTTP 403",
       "last_success_at": "2026-12-11T00:31:44.978Z",
-      "consecutive_failures": 160
+      "consecutive_failures": 161
     },
     {
       "id": "snb-bills",
       "status": "empty_feed",
       "last_error": "HTTP 200 con 0 titulares extraídos",
       "last_success_at": "2026-11-13T16:57:08.173Z",
-      "consecutive_failures": 8185
+      "consecutive_failures": 8186
+    },
+    {
+      "id": "eurostat",
+      "status": "error",
+      "last_error": "HTTP 429",
+      "last_success_at": "2026-12-11T11:56:31.137Z",
+      "consecutive_failures": 1
     }
   ],
   "calendar_events": 97,
