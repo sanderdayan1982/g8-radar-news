@@ -3,7 +3,7 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-11T06:59:03.829Z",
+  "generated_at": "2026-12-11T07:00:10.246Z",
   "health": {
     "sources_active": 32,
     "sources_live": 32,
@@ -59,8 +59,8 @@
       "count_72h": 60,
       "count_official_45d": 12,
       "last_item_at": "2026-12-11T03:45:05.000Z",
-      "hours_since_last": 3.2,
-      "hours_since_last_business": 3.2,
+      "hours_since_last": 3.3,
+      "hours_since_last_business": 3.3,
       "silence": false
     },
     "AUD": {
@@ -240,17 +240,9 @@
     },
     {
       "currency": "GBP",
-      "risk_level": "ALTO",
-      "lock_level": "TIER1",
-      "lock_events": [
-        {
-          "lock_class": "TIER1_DATO",
-          "title": "GDP m/m",
-          "time": "2026-12-11T07:00:00.000Z",
-          "hours_until": 0,
-          "retirar_limitadas": false
-        }
-      ],
+      "risk_level": "BAJO",
+      "lock_level": "NINGUNO",
+      "lock_events": [],
       "retirar_limitadas": false,
       "silence": false,
       "polymarket": [
@@ -281,9 +273,7 @@
         }
       ],
       "ea4_24h": false,
-      "reasons": [
-        "dato de primer nivel en 24 h"
-      ]
+      "reasons": []
     },
     {
       "currency": "JPY",
@@ -617,14 +607,13 @@
     },
     {
       "pair": "GBPUSD",
-      "risk_level": "ALTO",
-      "lock_level": "TIER1",
+      "risk_level": "MEDIO",
+      "lock_level": "NO_AMPLIAR",
       "legs": {
         "base": "GBP",
         "quote": "USD"
       },
       "reasons": [
-        "dato de primer nivel en 24 h",
         "geopolítica WASHINGTON 5 pp",
         "discurso"
       ]
@@ -697,15 +686,13 @@
     },
     {
       "pair": "EURGBP",
-      "risk_level": "ALTO",
-      "lock_level": "TIER1",
+      "risk_level": "BAJO",
+      "lock_level": "NINGUNO",
       "legs": {
         "base": "EUR",
         "quote": "GBP"
       },
-      "reasons": [
-        "dato de primer nivel en 24 h"
-      ]
+      "reasons": []
     },
     {
       "pair": "EURJPY",
@@ -761,64 +748,55 @@
     },
     {
       "pair": "GBPJPY",
-      "risk_level": "ALTO",
-      "lock_level": "TIER1",
+      "risk_level": "BAJO",
+      "lock_level": "NINGUNO",
       "legs": {
         "base": "GBP",
         "quote": "JPY"
       },
-      "reasons": [
-        "dato de primer nivel en 24 h"
-      ]
+      "reasons": []
     },
     {
       "pair": "GBPCHF",
       "risk_level": "ALTO",
-      "lock_level": "TIER1",
+      "lock_level": "NINGUNO",
       "legs": {
         "base": "GBP",
         "quote": "CHF"
       },
       "reasons": [
-        "dato de primer nivel en 24 h",
         "intervención en 24 h"
       ]
     },
     {
       "pair": "GBPCAD",
-      "risk_level": "ALTO",
-      "lock_level": "TIER1",
+      "risk_level": "BAJO",
+      "lock_level": "NINGUNO",
       "legs": {
         "base": "GBP",
         "quote": "CAD"
       },
-      "reasons": [
-        "dato de primer nivel en 24 h"
-      ]
+      "reasons": []
     },
     {
       "pair": "GBPAUD",
-      "risk_level": "ALTO",
-      "lock_level": "TIER1",
+      "risk_level": "BAJO",
+      "lock_level": "NINGUNO",
       "legs": {
         "base": "GBP",
         "quote": "AUD"
       },
-      "reasons": [
-        "dato de primer nivel en 24 h"
-      ]
+      "reasons": []
     },
     {
       "pair": "GBPNZD",
-      "risk_level": "ALTO",
-      "lock_level": "TIER1",
+      "risk_level": "BAJO",
+      "lock_level": "NINGUNO",
       "legs": {
         "base": "GBP",
         "quote": "NZD"
       },
-      "reasons": [
-        "dato de primer nivel en 24 h"
-      ]
+      "reasons": []
     },
     {
       "pair": "AUDJPY",
@@ -944,21 +922,6 @@
   ],
   "agenda_window": [
     {
-      "id": "0267bd380bc4e205",
-      "currency": "EUR",
-      "title": "German Trade Balance",
-      "event_at": "2026-12-09T07:00:00.000Z",
-      "impact": "Low",
-      "actual": "11.9B",
-      "forecast": "16.7B",
-      "previous": "15.6B",
-      "hours_from_now": -48,
-      "window_status": null,
-      "lock_class": null,
-      "lock_level": "NINGUNO",
-      "retirar_limitadas": false
-    },
-    {
       "id": "b519bdeae7e6b219",
       "currency": "USD",
       "title": "Existing Home Sales",
@@ -1058,7 +1021,7 @@
       "forecast": "-0.5%",
       "previous": "-0.5%",
       "hours_from_now": -24,
-      "window_status": "✓ POST-EVENTO",
+      "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
       "retirar_limitadas": false
@@ -1117,7 +1080,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -20.7,
+      "hours_from_now": -20.8,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1283,9 +1246,9 @@
       "forecast": "0.1%",
       "previous": "0.2%",
       "hours_from_now": 0,
-      "window_status": "TIER1",
+      "window_status": "✓ POST-EVENTO",
       "lock_class": "TIER1_DATO",
-      "lock_level": "TIER1",
+      "lock_level": "NINGUNO",
       "retirar_limitadas": false
     },
     {
@@ -1298,7 +1261,7 @@
       "forecast": "-0.3%",
       "previous": "0.8%",
       "hours_from_now": 0,
-      "window_status": null,
+      "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
       "retirar_limitadas": false
@@ -1313,7 +1276,7 @@
       "forecast": "-21.0B",
       "previous": "-22.3B",
       "hours_from_now": 0,
-      "window_status": null,
+      "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
       "retirar_limitadas": false
@@ -1328,7 +1291,7 @@
       "forecast": "0.6%",
       "previous": "0.9%",
       "hours_from_now": 0,
-      "window_status": null,
+      "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
       "retirar_limitadas": false
@@ -1343,7 +1306,7 @@
       "forecast": "-0.1%",
       "previous": "0.3%",
       "hours_from_now": 0,
-      "window_status": null,
+      "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
       "retirar_limitadas": false
@@ -1358,7 +1321,7 @@
       "forecast": "0.0%",
       "previous": "0.7%",
       "hours_from_now": 0,
-      "window_status": null,
+      "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
       "retirar_limitadas": false
@@ -1372,7 +1335,7 @@
       "actual": null,
       "forecast": "-0.7%",
       "previous": "-0.7%",
-      "hours_from_now": 0.8,
+      "hours_from_now": 0.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1432,7 +1395,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 3.3,
+      "hours_from_now": 3.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1522,7 +1485,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 12.3,
+      "hours_from_now": 12.2,
       "window_status": null,
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -5284,10 +5247,10 @@
       "z": null
     },
     {
-      "id": "800cd98213b18fd919c2bca404167ba2addc629d353be6fac136507603aa49d9",
-      "sha256": "800cd98213b18fd919c2bca404167ba2addc629d353be6fac136507603aa49d9",
+      "id": "4e9965059012f473bace62782eeb9b088af37dc2528bcbf780a5e801fc3fa5c2",
+      "sha256": "4e9965059012f473bace62782eeb9b088af37dc2528bcbf780a5e801fc3fa5c2",
       "title": "Open an account with a second bank, Reserve Bank urges, amid surge in cyber attacks - Stuff",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNW5hZHdaaUNxY1M0ZjdraGh5WjVwRlpZTnhlQmJ1YTNxcGUwbmFuV1lfbjFsSUxvSEhBVFlpaE9qY3NZXzhNd1V6UkhXNWxoMlNUZjd5WkNON3VldGVrOWROWndRa2xtSkMxcHVHX3g5THdYOEo2ZmdjMTJvWVhGZEEwb0ZfVjA3TjRyMmNhQTZvTzNRZmhpdmx0eEVWTXd3YktkdHFlUmJJOGd1Rnc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSzJXVmw1WDd6U1dHWGtlOWFxeHF2VkhwMTYyQWtfalA3bDBWalFDc3NpYlFmeF9FLVV2clByWE1YYzlXLTBSQjNiWWYySnE1dWxhRHBfcWhOVDExenVzcHg4ZnFVbkhDN3A3TUZGZURQZ2MzQUxGemhTU1RhZ1R0Qy1UOTA2VTVsQkJDMHY3V0pic2NzTTZ4TzVtYV9uRmtrZTFpQV91QjlJZFB0MUZCTQ?oc=5",
       "source": "Prensa NZ",
       "source_id": "nz-press",
       "source_type": "agencia",
@@ -58766,10 +58729,10 @@
       "z": null
     },
     {
-      "id": "0e793c4a20dd82d2eec7fc77c8b9a2478dd635cf19c839ed1f8520c48a8248af",
-      "sha256": "0e793c4a20dd82d2eec7fc77c8b9a2478dd635cf19c839ed1f8520c48a8248af",
+      "id": "8894491e7b8bbf81ebdf5ad9b8bd53783f5dba9ff0f69f06d24d577b9f514ed0",
+      "sha256": "8894491e7b8bbf81ebdf5ad9b8bd53783f5dba9ff0f69f06d24d577b9f514ed0",
       "title": "Gross domestic product (GDP) and main components (output, expenditure and income) - annual data - European Commission",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMXVYYmZ6RjIwWjhla3lIUWVFUkp0MmZEc0tZTzg2YU5YbldPUnAyXy1JSFlnRnlwODNuR2lWc05JMjJQcnNDNHQ2TDZtTHA2djdfUVIzeXMtNHJOREpxTGptUXlCeFFJYjhVMDBaSzhDQUlKM0dJb2tQVkJ5WE1OUGNEUDRZbl9XV3FNRDZKR1ZKR0xBd3c?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMllVclRQMnFrNDBXaGZQSkdNR2I1UGZIRlQyb0h0ZlprdXJKSnJaX2lGTTBWcG9HRkFpZk1iWUp2WHNLYndpeXhuRzczREJaa3pqazhlRk1uNGltVm9qcWpna0RrR01pOThOS1VvS1Faa2hkSE54ZFlkZy1sN1lZWDYwMExtb3dlOHE0aVNrcWNnanc?oc=5",
       "source": "Eurostat",
       "source_id": "eurostat",
       "source_type": "oficial",
@@ -58815,36 +58778,6 @@
         "Inflacion_Empleo"
       ],
       "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "e78ce52a4f290f74d7631313ab9c1eb0ba82f3bdc5d321427e03752aca0a53d0",
-      "sha256": "e78ce52a4f290f74d7631313ab9c1eb0ba82f3bdc5d321427e03752aca0a53d0",
-      "title": "[nama_10_gdp] Gross domestic product (GDP) and main components (output, expenditure and income) - annual data - European Commission",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVHl2VUFVNzhjbkt0M2F0aDZRUEt0Z0t5d3dYc0x5ekY0RnI2aXhIbWZCanV6SF9VQVNzMmYyUGR6UHNnWHowUXBtcTRNcVU5bWpGQVhPbmo3WXMwZXN5eW0wcmFBUDBIZFRnYU5FMG96MWxnTEpiNFdlN3FjZXB3Sk1QaTM1TWtubDFlVHp3SmFkSWM?oc=5",
-      "source": "Eurostat",
-      "source_id": "eurostat",
-      "source_type": "oficial",
-      "published_at": "2026-12-02T08:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "Inflacion_Empleo",
-      "categories": [
-        "Inflacion_Empleo"
-      ],
-      "legacy_category": "dato_macro",
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "USUARIO_MONEDA",
@@ -59074,6 +59007,36 @@
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "e78ce52a4f290f74d7631313ab9c1eb0ba82f3bdc5d321427e03752aca0a53d0",
+      "sha256": "e78ce52a4f290f74d7631313ab9c1eb0ba82f3bdc5d321427e03752aca0a53d0",
+      "title": "[nama_10_gdp] Gross domestic product (GDP) and main components (output, expenditure and income) - annual data - European Commission",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVHl2VUFVNzhjbkt0M2F0aDZRUEt0Z0t5d3dYc0x5ekY0RnI2aXhIbWZCanV6SF9VQVNzMmYyUGR6UHNnWHowUXBtcTRNcVU5bWpGQVhPbmo3WXMwZXN5eW0wcmFBUDBIZFRnYU5FMG96MWxnTEpiNFdlN3FjZXB3Sk1QaTM1TWtubDFlVHp3SmFkSWM?oc=5",
+      "source": "Eurostat",
+      "source_id": "eurostat",
+      "source_type": "oficial",
+      "published_at": "2026-12-02T08:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "dato_macro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "USUARIO_MONEDA",
       "impact": 2,
       "actual": null,
       "forecast": null,
