@@ -3,13 +3,13 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-11T12:06:50.133Z",
+  "generated_at": "2026-12-11T12:07:40.298Z",
   "health": {
-    "sources_active": 32,
-    "sources_live": 32,
+    "sources_active": 31,
+    "sources_live": 31,
     "sources_cached": 0,
     "sources_total": 35,
-    "sources_empty": 1,
+    "sources_empty": 2,
     "sources_error": 2,
     "agenda_events_count": 97,
     "status": "DEGRADED"
@@ -43,8 +43,8 @@
       "count_72h": 83,
       "count_official_45d": 133,
       "last_item_at": "2026-12-11T11:10:16.000Z",
-      "hours_since_last": 0.9,
-      "hours_since_last_business": 0.9,
+      "hours_since_last": 1,
+      "hours_since_last_business": 1,
       "silence": false
     },
     "CHF": {
@@ -75,16 +75,16 @@
       "count_72h": 348,
       "count_official_45d": 92,
       "last_item_at": "2026-12-11T10:58:13.000Z",
-      "hours_since_last": 1.1,
-      "hours_since_last_business": 1.1,
+      "hours_since_last": 1.2,
+      "hours_since_last_business": 1.2,
       "silence": false
     },
     "XAU": {
       "count_72h": 13,
       "count_official_45d": 4,
       "last_item_at": "2026-12-11T09:10:22.000Z",
-      "hours_since_last": 2.9,
-      "hours_since_last_business": 2.9
+      "hours_since_last": 3,
+      "hours_since_last_business": 3
     }
   },
   "risk_map": [
@@ -1125,7 +1125,7 @@
       "actual": "-183.00B",
       "forecast": "-264.7B",
       "previous": "-404.1B",
-      "hours_from_now": -17.1,
+      "hours_from_now": -17.2,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1350,7 +1350,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 2.6,
+      "hours_from_now": 2.5,
       "window_status": null,
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1365,7 +1365,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 2.6,
+      "hours_from_now": 2.5,
       "window_status": null,
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -7377,6 +7377,36 @@
       "z": null
     },
     {
+      "id": "c883966835674077d2936d9d8dfe3daf9679827c7fb66f074ac2dd0d82c88b4b",
+      "sha256": "c883966835674077d2936d9d8dfe3daf9679827c7fb66f074ac2dd0d82c88b4b",
+      "title": "Innovation in payments and finance",
+      "url": "https://www.bis.org/speeches/20261211-innovation-payments-and-finance",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-11T00:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "4b1a093f5ec9519495f93ff65ff7d89e90759f17410c652357d3908c1d903f1d",
       "sha256": "4b1a093f5ec9519495f93ff65ff7d89e90759f17410c652357d3908c1d903f1d",
       "title": "Launch of IPSA, Albania’s instant payments system",
@@ -7437,36 +7467,6 @@
       "sha256": "d6edf6b61a8065ea230f6746e0c3ce013c81cb5053261867afe2d5c07f0330fc",
       "title": "Closing remarks - “The quantum transition”",
       "url": "https://www.bis.org/speeches/20261211-closing-remarks-quantum-transition",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-11T00:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "c883966835674077d2936d9d8dfe3daf9679827c7fb66f074ac2dd0d82c88b4b",
-      "sha256": "c883966835674077d2936d9d8dfe3daf9679827c7fb66f074ac2dd0d82c88b4b",
-      "title": "Innovation in payments and finance",
-      "url": "https://www.bis.org/speeches/20261211-innovation-payments-and-finance",
       "source": "BIS",
       "source_id": "bis-speeches",
       "source_type": "oficial",
@@ -24752,6 +24752,62 @@
       "z": null
     },
     {
+      "id": "f7ce2c8abafdc682be4489bb5b4344ed3ef28f19091f620758751aa08385b525",
+      "sha256": "f7ce2c8abafdc682be4489bb5b4344ed3ef28f19091f620758751aa08385b525",
+      "title": "Opening remarks - Inaugural Macro-Finance Conference",
+      "url": "https://www.bis.org/speeches/20261210-opening-remarks-inaugural-macro-finance-conference",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "a1779c9e812927d179cee3c536ec9b42f81b88c8fa25e9bf7d0db0137113ade9",
+      "sha256": "a1779c9e812927d179cee3c536ec9b42f81b88c8fa25e9bf7d0db0137113ade9",
+      "title": "Artificial Intelligence - opportunity, trust and digital sovereignty",
+      "url": "https://www.bis.org/speeches/20261210-artificial-intelligence-opportunity-trust-and-digital-sovereignty",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "b9bbc978dee11767c5ec17d230039962ef6e5a1793a3f933f3eec044d7798d0f",
       "sha256": "b9bbc978dee11767c5ec17d230039962ef6e5a1793a3f933f3eec044d7798d0f",
       "title": "Credit (and equity) where it’s due? The evolving financing landscape for Irish businesses",
@@ -25082,62 +25138,6 @@
       "ficha_v6": "A1 / B2",
       "mmt_lens": "REPRICING_MONETARIO",
       "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "f7ce2c8abafdc682be4489bb5b4344ed3ef28f19091f620758751aa08385b525",
-      "sha256": "f7ce2c8abafdc682be4489bb5b4344ed3ef28f19091f620758751aa08385b525",
-      "title": "Opening remarks - Inaugural Macro-Finance Conference",
-      "url": "https://www.bis.org/speeches/20261210-opening-remarks-inaugural-macro-finance-conference",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-10T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "a1779c9e812927d179cee3c536ec9b42f81b88c8fa25e9bf7d0db0137113ade9",
-      "sha256": "a1779c9e812927d179cee3c536ec9b42f81b88c8fa25e9bf7d0db0137113ade9",
-      "title": "Artificial Intelligence - opportunity, trust and digital sovereignty",
-      "url": "https://www.bis.org/speeches/20261210-artificial-intelligence-opportunity-trust-and-digital-sovereignty",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-10T00:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "USUARIO_MONEDA",
       "impact": 2,
       "actual": null,
       "forecast": null,
@@ -55249,6 +55249,58 @@
       "z": null
     },
     {
+      "id": "eee391e37f276a8d11122f8cf492f885d39afd4a81ef8331733e059fa131d90f",
+      "sha256": "eee391e37f276a8d11122f8cf492f885d39afd4a81ef8331733e059fa131d90f",
+      "title": "Global financial imbalances - looking back, taking stock, and priorities ahead",
+      "url": "https://www.bis.org/speeches/20261208-global-financial-imbalances-looking-back-taking-stock-and-priorities-ahead",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-08T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "e16441f02d677e778d2a5017067e92f487f24685d0b1a3fdfd074e582d297091",
+      "sha256": "e16441f02d677e778d2a5017067e92f487f24685d0b1a3fdfd074e582d297091",
+      "title": "MSMEs as catalysts for building a resilient and inclusive economy",
+      "url": "https://www.bis.org/speeches/20261208-msmes-catalysts-building-resilient-and-inclusive-economy",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-08T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "1866b7bf3613cc7f02c162944fd3719833f818c0f1823c24c78f733a5aad9761",
       "sha256": "1866b7bf3613cc7f02c162944fd3719833f818c0f1823c24c78f733a5aad9761",
       "title": "Supervision and regulation",
@@ -55405,58 +55457,6 @@
       "legacy_category": "otro",
       "ficha_v6": "A1 / B2",
       "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "eee391e37f276a8d11122f8cf492f885d39afd4a81ef8331733e059fa131d90f",
-      "sha256": "eee391e37f276a8d11122f8cf492f885d39afd4a81ef8331733e059fa131d90f",
-      "title": "Global financial imbalances - looking back, taking stock, and priorities ahead",
-      "url": "https://www.bis.org/speeches/20261208-global-financial-imbalances-looking-back-taking-stock-and-priorities-ahead",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-08T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "e16441f02d677e778d2a5017067e92f487f24685d0b1a3fdfd074e582d297091",
-      "sha256": "e16441f02d677e778d2a5017067e92f487f24685d0b1a3fdfd074e582d297091",
-      "title": "MSMEs as catalysts for building a resilient and inclusive economy",
-      "url": "https://www.bis.org/speeches/20261208-msmes-catalysts-building-resilient-and-inclusive-economy",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-08T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 2,
       "actual": null,
@@ -58318,6 +58318,59 @@
       "z": null
     },
     {
+      "id": "277e4bda09bf8a241bab821b72126c0e655bd46d50dd1be3e48a2bfcdd5c36c9",
+      "sha256": "277e4bda09bf8a241bab821b72126c0e655bd46d50dd1be3e48a2bfcdd5c36c9",
+      "title": "Resilience in an age of shocks - lessons from central and eastern Europe",
+      "url": "https://www.bis.org/speeches/20261203-resilience-age-shocks-lessons-central-and-eastern-europe",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-03T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "f19a6f8de416a76b58d9355ba6e5029261facf5b93b3bbe41a28730bea176746",
+      "sha256": "f19a6f8de416a76b58d9355ba6e5029261facf5b93b3bbe41a28730bea176746",
+      "title": "Government securities market: deepening liquidity, broadening participation and strengthening resilience - the expanding role of primary dealers",
+      "url": "https://www.bis.org/speeches/20261203-government-securities-market-deepening-liquidity-broadening-participation-and-strengthening-resilience-expanding-role",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-03T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Riesgo_Sistemico"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "3ed8e719a8853461624006b6792ad6a600372460c210c51162aabe8da96922ee",
       "sha256": "3ed8e719a8853461624006b6792ad6a600372460c210c51162aabe8da96922ee",
       "title": "The economic mixdown",
@@ -58564,59 +58617,6 @@
       "category": "BC",
       "categories": [
         "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "277e4bda09bf8a241bab821b72126c0e655bd46d50dd1be3e48a2bfcdd5c36c9",
-      "sha256": "277e4bda09bf8a241bab821b72126c0e655bd46d50dd1be3e48a2bfcdd5c36c9",
-      "title": "Resilience in an age of shocks - lessons from central and eastern Europe",
-      "url": "https://www.bis.org/speeches/20261203-resilience-age-shocks-lessons-central-and-eastern-europe",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-03T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "f19a6f8de416a76b58d9355ba6e5029261facf5b93b3bbe41a28730bea176746",
-      "sha256": "f19a6f8de416a76b58d9355ba6e5029261facf5b93b3bbe41a28730bea176746",
-      "title": "Government securities market: deepening liquidity, broadening participation and strengthening resilience - the expanding role of primary dealers",
-      "url": "https://www.bis.org/speeches/20261203-government-securities-market-deepening-liquidity-broadening-participation-and-strengthening-resilience-expanding-role",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-03T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC",
-        "Riesgo_Sistemico"
       ],
       "legacy_category": "otro",
       "ficha_v6": null,
@@ -63761,6 +63761,93 @@
       "z": null
     },
     {
+      "id": "4fdfd656ec8c7303060f034e9abd6f7263fc475ce242299663cfa56a82fdb2be",
+      "sha256": "4fdfd656ec8c7303060f034e9abd6f7263fc475ce242299663cfa56a82fdb2be",
+      "title": "Opening remarks - Productivity and Jobs Task Force Conference",
+      "url": "https://www.bis.org/speeches/20261126-opening-remarks-productivity-and-jobs-task-force-conference",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-11-26T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "geopolitica",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "cc1042261f9a1554cc63993505fc1cc91c338d594c6867f32278469beffcc492",
+      "sha256": "cc1042261f9a1554cc63993505fc1cc91c338d594c6867f32278469beffcc492",
+      "title": "Monetary policy amid frequent and complex shocks",
+      "url": "https://www.bis.org/speeches/20261126-monetary-policy-amid-frequent-and-complex-shocks",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-11-26T00:00:00.000Z",
+      "currencies": [
+        "USD"
+      ],
+      "divisas": [
+        "USD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "C2",
+      "mmt_lens": "INFLATION_PRINT",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "3a5cf512c15b99f02694a9f1538cf2cd2070de57280916808f5b260f438ce425",
+      "sha256": "3a5cf512c15b99f02694a9f1538cf2cd2070de57280916808f5b260f438ce425",
+      "title": "Europe and China - a changing relationship in a changing world",
+      "url": "https://www.bis.org/speeches/20261126-europe-and-china-changing-relationship-changing-world",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-11-26T00:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "ccebd19cf76f5344978eb18df04a802a2db7fd51536724321a99b7167d4fd3ac",
       "sha256": "ccebd19cf76f5344978eb18df04a802a2db7fd51536724321a99b7167d4fd3ac",
       "title": "The Bank of Japan's Semiannual Report on Currency and Monetary Control",
@@ -63986,93 +64073,6 @@
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "4fdfd656ec8c7303060f034e9abd6f7263fc475ce242299663cfa56a82fdb2be",
-      "sha256": "4fdfd656ec8c7303060f034e9abd6f7263fc475ce242299663cfa56a82fdb2be",
-      "title": "Opening remarks - Productivity and Jobs Task Force Conference",
-      "url": "https://www.bis.org/speeches/20261126-opening-remarks-productivity-and-jobs-task-force-conference",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-11-26T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "geopolitica",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "cc1042261f9a1554cc63993505fc1cc91c338d594c6867f32278469beffcc492",
-      "sha256": "cc1042261f9a1554cc63993505fc1cc91c338d594c6867f32278469beffcc492",
-      "title": "Monetary policy amid frequent and complex shocks",
-      "url": "https://www.bis.org/speeches/20261126-monetary-policy-amid-frequent-and-complex-shocks",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-11-26T00:00:00.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC",
-        "Inflacion_Empleo"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "C2",
-      "mmt_lens": "INFLATION_PRINT",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "3a5cf512c15b99f02694a9f1538cf2cd2070de57280916808f5b260f438ce425",
-      "sha256": "3a5cf512c15b99f02694a9f1538cf2cd2070de57280916808f5b260f438ce425",
-      "title": "Europe and China - a changing relationship in a changing world",
-      "url": "https://www.bis.org/speeches/20261126-europe-and-china-changing-relationship-changing-world",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-11-26T00:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "USUARIO_MONEDA",
       "impact": 2,
       "actual": null,
       "forecast": null,
