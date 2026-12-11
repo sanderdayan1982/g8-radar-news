@@ -1,14 +1,14 @@
 {
   "schema": "radar-status/v1",
-  "last_check_at": "2026-12-11T16:32:19.726Z",
-  "feed_generated_at": "2026-12-11T16:32:19.526Z",
+  "last_check_at": "2026-12-11T16:37:25.835Z",
+  "feed_generated_at": "2026-12-11T16:37:25.751Z",
   "wrote_full_feed": true,
-  "new_items": 4,
+  "new_items": 3,
   "sources": {
-    "ok": 31,
+    "ok": 32,
     "cached": 0,
     "empty": 1,
-    "error": 3,
+    "error": 2,
     "total": 35
   },
   "failing_sources": [
@@ -17,28 +17,21 @@
       "status": "error",
       "last_error": "HTTP 403",
       "last_success_at": "2026-12-03T16:27:16.889Z",
-      "consecutive_failures": 2629
+      "consecutive_failures": 2630
     },
     {
       "id": "rbnz",
       "status": "error",
       "last_error": "HTTP 403",
       "last_success_at": "2026-12-11T00:31:44.978Z",
-      "consecutive_failures": 218
+      "consecutive_failures": 219
     },
     {
       "id": "snb-bills",
       "status": "empty_feed",
       "last_error": "HTTP 200 con 0 titulares extraídos",
       "last_success_at": "2026-11-13T16:57:08.173Z",
-      "consecutive_failures": 8243
-    },
-    {
-      "id": "ch-press",
-      "status": "error",
-      "last_error": "HTTP 429",
-      "last_success_at": "2026-12-11T16:27:09.574Z",
-      "consecutive_failures": 1
+      "consecutive_failures": 8244
     }
   ],
   "calendar_events": 97,
