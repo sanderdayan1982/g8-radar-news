@@ -3,21 +3,21 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-11T01:39:18.022Z",
+  "generated_at": "2026-12-11T01:40:09.598Z",
   "health": {
-    "sources_active": 32,
-    "sources_live": 32,
+    "sources_active": 31,
+    "sources_live": 31,
     "sources_cached": 0,
     "sources_total": 35,
-    "sources_empty": 1,
+    "sources_empty": 2,
     "sources_error": 2,
     "agenda_events_count": 97,
     "status": "DEGRADED"
   },
   "coverage": {
     "USD": {
-      "count_72h": 619,
-      "count_official_45d": 615,
+      "count_72h": 620,
+      "count_official_45d": 616,
       "last_item_at": "2026-12-11T01:35:05.000Z",
       "hours_since_last": 0.1,
       "hours_since_last_business": 0.1,
@@ -64,8 +64,8 @@
       "silence": false
     },
     "AUD": {
-      "count_72h": 357,
-      "count_official_45d": 165,
+      "count_72h": 358,
+      "count_official_45d": 166,
       "last_item_at": "2026-12-11T01:15:04.000Z",
       "hours_since_last": 0.4,
       "hours_since_last_business": 0.4,
@@ -1042,7 +1042,7 @@
       "actual": "2023,%",
       "forecast": "-37%",
       "previous": "-36%",
-      "hours_from_now": -25.6,
+      "hours_from_now": -25.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1222,7 +1222,7 @@
       "actual": null,
       "forecast": null,
       "previous": "5.44|2.4",
-      "hours_from_now": -7.6,
+      "hours_from_now": -7.7,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -2675,6 +2675,38 @@
       "source_id": "au-abs-treasury",
       "source_type": "oficial",
       "published_at": "2026-12-11T00:17:54.000Z",
+      "currencies": [
+        "USD",
+        "AUD"
+      ],
+      "divisas": [
+        "USD",
+        "AUD"
+      ],
+      "category": "Fiscal",
+      "categories": [
+        "Fiscal"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "A12 / B10 / C3",
+      "mmt_lens": "FLUJO_FISCAL_NFA",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "904dead88b0f364c7b47882d64387f2b9cc711b20aa20236bd34912df01af4ca",
+      "sha256": "904dead88b0f364c7b47882d64387f2b9cc711b20aa20236bd34912df01af4ca",
+      "title": "Interview with James Glenday, News Breakfast, ABC - Treasury.gov.au",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNekNnMDFtRi1Ib2JJYnhMTUpOdjlHN1BQRjNZakFNc3FlN0hKRjVYa1owRFd0Vm9uMzBjSVh3VDhSbko2dDFoSWE0WkRVRkkzSi0zM0l3aDBMUmJ0VXVkWnN4cGE0MmxvOWtHakw2MHJfYm1KdGNkQnZGanljOE56Mks3MW9Zc2RrNF85czhNUE1xZHBEZWZRd0wxbktSZXBiNEpWRDVqMGtMUWd0c0s2MVpaVmxGbmEtbmRB?oc=5",
+      "source": "ABS / Australian Treasury",
+      "source_id": "au-abs-treasury",
+      "source_type": "oficial",
+      "published_at": "2026-12-11T00:17:53.000Z",
       "currencies": [
         "USD",
         "AUD"
@@ -30819,38 +30851,6 @@
       "z": null
     },
     {
-      "id": "3e8e1baf80da1ce9fd146cec3606658df684f5185a8ca8e63c4fa5824c622c11",
-      "sha256": "3e8e1baf80da1ce9fd146cec3606658df684f5185a8ca8e63c4fa5824c622c11",
-      "title": "New Zealand Dollar: RBNZ signals measured tightening – TD Securities | FXStreet - شبكة تواصل الإخبارية",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE10eFFjVnk0TDZsMlh6d3owbzZ0R2d4cDZ5RjJ0ZVJtWjFPY2hkWmh1UWlqYjZGUThTcWJSdHN4WlREa1lZbEhSemxXZGpQOWZ6WEFF?oc=5",
-      "source": "Prensa NZ",
-      "source_id": "nz-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-09T11:46:49.000Z",
-      "currencies": [
-        "USD",
-        "NZD"
-      ],
-      "divisas": [
-        "USD",
-        "NZD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO_A1",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "4fada8b0e18466477bf444d1bc48df365282493f3ab1685e9198675e95e85900",
       "sha256": "4fada8b0e18466477bf444d1bc48df365282493f3ab1685e9198675e95e85900",
       "title": "RBNZ Raises Cash Rate to 3.00% and Signals More Hikes as the Kiwi Firms - JournalArta",
@@ -30872,6 +30872,38 @@
       "legacy_category": "banco_central",
       "ficha_v6": "A1 / B2",
       "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "774023dc7f75b1e62ece1568c62ebf83cf30bec4ab05539ccae0174d310fd643",
+      "sha256": "774023dc7f75b1e62ece1568c62ebf83cf30bec4ab05539ccae0174d310fd643",
+      "title": "New Zealand Dollar: RBNZ signals measured tightening - TD Securities - FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaHlCRnluT0d3dGZ1QTUxSUdTWElabGNfZk94RzVtTFJFTFhtaWtwVnBVTEtDbExuRUZnaC1DTHRwVldaOUdoN25DVmdQci1palVKNzJXX3pTQW1wSHd0NnJhdUlyVDBhNUZNTVFQbWs0UnRTTHlSaV9yOS1ndFR0VElzM2hfOW13clg3YV8zVWtRbzQ4ZGpyMXUyaUQ3Y0NnZVlYUG9yVDZhZnE1?oc=5",
+      "source": "Prensa NZ",
+      "source_id": "nz-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-09T11:43:12.000Z",
+      "currencies": [
+        "USD",
+        "NZD"
+      ],
+      "divisas": [
+        "USD",
+        "NZD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO_A1",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 3,
       "actual": null,
@@ -55409,36 +55441,6 @@
       "z": null
     },
     {
-      "id": "ae7d79a10edc7075c135fd2b553f0fa75dd4aa09002166ff05b8408f38cc43a6",
-      "sha256": "ae7d79a10edc7075c135fd2b553f0fa75dd4aa09002166ff05b8408f38cc43a6",
-      "title": "RBA Governor Bullock: stay vigilant, noting some downside risks to activity",
-      "url": "https://t.me/FinancialJuice/152074",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-08T04:50:21.000Z",
-      "currencies": [
-        "AUD"
-      ],
-      "divisas": [
-        "AUD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO_A1",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "ab33974c30200211359cd354a967c0330b5fd158074224e11cbb06424a1ebeb4",
       "sha256": "ab33974c30200211359cd354a967c0330b5fd158074224e11cbb06424a1ebeb4",
       "title": "Bringing economics to life in northern Queensland - James Cook University",
@@ -62914,10 +62916,10 @@
       "z": null
     },
     {
-      "id": "8894491e7b8bbf81ebdf5ad9b8bd53783f5dba9ff0f69f06d24d577b9f514ed0",
-      "sha256": "8894491e7b8bbf81ebdf5ad9b8bd53783f5dba9ff0f69f06d24d577b9f514ed0",
+      "id": "0e793c4a20dd82d2eec7fc77c8b9a2478dd635cf19c839ed1f8520c48a8248af",
+      "sha256": "0e793c4a20dd82d2eec7fc77c8b9a2478dd635cf19c839ed1f8520c48a8248af",
       "title": "Gross domestic product (GDP) and main components (output, expenditure and income) - annual data - European Commission",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOMllVclRQMnFrNDBXaGZQSkdNR2I1UGZIRlQyb0h0ZlprdXJKSnJaX2lGTTBWcG9HRkFpZk1iWUp2WHNLYndpeXhuRzczREJaa3pqazhlRk1uNGltVm9qcWpna0RrR01pOThOS1VvS1Faa2hkSE54ZFlkZy1sN1lZWDYwMExtb3dlOHE0aVNrcWNnanc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMXVYYmZ6RjIwWjhla3lIUWVFUkp0MmZEc0tZTzg2YU5YbldPUnAyXy1JSFlnRnlwODNuR2lWc05JMjJQcnNDNHQ2TDZtTHA2djdfUVIzeXMtNHJOREpxTGptUXlCeFFJYjhVMDBaSzhDQUlKM0dJb2tQVkJ5WE1OUGNEUDRZbl9XV3FNRDZKR1ZKR0xBd3c?oc=5",
       "source": "Eurostat",
       "source_id": "eurostat",
       "source_type": "oficial",
@@ -62963,6 +62965,36 @@
         "Inflacion_Empleo"
       ],
       "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "e78ce52a4f290f74d7631313ab9c1eb0ba82f3bdc5d321427e03752aca0a53d0",
+      "sha256": "e78ce52a4f290f74d7631313ab9c1eb0ba82f3bdc5d321427e03752aca0a53d0",
+      "title": "[nama_10_gdp] Gross domestic product (GDP) and main components (output, expenditure and income) - annual data - European Commission",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVHl2VUFVNzhjbkt0M2F0aDZRUEt0Z0t5d3dYc0x5ekY0RnI2aXhIbWZCanV6SF9VQVNzMmYyUGR6UHNnWHowUXBtcTRNcVU5bWpGQVhPbmo3WXMwZXN5eW0wcmFBUDBIZFRnYU5FMG96MWxnTEpiNFdlN3FjZXB3Sk1QaTM1TWtubDFlVHp3SmFkSWM?oc=5",
+      "source": "Eurostat",
+      "source_id": "eurostat",
+      "source_type": "oficial",
+      "published_at": "2026-12-02T08:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "dato_macro",
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "USUARIO_MONEDA",
@@ -63192,36 +63224,6 @@
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "e78ce52a4f290f74d7631313ab9c1eb0ba82f3bdc5d321427e03752aca0a53d0",
-      "sha256": "e78ce52a4f290f74d7631313ab9c1eb0ba82f3bdc5d321427e03752aca0a53d0",
-      "title": "[nama_10_gdp] Gross domestic product (GDP) and main components (output, expenditure and income) - annual data - European Commission",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVHl2VUFVNzhjbkt0M2F0aDZRUEt0Z0t5d3dYc0x5ekY0RnI2aXhIbWZCanV6SF9VQVNzMmYyUGR6UHNnWHowUXBtcTRNcVU5bWpGQVhPbmo3WXMwZXN5eW0wcmFBUDBIZFRnYU5FMG96MWxnTEpiNFdlN3FjZXB3Sk1QaTM1TWtubDFlVHp3SmFkSWM?oc=5",
-      "source": "Eurostat",
-      "source_id": "eurostat",
-      "source_type": "oficial",
-      "published_at": "2026-12-02T08:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "Inflacion_Empleo",
-      "categories": [
-        "Inflacion_Empleo"
-      ],
-      "legacy_category": "dato_macro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "USUARIO_MONEDA",
       "impact": 2,
       "actual": null,
       "forecast": null,
@@ -64056,10 +64058,10 @@
       "z": null
     },
     {
-      "id": "035df9ea818b576dc4f7d82d446c71010ef829e1c65b23ec9f08ceacb0e4adfa",
-      "sha256": "035df9ea818b576dc4f7d82d446c71010ef829e1c65b23ec9f08ceacb0e4adfa",
-      "title": "Middle layer Super Output Area population estimates (supporting information) - Office for National Statistics",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNUd6N3JIeDFmOFhYZ3h2YXlzbFRsTG9TLXJrNGFyT0VWbjBBYVA0M05hal83Ujc3OG5mNVVzWTYweW02MmNhdG82Si12c1ZNcENlNURPV3d3SkVaMjlsVEZ1eEduWXFfSFdsRXlMcnQ2UkZ5OEw1eEhLUG90d055ejdEZlQwWUpjWWNob2dSQjZvWDlYN1ZhU2dYNGFkQlRwM2JKVmpvZWhqRnlzRUdWUjFTVXc4aUx3Y3ZXdzJ4dXJkMkpWaXZtZlBqa1h4SkxrTTlSOGJjZmhxNkN4QXRLeTF6U09mUQ?oc=5",
+      "id": "556973a1f4e7ace27b66220161dfd1a85f229de00af543f5a12839fef105b98d",
+      "sha256": "556973a1f4e7ace27b66220161dfd1a85f229de00af543f5a12839fef105b98d",
+      "title": "Lower layer Super Output Area population estimates (supporting information) - Office for National Statistics",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOX1ViaGpxelpJbWtsejFKOGtNOTJENmhqNDh1TXlkb284b0JaakdPZjNsN1o1dnZGdHZ4ME9DOS1iTEdJMl83WjZJTDFWd0VjQjhXMFFHeFZ0bmFYX1BpSUNVMVRhd1JNdTFaUGpIMW93TGFoelVrZW5fNEtMN1o3NEpZeEgwVkhQN3o0VXdMUi15MzQwRDdYVkt6ZnRHNlZBZ1VPa211UzZvVXlDd1FOZnlvSFJMMFR1bXpNUS1SQ3I5MGQ4N094eUltMG44WGkydFYwa25oUy1ycGNmX18yZGJYSTU?oc=5",
       "source": "HM Treasury / ONS",
       "source_id": "uk-ons-hmt",
       "source_type": "oficial",
@@ -64088,10 +64090,10 @@
       "z": null
     },
     {
-      "id": "556973a1f4e7ace27b66220161dfd1a85f229de00af543f5a12839fef105b98d",
-      "sha256": "556973a1f4e7ace27b66220161dfd1a85f229de00af543f5a12839fef105b98d",
-      "title": "Lower layer Super Output Area population estimates (supporting information) - Office for National Statistics",
-      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOX1ViaGpxelpJbWtsejFKOGtNOTJENmhqNDh1TXlkb284b0JaakdPZjNsN1o1dnZGdHZ4ME9DOS1iTEdJMl83WjZJTDFWd0VjQjhXMFFHeFZ0bmFYX1BpSUNVMVRhd1JNdTFaUGpIMW93TGFoelVrZW5fNEtMN1o3NEpZeEgwVkhQN3o0VXdMUi15MzQwRDdYVkt6ZnRHNlZBZ1VPa211UzZvVXlDd1FOZnlvSFJMMFR1bXpNUS1SQ3I5MGQ4N094eUltMG44WGkydFYwa25oUy1ycGNmX18yZGJYSTU?oc=5",
+      "id": "035df9ea818b576dc4f7d82d446c71010ef829e1c65b23ec9f08ceacb0e4adfa",
+      "sha256": "035df9ea818b576dc4f7d82d446c71010ef829e1c65b23ec9f08ceacb0e4adfa",
+      "title": "Middle layer Super Output Area population estimates (supporting information) - Office for National Statistics",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPNUd6N3JIeDFmOFhYZ3h2YXlzbFRsTG9TLXJrNGFyT0VWbjBBYVA0M05hal83Ujc3OG5mNVVzWTYweW02MmNhdG82Si12c1ZNcENlNURPV3d3SkVaMjlsVEZ1eEduWXFfSFdsRXlMcnQ2UkZ5OEw1eEhLUG90d055ejdEZlQwWUpjWWNob2dSQjZvWDlYN1ZhU2dYNGFkQlRwM2JKVmpvZWhqRnlzRUdWUjFTVXc4aUx3Y3ZXdzJ4dXJkMkpWaXZtZlBqa1h4SkxrTTlSOGJjZmhxNkN4QXRLeTF6U09mUQ?oc=5",
       "source": "HM Treasury / ONS",
       "source_id": "uk-ons-hmt",
       "source_type": "oficial",
