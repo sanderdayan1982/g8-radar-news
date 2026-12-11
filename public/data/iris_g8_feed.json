@@ -3,14 +3,14 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-11T02:15:59.408Z",
+  "generated_at": "2026-12-11T02:21:06.357Z",
   "health": {
-    "sources_active": 31,
-    "sources_live": 31,
+    "sources_active": 30,
+    "sources_live": 30,
     "sources_cached": 0,
     "sources_total": 35,
     "sources_empty": 2,
-    "sources_error": 2,
+    "sources_error": 3,
     "agenda_events_count": 97,
     "status": "DEGRADED"
   },
@@ -19,60 +19,60 @@
       "count_72h": 616,
       "count_official_45d": 616,
       "last_item_at": "2026-12-11T02:10:04.000Z",
-      "hours_since_last": 0.1,
-      "hours_since_last_business": 0.1,
+      "hours_since_last": 0.2,
+      "hours_since_last_business": 0.2,
       "silence": false
     },
     "EUR": {
       "count_72h": 76,
       "count_official_45d": 287,
       "last_item_at": "2026-12-11T00:20:29.000Z",
-      "hours_since_last": 1.9,
-      "hours_since_last_business": 1.9,
+      "hours_since_last": 2,
+      "hours_since_last_business": 2,
       "silence": false
     },
     "GBP": {
-      "count_72h": 42,
+      "count_72h": 43,
       "count_official_45d": 250,
-      "last_item_at": "2026-12-10T18:52:54.000Z",
-      "hours_since_last": 7.4,
-      "hours_since_last_business": 7.4,
+      "last_item_at": "2026-12-11T01:30:10.000Z",
+      "hours_since_last": 0.8,
+      "hours_since_last_business": 0.8,
       "silence": false
     },
     "JPY": {
       "count_72h": 78,
       "count_official_45d": 132,
       "last_item_at": "2026-12-11T02:10:04.000Z",
-      "hours_since_last": 0.1,
-      "hours_since_last_business": 0.1,
+      "hours_since_last": 0.2,
+      "hours_since_last_business": 0.2,
       "silence": false
     },
     "CHF": {
       "count_72h": 277,
       "count_official_45d": 21,
       "last_item_at": "2026-12-11T01:53:40.000Z",
-      "hours_since_last": 0.4,
-      "hours_since_last_business": 0.4,
+      "hours_since_last": 0.5,
+      "hours_since_last_business": 0.5,
       "silence": false
     },
     "CAD": {
       "count_72h": 59,
       "count_official_45d": 12,
       "last_item_at": "2026-12-10T20:57:36.000Z",
-      "hours_since_last": 5.3,
-      "hours_since_last_business": 5.3,
+      "hours_since_last": 5.4,
+      "hours_since_last_business": 5.4,
       "silence": false
     },
     "AUD": {
-      "count_72h": 355,
+      "count_72h": 354,
       "count_official_45d": 166,
       "last_item_at": "2026-12-11T02:08:05.000Z",
-      "hours_since_last": 0.1,
-      "hours_since_last_business": 0.1,
+      "hours_since_last": 0.2,
+      "hours_since_last_business": 0.2,
       "silence": false
     },
     "NZD": {
-      "count_72h": 330,
+      "count_72h": 331,
       "count_official_45d": 93,
       "last_item_at": "2026-12-11T10:45:00.000Z",
       "hours_since_last": 0,
@@ -83,8 +83,8 @@
       "count_72h": 15,
       "count_official_45d": 4,
       "last_item_at": "2026-12-10T16:20:00.000Z",
-      "hours_since_last": 9.9,
-      "hours_since_last_business": 9.9
+      "hours_since_last": 10,
+      "hours_since_last_business": 10
     }
   },
   "risk_map": [
@@ -97,7 +97,7 @@
           "lock_class": "DISCURSO",
           "title": "FOMC Member Waller Speaks",
           "time": "2026-12-11T19:00:00.000Z",
-          "hours_until": 16.7,
+          "hours_until": 16.6,
           "retirar_limitadas": false
         }
       ],
@@ -142,12 +142,12 @@
         {
           "theme": "WASHINGTON",
           "question": "Government shutdown by December 12?",
-          "d24h_pp": -0.5
+          "d24h_pp": -1
         },
         {
           "theme": "CHINA_TAIWAN",
           "question": "Will China invade Taiwan by end of 2026?",
-          "d24h_pp": -0.2
+          "d24h_pp": -0.1
         },
         {
           "theme": "CHINA_TAIWAN",
@@ -167,7 +167,7 @@
         {
           "theme": "CHINA_TAIWAN",
           "question": "Will Xi Jinping be the next General Secretary of the Chinese Communist Party?",
-          "d24h_pp": -2.2
+          "d24h_pp": -1.75
         }
       ],
       "ea4_24h": false,
@@ -211,7 +211,7 @@
         {
           "theme": "RUSIA_UCRANIA",
           "question": "Putin out as President of Russia by December 31, 2026?",
-          "d24h_pp": -0.2
+          "d24h_pp": -0.6
         },
         {
           "theme": "RUSIA_UCRANIA",
@@ -221,7 +221,7 @@
         {
           "theme": "RUSIA_UCRANIA",
           "question": "Russia x Ukraine ceasefire agreement by December 31, 2026?",
-          "d24h_pp": -1.5
+          "d24h_pp": -1
         },
         {
           "theme": "RUSIA_UCRANIA",
@@ -246,7 +246,7 @@
           "lock_class": "TIER1_DATO",
           "title": "GDP m/m",
           "time": "2026-12-11T07:00:00.000Z",
-          "hours_until": 4.7,
+          "hours_until": 4.6,
           "retirar_limitadas": false
         }
       ],
@@ -256,7 +256,7 @@
         {
           "theme": "RUSIA_UCRANIA",
           "question": "Putin out as President of Russia by December 31, 2026?",
-          "d24h_pp": -0.2
+          "d24h_pp": -0.6
         },
         {
           "theme": "RUSIA_UCRANIA",
@@ -266,7 +266,7 @@
         {
           "theme": "RUSIA_UCRANIA",
           "question": "Russia x Ukraine ceasefire agreement by December 31, 2026?",
-          "d24h_pp": -1.5
+          "d24h_pp": -1
         },
         {
           "theme": "RUSIA_UCRANIA",
@@ -320,7 +320,7 @@
         {
           "theme": "CHINA_TAIWAN",
           "question": "Will China invade Taiwan by end of 2026?",
-          "d24h_pp": -0.2
+          "d24h_pp": -0.1
         },
         {
           "theme": "CHINA_TAIWAN",
@@ -340,7 +340,7 @@
         {
           "theme": "CHINA_TAIWAN",
           "question": "Will Xi Jinping be the next General Secretary of the Chinese Communist Party?",
-          "d24h_pp": -2.2
+          "d24h_pp": -1.75
         }
       ],
       "ea4_24h": false,
@@ -382,7 +382,7 @@
         {
           "theme": "RUSIA_UCRANIA",
           "question": "Putin out as President of Russia by December 31, 2026?",
-          "d24h_pp": -0.2
+          "d24h_pp": -0.6
         },
         {
           "theme": "RUSIA_UCRANIA",
@@ -392,7 +392,7 @@
         {
           "theme": "RUSIA_UCRANIA",
           "question": "Russia x Ukraine ceasefire agreement by December 31, 2026?",
-          "d24h_pp": -1.5
+          "d24h_pp": -1
         },
         {
           "theme": "RUSIA_UCRANIA",
@@ -458,7 +458,7 @@
         {
           "theme": "CHINA_TAIWAN",
           "question": "Will China invade Taiwan by end of 2026?",
-          "d24h_pp": -0.2
+          "d24h_pp": -0.1
         },
         {
           "theme": "CHINA_TAIWAN",
@@ -478,7 +478,7 @@
         {
           "theme": "CHINA_TAIWAN",
           "question": "Will Xi Jinping be the next General Secretary of the Chinese Communist Party?",
-          "d24h_pp": -2.2
+          "d24h_pp": -1.75
         }
       ],
       "ea4_24h": false,
@@ -495,7 +495,7 @@
         {
           "theme": "CHINA_TAIWAN",
           "question": "Will China invade Taiwan by end of 2026?",
-          "d24h_pp": -0.2
+          "d24h_pp": -0.1
         },
         {
           "theme": "CHINA_TAIWAN",
@@ -515,7 +515,7 @@
         {
           "theme": "CHINA_TAIWAN",
           "question": "Will Xi Jinping be the next General Secretary of the Chinese Communist Party?",
-          "d24h_pp": -2.2
+          "d24h_pp": -1.75
         }
       ],
       "ea4_24h": false,
@@ -556,7 +556,7 @@
         {
           "theme": "RUSIA_UCRANIA",
           "question": "Putin out as President of Russia by December 31, 2026?",
-          "d24h_pp": -0.2
+          "d24h_pp": -0.6
         },
         {
           "theme": "RUSIA_UCRANIA",
@@ -566,7 +566,7 @@
         {
           "theme": "RUSIA_UCRANIA",
           "question": "Russia x Ukraine ceasefire agreement by December 31, 2026?",
-          "d24h_pp": -1.5
+          "d24h_pp": -1
         },
         {
           "theme": "RUSIA_UCRANIA",
@@ -591,7 +591,7 @@
         {
           "theme": "WASHINGTON",
           "question": "Government shutdown by December 12?",
-          "d24h_pp": -0.5
+          "d24h_pp": -1
         }
       ],
       "ea4_24h": false,
@@ -941,7 +941,7 @@
       "actual": "11.9B",
       "forecast": "16.7B",
       "previous": "15.6B",
-      "hours_from_now": -43.3,
+      "hours_from_now": -43.4,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -956,7 +956,7 @@
       "actual": "3.49M",
       "forecast": "3.65M",
       "previous": "3.75M",
-      "hours_from_now": -35.3,
+      "hours_from_now": -35.4,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -971,7 +971,7 @@
       "actual": "1%",
       "forecast": "0.8%",
       "previous": "0.9%",
-      "hours_from_now": -35.3,
+      "hours_from_now": -35.4,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -986,7 +986,7 @@
       "actual": "2361K",
       "forecast": "1.5M",
       "previous": "3.3M",
-      "hours_from_now": -34.8,
+      "hours_from_now": -34.9,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1001,7 +1001,7 @@
       "actual": "8%",
       "forecast": "4.25%",
       "previous": "4.00%",
-      "hours_from_now": -31.3,
+      "hours_from_now": -31.4,
       "window_status": null,
       "lock_class": "DECISION_BC",
       "lock_level": "NINGUNO",
@@ -1016,7 +1016,7 @@
       "actual": "7.7%",
       "forecast": "7.1%",
       "previous": "7.1%",
-      "hours_from_now": -26.4,
+      "hours_from_now": -26.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1031,7 +1031,7 @@
       "actual": "2023,%",
       "forecast": "-37%",
       "previous": "-36%",
-      "hours_from_now": -26.2,
+      "hours_from_now": -26.3,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1046,7 +1046,7 @@
       "actual": "-0.5%",
       "forecast": "-0.5%",
       "previous": "-0.5%",
-      "hours_from_now": -19.3,
+      "hours_from_now": -19.4,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1061,7 +1061,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -17.8,
+      "hours_from_now": -17.9,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DECISION_BC",
       "lock_level": "NINGUNO",
@@ -1076,7 +1076,7 @@
       "actual": null,
       "forecast": "0.00%",
       "previous": "0.00%",
-      "hours_from_now": -17.8,
+      "hours_from_now": -17.9,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DECISION_BC",
       "lock_level": "NINGUNO",
@@ -1091,7 +1091,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -17.3,
+      "hours_from_now": -17.4,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DECISION_BC",
       "lock_level": "NINGUNO",
@@ -1106,7 +1106,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -16,
+      "hours_from_now": -16.1,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1121,7 +1121,7 @@
       "actual": "0.2%",
       "forecast": "0.2%",
       "previous": "0.3%",
-      "hours_from_now": -12.8,
+      "hours_from_now": -12.9,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "TIER1_DATO",
       "lock_level": "NINGUNO",
@@ -1136,7 +1136,7 @@
       "actual": "2.9%",
       "forecast": "2.9%",
       "previous": "2.6%",
-      "hours_from_now": -12.8,
+      "hours_from_now": -12.9,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "TIER1_DATO",
       "lock_level": "NINGUNO",
@@ -1151,7 +1151,7 @@
       "actual": "-0.1%",
       "forecast": "-0.1%",
       "previous": "0.4%",
-      "hours_from_now": -12.8,
+      "hours_from_now": -12.9,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "TIER1_DATO",
       "lock_level": "NINGUNO",
@@ -1166,7 +1166,7 @@
       "actual": "3.7%",
       "forecast": "3.7%",
       "previous": "3.7%",
-      "hours_from_now": -12.8,
+      "hours_from_now": -12.9,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "TIER1_DATO",
       "lock_level": "NINGUNO",
@@ -1181,7 +1181,7 @@
       "actual": null,
       "forecast": "192K",
       "previous": "181K",
-      "hours_from_now": -12.8,
+      "hours_from_now": -12.9,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1196,7 +1196,7 @@
       "actual": null,
       "forecast": "-27B",
       "previous": "-24B",
-      "hours_from_now": -10.8,
+      "hours_from_now": -10.9,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1211,7 +1211,7 @@
       "actual": null,
       "forecast": null,
       "previous": "5.44|2.4",
-      "hours_from_now": -8.2,
+      "hours_from_now": -8.3,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1226,7 +1226,7 @@
       "actual": "-183.00B",
       "forecast": "-264.7B",
       "previous": "-404.1B",
-      "hours_from_now": -7.3,
+      "hours_from_now": -7.4,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1241,7 +1241,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -4.8,
+      "hours_from_now": -4.9,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1256,7 +1256,7 @@
       "actual": null,
       "forecast": null,
       "previous": "54.9",
-      "hours_from_now": -4.8,
+      "hours_from_now": -4.9,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1271,7 +1271,7 @@
       "actual": null,
       "forecast": "0.1%",
       "previous": "0.2%",
-      "hours_from_now": 4.7,
+      "hours_from_now": 4.6,
       "window_status": "TIER1",
       "lock_class": "TIER1_DATO",
       "lock_level": "TIER1",
@@ -1286,7 +1286,7 @@
       "actual": null,
       "forecast": "-0.3%",
       "previous": "0.8%",
-      "hours_from_now": 4.7,
+      "hours_from_now": 4.6,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1301,7 +1301,7 @@
       "actual": null,
       "forecast": "-21.0B",
       "previous": "-22.3B",
-      "hours_from_now": 4.7,
+      "hours_from_now": 4.6,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1316,7 +1316,7 @@
       "actual": null,
       "forecast": "0.6%",
       "previous": "0.9%",
-      "hours_from_now": 4.7,
+      "hours_from_now": 4.6,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1331,7 +1331,7 @@
       "actual": null,
       "forecast": "-0.1%",
       "previous": "0.3%",
-      "hours_from_now": 4.7,
+      "hours_from_now": 4.6,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1346,7 +1346,7 @@
       "actual": null,
       "forecast": "0.0%",
       "previous": "0.7%",
-      "hours_from_now": 4.7,
+      "hours_from_now": 4.6,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1361,7 +1361,7 @@
       "actual": null,
       "forecast": "-0.7%",
       "previous": "-0.7%",
-      "hours_from_now": 5.5,
+      "hours_from_now": 5.4,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1376,7 +1376,7 @@
       "actual": null,
       "forecast": "-0.2%",
       "previous": "1.2%",
-      "hours_from_now": 6.7,
+      "hours_from_now": 6.6,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1391,7 +1391,7 @@
       "actual": null,
       "forecast": null,
       "previous": "3.2%",
-      "hours_from_now": 7.2,
+      "hours_from_now": 7.1,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1406,7 +1406,7 @@
       "actual": null,
       "forecast": "5.6%",
       "previous": "5.6%",
-      "hours_from_now": 7.7,
+      "hours_from_now": 7.6,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1421,7 +1421,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 8,
+      "hours_from_now": 7.9,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1436,7 +1436,7 @@
       "actual": null,
       "forecast": "1.3%",
       "previous": "-4.1%",
-      "hours_from_now": 11.2,
+      "hours_from_now": 11.1,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1451,7 +1451,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 12.4,
+      "hours_from_now": 12.3,
       "window_status": null,
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1466,7 +1466,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 12.4,
+      "hours_from_now": 12.3,
       "window_status": null,
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1481,7 +1481,7 @@
       "actual": null,
       "forecast": null,
       "previous": "0.0%",
-      "hours_from_now": 13.2,
+      "hours_from_now": 13.1,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1496,7 +1496,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 16.7,
+      "hours_from_now": 16.6,
       "window_status": "NO_AMPLIAR",
       "lock_class": "DISCURSO",
       "lock_level": "NO_AMPLIAR",
@@ -1511,7 +1511,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 17,
+      "hours_from_now": 16.9,
       "window_status": null,
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1622,7 +1622,7 @@
         "event_title": "Putin out as President of Russia by...?",
         "question": "Putin out as President of Russia by December 31, 2026?",
         "prob": 0.35,
-        "d24h_pp": -0.2,
+        "d24h_pp": -0.6,
         "volume": 34216194.25,
         "liquidity": 579303.09,
         "end_date": "2027-01-01T04:59:00Z",
@@ -1656,7 +1656,7 @@
         "event_title": "Russia x Ukraine ceasefire agreement by...?",
         "question": "Russia x Ukraine ceasefire agreement by December 31, 2026?",
         "prob": 4.5,
-        "d24h_pp": -1.5,
+        "d24h_pp": -1,
         "volume": 12354673.87,
         "liquidity": 1256259.13,
         "end_date": "2027-01-01T04:59:00Z",
@@ -1737,7 +1737,7 @@
         "event_title": "Government shutdown by...?",
         "question": "Government shutdown by December 12?",
         "prob": 10.5,
-        "d24h_pp": -0.5,
+        "d24h_pp": -1,
         "volume": 908579.57,
         "liquidity": 95139.32,
         "end_date": "2026-12-13T04:59:00Z",
@@ -1752,7 +1752,7 @@
         "event_title": "Will China invade Taiwan by end of 2026?",
         "question": "Will China invade Taiwan by end of 2026?",
         "prob": 0.55,
-        "d24h_pp": -0.2,
+        "d24h_pp": -0.1,
         "volume": 48571794.09,
         "liquidity": 325003.06,
         "end_date": "2027-01-01T04:59:00Z",
@@ -1820,7 +1820,7 @@
         "event_title": "Next General Secretary of the Chinese Communist Party?",
         "question": "Will Xi Jinping be the next General Secretary of the Chinese Communist Party?",
         "prob": 86.45,
-        "d24h_pp": -2.2,
+        "d24h_pp": -1.75,
         "volume": 2282990.07,
         "liquidity": 1204861.16,
         "end_date": "2028-01-01T04:59:00Z",
@@ -2174,6 +2174,37 @@
       "z": null
     },
     {
+      "id": "e5e8690cbf8b1b0b935c960992d00d9baa1959688633fd61538f362541081543",
+      "sha256": "e5e8690cbf8b1b0b935c960992d00d9baa1959688633fd61538f362541081543",
+      "title": "RBNZ's Williams says weak kiwi likely to lift inflation, but persistence, drivers key - Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZUpiVmdhVGh0T0FMV3pDQ2FDV2lZX292WFVrWGljRUhmNXNrYjctZTgwdFZuUURDUkd5eDRXSnEzNFhNOTVycDAxYzFyX1pSN09mTHZibEkxX3N3NkpsRUgyQ0hqTS1mcDhCTFExTklVXzBETHJLWl9PdTRkemRtLTFOekk5OG5KaEJVNldmZC1Tb3gyRUtQQThucDlCbHIySnY0OTlDeFpMeUE2NnY3WmpLSGhTbWV3M2NHbmJiZERRLWRBNF9pTkln?oc=5",
+      "source": "Prensa NZ",
+      "source_id": "nz-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-11T02:09:43.000Z",
+      "currencies": [
+        "NZD"
+      ],
+      "divisas": [
+        "NZD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "C2",
+      "mmt_lens": "INFLATION_PRINT",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "1c6222da4324d6fd262f6caf523c4358583032506b6f993bd4d8043bedafe8bd",
       "sha256": "1c6222da4324d6fd262f6caf523c4358583032506b6f993bd4d8043bedafe8bd",
       "title": "RBA warns AI labs need US$1.6 trillion revenue - grafa.com",
@@ -2347,6 +2378,36 @@
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "ca960fd9f2879a74a97dc496b7dbc5c01b9ca63752bd73087fb1277b481bcfb2",
+      "sha256": "ca960fd9f2879a74a97dc496b7dbc5c01b9ca63752bd73087fb1277b481bcfb2",
+      "title": "India’s whisky war with the UK",
+      "url": "https://www.ft.com/content/65aca122-38ad-4499-8fa8-fe165cb1b8c3?syn-25a6b1a6=1",
+      "source": "FT",
+      "source_id": "ft-economy",
+      "source_type": "agencia",
+      "published_at": "2026-12-11T01:30:10.000Z",
+      "currencies": [
+        "GBP"
+      ],
+      "divisas": [
+        "GBP"
+      ],
+      "category": "Riesgo_Sistemico",
+      "categories": [
+        "Riesgo_Sistemico"
+      ],
+      "legacy_category": "geopolitica",
+      "ficha_v6": "A6 / B5 / B15",
+      "mmt_lens": "RISK_OFF_CYCLICAL_B5",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
       "actual": null,
       "forecast": null,
       "previous": null,
@@ -3596,10 +3657,10 @@
       "z": null
     },
     {
-      "id": "800cd98213b18fd919c2bca404167ba2addc629d353be6fac136507603aa49d9",
-      "sha256": "800cd98213b18fd919c2bca404167ba2addc629d353be6fac136507603aa49d9",
+      "id": "4e9965059012f473bace62782eeb9b088af37dc2528bcbf780a5e801fc3fa5c2",
+      "sha256": "4e9965059012f473bace62782eeb9b088af37dc2528bcbf780a5e801fc3fa5c2",
       "title": "Open an account with a second bank, Reserve Bank urges, amid surge in cyber attacks - Stuff",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNW5hZHdaaUNxY1M0ZjdraGh5WjVwRlpZTnhlQmJ1YTNxcGUwbmFuV1lfbjFsSUxvSEhBVFlpaE9qY3NZXzhNd1V6UkhXNWxoMlNUZjd5WkNON3VldGVrOWROWndRa2xtSkMxcHVHX3g5THdYOEo2ZmdjMTJvWVhGZEEwb0ZfVjA3TjRyMmNhQTZvTzNRZmhpdmx0eEVWTXd3YktkdHFlUmJJOGd1Rnc?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPSzJXVmw1WDd6U1dHWGtlOWFxeHF2VkhwMTYyQWtfalA3bDBWalFDc3NpYlFmeF9FLVV2clByWE1YYzlXLTBSQjNiWWYySnE1dWxhRHBfcWhOVDExenVzcHg4ZnFVbkhDN3A3TUZGZURQZ2MzQUxGemhTU1RhZ1R0Qy1UOTA2VTVsQkJDMHY3V0pic2NzTTZ4TzVtYV9uRmtrZTFpQV91QjlJZFB0MUZCTQ?oc=5",
       "source": "Prensa NZ",
       "source_id": "nz-press",
       "source_type": "agencia",
@@ -55675,32 +55736,6 @@
       "z": null
     },
     {
-      "id": "b53d383df752bc51956e42f79e76d8293e558e6db0edb79b6c7bf9e065e91c3a",
-      "sha256": "b53d383df752bc51956e42f79e76d8293e558e6db0edb79b6c7bf9e065e91c3a",
-      "title": "Recession is not our base scenario:",
-      "url": "https://t.me/FinancialJuice/152075",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-08T04:51:14.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "ab33974c30200211359cd354a967c0330b5fd158074224e11cbb06424a1ebeb4",
       "sha256": "ab33974c30200211359cd354a967c0330b5fd158074224e11cbb06424a1ebeb4",
       "title": "Bringing economics to life in northern Queensland - James Cook University",
@@ -58605,37 +58640,6 @@
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "aa1f452c1feb5c72f7562f33ecba9a56b29e120a61b61772e537e28c96f30809",
-      "sha256": "aa1f452c1feb5c72f7562f33ecba9a56b29e120a61b61772e537e28c96f30809",
-      "title": "RBA holds interest rates despite stubbornly high inflation - latest finance news - API Magazine - Australian Property Investor Magazine",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQSExrc2hRU2w2bXhzZGRYdnB1VHQ0RjBtSVFwMlBfUjZLajBhOVFjeU5vS3F6XzNwMEpHTFN5b1pVV2tYV3BLcVA0YS1MaWsxV2xlOGdueEZWd2IxR3g1VmxfWENHZHAzYzMwb2gxOXFkS2dPZ01nZTQwSVFlUUVSRWNGNlZDMmxMaWJqQlI1VEo1cHlhalJ4c01mMHYwcnhiUE5jdQ?oc=5",
-      "source": "Prensa AU",
-      "source_id": "au-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-08T02:17:39.000Z",
-      "currencies": [
-        "AUD"
-      ],
-      "divisas": [
-        "AUD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC",
-        "Inflacion_Empleo"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "C2",
-      "mmt_lens": "INFLATION_PRINT",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
       "actual": null,
       "forecast": null,
       "previous": null,
