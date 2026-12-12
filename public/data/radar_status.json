@@ -1,30 +1,23 @@
 {
   "schema": "radar-status/v1",
-  "last_check_at": "2026-12-12T01:40:32.441Z",
-  "feed_generated_at": "2026-12-12T01:40:32.339Z",
+  "last_check_at": "2026-12-12T01:45:39.405Z",
+  "feed_generated_at": "2026-12-12T01:45:39.303Z",
   "wrote_full_feed": true,
-  "new_items": 2,
+  "new_items": 3,
   "sources": {
-    "ok": 33,
+    "ok": 34,
     "cached": 0,
     "empty": 1,
-    "error": 1,
+    "error": 0,
     "total": 35
   },
   "failing_sources": [
-    {
-      "id": "boc",
-      "status": "error",
-      "last_error": "HTTP 403",
-      "last_success_at": "2026-12-03T16:27:16.889Z",
-      "consecutive_failures": 2743
-    },
     {
       "id": "snb-bills",
       "status": "empty_feed",
       "last_error": "HTTP 200 con 0 titulares extraídos",
       "last_success_at": "2026-11-13T16:57:08.173Z",
-      "consecutive_failures": 8357
+      "consecutive_failures": 8358
     }
   ],
   "calendar_events": 97,
