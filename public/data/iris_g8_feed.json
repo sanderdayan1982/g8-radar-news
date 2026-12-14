@@ -3,7 +3,7 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-14T15:54:45.810Z",
+  "generated_at": "2026-12-14T15:59:54.323Z",
   "health": {
     "sources_active": 34,
     "sources_live": 34,
@@ -16,27 +16,27 @@
   },
   "coverage": {
     "USD": {
-      "count_72h": 252,
+      "count_72h": 251,
       "count_official_45d": 608,
       "last_item_at": "2026-12-14T15:53:11.000Z",
-      "hours_since_last": 0,
-      "hours_since_last_business": 0,
+      "hours_since_last": 0.1,
+      "hours_since_last_business": 0.1,
       "silence": false
     },
     "EUR": {
-      "count_72h": 19,
+      "count_72h": 18,
       "count_official_45d": 274,
       "last_item_at": "2026-12-14T15:02:02.000Z",
-      "hours_since_last": 0.9,
-      "hours_since_last_business": 0.9,
+      "hours_since_last": 1,
+      "hours_since_last_business": 1,
       "silence": false
     },
     "GBP": {
       "count_72h": 29,
       "count_official_45d": 256,
       "last_item_at": "2026-12-14T15:46:07.000Z",
-      "hours_since_last": 0.1,
-      "hours_since_last_business": 0.1,
+      "hours_since_last": 0.2,
+      "hours_since_last_business": 0.2,
       "silence": false
     },
     "JPY": {
@@ -59,32 +59,32 @@
       "count_72h": 35,
       "count_official_45d": 11,
       "last_item_at": "2026-12-14T15:54:16.000Z",
-      "hours_since_last": 0,
-      "hours_since_last_business": 0,
+      "hours_since_last": 0.1,
+      "hours_since_last_business": 0.1,
       "silence": false
     },
     "AUD": {
       "count_72h": 78,
       "count_official_45d": 160,
       "last_item_at": "2026-12-14T12:02:15.000Z",
-      "hours_since_last": 3.9,
-      "hours_since_last_business": 3.9,
+      "hours_since_last": 4,
+      "hours_since_last_business": 4,
       "silence": false
     },
     "NZD": {
       "count_72h": 70,
       "count_official_45d": 81,
       "last_item_at": "2026-12-14T15:00:00.000Z",
-      "hours_since_last": 0.9,
-      "hours_since_last_business": 0.9,
+      "hours_since_last": 1,
+      "hours_since_last_business": 1,
       "silence": false
     },
     "XAU": {
       "count_72h": 3,
       "count_official_45d": 4,
       "last_item_at": "2026-12-14T09:10:17.000Z",
-      "hours_since_last": 6.7,
-      "hours_since_last_business": 6.7
+      "hours_since_last": 6.8,
+      "hours_since_last_business": 6.8
     }
   },
   "risk_map": [
@@ -97,28 +97,28 @@
           "lock_class": "OTRO_HIGH",
           "title": "Core PPI m/m",
           "time": "2026-12-15T13:30:00.000Z",
-          "hours_until": 21.6,
+          "hours_until": 21.5,
           "retirar_limitadas": false
         },
         {
           "lock_class": "OTRO_HIGH",
           "title": "PPI m/m",
           "time": "2026-12-15T13:30:00.000Z",
-          "hours_until": 21.6,
+          "hours_until": 21.5,
           "retirar_limitadas": false
         },
         {
           "lock_class": "TIER1_DATO",
           "title": "Core Retail Sales m/m",
           "time": "2026-12-16T13:30:00.000Z",
-          "hours_until": 45.6,
+          "hours_until": 45.5,
           "retirar_limitadas": false
         },
         {
           "lock_class": "TIER1_DATO",
           "title": "Retail Sales m/m",
           "time": "2026-12-16T13:30:00.000Z",
-          "hours_until": 45.6,
+          "hours_until": 45.5,
           "retirar_limitadas": false
         }
       ],
@@ -128,7 +128,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will the U.S. invade Iran before 2027?",
-          "d24h_pp": 0.1
+          "d24h_pp": 0
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -143,7 +143,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "US announces end of Iranian blockade by December 31, 2026?",
-          "d24h_pp": -1.1
+          "d24h_pp": -1
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -207,7 +207,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will the U.S. invade Iran before 2027?",
-          "d24h_pp": 0.1
+          "d24h_pp": 0
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -222,7 +222,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "US announces end of Iranian blockade by December 31, 2026?",
-          "d24h_pp": -1.1
+          "d24h_pp": -1
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -233,6 +233,11 @@
           "theme": "RUSIA_UCRANIA",
           "question": "Putin out as President of Russia by December 31, 2026?",
           "d24h_pp": 0.35
+        },
+        {
+          "theme": "RUSIA_UCRANIA",
+          "question": "NATO x Russia military clash by December 31, 2026?",
+          "d24h_pp": -0.4
         },
         {
           "theme": "RUSIA_UCRANIA",
@@ -248,11 +253,6 @@
           "theme": "RUSIA_UCRANIA",
           "question": "Will Russia invade a NATO country by December 31, 2026?",
           "d24h_pp": -0.05
-        },
-        {
-          "theme": "RUSIA_UCRANIA",
-          "question": "Russia x Ukraine ceasefire by December 31, 2026?",
-          "d24h_pp": null
         }
       ],
       "ea4_24h": false,
@@ -267,14 +267,14 @@
           "lock_class": "TIER1_DATO",
           "title": "Unemployment Rate",
           "time": "2026-12-15T07:00:00.000Z",
-          "hours_until": 15.1,
+          "hours_until": 15,
           "retirar_limitadas": false
         },
         {
           "lock_class": "TIER1_DATO",
           "title": "CPI y/y",
           "time": "2026-12-16T07:00:00.000Z",
-          "hours_until": 39.1,
+          "hours_until": 39,
           "retirar_limitadas": false
         }
       ],
@@ -285,6 +285,11 @@
           "theme": "RUSIA_UCRANIA",
           "question": "Putin out as President of Russia by December 31, 2026?",
           "d24h_pp": 0.35
+        },
+        {
+          "theme": "RUSIA_UCRANIA",
+          "question": "NATO x Russia military clash by December 31, 2026?",
+          "d24h_pp": -0.4
         },
         {
           "theme": "RUSIA_UCRANIA",
@@ -300,11 +305,6 @@
           "theme": "RUSIA_UCRANIA",
           "question": "Will Russia invade a NATO country by December 31, 2026?",
           "d24h_pp": -0.05
-        },
-        {
-          "theme": "RUSIA_UCRANIA",
-          "question": "Russia x Ukraine ceasefire by December 31, 2026?",
-          "d24h_pp": null
         }
       ],
       "ea4_24h": false,
@@ -323,7 +323,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will the U.S. invade Iran before 2027?",
-          "d24h_pp": 0.1
+          "d24h_pp": 0
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -338,7 +338,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "US announces end of Iranian blockade by December 31, 2026?",
-          "d24h_pp": -1.1
+          "d24h_pp": -1
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -385,7 +385,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will the U.S. invade Iran before 2027?",
-          "d24h_pp": 0.1
+          "d24h_pp": 0
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -400,7 +400,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "US announces end of Iranian blockade by December 31, 2026?",
-          "d24h_pp": -1.1
+          "d24h_pp": -1
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -411,6 +411,11 @@
           "theme": "RUSIA_UCRANIA",
           "question": "Putin out as President of Russia by December 31, 2026?",
           "d24h_pp": 0.35
+        },
+        {
+          "theme": "RUSIA_UCRANIA",
+          "question": "NATO x Russia military clash by December 31, 2026?",
+          "d24h_pp": -0.4
         },
         {
           "theme": "RUSIA_UCRANIA",
@@ -426,11 +431,6 @@
           "theme": "RUSIA_UCRANIA",
           "question": "Will Russia invade a NATO country by December 31, 2026?",
           "d24h_pp": -0.05
-        },
-        {
-          "theme": "RUSIA_UCRANIA",
-          "question": "Russia x Ukraine ceasefire by December 31, 2026?",
-          "d24h_pp": null
         }
       ],
       "ea4_24h": true,
@@ -447,7 +447,7 @@
           "lock_class": "DISCURSO",
           "title": "BOC Gov Macklem Speaks",
           "time": "2026-12-15T19:20:00.000Z",
-          "hours_until": 27.4,
+          "hours_until": 27.3,
           "retirar_limitadas": false
         }
       ],
@@ -457,7 +457,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will the U.S. invade Iran before 2027?",
-          "d24h_pp": 0.1
+          "d24h_pp": 0
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -472,7 +472,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "US announces end of Iranian blockade by December 31, 2026?",
-          "d24h_pp": -1.1
+          "d24h_pp": -1
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -569,7 +569,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will the U.S. invade Iran before 2027?",
-          "d24h_pp": 0.1
+          "d24h_pp": 0
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -584,7 +584,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "US announces end of Iranian blockade by December 31, 2026?",
-          "d24h_pp": -1.1
+          "d24h_pp": -1
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -595,6 +595,11 @@
           "theme": "RUSIA_UCRANIA",
           "question": "Putin out as President of Russia by December 31, 2026?",
           "d24h_pp": 0.35
+        },
+        {
+          "theme": "RUSIA_UCRANIA",
+          "question": "NATO x Russia military clash by December 31, 2026?",
+          "d24h_pp": -0.4
         },
         {
           "theme": "RUSIA_UCRANIA",
@@ -610,11 +615,6 @@
           "theme": "RUSIA_UCRANIA",
           "question": "Will Russia invade a NATO country by December 31, 2026?",
           "d24h_pp": -0.05
-        },
-        {
-          "theme": "RUSIA_UCRANIA",
-          "question": "Russia x Ukraine ceasefire by December 31, 2026?",
-          "d24h_pp": null
         },
         {
           "theme": "WASHINGTON",
@@ -990,7 +990,7 @@
       "actual": null,
       "forecast": null,
       "previous": "51.7",
-      "hours_from_now": -18.4,
+      "hours_from_now": -18.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1005,7 +1005,7 @@
       "actual": "36",
       "forecast": "26",
       "previous": "24",
-      "hours_from_now": -16.1,
+      "hours_from_now": -16.2,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1020,7 +1020,7 @@
       "actual": null,
       "forecast": "35",
       "previous": "35",
-      "hours_from_now": -16.1,
+      "hours_from_now": -16.2,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1035,7 +1035,7 @@
       "actual": null,
       "forecast": null,
       "previous": "-1.8%",
-      "hours_from_now": -15.9,
+      "hours_from_now": -16,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1050,7 +1050,7 @@
       "actual": null,
       "forecast": "-1.6%",
       "previous": "-1.6%",
-      "hours_from_now": -11.4,
+      "hours_from_now": -11.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1065,7 +1065,7 @@
       "actual": null,
       "forecast": "-40",
       "previous": "-45",
-      "hours_from_now": -7.9,
+      "hours_from_now": -8,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1080,7 +1080,7 @@
       "actual": "-0.6%",
       "forecast": "-0.4%",
       "previous": "0.2%",
-      "hours_from_now": -2.4,
+      "hours_from_now": -2.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "TIER1_DATO",
       "lock_level": "NINGUNO",
@@ -1095,7 +1095,7 @@
       "actual": "2%",
       "forecast": "2.1%",
       "previous": "2.0%",
-      "hours_from_now": -2.4,
+      "hours_from_now": -2.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "TIER1_DATO",
       "lock_level": "NINGUNO",
@@ -1110,7 +1110,7 @@
       "actual": null,
       "forecast": "1.9%",
       "previous": "1.8%",
-      "hours_from_now": -2.4,
+      "hours_from_now": -2.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "TIER1_DATO",
       "lock_level": "NINGUNO",
@@ -1125,7 +1125,7 @@
       "actual": "0.1%",
       "forecast": null,
       "previous": "0.4%",
-      "hours_from_now": -2.4,
+      "hours_from_now": -2.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1140,7 +1140,7 @@
       "actual": "2%",
       "forecast": "2.0%",
       "previous": "0.0%",
-      "hours_from_now": -2.4,
+      "hours_from_now": -2.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1155,7 +1155,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -2.4,
+      "hours_from_now": -2.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1170,7 +1170,7 @@
       "actual": null,
       "forecast": null,
       "previous": "-0.1%",
-      "hours_from_now": -1.4,
+      "hours_from_now": -1.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1185,7 +1185,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 6.6,
+      "hours_from_now": 6.5,
       "window_status": null,
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1200,7 +1200,7 @@
       "actual": null,
       "forecast": null,
       "previous": "-2.7%",
-      "hours_from_now": 7.6,
+      "hours_from_now": 7.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1215,7 +1215,7 @@
       "actual": null,
       "forecast": "0.5%",
       "previous": "0.4%",
-      "hours_from_now": 15.1,
+      "hours_from_now": 15,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1230,7 +1230,7 @@
       "actual": null,
       "forecast": "4.6%",
       "previous": "4.6%",
-      "hours_from_now": 15.1,
+      "hours_from_now": 15,
       "window_status": "TIER1",
       "lock_class": "TIER1_DATO",
       "lock_level": "TIER1",
@@ -1245,7 +1245,7 @@
       "actual": null,
       "forecast": "3.4%",
       "previous": "3.6%",
-      "hours_from_now": 15.1,
+      "hours_from_now": 15,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1260,7 +1260,7 @@
       "actual": null,
       "forecast": "25.3K",
       "previous": "33.2K",
-      "hours_from_now": 15.1,
+      "hours_from_now": 15,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1275,7 +1275,7 @@
       "actual": null,
       "forecast": "-10K",
       "previous": "-34K",
-      "hours_from_now": 15.1,
+      "hours_from_now": 15,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1290,7 +1290,7 @@
       "actual": null,
       "forecast": "0.8%",
       "previous": "0.9%",
-      "hours_from_now": 15.6,
+      "hours_from_now": 15.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1305,7 +1305,7 @@
       "actual": null,
       "forecast": "-0.3%",
       "previous": "0.2%",
-      "hours_from_now": 18.1,
+      "hours_from_now": 18,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1320,7 +1320,7 @@
       "actual": null,
       "forecast": "31.2",
       "previous": "35.6",
-      "hours_from_now": 18.1,
+      "hours_from_now": 18,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1335,7 +1335,7 @@
       "actual": null,
       "forecast": "23.5",
       "previous": "26.5",
-      "hours_from_now": 18.1,
+      "hours_from_now": 18,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1350,7 +1350,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 20.1,
+      "hours_from_now": 20,
       "window_status": null,
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1395,7 +1395,7 @@
       "actual": null,
       "forecast": "-1.8%",
       "previous": "0.7%",
-      "hours_from_now": 21.6,
+      "hours_from_now": 21.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1410,7 +1410,7 @@
       "actual": null,
       "forecast": "0.2%",
       "previous": "0.3%",
-      "hours_from_now": 21.6,
+      "hours_from_now": 21.5,
       "window_status": "AVISO",
       "lock_class": "OTRO_HIGH",
       "lock_level": "AVISO",
@@ -1425,7 +1425,7 @@
       "actual": null,
       "forecast": "-0.2%",
       "previous": "0.3%",
-      "hours_from_now": 21.6,
+      "hours_from_now": 21.5,
       "window_status": "AVISO",
       "lock_class": "OTRO_HIGH",
       "lock_level": "AVISO",
@@ -1440,7 +1440,7 @@
       "actual": null,
       "forecast": "10.3",
       "previous": "7.8",
-      "hours_from_now": 21.6,
+      "hours_from_now": 21.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1455,7 +1455,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 23.1,
+      "hours_from_now": 23,
       "window_status": null,
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1470,7 +1470,7 @@
       "actual": null,
       "forecast": null,
       "previous": "-3.6%",
-      "hours_from_now": 23.9,
+      "hours_from_now": 23.8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1500,7 +1500,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 27.4,
+      "hours_from_now": 27.3,
       "window_status": "NO_AMPLIAR",
       "lock_class": "DISCURSO",
       "lock_level": "NO_AMPLIAR",
@@ -1515,7 +1515,7 @@
       "actual": null,
       "forecast": null,
       "previous": "89.5",
-      "hours_from_now": 28.1,
+      "hours_from_now": 28,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1530,7 +1530,7 @@
       "actual": null,
       "forecast": null,
       "previous": "155.3B",
-      "hours_from_now": 29.1,
+      "hours_from_now": 29,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1545,7 +1545,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 29.6,
+      "hours_from_now": 29.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1575,7 +1575,7 @@
       "actual": null,
       "forecast": null,
       "previous": "48.7",
-      "hours_from_now": 30.1,
+      "hours_from_now": 30,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1590,7 +1590,7 @@
       "actual": null,
       "forecast": null,
       "previous": "46.2",
-      "hours_from_now": 30.1,
+      "hours_from_now": 30,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1605,7 +1605,7 @@
       "actual": null,
       "forecast": null,
       "previous": "0.0%",
-      "hours_from_now": 31.6,
+      "hours_from_now": 31.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1620,7 +1620,7 @@
       "actual": null,
       "forecast": "1.6%",
       "previous": "-0.3%",
-      "hours_from_now": 31.9,
+      "hours_from_now": 31.8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1635,7 +1635,7 @@
       "actual": null,
       "forecast": "-0.81T",
       "previous": "-0.77T",
-      "hours_from_now": 31.9,
+      "hours_from_now": 31.8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1650,7 +1650,7 @@
       "actual": null,
       "forecast": "53.5",
       "previous": "53.7",
-      "hours_from_now": 32.6,
+      "hours_from_now": 32.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1665,7 +1665,7 @@
       "actual": null,
       "forecast": "0.7%",
       "previous": "-0.5%",
-      "hours_from_now": 36.6,
+      "hours_from_now": 36.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1680,7 +1680,7 @@
       "actual": null,
       "forecast": "3.7%",
       "previous": "3.6%",
-      "hours_from_now": 39.1,
+      "hours_from_now": 39,
       "window_status": "TIER1",
       "lock_class": "TIER1_DATO",
       "lock_level": "TIER1",
@@ -1695,7 +1695,7 @@
       "actual": null,
       "forecast": "2.9%",
       "previous": "2.8%",
-      "hours_from_now": 39.1,
+      "hours_from_now": 39,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1710,7 +1710,7 @@
       "actual": null,
       "forecast": "-0.5%",
       "previous": "2.2%",
-      "hours_from_now": 39.1,
+      "hours_from_now": 39,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1725,7 +1725,7 @@
       "actual": null,
       "forecast": "-0.1%",
       "previous": "0.4%",
-      "hours_from_now": 39.1,
+      "hours_from_now": 39,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1740,7 +1740,7 @@
       "actual": null,
       "forecast": "4.5%",
       "previous": "4.2%",
-      "hours_from_now": 39.1,
+      "hours_from_now": 39,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1785,7 +1785,7 @@
       "actual": null,
       "forecast": "54.8",
       "previous": "55.0",
-      "hours_from_now": 40.6,
+      "hours_from_now": 40.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1800,7 +1800,7 @@
       "actual": null,
       "forecast": "54.7",
       "previous": "54.0",
-      "hours_from_now": 40.6,
+      "hours_from_now": 40.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1815,7 +1815,7 @@
       "actual": null,
       "forecast": "52.9",
       "previous": "52.9",
-      "hours_from_now": 41.1,
+      "hours_from_now": 41,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1830,7 +1830,7 @@
       "actual": null,
       "forecast": "51.6",
       "previous": "51.2",
-      "hours_from_now": 41.1,
+      "hours_from_now": 41,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1845,7 +1845,7 @@
       "actual": null,
       "forecast": "52.9",
       "previous": "52.7",
-      "hours_from_now": 41.6,
+      "hours_from_now": 41.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1860,7 +1860,7 @@
       "actual": null,
       "forecast": "53.0",
       "previous": "52.0",
-      "hours_from_now": 41.6,
+      "hours_from_now": 41.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1875,7 +1875,7 @@
       "actual": null,
       "forecast": "1.0%",
       "previous": "1.2%",
-      "hours_from_now": 41.6,
+      "hours_from_now": 41.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1890,7 +1890,7 @@
       "actual": null,
       "forecast": "3.22B",
       "previous": "2.08B",
-      "hours_from_now": 42.1,
+      "hours_from_now": 42,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1905,7 +1905,7 @@
       "actual": null,
       "forecast": "-5.2B",
       "previous": "-8.7B",
-      "hours_from_now": 42.1,
+      "hours_from_now": 42,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1920,7 +1920,7 @@
       "actual": null,
       "forecast": "-0.1%",
       "previous": "0.6%",
-      "hours_from_now": 45.6,
+      "hours_from_now": 45.5,
       "window_status": "TIER1",
       "lock_class": "TIER1_DATO",
       "lock_level": "TIER1",
@@ -1935,7 +1935,7 @@
       "actual": null,
       "forecast": "0.0%",
       "previous": "0.2%",
-      "hours_from_now": 45.6,
+      "hours_from_now": 45.5,
       "window_status": "TIER1",
       "lock_class": "TIER1_DATO",
       "lock_level": "TIER1",
@@ -1950,7 +1950,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 46.1,
+      "hours_from_now": 46,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1965,7 +1965,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 46.1,
+      "hours_from_now": 46,
       "window_status": null,
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -2040,7 +2040,7 @@
       "actual": null,
       "forecast": "0.6%",
       "previous": "0.5%",
-      "hours_from_now": 47.1,
+      "hours_from_now": 47,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -2055,7 +2055,7 @@
       "actual": null,
       "forecast": "25",
       "previous": "25",
-      "hours_from_now": 47.1,
+      "hours_from_now": 47,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -2070,7 +2070,7 @@
       "actual": null,
       "forecast": null,
       "previous": "2.4M",
-      "hours_from_now": 47.6,
+      "hours_from_now": 47.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -2079,16 +2079,16 @@
   ],
   "polymarket_geo": {
     "status": "OK",
-    "updated_at": "2026-12-14T15:29:08.172Z",
+    "updated_at": "2026-12-14T15:59:48.844Z",
     "markets": [
       {
         "theme": "IRAN_ORIENTE_MEDIO",
         "event_title": "Will the U.S. invade Iran before 2027?",
         "question": "Will the U.S. invade Iran before 2027?",
-        "prob": 1.85,
-        "d24h_pp": 0.1,
-        "volume": 83691655.96,
-        "liquidity": 287878.43,
+        "prob": 1.75,
+        "d24h_pp": 0,
+        "volume": 83599675.55,
+        "liquidity": 290540.19,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/will-the-us-invade-iran-before-2027",
         "currencies": [
@@ -2107,7 +2107,7 @@
         "prob": 0.65,
         "d24h_pp": 0,
         "volume": 78101421.75,
-        "liquidity": 168629.96,
+        "liquidity": 168629.11,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/kharg-island-no-longer-under-iranian-control-by-march-31",
         "currencies": [
@@ -2125,8 +2125,8 @@
         "question": "Israel x Iran ceasefire continues through December 31?",
         "prob": 91.5,
         "d24h_pp": -1,
-        "volume": 69054161.86,
-        "liquidity": 441088.99,
+        "volume": 69056907.96,
+        "liquidity": 450543.9,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
         "currencies": [
@@ -2142,10 +2142,10 @@
         "theme": "IRAN_ORIENTE_MEDIO",
         "event_title": "US announces end of Iranian blockade by...?",
         "question": "US announces end of Iranian blockade by December 31, 2026?",
-        "prob": 4.75,
-        "d24h_pp": -1.1,
-        "volume": 57915878.23,
-        "liquidity": 590185.86,
+        "prob": 4.85,
+        "d24h_pp": -1,
+        "volume": 57916914.7,
+        "liquidity": 607224.6,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
         "currencies": [
@@ -2163,8 +2163,8 @@
         "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?",
         "prob": 98.35,
         "d24h_pp": 0.1,
-        "volume": 42017894.23,
-        "liquidity": 1870751.16,
+        "volume": 42004806.12,
+        "liquidity": 1915535.85,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/iran-leader-end-of-2026",
         "currencies": [
@@ -2182,10 +2182,27 @@
         "question": "Putin out as President of Russia by December 31, 2026?",
         "prob": 0.95,
         "d24h_pp": 0.35,
-        "volume": 34442649.21,
-        "liquidity": 508210.88,
+        "volume": 34437504.04,
+        "liquidity": 552625.96,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/putin-out-before-2027",
+        "currencies": [
+          "EUR",
+          "CHF",
+          "GBP",
+          "XAU"
+        ]
+      },
+      {
+        "theme": "RUSIA_UCRANIA",
+        "event_title": "NATO x Russia military clash by...?",
+        "question": "NATO x Russia military clash by December 31, 2026?",
+        "prob": 2.8,
+        "d24h_pp": -0.4,
+        "volume": 14270104.26,
+        "liquidity": 25181.04,
+        "end_date": "2027-01-01T04:59:00Z",
+        "url": "https://polymarket.com/event/nato-x-russia-military-clash-in-2025",
         "currencies": [
           "EUR",
           "CHF",
@@ -2199,8 +2216,8 @@
         "question": "Will US withdraw from NATO before 2027?",
         "prob": 0.9,
         "d24h_pp": 0,
-        "volume": 6416794.65,
-        "liquidity": 67102.05,
+        "volume": 6415709.81,
+        "liquidity": 64805.55,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/will-us-withdraw-from-nato-before-2027",
         "currencies": [
@@ -2217,7 +2234,7 @@
         "prob": 0.95,
         "d24h_pp": 0,
         "volume": 6275481.25,
-        "liquidity": 32346.02,
+        "liquidity": 32335.58,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/russia-nuclear-test-by",
         "currencies": [
@@ -2234,26 +2251,9 @@
         "prob": 0.75,
         "d24h_pp": -0.05,
         "volume": 5736028.82,
-        "liquidity": 51332.22,
+        "liquidity": 51332.3,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/will-russia-invade-a-nato-country-in-2025",
-        "currencies": [
-          "EUR",
-          "CHF",
-          "GBP",
-          "XAU"
-        ]
-      },
-      {
-        "theme": "RUSIA_UCRANIA",
-        "event_title": "Russia x Ukraine Ceasefire by...?",
-        "question": "Russia x Ukraine ceasefire by December 31, 2026?",
-        "prob": 2.65,
-        "d24h_pp": null,
-        "volume": 5079934.26,
-        "liquidity": 458256.54,
-        "end_date": "2027-01-01T04:59:00Z",
-        "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by",
         "currencies": [
           "EUR",
           "CHF",
@@ -2267,8 +2267,8 @@
         "question": "Will Trump be impeached by December 31, 2026?",
         "prob": 0.55,
         "d24h_pp": 0.05,
-        "volume": 1573256.72,
-        "liquidity": 271324.86,
+        "volume": 1572402.79,
+        "liquidity": 295005.22,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/will-trump-be-impeached-by-december-31-2026",
         "currencies": [
@@ -2283,7 +2283,7 @@
         "prob": 0.4,
         "d24h_pp": 0.05,
         "volume": 1550781.02,
-        "liquidity": 143110.35,
+        "liquidity": 147633.41,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/government-shutdown-by",
         "currencies": [
@@ -2298,7 +2298,7 @@
         "prob": 0.65,
         "d24h_pp": 0,
         "volume": 1020605.68,
-        "liquidity": 104639.65,
+        "liquidity": 107046.77,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/pete-hegseth-impeached-by-june-30",
         "currencies": [
@@ -2312,8 +2312,8 @@
         "question": "Will China invade Taiwan by end of 2026?",
         "prob": 0.3,
         "d24h_pp": -0.05,
-        "volume": 49026685.99,
-        "liquidity": 307408.71,
+        "volume": 48894715.54,
+        "liquidity": 311958.8,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/will-china-invade-taiwan-before-2027",
         "currencies": [
@@ -2329,8 +2329,8 @@
         "question": "Xi Jinping out before 2027?",
         "prob": 0.45,
         "d24h_pp": 0.1,
-        "volume": 18738891.87,
-        "liquidity": 495308.68,
+        "volume": 18741308.58,
+        "liquidity": 505629.39,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/xi-jinping-out-before-2027",
         "currencies": [
@@ -2346,8 +2346,8 @@
         "question": "Will China invade Taiwan by December 31, 2027?",
         "prob": 7.5,
         "d24h_pp": 0,
-        "volume": 4207023,
-        "liquidity": 295128.86,
+        "volume": 4206216.39,
+        "liquidity": 323499.04,
         "end_date": "2028-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/will-china-invade-taiwan-by-december-31-2027",
         "currencies": [
@@ -2363,8 +2363,8 @@
         "question": "China x Taiwan military clash before 2027?",
         "prob": 0.65,
         "d24h_pp": -0.3,
-        "volume": 3630964,
-        "liquidity": 78521.53,
+        "volume": 3630320.23,
+        "liquidity": 78491.56,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/china-x-taiwan-military-clash-before-2027",
         "currencies": [
@@ -2380,8 +2380,8 @@
         "question": "Will Xi Jinping be the next General Secretary of the Chinese Communist Party?",
         "prob": 85.35,
         "d24h_pp": -0.45,
-        "volume": 2609697.15,
-        "liquidity": 1176858.29,
+        "volume": 2610121.95,
+        "liquidity": 1244459.26,
         "end_date": "2028-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/next-general-secretary-of-the-chinese-communist-party",
         "currencies": [
@@ -2650,6 +2650,58 @@
     }
   },
   "items": [
+    {
+      "id": "e91d416b1860db649abd2988afacad69bab7256327feafd1b9571527b9c12325",
+      "sha256": "e91d416b1860db649abd2988afacad69bab7256327feafd1b9571527b9c12325",
+      "title": "Sen. Warren requests Commerce Dept information on chip export licenses be submitted no later than Dec. 14th",
+      "url": "https://t.me/FinancialJuice/153210",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-14T15:57:51.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "Commodities_ToT",
+      "categories": [
+        "Commodities_ToT"
+      ],
+      "legacy_category": "geopolitica",
+      "ficha_v6": "EA-1",
+      "mmt_lens": "TOT_COMMODITIES_EA1",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "7e11b1ff82c0be80ef8a5178993ecf51ccba0223d2aa0f069c17babc063e8449",
+      "sha256": "7e11b1ff82c0be80ef8a5178993ecf51ccba0223d2aa0f069c17babc063e8449",
+      "title": "DIRECTO PULSO DE MERCADOS | MÁXIMA TENSIÓN EN WALL STREET: TODAS LAS MIRADAS EN ORACLE Y EL DÓLAR",
+      "url": "https://t.me/negociostv/60978",
+      "source": "Negocios TV",
+      "source_id": "negociostv",
+      "source_type": "agencia",
+      "published_at": "2026-12-14T15:54:46.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
     {
       "id": "c2a0b38f145bac2d9dadc98b4f99d07c600ec9d784e49ffe70a8c96a74f0957f",
       "sha256": "c2a0b38f145bac2d9dadc98b4f99d07c600ec9d784e49ffe70a8c96a74f0957f",
@@ -22854,92 +22906,6 @@
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "2c0be58e2296e7df42d31f5abc5c2191c03d63ab1387576090374a864bd58d0c",
-      "sha256": "2c0be58e2296e7df42d31f5abc5c2191c03d63ab1387576090374a864bd58d0c",
-      "title": "French National Rally's (RN) Tanguy: No reason to back no-confidence motion against government",
-      "url": "https://t.me/FinancialJuice/152933",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-11T15:58:59.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "20519c203c16c49a7747e682c4e6025e86b60efac7b0608a56a41f448385af7a",
-      "sha256": "20519c203c16c49a7747e682c4e6025e86b60efac7b0608a56a41f448385af7a",
-      "title": "DIRECTO PULSO DE MERCADOS | EL PETRÓLEO DA TREGUA A WALL STREET: NASDAQ Y S&P 500 BUSCAN EL REBOTE",
-      "url": "https://t.me/negociostv/60959",
-      "source": "Negocios TV",
-      "source_id": "negociostv",
-      "source_type": "agencia",
-      "published_at": "2026-12-11T15:57:25.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "c7556b64b76b4a5e66b0c0e51ab885d2c8ace419ac695879e67f8d1e2162d345",
-      "sha256": "c7556b64b76b4a5e66b0c0e51ab885d2c8ace419ac695879e67f8d1e2162d345",
-      "title": "US House passes five-year farm bill, sends it to the Senate for a vote",
-      "url": "https://t.me/FinancialJuice/152932",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-11T15:54:59.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "Fiscal",
-      "categories": [
-        "Fiscal"
-      ],
-      "legacy_category": "mercado",
-      "ficha_v6": "A12 / B10 / C3",
-      "mmt_lens": "FLUJO_FISCAL_NFA",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
       "actual": null,
       "forecast": null,
       "previous": null,
