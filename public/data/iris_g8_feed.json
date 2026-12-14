@@ -3,7 +3,7 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-14T13:30:45.612Z",
+  "generated_at": "2026-12-14T13:31:51.153Z",
   "health": {
     "sources_active": 34,
     "sources_live": 34,
@@ -16,9 +16,9 @@
   },
   "coverage": {
     "USD": {
-      "count_72h": 270,
+      "count_72h": 274,
       "count_official_45d": 605,
-      "last_item_at": "2026-12-14T13:30:06.000Z",
+      "last_item_at": "2026-12-14T13:30:58.000Z",
       "hours_since_last": 0,
       "hours_since_last_business": 0,
       "silence": false
@@ -56,11 +56,11 @@
       "silence": false
     },
     "CAD": {
-      "count_72h": 25,
+      "count_72h": 32,
       "count_official_45d": 11,
-      "last_item_at": "2026-12-14T12:31:06.000Z",
-      "hours_since_last": 1,
-      "hours_since_last_business": 1,
+      "last_item_at": "2026-12-14T13:30:58.000Z",
+      "hours_since_last": 0,
+      "hours_since_last_business": 0,
       "silence": false
     },
     "AUD": {
@@ -75,16 +75,16 @@
       "count_72h": 71,
       "count_official_45d": 81,
       "last_item_at": "2026-12-14T10:57:48.000Z",
-      "hours_since_last": 2.5,
-      "hours_since_last_business": 2.5,
+      "hours_since_last": 2.6,
+      "hours_since_last_business": 2.6,
       "silence": false
     },
     "XAU": {
       "count_72h": 3,
       "count_official_45d": 4,
       "last_item_at": "2026-12-14T09:10:17.000Z",
-      "hours_since_last": 4.3,
-      "hours_since_last_business": 4.3
+      "hours_since_last": 4.4,
+      "hours_since_last_business": 4.4
     }
   },
   "risk_map": [
@@ -1077,7 +1077,7 @@
       "title": "CPI m/m",
       "event_at": "2026-12-14T13:30:00.000Z",
       "impact": "High",
-      "actual": null,
+      "actual": "-0.6%",
       "forecast": "-0.4%",
       "previous": "0.2%",
       "hours_from_now": 0,
@@ -1092,7 +1092,7 @@
       "title": "Median CPI y/y",
       "event_at": "2026-12-14T13:30:00.000Z",
       "impact": "High",
-      "actual": null,
+      "actual": "2%",
       "forecast": "2.1%",
       "previous": "2.0%",
       "hours_from_now": 0,
@@ -1122,7 +1122,7 @@
       "title": "Common CPI y/y",
       "event_at": "2026-12-14T13:30:00.000Z",
       "impact": "Medium",
-      "actual": null,
+      "actual": "2.4%",
       "forecast": "2.6%",
       "previous": "2.5%",
       "hours_from_now": 0,
@@ -1137,7 +1137,7 @@
       "title": "Core CPI m/m",
       "event_at": "2026-12-14T13:30:00.000Z",
       "impact": "Low",
-      "actual": null,
+      "actual": "-0.3%",
       "forecast": null,
       "previous": "0.4%",
       "hours_from_now": 0,
@@ -1152,7 +1152,7 @@
       "title": "Manufacturing Sales m/m",
       "event_at": "2026-12-14T13:30:00.000Z",
       "impact": "Low",
-      "actual": null,
+      "actual": "2%",
       "forecast": "2.0%",
       "previous": "0.0%",
       "hours_from_now": 0,
@@ -2530,6 +2530,227 @@
     }
   },
   "items": [
+    {
+      "id": "1d41f724c8c37ac217108af4e74719e39711a0dce095fd1f6513c2ad7f0e6ff8",
+      "sha256": "1d41f724c8c37ac217108af4e74719e39711a0dce095fd1f6513c2ad7f0e6ff8",
+      "title": "CANADIAN CORE CPI MOM ACTUAL 0.1% (FORECAST -, PREVIOUS 0.1%) $MACRO",
+      "url": "https://t.me/FinancialJuice/153189",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-14T13:30:58.000Z",
+      "currencies": [
+        "USD",
+        "CAD"
+      ],
+      "divisas": [
+        "USD",
+        "CAD"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "dato_macro",
+      "ficha_v6": "C2",
+      "mmt_lens": "INFLATION_PRINT",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 4,
+      "actual": "0.1%",
+      "forecast": null,
+      "previous": "0.1%",
+      "calendar_title": "Core CPI m/m",
+      "z": null
+    },
+    {
+      "id": "40601a1de54bfeb3443a693d20535134164fd2b92ee81ae1dfce11a3c6053760",
+      "sha256": "40601a1de54bfeb3443a693d20535134164fd2b92ee81ae1dfce11a3c6053760",
+      "title": "BOC CORE CPI MOM ACTUAL -0.3% (FORECAST -, PREVIOUS 0.4%) $MACRO",
+      "url": "https://t.me/FinancialJuice/153190",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-14T13:30:58.000Z",
+      "currencies": [
+        "CAD"
+      ],
+      "divisas": [
+        "CAD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "B2",
+      "mmt_lens": "INFLATION_PRINT",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": "-0.3%",
+      "forecast": null,
+      "previous": "0.4%",
+      "calendar_title": "Core CPI m/m",
+      "z": null
+    },
+    {
+      "id": "ff61a7f47eff340fdefec721f9be4f394e27191dfb97417a34b7a9fe7694d93e",
+      "sha256": "ff61a7f47eff340fdefec721f9be4f394e27191dfb97417a34b7a9fe7694d93e",
+      "title": "CANADIAN MANUFACTURING SALES MOM ACTUAL 2% (FORECAST 2%, PREVIOUS 0.0%) $MACRO",
+      "url": "https://t.me/FinancialJuice/153188",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-14T13:30:42.000Z",
+      "currencies": [
+        "CAD"
+      ],
+      "divisas": [
+        "CAD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": "2%",
+      "forecast": "2%",
+      "previous": "0.0%",
+      "calendar_title": "Manufacturing Sales m/m",
+      "z": 0
+    },
+    {
+      "id": "df7af92d9a8c7a23aaba74d7fde765847abaa9c59a635ef3654be186eee4d225",
+      "sha256": "df7af92d9a8c7a23aaba74d7fde765847abaa9c59a635ef3654be186eee4d225",
+      "title": "CANADIAN CPI TRIM ACTUAL 1.7% (FORECAST 1.9%, PREVIOUS 1.8%) $MACRO",
+      "url": "https://t.me/FinancialJuice/153187",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-14T13:30:41.000Z",
+      "currencies": [
+        "USD",
+        "CAD"
+      ],
+      "divisas": [
+        "USD",
+        "CAD"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "dato_macro",
+      "ficha_v6": "B2",
+      "mmt_lens": "INFLATION_PRINT",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 4,
+      "actual": "1.7%",
+      "forecast": "1.9%",
+      "previous": "1.8%",
+      "calendar_title": "CPI m/m",
+      "z": -1.3
+    },
+    {
+      "id": "d556c11b07b3b672cad539ebb46cdd4d4c6fb975e2750f57266c6f843b8e73b1",
+      "sha256": "d556c11b07b3b672cad539ebb46cdd4d4c6fb975e2750f57266c6f843b8e73b1",
+      "title": "‼ BREAKING: CANADIAN CPI YOY ACTUAL 2.4% (FORECAST 2.6%, PREVIOUS 3.1%) $MACRO",
+      "url": "https://t.me/FinancialJuice/153186",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-14T13:30:35.000Z",
+      "currencies": [
+        "USD",
+        "CAD"
+      ],
+      "divisas": [
+        "USD",
+        "CAD"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "dato_macro",
+      "ficha_v6": "B2",
+      "mmt_lens": "INFLATION_PRINT",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 4,
+      "actual": "2.4%",
+      "forecast": "2.6%",
+      "previous": "3.1%",
+      "calendar_title": "Common CPI y/y",
+      "z": -1.3
+    },
+    {
+      "id": "dde503b784d38e2c4870aac714e2b4437253a026abda52eb65808262efbe37ee",
+      "sha256": "dde503b784d38e2c4870aac714e2b4437253a026abda52eb65808262efbe37ee",
+      "title": "CANADIAN CPI MEDIAN ACTUAL 2% (FORECAST 2.1%, PREVIOUS 2.0%) $MACRO",
+      "url": "https://t.me/FinancialJuice/153185",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-14T13:30:33.000Z",
+      "currencies": [
+        "USD",
+        "CAD"
+      ],
+      "divisas": [
+        "USD",
+        "CAD"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "dato_macro",
+      "ficha_v6": "B2",
+      "mmt_lens": "INFLATION_PRINT",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 4,
+      "actual": "2%",
+      "forecast": "2.1%",
+      "previous": "2.0%",
+      "calendar_title": "Median CPI y/y",
+      "z": -0.7
+    },
+    {
+      "id": "787ab78a36342e553c43544ef10c82df822b8486d12fa0a3913c09ba19f60c7a",
+      "sha256": "787ab78a36342e553c43544ef10c82df822b8486d12fa0a3913c09ba19f60c7a",
+      "title": "❗ CANADIAN CPI MOM ACTUAL -0.6% (FORECAST -0.4%, PREVIOUS 0.2%) $MACRO",
+      "url": "https://t.me/FinancialJuice/153184",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-14T13:30:32.000Z",
+      "currencies": [
+        "USD",
+        "CAD"
+      ],
+      "divisas": [
+        "USD",
+        "CAD"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "dato_macro",
+      "ficha_v6": "B2",
+      "mmt_lens": "INFLATION_PRINT",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 4,
+      "actual": "-0.6%",
+      "forecast": "-0.4%",
+      "previous": "0.2%",
+      "calendar_title": "CPI m/m",
+      "z": -1.3
+    },
     {
       "id": "eb017b88541f0b37c404521b8b8f504389214596a7f959bac20cf22e6f93e4e9",
       "sha256": "eb017b88541f0b37c404521b8b8f504389214596a7f959bac20cf22e6f93e4e9",
@@ -11268,36 +11489,6 @@
       "z": null
     },
     {
-      "id": "ce0e3236367c892369041f15d496bb2ee81ed75180dbe686be4f790926a0466c",
-      "sha256": "ce0e3236367c892369041f15d496bb2ee81ed75180dbe686be4f790926a0466c",
-      "title": "Convert 1 ETH (Ethereum) to CHF (Swiss Franc) - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpRG1Na0dKOEpiNzhYUkVRcGhJQlFvMFVTX0ZaTEd1S3pHUjF1RERLS0kySzNRd2QxeGFEUzdMZHMyTXphNjdLZUxNc19WcWNIQ2tIeGhfRQ?oc=5",
-      "source": "Prensa CH",
-      "source_id": "ch-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-13T11:37:13.000Z",
-      "currencies": [
-        "CHF"
-      ],
-      "divisas": [
-        "CHF"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "e7c54c1e1ad4f1f60447a84d6177dbfafe8db738986edbdbe048c8a3e63efe2f",
       "sha256": "e7c54c1e1ad4f1f60447a84d6177dbfafe8db738986edbdbe048c8a3e63efe2f",
       "title": "Labor’s mid-year budget update threatens rate cut delay - The Nightly",
@@ -12574,10 +12765,40 @@
       "z": null
     },
     {
-      "id": "18df82c05ce3be58669c631b6d9683d940df0ed5a4ad1c98069c17c471eaa928",
-      "sha256": "18df82c05ce3be58669c631b6d9683d940df0ed5a4ad1c98069c17c471eaa928",
-      "title": "Convert 10 CHF (Swiss Franc) to SPX (SPX6900) - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sTUExWDBCd2N2MV9XYWhpUDlpWnlUcWVSY3lIXzRsTXZGUTFhUTlQVEVkRGFUeTg1eWlvUU9NN3VkaXEtMkZva0F2SlA1M2NENmJENV9wNnpCSW8?oc=5",
+      "id": "3309303d2349b8a332267c3ee2f94b06a12f5a9fc2c81daa289b4a875f1fb8c2",
+      "sha256": "3309303d2349b8a332267c3ee2f94b06a12f5a9fc2c81daa289b4a875f1fb8c2",
+      "title": "Convert 100 CHF (Swiss Franc) to ZBT (Zerobase) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iaFJFWEdKWVZrVE5IaE4xNnZXMVdEcGhvOVgyMkpxd2VNQW5oRnpWRDNibjJYWmhPcnVYYjJVNU55NlNVMkpZRXpHbFItMnpxNmJYbFN4clBBTWtv?oc=5",
+      "source": "Prensa CH",
+      "source_id": "ch-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-13T00:00:00.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "c9eda17c4e9b5fe34dc937776daf66dc9bce16f8deb3bae07c5750bf08684180",
+      "sha256": "c9eda17c4e9b5fe34dc937776daf66dc9bce16f8deb3bae07c5750bf08684180",
+      "title": "Convert 1 CHF (Swiss Franc) to HMSTR (Hamster Kombat) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHcnpXcUx2Mk9ucUZtNlRKNzBfTGNmbkVOOVNtcXRZQl8ySmpWWWVDeko2OWdmSUV0b0RERUVkYXZtSjVzRVRKcklqM1FDMFVndWZUMGk4Y18zU1ly?oc=5",
       "source": "Prensa CH",
       "source_id": "ch-press",
       "source_type": "agencia",
@@ -12627,66 +12848,6 @@
       "legacy_category": "otro",
       "ficha_v6": "A1 / B2",
       "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "c9eda17c4e9b5fe34dc937776daf66dc9bce16f8deb3bae07c5750bf08684180",
-      "sha256": "c9eda17c4e9b5fe34dc937776daf66dc9bce16f8deb3bae07c5750bf08684180",
-      "title": "Convert 1 CHF (Swiss Franc) to HMSTR (Hamster Kombat) - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHcnpXcUx2Mk9ucUZtNlRKNzBfTGNmbkVOOVNtcXRZQl8ySmpWWWVDeko2OWdmSUV0b0RERUVkYXZtSjVzRVRKcklqM1FDMFVndWZUMGk4Y18zU1ly?oc=5",
-      "source": "Prensa CH",
-      "source_id": "ch-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-13T00:00:00.000Z",
-      "currencies": [
-        "CHF"
-      ],
-      "divisas": [
-        "CHF"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "3309303d2349b8a332267c3ee2f94b06a12f5a9fc2c81daa289b4a875f1fb8c2",
-      "sha256": "3309303d2349b8a332267c3ee2f94b06a12f5a9fc2c81daa289b4a875f1fb8c2",
-      "title": "Convert 100 CHF (Swiss Franc) to ZBT (Zerobase) - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iaFJFWEdKWVZrVE5IaE4xNnZXMVdEcGhvOVgyMkpxd2VNQW5oRnpWRDNibjJYWmhPcnVYYjJVNU55NlNVMkpZRXpHbFItMnpxNmJYbFN4clBBTWtv?oc=5",
-      "source": "Prensa CH",
-      "source_id": "ch-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-13T00:00:00.000Z",
-      "currencies": [
-        "CHF"
-      ],
-      "divisas": [
-        "CHF"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 1,
       "actual": null,
@@ -13485,6 +13646,36 @@
       "legacy_category": "otro",
       "ficha_v6": "EA-1",
       "mmt_lens": "TOT_COMMODITIES_EA1",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "ce0e3236367c892369041f15d496bb2ee81ed75180dbe686be4f790926a0466c",
+      "sha256": "ce0e3236367c892369041f15d496bb2ee81ed75180dbe686be4f790926a0466c",
+      "title": "Convert 1 ETH (Ethereum) to CHF (Swiss Franc) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpRG1Na0dKOEpiNzhYUkVRcGhJQlFvMFVTX0ZaTEd1S3pHUjF1RERLS0kySzNRd2QxeGFEUzdMZHMyTXphNjdLZUxNc19WcWNIQ2tIeGhfRQ?oc=5",
+      "source": "Prensa CH",
+      "source_id": "ch-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-12T16:00:45.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 1,
       "actual": null,
@@ -16450,6 +16641,36 @@
       ],
       "divisas": [
         "USD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "18df82c05ce3be58669c631b6d9683d940df0ed5a4ad1c98069c17c471eaa928",
+      "sha256": "18df82c05ce3be58669c631b6d9683d940df0ed5a4ad1c98069c17c471eaa928",
+      "title": "Convert 10 CHF (Swiss Franc) to SPX (SPX6900) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sTUExWDBCd2N2MV9XYWhpUDlpWnlUcWVSY3lIXzRsTXZGUTFhUTlQVEVkRGFUeTg1eWlvUU9NN3VkaXEtMkZva0F2SlA1M2NENmJENV9wNnpCSW8?oc=5",
+      "source": "Prensa CH",
+      "source_id": "ch-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-12T01:48:37.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
       ],
       "category": "BC",
       "categories": [
@@ -23142,63 +23363,6 @@
       "category": "BC",
       "categories": [
         "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "85ce088d59cd72744a45e53d81ea3ac7201385593c8a3608b1a26a56028816eb",
-      "sha256": "85ce088d59cd72744a45e53d81ea3ac7201385593c8a3608b1a26a56028816eb",
-      "title": "Morning kickstart usd and yields move lower as stocks stabilize after thursday s rout",
-      "url": "",
-      "source": "InvestingLive",
-      "source_id": "investinglive",
-      "source_type": "agencia",
-      "published_at": "2026-12-11T13:31:00.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "Fiscal",
-      "categories": [
-        "Fiscal"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "5a3caa121f50b4a7d76923a3fd9d623e1c8924a4f6ad6f53d66f280e003ca619",
-      "sha256": "5a3caa121f50b4a7d76923a3fd9d623e1c8924a4f6ad6f53d66f280e003ca619",
-      "title": "Indian rupee jumps as oil prices tumble on renewed hopes of middle east de escalation what s next",
-      "url": "",
-      "source": "InvestingLive",
-      "source_id": "investinglive",
-      "source_type": "agencia",
-      "published_at": "2026-12-11T13:31:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "Commodities_ToT",
-      "categories": [
-        "Commodities_ToT",
-        "Riesgo_Sistemico"
       ],
       "legacy_category": "otro",
       "ficha_v6": null,
