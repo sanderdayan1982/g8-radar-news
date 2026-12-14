@@ -3,7 +3,7 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-14T23:11:06.002Z",
+  "generated_at": "2026-12-14T23:16:12.005Z",
   "health": {
     "sources_active": 34,
     "sources_live": 34,
@@ -19,48 +19,48 @@
       "count_72h": 240,
       "count_official_45d": 612,
       "last_item_at": "2026-12-14T23:06:40.000Z",
-      "hours_since_last": 0.1,
-      "hours_since_last_business": 0.1,
+      "hours_since_last": 0.2,
+      "hours_since_last_business": 0.2,
       "silence": false
     },
     "EUR": {
       "count_72h": 24,
       "count_official_45d": 282,
       "last_item_at": "2026-12-14T19:28:59.000Z",
-      "hours_since_last": 3.7,
-      "hours_since_last_business": 3.7,
+      "hours_since_last": 3.8,
+      "hours_since_last_business": 3.8,
       "silence": false
     },
     "GBP": {
       "count_72h": 38,
       "count_official_45d": 257,
       "last_item_at": "2026-12-14T19:28:59.000Z",
-      "hours_since_last": 3.7,
-      "hours_since_last_business": 3.7,
+      "hours_since_last": 3.8,
+      "hours_since_last_business": 3.8,
       "silence": false
     },
     "JPY": {
       "count_72h": 50,
       "count_official_45d": 124,
       "last_item_at": "2026-12-14T21:43:07.000Z",
-      "hours_since_last": 1.5,
-      "hours_since_last_business": 1.5,
+      "hours_since_last": 1.6,
+      "hours_since_last_business": 1.6,
       "silence": false
     },
     "CHF": {
       "count_72h": 198,
       "count_official_45d": 21,
       "last_item_at": "2026-12-14T21:51:04.000Z",
-      "hours_since_last": 1.3,
-      "hours_since_last_business": 1.3,
+      "hours_since_last": 1.4,
+      "hours_since_last_business": 1.4,
       "silence": false
     },
     "CAD": {
       "count_72h": 39,
       "count_official_45d": 11,
       "last_item_at": "2026-12-14T22:26:20.000Z",
-      "hours_since_last": 0.7,
-      "hours_since_last_business": 0.7,
+      "hours_since_last": 0.8,
+      "hours_since_last_business": 0.8,
       "silence": false
     },
     "AUD": {
@@ -75,16 +75,16 @@
       "count_72h": 82,
       "count_official_45d": 82,
       "last_item_at": "2026-12-14T23:06:40.000Z",
-      "hours_since_last": 0.1,
-      "hours_since_last_business": 0.1,
+      "hours_since_last": 0.2,
+      "hours_since_last_business": 0.2,
       "silence": false
     },
     "XAU": {
       "count_72h": 9,
       "count_official_45d": 4,
       "last_item_at": "2026-12-14T22:54:08.000Z",
-      "hours_since_last": 0.3,
-      "hours_since_last_business": 0.3
+      "hours_since_last": 0.4,
+      "hours_since_last_business": 0.4
     }
   },
   "risk_map": [
@@ -97,28 +97,28 @@
           "lock_class": "OTRO_HIGH",
           "title": "Core PPI m/m",
           "time": "2026-12-15T13:30:00.000Z",
-          "hours_until": 14.3,
+          "hours_until": 14.2,
           "retirar_limitadas": false
         },
         {
           "lock_class": "OTRO_HIGH",
           "title": "PPI m/m",
           "time": "2026-12-15T13:30:00.000Z",
-          "hours_until": 14.3,
+          "hours_until": 14.2,
           "retirar_limitadas": false
         },
         {
           "lock_class": "TIER1_DATO",
           "title": "Core Retail Sales m/m",
           "time": "2026-12-16T13:30:00.000Z",
-          "hours_until": 38.3,
+          "hours_until": 38.2,
           "retirar_limitadas": false
         },
         {
           "lock_class": "TIER1_DATO",
           "title": "Retail Sales m/m",
           "time": "2026-12-16T13:30:00.000Z",
-          "hours_until": 38.3,
+          "hours_until": 38.2,
           "retirar_limitadas": false
         }
       ],
@@ -128,7 +128,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will the U.S. invade Iran before 2027?",
-          "d24h_pp": 0
+          "d24h_pp": -0.05
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -188,7 +188,7 @@
         {
           "theme": "CHINA_TAIWAN",
           "question": "Will Xi Jinping be the next General Secretary of the Chinese Communist Party?",
-          "d24h_pp": 0
+          "d24h_pp": 0.05
         }
       ],
       "ea4_24h": false,
@@ -207,7 +207,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will the U.S. invade Iran before 2027?",
-          "d24h_pp": 0
+          "d24h_pp": -0.05
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -236,6 +236,11 @@
         },
         {
           "theme": "RUSIA_UCRANIA",
+          "question": "NATO x Russia military clash by December 31, 2026?",
+          "d24h_pp": null
+        },
+        {
+          "theme": "RUSIA_UCRANIA",
           "question": "Will US withdraw from NATO before 2027?",
           "d24h_pp": 0
         },
@@ -248,11 +253,6 @@
           "theme": "RUSIA_UCRANIA",
           "question": "Will Russia invade a NATO country by December 31, 2026?",
           "d24h_pp": -0.05
-        },
-        {
-          "theme": "RUSIA_UCRANIA",
-          "question": "Russia x Ukraine ceasefire by December 31, 2026?",
-          "d24h_pp": 1.45
         }
       ],
       "ea4_24h": false,
@@ -267,14 +267,14 @@
           "lock_class": "TIER1_DATO",
           "title": "Unemployment Rate",
           "time": "2026-12-15T07:00:00.000Z",
-          "hours_until": 7.8,
+          "hours_until": 7.7,
           "retirar_limitadas": false
         },
         {
           "lock_class": "TIER1_DATO",
           "title": "CPI y/y",
           "time": "2026-12-16T07:00:00.000Z",
-          "hours_until": 31.8,
+          "hours_until": 31.7,
           "retirar_limitadas": false
         }
       ],
@@ -285,6 +285,11 @@
           "theme": "RUSIA_UCRANIA",
           "question": "Putin out as President of Russia by December 31, 2026?",
           "d24h_pp": -0.3
+        },
+        {
+          "theme": "RUSIA_UCRANIA",
+          "question": "NATO x Russia military clash by December 31, 2026?",
+          "d24h_pp": null
         },
         {
           "theme": "RUSIA_UCRANIA",
@@ -300,11 +305,6 @@
           "theme": "RUSIA_UCRANIA",
           "question": "Will Russia invade a NATO country by December 31, 2026?",
           "d24h_pp": -0.05
-        },
-        {
-          "theme": "RUSIA_UCRANIA",
-          "question": "Russia x Ukraine ceasefire by December 31, 2026?",
-          "d24h_pp": 1.45
         }
       ],
       "ea4_24h": false,
@@ -323,7 +323,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will the U.S. invade Iran before 2027?",
-          "d24h_pp": 0
+          "d24h_pp": -0.05
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -368,7 +368,7 @@
         {
           "theme": "CHINA_TAIWAN",
           "question": "Will Xi Jinping be the next General Secretary of the Chinese Communist Party?",
-          "d24h_pp": 0
+          "d24h_pp": 0.05
         }
       ],
       "ea4_24h": false,
@@ -385,7 +385,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will the U.S. invade Iran before 2027?",
-          "d24h_pp": 0
+          "d24h_pp": -0.05
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -414,6 +414,11 @@
         },
         {
           "theme": "RUSIA_UCRANIA",
+          "question": "NATO x Russia military clash by December 31, 2026?",
+          "d24h_pp": null
+        },
+        {
+          "theme": "RUSIA_UCRANIA",
           "question": "Will US withdraw from NATO before 2027?",
           "d24h_pp": 0
         },
@@ -426,11 +431,6 @@
           "theme": "RUSIA_UCRANIA",
           "question": "Will Russia invade a NATO country by December 31, 2026?",
           "d24h_pp": -0.05
-        },
-        {
-          "theme": "RUSIA_UCRANIA",
-          "question": "Russia x Ukraine ceasefire by December 31, 2026?",
-          "d24h_pp": 1.45
         }
       ],
       "ea4_24h": true,
@@ -457,7 +457,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will the U.S. invade Iran before 2027?",
-          "d24h_pp": 0
+          "d24h_pp": -0.05
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -516,7 +516,7 @@
         {
           "theme": "CHINA_TAIWAN",
           "question": "Will Xi Jinping be the next General Secretary of the Chinese Communist Party?",
-          "d24h_pp": 0
+          "d24h_pp": 0.05
         }
       ],
       "ea4_24h": false,
@@ -531,7 +531,7 @@
           "lock_class": "TIER1_DATO",
           "title": "GDP q/q",
           "time": "2026-12-16T21:45:00.000Z",
-          "hours_until": 46.6,
+          "hours_until": 46.5,
           "retirar_limitadas": false
         }
       ],
@@ -561,7 +561,7 @@
         {
           "theme": "CHINA_TAIWAN",
           "question": "Will Xi Jinping be the next General Secretary of the Chinese Communist Party?",
-          "d24h_pp": 0
+          "d24h_pp": 0.05
         }
       ],
       "ea4_24h": false,
@@ -579,7 +579,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will the U.S. invade Iran before 2027?",
-          "d24h_pp": 0
+          "d24h_pp": -0.05
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -608,6 +608,11 @@
         },
         {
           "theme": "RUSIA_UCRANIA",
+          "question": "NATO x Russia military clash by December 31, 2026?",
+          "d24h_pp": null
+        },
+        {
+          "theme": "RUSIA_UCRANIA",
           "question": "Will US withdraw from NATO before 2027?",
           "d24h_pp": 0
         },
@@ -620,11 +625,6 @@
           "theme": "RUSIA_UCRANIA",
           "question": "Will Russia invade a NATO country by December 31, 2026?",
           "d24h_pp": -0.05
-        },
-        {
-          "theme": "RUSIA_UCRANIA",
-          "question": "Russia x Ukraine ceasefire by December 31, 2026?",
-          "d24h_pp": 1.45
         },
         {
           "theme": "WASHINGTON",
@@ -1039,7 +1039,7 @@
       "actual": null,
       "forecast": null,
       "previous": "-1.8%",
-      "hours_from_now": -23.2,
+      "hours_from_now": -23.3,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1054,7 +1054,7 @@
       "actual": null,
       "forecast": "-1.6%",
       "previous": "-1.6%",
-      "hours_from_now": -18.7,
+      "hours_from_now": -18.8,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1069,7 +1069,7 @@
       "actual": null,
       "forecast": "-40",
       "previous": "-45",
-      "hours_from_now": -15.2,
+      "hours_from_now": -15.3,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1084,7 +1084,7 @@
       "actual": "-0.6%",
       "forecast": "-0.4%",
       "previous": "0.2%",
-      "hours_from_now": -9.7,
+      "hours_from_now": -9.8,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "TIER1_DATO",
       "lock_level": "NINGUNO",
@@ -1099,7 +1099,7 @@
       "actual": "2%",
       "forecast": "2.1%",
       "previous": "2.0%",
-      "hours_from_now": -9.7,
+      "hours_from_now": -9.8,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "TIER1_DATO",
       "lock_level": "NINGUNO",
@@ -1114,7 +1114,7 @@
       "actual": null,
       "forecast": "1.9%",
       "previous": "1.8%",
-      "hours_from_now": -9.7,
+      "hours_from_now": -9.8,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "TIER1_DATO",
       "lock_level": "NINGUNO",
@@ -1129,7 +1129,7 @@
       "actual": "0.1%",
       "forecast": null,
       "previous": "0.4%",
-      "hours_from_now": -9.7,
+      "hours_from_now": -9.8,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1144,7 +1144,7 @@
       "actual": "2%",
       "forecast": "2.0%",
       "previous": "0.0%",
-      "hours_from_now": -9.7,
+      "hours_from_now": -9.8,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1159,7 +1159,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -9.7,
+      "hours_from_now": -9.8,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1174,7 +1174,7 @@
       "actual": null,
       "forecast": null,
       "previous": "-0.1%",
-      "hours_from_now": -8.7,
+      "hours_from_now": -8.8,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1189,7 +1189,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -0.7,
+      "hours_from_now": -0.8,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1204,7 +1204,7 @@
       "actual": null,
       "forecast": null,
       "previous": "-2.7%",
-      "hours_from_now": 0.3,
+      "hours_from_now": 0.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1219,7 +1219,7 @@
       "actual": null,
       "forecast": "0.5%",
       "previous": "0.4%",
-      "hours_from_now": 7.8,
+      "hours_from_now": 7.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1234,7 +1234,7 @@
       "actual": null,
       "forecast": "4.6%",
       "previous": "4.6%",
-      "hours_from_now": 7.8,
+      "hours_from_now": 7.7,
       "window_status": "TIER1",
       "lock_class": "TIER1_DATO",
       "lock_level": "TIER1",
@@ -1249,7 +1249,7 @@
       "actual": null,
       "forecast": "3.4%",
       "previous": "3.6%",
-      "hours_from_now": 7.8,
+      "hours_from_now": 7.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1264,7 +1264,7 @@
       "actual": null,
       "forecast": "25.3K",
       "previous": "33.2K",
-      "hours_from_now": 7.8,
+      "hours_from_now": 7.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1279,7 +1279,7 @@
       "actual": null,
       "forecast": "-10K",
       "previous": "-34K",
-      "hours_from_now": 7.8,
+      "hours_from_now": 7.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1294,7 +1294,7 @@
       "actual": null,
       "forecast": "0.4%",
       "previous": "0.9%",
-      "hours_from_now": 8.3,
+      "hours_from_now": 8.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1309,7 +1309,7 @@
       "actual": null,
       "forecast": "-0.1%",
       "previous": "0.2%",
-      "hours_from_now": 10.8,
+      "hours_from_now": 10.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1324,7 +1324,7 @@
       "actual": null,
       "forecast": "31.5",
       "previous": "35.6",
-      "hours_from_now": 10.8,
+      "hours_from_now": 10.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1339,7 +1339,7 @@
       "actual": null,
       "forecast": "23.3",
       "previous": "26.5",
-      "hours_from_now": 10.8,
+      "hours_from_now": 10.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1354,7 +1354,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 12.8,
+      "hours_from_now": 12.7,
       "window_status": null,
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1369,7 +1369,7 @@
       "actual": null,
       "forecast": "248K",
       "previous": "245K",
-      "hours_from_now": 14.1,
+      "hours_from_now": 14,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1384,7 +1384,7 @@
       "actual": null,
       "forecast": null,
       "previous": "9.0K",
-      "hours_from_now": 14.1,
+      "hours_from_now": 14,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1399,7 +1399,7 @@
       "actual": null,
       "forecast": "-1.7%",
       "previous": "0.7%",
-      "hours_from_now": 14.3,
+      "hours_from_now": 14.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1414,7 +1414,7 @@
       "actual": null,
       "forecast": "0.2%",
       "previous": "0.3%",
-      "hours_from_now": 14.3,
+      "hours_from_now": 14.2,
       "window_status": "AVISO",
       "lock_class": "OTRO_HIGH",
       "lock_level": "AVISO",
@@ -1429,7 +1429,7 @@
       "actual": null,
       "forecast": "-0.1%",
       "previous": "0.3%",
-      "hours_from_now": 14.3,
+      "hours_from_now": 14.2,
       "window_status": "AVISO",
       "lock_class": "OTRO_HIGH",
       "lock_level": "AVISO",
@@ -1444,7 +1444,7 @@
       "actual": null,
       "forecast": "10.4",
       "previous": "7.8",
-      "hours_from_now": 14.3,
+      "hours_from_now": 14.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1459,7 +1459,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 15.8,
+      "hours_from_now": 15.7,
       "window_status": null,
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1489,7 +1489,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 19.1,
+      "hours_from_now": 19,
       "window_status": null,
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1519,7 +1519,7 @@
       "actual": null,
       "forecast": null,
       "previous": "89.5",
-      "hours_from_now": 20.8,
+      "hours_from_now": 20.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1534,7 +1534,7 @@
       "actual": null,
       "forecast": "164.2B",
       "previous": "155.3B",
-      "hours_from_now": 21.8,
+      "hours_from_now": 21.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1549,7 +1549,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 22.3,
+      "hours_from_now": 22.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1564,7 +1564,7 @@
       "actual": null,
       "forecast": "-9.14B",
       "previous": "-1.67B",
-      "hours_from_now": 22.6,
+      "hours_from_now": 22.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1579,7 +1579,7 @@
       "actual": null,
       "forecast": null,
       "previous": "48.7",
-      "hours_from_now": 22.8,
+      "hours_from_now": 22.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1594,7 +1594,7 @@
       "actual": null,
       "forecast": null,
       "previous": "46.2",
-      "hours_from_now": 22.8,
+      "hours_from_now": 22.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1609,7 +1609,7 @@
       "actual": null,
       "forecast": null,
       "previous": "0.0%",
-      "hours_from_now": 24.3,
+      "hours_from_now": 24.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1654,7 +1654,7 @@
       "actual": null,
       "forecast": "53.5",
       "previous": "53.7",
-      "hours_from_now": 25.3,
+      "hours_from_now": 25.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1669,7 +1669,7 @@
       "actual": null,
       "forecast": "0.7%",
       "previous": "-0.5%",
-      "hours_from_now": 29.3,
+      "hours_from_now": 29.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1684,7 +1684,7 @@
       "actual": null,
       "forecast": "3.7%",
       "previous": "3.6%",
-      "hours_from_now": 31.8,
+      "hours_from_now": 31.7,
       "window_status": "TIER1",
       "lock_class": "TIER1_DATO",
       "lock_level": "TIER1",
@@ -1699,7 +1699,7 @@
       "actual": null,
       "forecast": "2.9%",
       "previous": "2.8%",
-      "hours_from_now": 31.8,
+      "hours_from_now": 31.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1714,7 +1714,7 @@
       "actual": null,
       "forecast": "-0.5%",
       "previous": "2.2%",
-      "hours_from_now": 31.8,
+      "hours_from_now": 31.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1729,7 +1729,7 @@
       "actual": null,
       "forecast": "-0.1%",
       "previous": "0.4%",
-      "hours_from_now": 31.8,
+      "hours_from_now": 31.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1744,7 +1744,7 @@
       "actual": null,
       "forecast": "4.5%",
       "previous": "4.2%",
-      "hours_from_now": 31.8,
+      "hours_from_now": 31.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1759,7 +1759,7 @@
       "actual": null,
       "forecast": "47.9",
       "previous": "47.9",
-      "hours_from_now": 33.1,
+      "hours_from_now": 33,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1774,7 +1774,7 @@
       "actual": null,
       "forecast": "48.1",
       "previous": "46.6",
-      "hours_from_now": 33.1,
+      "hours_from_now": 33,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1789,7 +1789,7 @@
       "actual": null,
       "forecast": "54.8",
       "previous": "55.0",
-      "hours_from_now": 33.3,
+      "hours_from_now": 33.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1804,7 +1804,7 @@
       "actual": null,
       "forecast": "54.6",
       "previous": "54.0",
-      "hours_from_now": 33.3,
+      "hours_from_now": 33.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1819,7 +1819,7 @@
       "actual": null,
       "forecast": "52.9",
       "previous": "52.9",
-      "hours_from_now": 33.8,
+      "hours_from_now": 33.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1834,7 +1834,7 @@
       "actual": null,
       "forecast": "51.6",
       "previous": "51.2",
-      "hours_from_now": 33.8,
+      "hours_from_now": 33.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1849,7 +1849,7 @@
       "actual": null,
       "forecast": "52.9",
       "previous": "52.7",
-      "hours_from_now": 34.3,
+      "hours_from_now": 34.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1864,7 +1864,7 @@
       "actual": null,
       "forecast": "53.0",
       "previous": "52.0",
-      "hours_from_now": 34.3,
+      "hours_from_now": 34.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1879,7 +1879,7 @@
       "actual": null,
       "forecast": "1.0%",
       "previous": "1.2%",
-      "hours_from_now": 34.3,
+      "hours_from_now": 34.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1894,7 +1894,7 @@
       "actual": null,
       "forecast": "2.87B",
       "previous": "2.08B",
-      "hours_from_now": 34.8,
+      "hours_from_now": 34.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1909,7 +1909,7 @@
       "actual": null,
       "forecast": "-5.2B",
       "previous": "-8.7B",
-      "hours_from_now": 34.8,
+      "hours_from_now": 34.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1924,7 +1924,7 @@
       "actual": null,
       "forecast": "-0.1%",
       "previous": "0.6%",
-      "hours_from_now": 38.3,
+      "hours_from_now": 38.2,
       "window_status": "TIER1",
       "lock_class": "TIER1_DATO",
       "lock_level": "TIER1",
@@ -1939,7 +1939,7 @@
       "actual": null,
       "forecast": "0.0%",
       "previous": "0.2%",
-      "hours_from_now": 38.3,
+      "hours_from_now": 38.2,
       "window_status": "TIER1",
       "lock_class": "TIER1_DATO",
       "lock_level": "TIER1",
@@ -1954,7 +1954,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 38.8,
+      "hours_from_now": 38.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1969,7 +1969,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 38.8,
+      "hours_from_now": 38.7,
       "window_status": null,
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1984,7 +1984,7 @@
       "actual": null,
       "forecast": "76.7%",
       "previous": "76.4%",
-      "hours_from_now": 39.1,
+      "hours_from_now": 39,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1999,7 +1999,7 @@
       "actual": null,
       "forecast": "0.1%",
       "previous": "-0.4%",
-      "hours_from_now": 39.1,
+      "hours_from_now": 39,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -2014,7 +2014,7 @@
       "actual": null,
       "forecast": "54.0",
       "previous": "54.5",
-      "hours_from_now": 39.6,
+      "hours_from_now": 39.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -2029,7 +2029,7 @@
       "actual": null,
       "forecast": "54.4",
       "previous": "54.7",
-      "hours_from_now": 39.6,
+      "hours_from_now": 39.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -2044,7 +2044,7 @@
       "actual": null,
       "forecast": "0.7%",
       "previous": "0.5%",
-      "hours_from_now": 39.8,
+      "hours_from_now": 39.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -2059,7 +2059,7 @@
       "actual": null,
       "forecast": "26",
       "previous": "25",
-      "hours_from_now": 39.8,
+      "hours_from_now": 39.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -2074,7 +2074,7 @@
       "actual": null,
       "forecast": null,
       "previous": "2.4M",
-      "hours_from_now": 40.3,
+      "hours_from_now": 40.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -2089,7 +2089,7 @@
       "actual": null,
       "forecast": "0.5%",
       "previous": "0.2%",
-      "hours_from_now": 46.6,
+      "hours_from_now": 46.5,
       "window_status": "TIER1",
       "lock_class": "TIER1_DATO",
       "lock_level": "TIER1",
@@ -2098,16 +2098,16 @@
   ],
   "polymarket_geo": {
     "status": "OK",
-    "updated_at": "2026-12-14T22:45:28.674Z",
+    "updated_at": "2026-12-14T23:16:08.875Z",
     "markets": [
       {
         "theme": "IRAN_ORIENTE_MEDIO",
         "event_title": "Will the U.S. invade Iran before 2027?",
         "question": "Will the U.S. invade Iran before 2027?",
-        "prob": 1.8,
-        "d24h_pp": 0,
-        "volume": 83619363.05,
-        "liquidity": 279256.9,
+        "prob": 1.75,
+        "d24h_pp": -0.05,
+        "volume": 83619525.55,
+        "liquidity": 284820.68,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/will-the-us-invade-iran-before-2027",
         "currencies": [
@@ -2126,7 +2126,7 @@
         "prob": 0.55,
         "d24h_pp": -0.1,
         "volume": 78116559.78,
-        "liquidity": 157313.37,
+        "liquidity": 169950.18,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/kharg-island-no-longer-under-iranian-control-by-march-31",
         "currencies": [
@@ -2144,8 +2144,8 @@
         "question": "Israel x Iran ceasefire continues through December 31?",
         "prob": 88.5,
         "d24h_pp": -4,
-        "volume": 69113386.4,
-        "liquidity": 447671.02,
+        "volume": 69114394.53,
+        "liquidity": 439624.57,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
         "currencies": [
@@ -2163,8 +2163,8 @@
         "question": "US announces end of Iranian blockade by December 31, 2026?",
         "prob": 4,
         "d24h_pp": -1.45,
-        "volume": 57961900.94,
-        "liquidity": 581981.38,
+        "volume": 57962087.85,
+        "liquidity": 632689.08,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
         "currencies": [
@@ -2183,7 +2183,7 @@
         "prob": 98.3,
         "d24h_pp": -0.35,
         "volume": 42005042.81,
-        "liquidity": 1799675.78,
+        "liquidity": 1812272.42,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/iran-leader-end-of-2026",
         "currencies": [
@@ -2202,9 +2202,26 @@
         "prob": 0.45,
         "d24h_pp": -0.3,
         "volume": 34489463.22,
-        "liquidity": 548778.14,
+        "liquidity": 586340.95,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/putin-out-before-2027",
+        "currencies": [
+          "EUR",
+          "CHF",
+          "GBP",
+          "XAU"
+        ]
+      },
+      {
+        "theme": "RUSIA_UCRANIA",
+        "event_title": "NATO x Russia military clash by...?",
+        "question": "NATO x Russia military clash by December 31, 2026?",
+        "prob": 3.3,
+        "d24h_pp": null,
+        "volume": 14271246.2,
+        "liquidity": 25000.23,
+        "end_date": "2027-01-01T04:59:00Z",
+        "url": "https://polymarket.com/event/nato-x-russia-military-clash-in-2025",
         "currencies": [
           "EUR",
           "CHF",
@@ -2219,7 +2236,7 @@
         "prob": 0.9,
         "d24h_pp": 0,
         "volume": 6415709.81,
-        "liquidity": 61532,
+        "liquidity": 66524.16,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/will-us-withdraw-from-nato-before-2027",
         "currencies": [
@@ -2253,26 +2270,9 @@
         "prob": 0.75,
         "d24h_pp": -0.05,
         "volume": 5736028.82,
-        "liquidity": 51401.63,
+        "liquidity": 51401.81,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/will-russia-invade-a-nato-country-in-2025",
-        "currencies": [
-          "EUR",
-          "CHF",
-          "GBP",
-          "XAU"
-        ]
-      },
-      {
-        "theme": "RUSIA_UCRANIA",
-        "event_title": "Russia x Ukraine Ceasefire by...?",
-        "question": "Russia x Ukraine ceasefire by December 31, 2026?",
-        "prob": 3.25,
-        "d24h_pp": 1.45,
-        "volume": 5106230.29,
-        "liquidity": 481502.75,
-        "end_date": "2027-01-01T04:59:00Z",
-        "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by",
         "currencies": [
           "EUR",
           "CHF",
@@ -2287,7 +2287,7 @@
         "prob": 0.5,
         "d24h_pp": -0.05,
         "volume": 1572865.06,
-        "liquidity": 227477.18,
+        "liquidity": 244688.63,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/will-trump-be-impeached-by-december-31-2026",
         "currencies": [
@@ -2302,7 +2302,7 @@
         "prob": 0.45,
         "d24h_pp": 0.1,
         "volume": 1551277.85,
-        "liquidity": 131137.1,
+        "liquidity": 139102.41,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/government-shutdown-by",
         "currencies": [
@@ -2317,7 +2317,7 @@
         "prob": 0.65,
         "d24h_pp": 0,
         "volume": 1020736.41,
-        "liquidity": 102278.81,
+        "liquidity": 110375.83,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/pete-hegseth-impeached-by-june-30",
         "currencies": [
@@ -2332,7 +2332,7 @@
         "prob": 0.35,
         "d24h_pp": 0.05,
         "volume": 48895608.63,
-        "liquidity": 274865.71,
+        "liquidity": 290899.18,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/will-china-invade-taiwan-before-2027",
         "currencies": [
@@ -2349,7 +2349,7 @@
         "prob": 0.45,
         "d24h_pp": 0.1,
         "volume": 18757136.1,
-        "liquidity": 500188.96,
+        "liquidity": 515560.43,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/xi-jinping-out-before-2027",
         "currencies": [
@@ -2366,7 +2366,7 @@
         "prob": 7.5,
         "d24h_pp": 0,
         "volume": 4210425.13,
-        "liquidity": 314282.1,
+        "liquidity": 326224.21,
         "end_date": "2028-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/will-china-invade-taiwan-by-december-31-2027",
         "currencies": [
@@ -2383,7 +2383,7 @@
         "prob": 0.65,
         "d24h_pp": -0.2,
         "volume": 3630320.23,
-        "liquidity": 54033.17,
+        "liquidity": 62395.27,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/china-x-taiwan-military-clash-before-2027",
         "currencies": [
@@ -2397,10 +2397,10 @@
         "theme": "CHINA_TAIWAN",
         "event_title": "Next General Secretary of the Chinese Communist Party?",
         "question": "Will Xi Jinping be the next General Secretary of the Chinese Communist Party?",
-        "prob": 85.95,
-        "d24h_pp": 0,
-        "volume": 2611408.65,
-        "liquidity": 1220962.94,
+        "prob": 86,
+        "d24h_pp": 0.05,
+        "volume": 2611440.26,
+        "liquidity": 1222201.58,
         "end_date": "2028-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/next-general-secretary-of-the-chinese-communist-party",
         "currencies": [
@@ -2680,6 +2680,32 @@
     }
   },
   "items": [
+    {
+      "id": "713974adb02063b32a945d97ed253b5fef1c07ad6cb2a6e32fe667c31618ae73",
+      "sha256": "713974adb02063b32a945d97ed253b5fef1c07ad6cb2a6e32fe667c31618ae73",
+      "title": "Casascius physical bitcoins release 31 million as 29 coins and bars move in one day",
+      "url": "",
+      "source": "InvestingLive",
+      "source_id": "investinglive",
+      "source_type": "agencia",
+      "published_at": "2026-12-14T23:15:12.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
     {
       "id": "e71024ff62b30a7adffc230e6b3f0b77d71e3dd2ca1cf3477acedebd6500b66e",
       "sha256": "e71024ff62b30a7adffc230e6b3f0b77d71e3dd2ca1cf3477acedebd6500b66e",
@@ -17306,18 +17332,20 @@
       "z": null
     },
     {
-      "id": "18df82c05ce3be58669c631b6d9683d940df0ed5a4ad1c98069c17c471eaa928",
-      "sha256": "18df82c05ce3be58669c631b6d9683d940df0ed5a4ad1c98069c17c471eaa928",
-      "title": "Convert 10 CHF (Swiss Franc) to SPX (SPX6900) - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sTUExWDBCd2N2MV9XYWhpUDlpWnlUcWVSY3lIXzRsTXZGUTFhUTlQVEVkRGFUeTg1eWlvUU9NN3VkaXEtMkZva0F2SlA1M2NENmJENV9wNnpCSW8?oc=5",
+      "id": "da38466472e926195536c4891a99b3677edd8b9ec72d2bd8702252c0c0ce301c",
+      "sha256": "da38466472e926195536c4891a99b3677edd8b9ec72d2bd8702252c0c0ce301c",
+      "title": "Convert 500 CHF (Swiss Franc) to USDY (Ondo U.S. Dollar Yield) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9YTVc0dU50XzlaN3VIcGw2RkNFQmZBUmpUU0w2ejRKLVNZMEUwZ3ZkdGVCSC1ZSDEzTnVxYlN6VWk4X2NZOEpmM1JQSGxmYko5RHdXNEZjeFJ5aHFJZFE?oc=5",
       "source": "Prensa CH",
       "source_id": "ch-press",
       "source_type": "agencia",
       "published_at": "2026-12-14T00:00:00.000Z",
       "currencies": [
+        "USD",
         "CHF"
       ],
       "divisas": [
+        "USD",
         "CHF"
       ],
       "category": "BC",
@@ -17325,38 +17353,8 @@
         "BC"
       ],
       "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "c9eda17c4e9b5fe34dc937776daf66dc9bce16f8deb3bae07c5750bf08684180",
-      "sha256": "c9eda17c4e9b5fe34dc937776daf66dc9bce16f8deb3bae07c5750bf08684180",
-      "title": "Convert 1 CHF (Swiss Franc) to HMSTR (Hamster Kombat) - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHcnpXcUx2Mk9ucUZtNlRKNzBfTGNmbkVOOVNtcXRZQl8ySmpWWWVDeko2OWdmSUV0b0RERUVkYXZtSjVzRVRKcklqM1FDMFVndWZUMGk4Y18zU1ly?oc=5",
-      "source": "Prensa CH",
-      "source_id": "ch-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-14T00:00:00.000Z",
-      "currencies": [
-        "CHF"
-      ],
-      "divisas": [
-        "CHF"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 1,
       "actual": null,
@@ -17387,38 +17385,6 @@
       "legacy_category": "otro",
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "da38466472e926195536c4891a99b3677edd8b9ec72d2bd8702252c0c0ce301c",
-      "sha256": "da38466472e926195536c4891a99b3677edd8b9ec72d2bd8702252c0c0ce301c",
-      "title": "Convert 500 CHF (Swiss Franc) to USDY (Ondo U.S. Dollar Yield) - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9YTVc0dU50XzlaN3VIcGw2RkNFQmZBUmpUU0w2ejRKLVNZMEUwZ3ZkdGVCSC1ZSDEzTnVxYlN6VWk4X2NZOEpmM1JQSGxmYko5RHdXNEZjeFJ5aHFJZFE?oc=5",
-      "source": "Prensa CH",
-      "source_id": "ch-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-14T00:00:00.000Z",
-      "currencies": [
-        "USD",
-        "CHF"
-      ],
-      "divisas": [
-        "USD",
-        "CHF"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 1,
       "actual": null,
@@ -20941,6 +20907,36 @@
       "z": null
     },
     {
+      "id": "ce0e3236367c892369041f15d496bb2ee81ed75180dbe686be4f790926a0466c",
+      "sha256": "ce0e3236367c892369041f15d496bb2ee81ed75180dbe686be4f790926a0466c",
+      "title": "Convert 1 ETH (Ethereum) to CHF (Swiss Franc) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpRG1Na0dKOEpiNzhYUkVRcGhJQlFvMFVTX0ZaTEd1S3pHUjF1RERLS0kySzNRd2QxeGFEUzdMZHMyTXphNjdLZUxNc19WcWNIQ2tIeGhfRQ?oc=5",
+      "source": "Prensa CH",
+      "source_id": "ch-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-13T11:37:13.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "e7c54c1e1ad4f1f60447a84d6177dbfafe8db738986edbdbe048c8a3e63efe2f",
       "sha256": "e7c54c1e1ad4f1f60447a84d6177dbfafe8db738986edbdbe048c8a3e63efe2f",
       "title": "Labor’s mid-year budget update threatens rate cut delay - The Nightly",
@@ -21915,19 +21911,19 @@
       "z": null
     },
     {
-      "id": "d0ba392c07acb7693a5c8ab11851ae68126b2d4eb06c418a06abf216a83f81fc",
-      "sha256": "d0ba392c07acb7693a5c8ab11851ae68126b2d4eb06c418a06abf216a83f81fc",
-      "title": "Is Australia already in recession? - MacroBusiness",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbGJwUUxEYk0yaWdaU2lHcFY2Q0NLUGtSXzg0UEwwcWo3ZDhLMV85OGZXcElkWTFEcS1ZUEtEbkNDdVNYOU5PWEJaMnpOVk5CdzJDcllmUFZnVmEyUEF3UHB6cnppVV94QmJYcHAyZS1Kd3Z5WXh1ejdGNVlRYUk2Sg?oc=5",
-      "source": "Prensa AU",
-      "source_id": "au-press",
+      "id": "a1aa0a99c1df8fb6e18153d1577978c6b9a6b564f33ab6eb34aaa11072d9b99d",
+      "sha256": "a1aa0a99c1df8fb6e18153d1577978c6b9a6b564f33ab6eb34aaa11072d9b99d",
+      "title": "Convert 1 XRP (XRP) to CHF (Swiss Franc) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TQ2FHTWJyWHlrX3NrZjhNbkdqcm4wNzhrU1BNUy1XZm1YTEFqUWFsdlhrVTVvT3NKbnhTNTJIUEc3V0o3V3NJdWNINEZXMlY2bG8xVDJEUEZuZw?oc=5",
+      "source": "Prensa CH",
+      "source_id": "ch-press",
       "source_type": "agencia",
       "published_at": "2026-12-13T02:01:17.000Z",
       "currencies": [
-        "AUD"
+        "CHF"
       ],
       "divisas": [
-        "AUD"
+        "CHF"
       ],
       "category": "BC",
       "categories": [
@@ -21945,19 +21941,19 @@
       "z": null
     },
     {
-      "id": "a1aa0a99c1df8fb6e18153d1577978c6b9a6b564f33ab6eb34aaa11072d9b99d",
-      "sha256": "a1aa0a99c1df8fb6e18153d1577978c6b9a6b564f33ab6eb34aaa11072d9b99d",
-      "title": "Convert 1 XRP (XRP) to CHF (Swiss Franc) - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TQ2FHTWJyWHlrX3NrZjhNbkdqcm4wNzhrU1BNUy1XZm1YTEFqUWFsdlhrVTVvT3NKbnhTNTJIUEc3V0o3V3NJdWNINEZXMlY2bG8xVDJEUEZuZw?oc=5",
-      "source": "Prensa CH",
-      "source_id": "ch-press",
+      "id": "d0ba392c07acb7693a5c8ab11851ae68126b2d4eb06c418a06abf216a83f81fc",
+      "sha256": "d0ba392c07acb7693a5c8ab11851ae68126b2d4eb06c418a06abf216a83f81fc",
+      "title": "Is Australia already in recession? - MacroBusiness",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNbGJwUUxEYk0yaWdaU2lHcFY2Q0NLUGtSXzg0UEwwcWo3ZDhLMV85OGZXcElkWTFEcS1ZUEtEbkNDdVNYOU5PWEJaMnpOVk5CdzJDcllmUFZnVmEyUEF3UHB6cnppVV94QmJYcHAyZS1Kd3Z5WXh1ejdGNVlRYUk2Sg?oc=5",
+      "source": "Prensa AU",
+      "source_id": "au-press",
       "source_type": "agencia",
       "published_at": "2026-12-13T02:01:17.000Z",
       "currencies": [
-        "CHF"
+        "AUD"
       ],
       "divisas": [
-        "CHF"
+        "AUD"
       ],
       "category": "BC",
       "categories": [
@@ -22185,6 +22181,36 @@
       "z": null
     },
     {
+      "id": "18df82c05ce3be58669c631b6d9683d940df0ed5a4ad1c98069c17c471eaa928",
+      "sha256": "18df82c05ce3be58669c631b6d9683d940df0ed5a4ad1c98069c17c471eaa928",
+      "title": "Convert 10 CHF (Swiss Franc) to SPX (SPX6900) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sTUExWDBCd2N2MV9XYWhpUDlpWnlUcWVSY3lIXzRsTXZGUTFhUTlQVEVkRGFUeTg1eWlvUU9NN3VkaXEtMkZva0F2SlA1M2NENmJENV9wNnpCSW8?oc=5",
+      "source": "Prensa CH",
+      "source_id": "ch-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-13T00:00:00.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "599e577e1d0dfe1f6cd04b44f7f86d46326934369e115feea6826bc8c9f42290",
       "sha256": "599e577e1d0dfe1f6cd04b44f7f86d46326934369e115feea6826bc8c9f42290",
       "title": "Convert 1 CHF (Swiss Franc) to BSB (Block Street) - Bybit",
@@ -22219,6 +22245,36 @@
       "sha256": "3309303d2349b8a332267c3ee2f94b06a12f5a9fc2c81daa289b4a875f1fb8c2",
       "title": "Convert 100 CHF (Swiss Franc) to ZBT (Zerobase) - Bybit",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iaFJFWEdKWVZrVE5IaE4xNnZXMVdEcGhvOVgyMkpxd2VNQW5oRnpWRDNibjJYWmhPcnVYYjJVNU55NlNVMkpZRXpHbFItMnpxNmJYbFN4clBBTWtv?oc=5",
+      "source": "Prensa CH",
+      "source_id": "ch-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-13T00:00:00.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "c9eda17c4e9b5fe34dc937776daf66dc9bce16f8deb3bae07c5750bf08684180",
+      "sha256": "c9eda17c4e9b5fe34dc937776daf66dc9bce16f8deb3bae07c5750bf08684180",
+      "title": "Convert 1 CHF (Swiss Franc) to HMSTR (Hamster Kombat) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBHcnpXcUx2Mk9ucUZtNlRKNzBfTGNmbkVOOVNtcXRZQl8ySmpWWWVDeko2OWdmSUV0b0RERUVkYXZtSjVzRVRKcklqM1FDMFVndWZUMGk4Y18zU1ly?oc=5",
       "source": "Prensa CH",
       "source_id": "ch-press",
       "source_type": "agencia",
@@ -23096,36 +23152,6 @@
       "legacy_category": "otro",
       "ficha_v6": "EA-1",
       "mmt_lens": "TOT_COMMODITIES_EA1",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "ce0e3236367c892369041f15d496bb2ee81ed75180dbe686be4f790926a0466c",
-      "sha256": "ce0e3236367c892369041f15d496bb2ee81ed75180dbe686be4f790926a0466c",
-      "title": "Convert 1 ETH (Ethereum) to CHF (Swiss Franc) - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBpRG1Na0dKOEpiNzhYUkVRcGhJQlFvMFVTX0ZaTEd1S3pHUjF1RERLS0kySzNRd2QxeGFEUzdMZHMyTXphNjdLZUxNc19WcWNIQ2tIeGhfRQ?oc=5",
-      "source": "Prensa CH",
-      "source_id": "ch-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-12T16:00:45.000Z",
-      "currencies": [
-        "CHF"
-      ],
-      "divisas": [
-        "CHF"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 1,
       "actual": null,
@@ -27968,6 +27994,36 @@
       "z": null
     },
     {
+      "id": "fad890c172f248c2bf67e04cae8447159ea4b5947703db402809f06dc8921235",
+      "sha256": "fad890c172f248c2bf67e04cae8447159ea4b5947703db402809f06dc8921235",
+      "title": "Consumer Price Index, Chicago-Naperville-Elgin area – November 2026 - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTGNEVUNHdU9MdE40cDZJb0xUbGxHRV85a2s4MWUwSjB1UEYxMHliX0RrTU9JT0pPb1plMUd3aEFFM0cwakpPVE5rNGxwLUpZWG5LWEowdjV1TDc5RnhHLUtOd3Y0cy1VVlhscE4tR2oza2tiM0FReDYtXzA3RURVLWRxS2JRQQ?oc=5",
+      "source": "BLS / BEA",
+      "source_id": "us-bls-bea",
+      "source_type": "oficial",
+      "published_at": "2026-12-10T08:00:00.000Z",
+      "currencies": [
+        "USD"
+      ],
+      "divisas": [
+        "USD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "6112b7629119f69d968b1a13bae5eec18c3fb13449afc64a08ec8c6752fcaf69",
       "sha256": "6112b7629119f69d968b1a13bae5eec18c3fb13449afc64a08ec8c6752fcaf69",
       "title": "Technical Notes on Regional Price Parities and Implicit Regional Price Deflators - U.S. Bureau of Economic Analysis (BEA) (.gov)",
@@ -28145,36 +28201,6 @@
       "category": "Fiscal",
       "categories": [
         "Fiscal"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "fad890c172f248c2bf67e04cae8447159ea4b5947703db402809f06dc8921235",
-      "sha256": "fad890c172f248c2bf67e04cae8447159ea4b5947703db402809f06dc8921235",
-      "title": "Consumer Price Index, Chicago-Naperville-Elgin area – November 2026 - Bureau of Labor Statistics (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTGNEVUNHdU9MdE40cDZJb0xUbGxHRV85a2s4MWUwSjB1UEYxMHliX0RrTU9JT0pPb1plMUd3aEFFM0cwakpPVE5rNGxwLUpZWG5LWEowdjV1TDc5RnhHLUtOd3Y0cy1VVlhscE4tR2oza2tiM0FReDYtXzA3RURVLWRxS2JRQQ?oc=5",
-      "source": "BLS / BEA",
-      "source_id": "us-bls-bea",
-      "source_type": "oficial",
-      "published_at": "2026-12-10T08:00:00.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
       ],
       "legacy_category": "otro",
       "ficha_v6": null,
@@ -34068,36 +34094,6 @@
       "z": null
     },
     {
-      "id": "e0bf07d703c0417296a638b91d1eb7d3fe7f4e88772f13cbcd8b2a883a131f69",
-      "sha256": "e0bf07d703c0417296a638b91d1eb7d3fe7f4e88772f13cbcd8b2a883a131f69",
-      "title": "[ei_lmhr_m] Unemployment rate (%) - monthly data - European Commission",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSUd2SkdUQ0ZJSUdjNEVLWHB5dUZzLXBSdDVkWFJZWTRCMWRmeWd5bTdZMmwzbnpVNEdFa1A1S3FTRlQ2cmpnb2VjREN2Y25KbHZxaUFxS0FiRnF6SXBYV3J6LWFjOUdNWTNXVFh5cDc2bTZ0cG9pTFhwMC1nNGZBRTlXSkxmYkI0TkpvaDVjbzF5bl9HZ0NqZE9ONA?oc=5",
-      "source": "Eurostat",
-      "source_id": "eurostat",
-      "source_type": "oficial",
-      "published_at": "2026-12-02T08:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "Inflacion_Empleo",
-      "categories": [
-        "Inflacion_Empleo"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "e78ce52a4f290f74d7631313ab9c1eb0ba82f3bdc5d321427e03752aca0a53d0",
       "sha256": "e78ce52a4f290f74d7631313ab9c1eb0ba82f3bdc5d321427e03752aca0a53d0",
       "title": "[nama_10_gdp] Gross domestic product (GDP) and main components (output, expenditure and income) - annual data - European Commission",
@@ -34117,6 +34113,36 @@
         "Inflacion_Empleo"
       ],
       "legacy_category": "dato_macro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "6e6725140bde06f166b5eb60aec3f1f2a4b3e14aeee0109ab2474af9c476f965",
+      "sha256": "6e6725140bde06f166b5eb60aec3f1f2a4b3e14aeee0109ab2474af9c476f965",
+      "title": "New and updated articles Statistics Explained - ec.europa.eu",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUU8wdDV4MVIyVFlZelBoTjNHQXVORXc3ZUxNLUtxeGotTjNoQi1pelN2RDE1al9SVWRXYVY2MTVWclROZjdTQl9iVXp3VG45eDl0a3NZTVo0dDFpZmRyVTc3VGdFSG4xVnVNUVhCck1Tc21yNGFyMjBNU0k5YUloN2pLVzlUQkx0cnhXY2RuS2pzMTJSSUE?oc=5",
+      "source": "Eurostat",
+      "source_id": "eurostat",
+      "source_type": "oficial",
+      "published_at": "2026-12-02T08:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "USUARIO_MONEDA",
@@ -34322,10 +34348,10 @@
       "z": null
     },
     {
-      "id": "6e6725140bde06f166b5eb60aec3f1f2a4b3e14aeee0109ab2474af9c476f965",
-      "sha256": "6e6725140bde06f166b5eb60aec3f1f2a4b3e14aeee0109ab2474af9c476f965",
-      "title": "New and updated articles Statistics Explained - ec.europa.eu",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQUU8wdDV4MVIyVFlZelBoTjNHQXVORXc3ZUxNLUtxeGotTjNoQi1pelN2RDE1al9SVWRXYVY2MTVWclROZjdTQl9iVXp3VG45eDl0a3NZTVo0dDFpZmRyVTc3VGdFSG4xVnVNUVhCck1Tc21yNGFyMjBNU0k5YUloN2pLVzlUQkx0cnhXY2RuS2pzMTJSSUE?oc=5",
+      "id": "e0bf07d703c0417296a638b91d1eb7d3fe7f4e88772f13cbcd8b2a883a131f69",
+      "sha256": "e0bf07d703c0417296a638b91d1eb7d3fe7f4e88772f13cbcd8b2a883a131f69",
+      "title": "[ei_lmhr_m] Unemployment rate (%) - monthly data - European Commission",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSUd2SkdUQ0ZJSUdjNEVLWHB5dUZzLXBSdDVkWFJZWTRCMWRmeWd5bTdZMmwzbnpVNEdFa1A1S3FTRlQ2cmpnb2VjREN2Y25KbHZxaUFxS0FiRnF6SXBYV3J6LWFjOUdNWTNXVFh5cDc2bTZ0cG9pTFhwMC1nNGZBRTlXSkxmYkI0TkpvaDVjbzF5bl9HZ0NqZE9ONA?oc=5",
       "source": "Eurostat",
       "source_id": "eurostat",
       "source_type": "oficial",
@@ -34336,9 +34362,9 @@
       "divisas": [
         "EUR"
       ],
-      "category": "BC",
+      "category": "Inflacion_Empleo",
       "categories": [
-        "BC"
+        "Inflacion_Empleo"
       ],
       "legacy_category": "otro",
       "ficha_v6": null,
