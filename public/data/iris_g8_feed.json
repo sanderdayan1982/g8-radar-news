@@ -3,13 +3,13 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-15T14:43:12.391Z",
+  "generated_at": "2026-12-15T14:44:08.969Z",
   "health": {
-    "sources_active": 33,
-    "sources_live": 33,
+    "sources_active": 34,
+    "sources_live": 34,
     "sources_cached": 0,
     "sources_total": 35,
-    "sources_empty": 2,
+    "sources_empty": 1,
     "sources_error": 0,
     "agenda_events_count": 121,
     "status": "DEGRADED"
@@ -48,7 +48,7 @@
       "silence": false
     },
     "CHF": {
-      "count_72h": 198,
+      "count_72h": 199,
       "count_official_45d": 23,
       "last_item_at": "2026-12-15T14:00:04.000Z",
       "hours_since_last": 0.7,
@@ -67,8 +67,8 @@
       "count_72h": 187,
       "count_official_45d": 161,
       "last_item_at": "2026-12-15T14:34:49.000Z",
-      "hours_since_last": 0.1,
-      "hours_since_last_business": 0.1,
+      "hours_since_last": 0.2,
+      "hours_since_last_business": 0.2,
       "silence": false
     },
     "NZD": {
@@ -83,8 +83,8 @@
       "count_72h": 87,
       "count_official_45d": 4,
       "last_item_at": "2026-12-15T14:34:49.000Z",
-      "hours_since_last": 0.1,
-      "hours_since_last_business": 0.1
+      "hours_since_last": 0.2,
+      "hours_since_last_business": 0.2
     }
   },
   "risk_map": [
@@ -1400,6 +1400,21 @@
       "retirar_limitadas": false
     },
     {
+      "id": "877e74c1f48182db",
+      "currency": "NZD",
+      "title": "GDT Price Index",
+      "event_at": "2026-12-15T14:13:00.000Z",
+      "impact": "Low",
+      "actual": null,
+      "forecast": null,
+      "previous": "-3.6%",
+      "hours_from_now": -0.5,
+      "window_status": "✓ POST-EVENTO",
+      "lock_class": null,
+      "lock_level": "NINGUNO",
+      "retirar_limitadas": false
+    },
+    {
       "id": "4636286fcf9a1c6b",
       "currency": "USD",
       "title": "FOMC Member Bowman Speaks",
@@ -1411,21 +1426,6 @@
       "hours_from_now": 0.3,
       "window_status": null,
       "lock_class": "DISCURSO",
-      "lock_level": "NINGUNO",
-      "retirar_limitadas": false
-    },
-    {
-      "id": "ed9323d0568b163b",
-      "currency": "NZD",
-      "title": "GDT Price Index",
-      "event_at": "2026-12-15T15:50:00.000Z",
-      "impact": "Low",
-      "actual": null,
-      "forecast": null,
-      "previous": "-3.6%",
-      "hours_from_now": 1.1,
-      "window_status": null,
-      "lock_class": null,
       "lock_level": "NINGUNO",
       "retirar_limitadas": false
     },
@@ -4078,6 +4078,38 @@
       "z": null
     },
     {
+      "id": "e4a73ddfcb7ca9f888937a7c79ecec2cf5b7e602219c559b8bc6136b78666070",
+      "sha256": "e4a73ddfcb7ca9f888937a7c79ecec2cf5b7e602219c559b8bc6136b78666070",
+      "title": "RBNZ Hike Triggers New Zealand Dollar Short Squeeze - FOREX.com",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdUpVQU44WVF4TllUSDNOT0NySGRiVWpnaHpQSXF0UC1ZSFRMYXhoakliSzB6YUlmNTJESFZtdTV2dTNjUjRsV24xLWNwcjlnQTE0Y3FuUXlMZGJHZFpaOE15XzluM0NsNDRURFVUQnhlTWY4YkdhazhNeTlpYV9KUTItcFd3RVgxOVY5dG56VnNlMzdQanpVbkVjbGVMb3c?oc=5",
+      "source": "Prensa NZ",
+      "source_id": "nz-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-15T13:20:32.000Z",
+      "currencies": [
+        "USD",
+        "NZD"
+      ],
+      "divisas": [
+        "USD",
+        "NZD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO_A1",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "b5c84361027fe7f22a33c0c4975839ec449fabd4cc2789249f6bcd24741b93b1",
       "sha256": "b5c84361027fe7f22a33c0c4975839ec449fabd4cc2789249f6bcd24741b93b1",
       "title": "USTR Greer: Not expected to get China truce extended at G20.",
@@ -4906,6 +4938,36 @@
       "category": "Commodities_ToT",
       "categories": [
         "Commodities_ToT"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "ec2a985a03b85fea7d4d5105ab755aefa6d53b67ab2f8b9c48f6b7343130b567",
+      "sha256": "ec2a985a03b85fea7d4d5105ab755aefa6d53b67ab2f8b9c48f6b7343130b567",
+      "title": "Danish Krone - Swiss Franc (DKK - CHF) Exchange Rate - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBOdWNMdDFvdzhBVlVrbW5jbHIzbHFFNkVVWkVyM1hodGNfU2haUEMzdGdEZWdsVHpfQjFTYXptVFNEdlVCV1BYQzVxUHRGN2c4ZjVnYnpkQ1BfbUVFRmdId096eWszTEVMWnc?oc=5",
+      "source": "Prensa CH",
+      "source_id": "ch-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-15T11:33:39.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
       ],
       "legacy_category": "otro",
       "ficha_v6": null,
@@ -20714,10 +20776,10 @@
       "z": null
     },
     {
-      "id": "4bfbb5434ab9dcbc859334462885e870937f864febc7671454deb3a14b186f53",
-      "sha256": "4bfbb5434ab9dcbc859334462885e870937f864febc7671454deb3a14b186f53",
-      "title": "1 BLUAI to CHF - Bluwhale AI to Swiss Franc Live Exchange Rate - Bleap",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0OVlQVTAtSV9DMWhodUhfdlFidTY3OF92QWhFM0tGS29aTklYel9ObElPdnhhbWVhSFRqU1FBZVlnSzMwWDJoaGpOekRvSlNrQUdXZlBYLTNPMHd5bWtjWDBCWWw4cDg?oc=5",
+      "id": "052bd2a0d97ecd8ff10a3cbb22e57cf4bdb2c5206b4f272309ac09394255bf53",
+      "sha256": "052bd2a0d97ecd8ff10a3cbb22e57cf4bdb2c5206b4f272309ac09394255bf53",
+      "title": "1 BOBCOIN to CHF - Bobcoin to Swiss Franc Live Exchange Rate - Bleap",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUZVdvOG42c1J4b3BlaGVpeEY0MDFsc0NZN1hVdXBQX2RqTkg2OUNWa0huWDVpdmlwVElYV05QaFd3dDdGZFRDTlRPa0w5b1l0VEIyM0l2enNHbTVZM2VKREYydV92N3g2WEE?oc=5",
       "source": "Prensa CH",
       "source_id": "ch-press",
       "source_type": "agencia",
@@ -20744,10 +20806,10 @@
       "z": null
     },
     {
-      "id": "052bd2a0d97ecd8ff10a3cbb22e57cf4bdb2c5206b4f272309ac09394255bf53",
-      "sha256": "052bd2a0d97ecd8ff10a3cbb22e57cf4bdb2c5206b4f272309ac09394255bf53",
-      "title": "1 BOBCOIN to CHF - Bobcoin to Swiss Franc Live Exchange Rate - Bleap",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBUZVdvOG42c1J4b3BlaGVpeEY0MDFsc0NZN1hVdXBQX2RqTkg2OUNWa0huWDVpdmlwVElYV05QaFd3dDdGZFRDTlRPa0w5b1l0VEIyM0l2enNHbTVZM2VKREYydV92N3g2WEE?oc=5",
+      "id": "4bfbb5434ab9dcbc859334462885e870937f864febc7671454deb3a14b186f53",
+      "sha256": "4bfbb5434ab9dcbc859334462885e870937f864febc7671454deb3a14b186f53",
+      "title": "1 BLUAI to CHF - Bluwhale AI to Swiss Franc Live Exchange Rate - Bleap",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0OVlQVTAtSV9DMWhodUhfdlFidTY3OF92QWhFM0tGS29aTklYel9ObElPdnhhbWVhSFRqU1FBZVlnSzMwWDJoaGpOekRvSlNrQUdXZlBYLTNPMHd5bWtjWDBCWWw4cDg?oc=5",
       "source": "Prensa CH",
       "source_id": "ch-press",
       "source_type": "agencia",
@@ -24053,10 +24115,10 @@
       "z": null
     },
     {
-      "id": "1efc141b00d78140c29e9e29b8f95460a6b24e1d7bd6fcd42ad022e305cfc716",
-      "sha256": "1efc141b00d78140c29e9e29b8f95460a6b24e1d7bd6fcd42ad022e305cfc716",
+      "id": "56c9385d690b9262bcb9980afbf4222acaf32c4ed9bdaf5f1ecf4027ffc6744f",
+      "sha256": "56c9385d690b9262bcb9980afbf4222acaf32c4ed9bdaf5f1ecf4027ffc6744f",
       "title": "Swiss National Bank lowers sight deposit threshold factor - US Muslims",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOMlhWTHpiYzdqLWxjZ3VJSEVTYXdNcGVGU1lUc3pBUU1zbHhPcTZ0ZEMyeGRkbE5pODdIelp6eERyS3l3QmJzbkc0UjBZS0Z4Qk4tN0JVTjItdGRIa2NBdDVlRERLMllMMjBwR29ZN0RtckpRZUhyLWlLZnNLUS1rNDJSTlpzLUZzQ1ktMldqUGlRbHFMcUpZNUlFS2loVy1MLWdueEVDNHBnNm_SAasBQVVfeXFMTjJYVkx6YmM3ai1sY2d1SUhFU2F3TXBlRlNZVHN6QVFNc2x4T3E2dGRDMnhkZGxOaTg3SHpaenhEckt5d0Jic25HNFIwWUtGeEJOLTdCVU4yLXRkSGtjQXQ1ZURESzJZTDIwcEdvWTdEbXJKUWVIci1pS2ZzS1EtazQyUk5acy1Gc0NZLTJXalBpUWxxTHFKWTVJRUtpaFctTC1nbnhFQzRwZzZv?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOdkF5YWF5b3VidWlfN0lJYmxWZk9TVkVTZGZ4TTE1N0VLZFNlOFpJUGcxbE1tc3ZXbVNqdmVBMER5bWJLNndoeG1IV2FBMXp6VTlXNC05dTdlUUlhRXJUMTBoeE5hMzlzSkRiOE5KOHB6Sm5NV0pxRk01VU96aXVuVkZGNkVmVEJUMlhQM09CdjE3ajZDMGQtc05GWdIBqwFBVV95cUxOMlhWTHpiYzdqLWxjZ3VJSEVTYXdNcGVGU1lUc3pBUU1zbHhPcTZ0ZEMyeGRkbE5pODdIelp6eERyS3l3QmJzbkc0UjBZS0Z4Qk4tN0JVTjItdGRIa2NBdDVlRERLMllMMjBwR29ZN0RtckpRZUhyLWlLZnNLUS1rNDJSTlpzLUZzQ1ktMldqUGlRbHFMcUpZNUlFS2loVy1MLWdueEVDNHBnNm8?oc=5",
       "source": "Prensa CH",
       "source_id": "ch-press",
       "source_type": "agencia",
@@ -35888,38 +35950,6 @@
       "z": null
     },
     {
-      "id": "e4a73ddfcb7ca9f888937a7c79ecec2cf5b7e602219c559b8bc6136b78666070",
-      "sha256": "e4a73ddfcb7ca9f888937a7c79ecec2cf5b7e602219c559b8bc6136b78666070",
-      "title": "RBNZ Hike Triggers New Zealand Dollar Short Squeeze - FOREX.com",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdUpVQU44WVF4TllUSDNOT0NySGRiVWpnaHpQSXF0UC1ZSFRMYXhoakliSzB6YUlmNTJESFZtdTV2dTNjUjRsV24xLWNwcjlnQTE0Y3FuUXlMZGJHZFpaOE15XzluM0NsNDRURFVUQnhlTWY4YkdhazhNeTlpYV9KUTItcFd3RVgxOVY5dG56VnNlMzdQanpVbkVjbGVMb3c?oc=5",
-      "source": "Prensa NZ",
-      "source_id": "nz-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-13T02:58:47.000Z",
-      "currencies": [
-        "USD",
-        "NZD"
-      ],
-      "divisas": [
-        "USD",
-        "NZD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO_A1",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "d0ba392c07acb7693a5c8ab11851ae68126b2d4eb06c418a06abf216a83f81fc",
       "sha256": "d0ba392c07acb7693a5c8ab11851ae68126b2d4eb06c418a06abf216a83f81fc",
       "title": "Is Australia already in recession? - MacroBusiness",
@@ -41979,36 +42009,6 @@
       "z": null
     },
     {
-      "id": "bc1b44eeb3e5dfe19543099b88e7f46c12bbd897a2f5ac98e5ff7981273e583c",
-      "sha256": "bc1b44eeb3e5dfe19543099b88e7f46c12bbd897a2f5ac98e5ff7981273e583c",
-      "title": "[namq_10_pc] Gross domestic product (GDP) and main components per capita - quarterly data - ec.europa.eu",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcFlrUXdDYjlJMGRhT0VTR05LeXU2ak9Xbkt3VXlCWmlnbllNa2p6MGdtOG9EWVhBdEVNcmI4TFd3d1Bfcmt6VUNSbUxURndzWjZoQmdXLXBWT2dfa0xqWm14NDZMczJJNi1YOFU2NG1sZ2lLcmRfQk9Yemd2cFVRcWg5ak8wZ0lBMUM0ei1PX3hkQQ?oc=5",
-      "source": "Eurostat",
-      "source_id": "eurostat",
-      "source_type": "oficial",
-      "published_at": "2026-12-07T08:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "Inflacion_Empleo",
-      "categories": [
-        "Inflacion_Empleo"
-      ],
-      "legacy_category": "dato_macro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "8f4c7d65f2a9ecc9a8439cf0e58d101349324e3e97e7dc42a073400487bc8503",
       "sha256": "8f4c7d65f2a9ecc9a8439cf0e58d101349324e3e97e7dc42a073400487bc8503",
       "title": "Pre-release access - Office for National Statistics",
@@ -42065,6 +42065,36 @@
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "bc1b44eeb3e5dfe19543099b88e7f46c12bbd897a2f5ac98e5ff7981273e583c",
+      "sha256": "bc1b44eeb3e5dfe19543099b88e7f46c12bbd897a2f5ac98e5ff7981273e583c",
+      "title": "[namq_10_pc] Gross domestic product (GDP) and main components per capita - quarterly data - ec.europa.eu",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcFlrUXdDYjlJMGRhT0VTR05LeXU2ak9Xbkt3VXlCWmlnbllNa2p6MGdtOG9EWVhBdEVNcmI4TFd3d1Bfcmt6VUNSbUxURndzWjZoQmdXLXBWT2dfa0xqWm14NDZMczJJNi1YOFU2NG1sZ2lLcmRfQk9Yemd2cFVRcWg5ak8wZ0lBMUM0ei1PX3hkQQ?oc=5",
+      "source": "Eurostat",
+      "source_id": "eurostat",
+      "source_type": "oficial",
+      "published_at": "2026-12-07T08:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "dato_macro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "USUARIO_MONEDA",
       "impact": 2,
       "actual": null,
       "forecast": null,
@@ -45522,9 +45552,9 @@
       "z": null
     },
     {
-      "id": "48f04d5b607b6551da3b1bb13cc106ca606b1b7d8462ddaa2bc3f576b8775265",
-      "sha256": "48f04d5b607b6551da3b1bb13cc106ca606b1b7d8462ddaa2bc3f576b8775265",
-      "title": "[nama_10_gdp] Gross domestic product (GDP) and main components (output, expenditure and income) - annual data - ec.europa.eu",
+      "id": "e78ce52a4f290f74d7631313ab9c1eb0ba82f3bdc5d321427e03752aca0a53d0",
+      "sha256": "e78ce52a4f290f74d7631313ab9c1eb0ba82f3bdc5d321427e03752aca0a53d0",
+      "title": "[nama_10_gdp] Gross domestic product (GDP) and main components (output, expenditure and income) - annual data - European Commission",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVHl2VUFVNzhjbkt0M2F0aDZRUEt0Z0t5d3dYc0x5ekY0RnI2aXhIbWZCanV6SF9VQVNzMmYyUGR6UHNnWHowUXBtcTRNcVU5bWpGQVhPbmo3WXMwZXN5eW0wcmFBUDBIZFRnYU5FMG96MWxnTEpiNFdlN3FjZXB3Sk1QaTM1TWtubDFlVHp3SmFkSWM?oc=5",
       "source": "Eurostat",
       "source_id": "eurostat",
@@ -45710,9 +45740,9 @@
       "z": null
     },
     {
-      "id": "e78ce52a4f290f74d7631313ab9c1eb0ba82f3bdc5d321427e03752aca0a53d0",
-      "sha256": "e78ce52a4f290f74d7631313ab9c1eb0ba82f3bdc5d321427e03752aca0a53d0",
-      "title": "[nama_10_gdp] Gross domestic product (GDP) and main components (output, expenditure and income) - annual data - European Commission",
+      "id": "48f04d5b607b6551da3b1bb13cc106ca606b1b7d8462ddaa2bc3f576b8775265",
+      "sha256": "48f04d5b607b6551da3b1bb13cc106ca606b1b7d8462ddaa2bc3f576b8775265",
+      "title": "[nama_10_gdp] Gross domestic product (GDP) and main components (output, expenditure and income) - annual data - ec.europa.eu",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVHl2VUFVNzhjbkt0M2F0aDZRUEt0Z0t5d3dYc0x5ekY0RnI2aXhIbWZCanV6SF9VQVNzMmYyUGR6UHNnWHowUXBtcTRNcVU5bWpGQVhPbmo3WXMwZXN5eW0wcmFBUDBIZFRnYU5FMG96MWxnTEpiNFdlN3FjZXB3Sk1QaTM1TWtubDFlVHp3SmFkSWM?oc=5",
       "source": "Eurostat",
       "source_id": "eurostat",
