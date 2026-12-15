@@ -3,14 +3,14 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-15T13:27:01.955Z",
+  "generated_at": "2026-12-15T13:28:08.344Z",
   "health": {
-    "sources_active": 33,
-    "sources_live": 33,
+    "sources_active": 34,
+    "sources_live": 34,
     "sources_cached": 0,
     "sources_total": 35,
     "sources_empty": 1,
-    "sources_error": 1,
+    "sources_error": 0,
     "agenda_events_count": 121,
     "status": "DEGRADED"
   },
@@ -27,16 +27,16 @@
       "count_72h": 41,
       "count_official_45d": 288,
       "last_item_at": "2026-12-15T10:24:18.000Z",
-      "hours_since_last": 3,
-      "hours_since_last_business": 3,
+      "hours_since_last": 3.1,
+      "hours_since_last_business": 3.1,
       "silence": false
     },
     "GBP": {
       "count_72h": 72,
       "count_official_45d": 268,
       "last_item_at": "2026-12-15T12:55:00.000Z",
-      "hours_since_last": 0.5,
-      "hours_since_last_business": 0.5,
+      "hours_since_last": 0.6,
+      "hours_since_last_business": 0.6,
       "silence": false
     },
     "JPY": {
@@ -48,11 +48,11 @@
       "silence": false
     },
     "CHF": {
-      "count_72h": 205,
+      "count_72h": 206,
       "count_official_45d": 23,
       "last_item_at": "2026-12-15T13:00:01.000Z",
-      "hours_since_last": 0.4,
-      "hours_since_last_business": 0.4,
+      "hours_since_last": 0.5,
+      "hours_since_last_business": 0.5,
       "silence": false
     },
     "CAD": {
@@ -90,35 +90,35 @@
   "risk_map": [
     {
       "currency": "USD",
-      "risk_level": "MEDIO",
+      "risk_level": "ALTO",
       "lock_level": "TIER1",
       "lock_events": [
         {
           "lock_class": "OTRO_HIGH",
           "title": "Core PPI m/m",
           "time": "2026-12-15T13:30:00.000Z",
-          "hours_until": 0.1,
+          "hours_until": 0,
           "retirar_limitadas": false
         },
         {
           "lock_class": "OTRO_HIGH",
           "title": "PPI m/m",
           "time": "2026-12-15T13:30:00.000Z",
-          "hours_until": 0.1,
+          "hours_until": 0,
           "retirar_limitadas": false
         },
         {
           "lock_class": "TIER1_DATO",
           "title": "Core Retail Sales m/m",
           "time": "2026-12-16T13:30:00.000Z",
-          "hours_until": 24.1,
+          "hours_until": 24,
           "retirar_limitadas": false
         },
         {
           "lock_class": "TIER1_DATO",
           "title": "Retail Sales m/m",
           "time": "2026-12-16T13:30:00.000Z",
-          "hours_until": 24.1,
+          "hours_until": 24,
           "retirar_limitadas": false
         }
       ],
@@ -193,7 +193,7 @@
       ],
       "ea4_24h": false,
       "reasons": [
-        "dato de primer nivel entre 24 y 48 h"
+        "dato de primer nivel en 24 h"
       ]
     },
     {
@@ -284,28 +284,28 @@
           "lock_class": "TIER1_DATO",
           "title": "CPI y/y",
           "time": "2026-12-16T07:00:00.000Z",
-          "hours_until": 17.6,
+          "hours_until": 17.5,
           "retirar_limitadas": false
         },
         {
           "lock_class": "OTRO_HIGH",
           "title": "Monetary Policy Summary",
           "time": "2026-12-17T12:00:00.000Z",
-          "hours_until": 46.6,
+          "hours_until": 46.5,
           "retirar_limitadas": false
         },
         {
           "lock_class": "DECISION_BC",
           "title": "MPC Official Bank Rate Votes",
           "time": "2026-12-17T12:00:00.000Z",
-          "hours_until": 46.6,
+          "hours_until": 46.5,
           "retirar_limitadas": false
         },
         {
           "lock_class": "DECISION_BC",
           "title": "Official Bank Rate",
           "time": "2026-12-17T12:00:00.000Z",
-          "hours_until": 46.6,
+          "hours_until": 46.5,
           "retirar_limitadas": false
         }
       ],
@@ -526,14 +526,14 @@
           "lock_class": "TIER1_DATO",
           "title": "Employment Change",
           "time": "2026-12-17T00:30:00.000Z",
-          "hours_until": 35.1,
+          "hours_until": 35,
           "retirar_limitadas": false
         },
         {
           "lock_class": "TIER1_DATO",
           "title": "Unemployment Rate",
           "time": "2026-12-17T00:30:00.000Z",
-          "hours_until": 35.1,
+          "hours_until": 35,
           "retirar_limitadas": false
         }
       ],
@@ -706,7 +706,7 @@
       },
       "reasons": [
         "decisión de tipos",
-        "dato de primer nivel entre 24 y 48 h"
+        "dato de primer nivel en 24 h"
       ]
     },
     {
@@ -719,20 +719,19 @@
       },
       "reasons": [
         "decisión de tipos",
-        "dato de primer nivel en 24 h",
-        "dato de primer nivel entre 24 y 48 h"
+        "dato de primer nivel en 24 h"
       ]
     },
     {
       "pair": "USDJPY",
-      "risk_level": "MEDIO",
+      "risk_level": "ALTO",
       "lock_level": "TIER1",
       "legs": {
         "base": "USD",
         "quote": "JPY"
       },
       "reasons": [
-        "dato de primer nivel entre 24 y 48 h"
+        "dato de primer nivel en 24 h"
       ]
     },
     {
@@ -744,45 +743,47 @@
         "quote": "CHF"
       },
       "reasons": [
-        "dato de primer nivel entre 24 y 48 h",
+        "dato de primer nivel en 24 h",
         "intervención en 24 h"
       ]
     },
     {
       "pair": "USDCAD",
-      "risk_level": "MEDIO",
+      "risk_level": "ALTO",
       "lock_level": "TIER1",
       "legs": {
         "base": "USD",
         "quote": "CAD"
       },
       "reasons": [
-        "dato de primer nivel entre 24 y 48 h",
+        "dato de primer nivel en 24 h",
         "discurso"
       ]
     },
     {
       "pair": "AUDUSD",
-      "risk_level": "MEDIO",
+      "risk_level": "ALTO",
       "lock_level": "TIER1",
       "legs": {
         "base": "AUD",
         "quote": "USD"
       },
       "reasons": [
-        "dato de primer nivel entre 24 y 48 h"
+        "dato de primer nivel entre 24 y 48 h",
+        "dato de primer nivel en 24 h"
       ]
     },
     {
       "pair": "NZDUSD",
-      "risk_level": "MEDIO",
+      "risk_level": "ALTO",
       "lock_level": "TIER1",
       "legs": {
         "base": "NZD",
         "quote": "USD"
       },
       "reasons": [
-        "dato de primer nivel entre 24 y 48 h"
+        "dato de primer nivel entre 24 y 48 h",
+        "dato de primer nivel en 24 h"
       ]
     },
     {
@@ -1058,14 +1059,14 @@
     },
     {
       "pair": "XAUUSD",
-      "risk_level": "MEDIO",
+      "risk_level": "ALTO",
       "lock_level": "TIER1",
       "legs": {
         "base": "XAU",
         "quote": "USD"
       },
       "reasons": [
-        "dato de primer nivel entre 24 y 48 h"
+        "dato de primer nivel en 24 h"
       ]
     }
   ],
@@ -1094,7 +1095,7 @@
       "actual": "-0.6%",
       "forecast": "-0.4%",
       "previous": "0.2%",
-      "hours_from_now": -23.9,
+      "hours_from_now": -24,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "TIER1_DATO",
       "lock_level": "NINGUNO",
@@ -1109,7 +1110,7 @@
       "actual": "2%",
       "forecast": "2.1%",
       "previous": "2.0%",
-      "hours_from_now": -23.9,
+      "hours_from_now": -24,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "TIER1_DATO",
       "lock_level": "NINGUNO",
@@ -1124,7 +1125,7 @@
       "actual": null,
       "forecast": "1.9%",
       "previous": "1.8%",
-      "hours_from_now": -23.9,
+      "hours_from_now": -24,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "TIER1_DATO",
       "lock_level": "NINGUNO",
@@ -1139,7 +1140,7 @@
       "actual": "0.1%",
       "forecast": null,
       "previous": "0.4%",
-      "hours_from_now": -23.9,
+      "hours_from_now": -24,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1154,7 +1155,7 @@
       "actual": "2%",
       "forecast": "2.0%",
       "previous": "0.0%",
-      "hours_from_now": -23.9,
+      "hours_from_now": -24,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1169,7 +1170,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -23.9,
+      "hours_from_now": -24,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1184,7 +1185,7 @@
       "actual": null,
       "forecast": null,
       "previous": "-0.1%",
-      "hours_from_now": -22.9,
+      "hours_from_now": -23,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1199,7 +1200,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -14.9,
+      "hours_from_now": -15,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1214,7 +1215,7 @@
       "actual": "6.7%",
       "forecast": null,
       "previous": "-2.7%",
-      "hours_from_now": -13.9,
+      "hours_from_now": -14,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1229,7 +1230,7 @@
       "actual": "-0.4%",
       "forecast": "0.5%",
       "previous": "0.4%",
-      "hours_from_now": -6.4,
+      "hours_from_now": -6.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1244,7 +1245,7 @@
       "actual": "4.7%",
       "forecast": "4.6%",
       "previous": "4.6%",
-      "hours_from_now": -6.4,
+      "hours_from_now": -6.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "TIER1_DATO",
       "lock_level": "NINGUNO",
@@ -1259,7 +1260,7 @@
       "actual": "3.4%",
       "forecast": "3.4%",
       "previous": "3.6%",
-      "hours_from_now": -6.4,
+      "hours_from_now": -6.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1274,7 +1275,7 @@
       "actual": null,
       "forecast": "25.3K",
       "previous": "33.2K",
-      "hours_from_now": -6.4,
+      "hours_from_now": -6.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1289,7 +1290,7 @@
       "actual": "1K",
       "forecast": "-10K",
       "previous": "-34K",
-      "hours_from_now": -6.4,
+      "hours_from_now": -6.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1304,7 +1305,7 @@
       "actual": "0.4%",
       "forecast": "0.4%",
       "previous": "0.9%",
-      "hours_from_now": -5.9,
+      "hours_from_now": -6,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1319,7 +1320,7 @@
       "actual": "0.2%",
       "forecast": "-0.1%",
       "previous": "0.2%",
-      "hours_from_now": -3.4,
+      "hours_from_now": -3.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1334,7 +1335,7 @@
       "actual": "-38.1",
       "forecast": "31.5",
       "previous": "35.6",
-      "hours_from_now": -3.4,
+      "hours_from_now": -3.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1349,7 +1350,7 @@
       "actual": "21.6",
       "forecast": "23.3",
       "previous": "26.5",
-      "hours_from_now": -3.4,
+      "hours_from_now": -3.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1364,7 +1365,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -1.4,
+      "hours_from_now": -1.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1409,7 +1410,7 @@
       "actual": null,
       "forecast": "-1.7%",
       "previous": "0.7%",
-      "hours_from_now": 0.1,
+      "hours_from_now": 0,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1424,7 +1425,7 @@
       "actual": null,
       "forecast": "0.2%",
       "previous": "0.3%",
-      "hours_from_now": 0.1,
+      "hours_from_now": 0,
       "window_status": "AVISO",
       "lock_class": "OTRO_HIGH",
       "lock_level": "AVISO",
@@ -1439,7 +1440,7 @@
       "actual": null,
       "forecast": "-0.1%",
       "previous": "0.3%",
-      "hours_from_now": 0.1,
+      "hours_from_now": 0,
       "window_status": "AVISO",
       "lock_class": "OTRO_HIGH",
       "lock_level": "AVISO",
@@ -1454,7 +1455,7 @@
       "actual": null,
       "forecast": "10.4",
       "previous": "7.8",
-      "hours_from_now": 0.1,
+      "hours_from_now": 0,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1469,7 +1470,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 1.6,
+      "hours_from_now": 1.5,
       "window_status": null,
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1529,7 +1530,7 @@
       "actual": null,
       "forecast": null,
       "previous": "89.5",
-      "hours_from_now": 6.6,
+      "hours_from_now": 6.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1544,7 +1545,7 @@
       "actual": null,
       "forecast": "164.2B",
       "previous": "155.3B",
-      "hours_from_now": 7.6,
+      "hours_from_now": 7.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1559,7 +1560,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 8.1,
+      "hours_from_now": 8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1589,7 +1590,7 @@
       "actual": null,
       "forecast": null,
       "previous": "48.7",
-      "hours_from_now": 8.6,
+      "hours_from_now": 8.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1604,7 +1605,7 @@
       "actual": null,
       "forecast": null,
       "previous": "46.2",
-      "hours_from_now": 8.6,
+      "hours_from_now": 8.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1619,7 +1620,7 @@
       "actual": null,
       "forecast": null,
       "previous": "0.0%",
-      "hours_from_now": 10.1,
+      "hours_from_now": 10,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1664,7 +1665,7 @@
       "actual": null,
       "forecast": "53.5",
       "previous": "53.7",
-      "hours_from_now": 11.1,
+      "hours_from_now": 11,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1679,7 +1680,7 @@
       "actual": null,
       "forecast": "0.7%",
       "previous": "-0.5%",
-      "hours_from_now": 15.1,
+      "hours_from_now": 15,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1694,7 +1695,7 @@
       "actual": null,
       "forecast": "3.7%",
       "previous": "3.6%",
-      "hours_from_now": 17.6,
+      "hours_from_now": 17.5,
       "window_status": "TIER1",
       "lock_class": "TIER1_DATO",
       "lock_level": "TIER1",
@@ -1709,7 +1710,7 @@
       "actual": null,
       "forecast": "2.9%",
       "previous": "2.8%",
-      "hours_from_now": 17.6,
+      "hours_from_now": 17.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1724,7 +1725,7 @@
       "actual": null,
       "forecast": "-0.5%",
       "previous": "2.2%",
-      "hours_from_now": 17.6,
+      "hours_from_now": 17.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1739,7 +1740,7 @@
       "actual": null,
       "forecast": "-0.1%",
       "previous": "0.4%",
-      "hours_from_now": 17.6,
+      "hours_from_now": 17.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1754,7 +1755,7 @@
       "actual": null,
       "forecast": "4.5%",
       "previous": "4.2%",
-      "hours_from_now": 17.6,
+      "hours_from_now": 17.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1799,7 +1800,7 @@
       "actual": null,
       "forecast": "54.8",
       "previous": "55.0",
-      "hours_from_now": 19.1,
+      "hours_from_now": 19,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1814,7 +1815,7 @@
       "actual": null,
       "forecast": "54.6",
       "previous": "54.0",
-      "hours_from_now": 19.1,
+      "hours_from_now": 19,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1829,7 +1830,7 @@
       "actual": null,
       "forecast": "52.9",
       "previous": "52.9",
-      "hours_from_now": 19.6,
+      "hours_from_now": 19.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1844,7 +1845,7 @@
       "actual": null,
       "forecast": "51.6",
       "previous": "51.2",
-      "hours_from_now": 19.6,
+      "hours_from_now": 19.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1859,7 +1860,7 @@
       "actual": null,
       "forecast": "52.9",
       "previous": "52.7",
-      "hours_from_now": 20.1,
+      "hours_from_now": 20,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1874,7 +1875,7 @@
       "actual": null,
       "forecast": "53.0",
       "previous": "52.0",
-      "hours_from_now": 20.1,
+      "hours_from_now": 20,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1889,7 +1890,7 @@
       "actual": null,
       "forecast": "1.0%",
       "previous": "1.2%",
-      "hours_from_now": 20.1,
+      "hours_from_now": 20,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1904,7 +1905,7 @@
       "actual": null,
       "forecast": "2.87B",
       "previous": "2.08B",
-      "hours_from_now": 20.6,
+      "hours_from_now": 20.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1919,7 +1920,7 @@
       "actual": null,
       "forecast": "-5.2B",
       "previous": "-8.7B",
-      "hours_from_now": 20.6,
+      "hours_from_now": 20.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1934,7 +1935,7 @@
       "actual": null,
       "forecast": "-0.1%",
       "previous": "0.6%",
-      "hours_from_now": 24.1,
+      "hours_from_now": 24,
       "window_status": "TIER1",
       "lock_class": "TIER1_DATO",
       "lock_level": "TIER1",
@@ -1949,7 +1950,7 @@
       "actual": null,
       "forecast": "0.0%",
       "previous": "0.2%",
-      "hours_from_now": 24.1,
+      "hours_from_now": 24,
       "window_status": "TIER1",
       "lock_class": "TIER1_DATO",
       "lock_level": "TIER1",
@@ -1964,7 +1965,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 24.6,
+      "hours_from_now": 24.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1979,7 +1980,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 24.6,
+      "hours_from_now": 24.5,
       "window_status": null,
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -2054,7 +2055,7 @@
       "actual": null,
       "forecast": "0.7%",
       "previous": "0.5%",
-      "hours_from_now": 25.6,
+      "hours_from_now": 25.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -2069,7 +2070,7 @@
       "actual": null,
       "forecast": "26",
       "previous": "25",
-      "hours_from_now": 25.6,
+      "hours_from_now": 25.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -2084,7 +2085,7 @@
       "actual": null,
       "forecast": null,
       "previous": "2.4M",
-      "hours_from_now": 26.1,
+      "hours_from_now": 26,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -2114,7 +2115,7 @@
       "actual": null,
       "forecast": null,
       "previous": "5.3%",
-      "hours_from_now": 34.6,
+      "hours_from_now": 34.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -2129,7 +2130,7 @@
       "actual": null,
       "forecast": "23.0K",
       "previous": "-43.5K",
-      "hours_from_now": 35.1,
+      "hours_from_now": 35,
       "window_status": "TIER1",
       "lock_class": "TIER1_DATO",
       "lock_level": "TIER1",
@@ -2144,7 +2145,7 @@
       "actual": null,
       "forecast": "4.9%",
       "previous": "4.9%",
-      "hours_from_now": 35.1,
+      "hours_from_now": 35,
       "window_status": "TIER1",
       "lock_class": "TIER1_DATO",
       "lock_level": "TIER1",
@@ -2159,7 +2160,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 42.6,
+      "hours_from_now": 42.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -2174,7 +2175,7 @@
       "actual": null,
       "forecast": "90.7",
       "previous": "90.6",
-      "hours_from_now": 43.6,
+      "hours_from_now": 43.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -2189,7 +2190,7 @@
       "actual": null,
       "forecast": "2.4%",
       "previous": "2.4%",
-      "hours_from_now": 44.6,
+      "hours_from_now": 44.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -2204,7 +2205,7 @@
       "actual": null,
       "forecast": "3.7%",
       "previous": "3.7%",
-      "hours_from_now": 44.6,
+      "hours_from_now": 44.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -2234,7 +2235,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 46.6,
+      "hours_from_now": 46.5,
       "window_status": "AVISO",
       "lock_class": "OTRO_HIGH",
       "lock_level": "AVISO",
@@ -2249,7 +2250,7 @@
       "actual": null,
       "forecast": "5-0-4",
       "previous": "9-0-0",
-      "hours_from_now": 46.6,
+      "hours_from_now": 46.5,
       "window_status": "TOTAL",
       "lock_class": "DECISION_BC",
       "lock_level": "TOTAL",
@@ -2264,7 +2265,7 @@
       "actual": null,
       "forecast": "4.25%",
       "previous": "4.00%",
-      "hours_from_now": 46.6,
+      "hours_from_now": 46.5,
       "window_status": "TOTAL",
       "lock_class": "DECISION_BC",
       "lock_level": "TOTAL",
@@ -3723,19 +3724,25 @@
       "z": null
     },
     {
-      "id": "cef0c36367d9bc3d44e64be2d9624181de954d499f94a2b2ae685b1b617e3884",
-      "sha256": "cef0c36367d9bc3d44e64be2d9624181de954d499f94a2b2ae685b1b617e3884",
-      "title": "Apple begins Mac mini final assembly in Houston.",
-      "url": "https://t.me/FinancialJuice/153530",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-15T12:01:35.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
+      "id": "ed5c9c0b1ba286911ad1d76136e20d3f93445f63af20118d99460903c3afadae",
+      "sha256": "ed5c9c0b1ba286911ad1d76136e20d3f93445f63af20118d99460903c3afadae",
+      "title": "Australia Sells Nearly Half Its Gold Reserves In Strategic Shift - Forbes Middle East",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPM3hYQVg3eHFJaHoxcGdpWTg5X2lIZHlzY1lyZlVueG9OMGhSSHIzZXRFQWQtcnp6eV84MFN0ZmM4cnhGMU1kU0haRHRGRUtBNnZWMTlHejJmZXlEYlp3N01wTk1YS0ktbi1CQ3lMX0RDekF4SEk1eGN2VFotWlZqXzJvR3M2ZHlNaTZBdGVMWkNGanh3c20tcVNhMXVOMmhIenNzZWlkdURCanhCaGhXaXZTUUtlMU9DbGNfY3pIM1h1ckpDSndScw?oc=5",
+      "source": "Prensa AU",
+      "source_id": "au-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-15T12:06:26.000Z",
+      "currencies": [
+        "AUD",
+        "XAU"
+      ],
+      "divisas": [
+        "AUD",
+        "XAU"
+      ],
+      "category": "Commodities_ToT",
       "categories": [
-        "BC"
+        "Commodities_ToT"
       ],
       "legacy_category": "otro",
       "ficha_v6": null,
@@ -3749,25 +3756,19 @@
       "z": null
     },
     {
-      "id": "8aa9e3225a6ead330d8960217e04e759baaaab32333f96cd55e72259e866f342",
-      "sha256": "8aa9e3225a6ead330d8960217e04e759baaaab32333f96cd55e72259e866f342",
-      "title": "Australia Sells Nearly Half Its Gold Reserves In Strategic Shift - Forbes Middle East",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPRGRNc25iSFBlN1VXUnUzZ3RVWENEOW13dVBBYk81MVRoeGQzTi01d3M5Y01aLUV0aWZJVC1KV2hwbGFpdENSZDhzUzFYOGotMlY1MUVFeWV3eEkxd3dGalA2LXhhZVlVZkI3VDZmdEVjcmhPblcyYTlBTGdkcXR2a1pZU3F4dDVla3BUMEV1MlMwdVdiZWpLMjdRaHhHNDA4eXRKS1RHNVhUcFFSd2dEUEVRLTdkdTl3TTJ6YWJuU1habnBLQlMyekE5UzNfdw?oc=5",
-      "source": "Prensa AU",
-      "source_id": "au-press",
-      "source_type": "agencia",
+      "id": "cef0c36367d9bc3d44e64be2d9624181de954d499f94a2b2ae685b1b617e3884",
+      "sha256": "cef0c36367d9bc3d44e64be2d9624181de954d499f94a2b2ae685b1b617e3884",
+      "title": "Apple begins Mac mini final assembly in Houston.",
+      "url": "https://t.me/FinancialJuice/153530",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
       "published_at": "2026-12-15T12:01:35.000Z",
-      "currencies": [
-        "AUD",
-        "XAU"
-      ],
-      "divisas": [
-        "AUD",
-        "XAU"
-      ],
-      "category": "Commodities_ToT",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
       "categories": [
-        "Commodities_ToT"
+        "BC"
       ],
       "legacy_category": "otro",
       "ficha_v6": null,
@@ -3839,6 +3840,38 @@
       "mmt_lens": "REPRICING_MONETARIO",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "99073b461841868266aea174627627d49a239572eb9d53eada362f24b669b5f1",
+      "sha256": "99073b461841868266aea174627627d49a239572eb9d53eada362f24b669b5f1",
+      "title": "Australia goes against the grain - Liquidates half of its gold reserves - Bankingnews",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPYlVsMVlmeU8xbUdJOFRsS1pDNEdfNHlGZk5MWGRzaVlZV25VYnJUVGU5UjJCa3REWmtncTFnZzU4TnlYdUp6WkN0VnVpWnZMcTByZUJoQkZQMWMyRS12VzdsTXFRdmFWZ01oYlc1N21TTFBfLS02S01NSHREVkVoYnZPbDcxRzlwODlwSEszNHZjMlN0aklZUVNzMFRVc2JFaDNwRXh3WnhkQU81U240VUNQT1FSejVmaU5WVW13U281ckE5RUJjTWFsTmVWb2s1ODNCYkowa1ZFZ2RWLXUyaGpaRWxoS19IWktr?oc=5",
+      "source": "Prensa AU",
+      "source_id": "au-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-15T11:42:22.000Z",
+      "currencies": [
+        "AUD",
+        "XAU"
+      ],
+      "divisas": [
+        "AUD",
+        "XAU"
+      ],
+      "category": "Commodities_ToT",
+      "categories": [
+        "Commodities_ToT"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
       "actual": null,
       "forecast": null,
       "previous": null,
@@ -4661,38 +4694,6 @@
       "category": "BC",
       "categories": [
         "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "5117a0f971fa5695bfb74d68d492583d70dcd92cacf6602481b71f4dbb55003c",
-      "sha256": "5117a0f971fa5695bfb74d68d492583d70dcd92cacf6602481b71f4dbb55003c",
-      "title": "Australia goes against the grain - Liquidates half of its gold reserves - Bankingnews",
-      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOX3o0MUhUMFFGT0hXaWZCWGxoMkdPcGo4Q1NseWlIWjJXTGZLSXMzM2NEdVpTT3J3dXlfQ0dPSDd5b1d2bXNmUXphZjl2T0o4WXMyTUlEX0IwV1ZqblB5dURxSEVnanRTMzFnMmpSVm56YzlZa1VuNVFOWHJ0M0lGcG1BUVlESEsycE16SzBiMkh0S0FYT2tIb3hSWmYzbG8tdDJLSUZGcUpIVFc1cDExclR1UmNsSWx1dnE2VWl3Y1hJV2FFX2lOaWNVMjNNRVF5ZWFXWTdsUjg?oc=5",
-      "source": "Prensa AU",
-      "source_id": "au-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-15T09:48:55.000Z",
-      "currencies": [
-        "AUD",
-        "XAU"
-      ],
-      "divisas": [
-        "AUD",
-        "XAU"
-      ],
-      "category": "Commodities_ToT",
-      "categories": [
-        "Commodities_ToT"
       ],
       "legacy_category": "otro",
       "ficha_v6": null,
@@ -6835,6 +6836,36 @@
       "z": null
     },
     {
+      "id": "9e4998e6b1d2945103e4c5b5cfab49455a47c83696443c7d7801e74a0a3db6ff",
+      "sha256": "9e4998e6b1d2945103e4c5b5cfab49455a47c83696443c7d7801e74a0a3db6ff",
+      "title": "Swiss National Bank to Sell Landqart Shares in Management Takeover - www.marketscreener.com",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc192TDJtQnBsaHRxUnNlUm53cXdYOXVvMU9iUDBsaUIyLTdjdWFrUUtyd0VkSjdPd0hIRi1zc0M2azVVNFY3VnllbnJWc25Pd21lbUtMY3FDaVRjTk9lOTBNMkpJLWZhNDhoS3hhank1RkJ0NTZ4N0pVRGFaVW5mOFRwWjZ4bjNaOVpIZGNtNHBXS0U0bkZHcC0yc0VEY21zMlpnS2Y0OFZXby1nYmhOOVhSdmRmVllrRUZV?oc=5",
+      "source": "Prensa CH",
+      "source_id": "ch-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-15T06:55:18.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "7e99eb74b02dfcd786af032b2814ff3f4f49dac12e1dc2a14c9588a21166009c",
       "sha256": "7e99eb74b02dfcd786af032b2814ff3f4f49dac12e1dc2a14c9588a21166009c",
       "title": "Landqart Management Buyout to End SNB and Orell Füssli Ownership - Securities.io",
@@ -7169,6 +7200,39 @@
       "z": null
     },
     {
+      "id": "1b2cbaeb8d2e3afd8912c8beeb850975d25822e05e4b98adb443053b6eb91231",
+      "sha256": "1b2cbaeb8d2e3afd8912c8beeb850975d25822e05e4b98adb443053b6eb91231",
+      "title": "Why Australia’s Central Bank Sold Half Its Gold Reserves And What Comes Next - ИФЗ РАН",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTjhMUU80Mzl2Y0lNeFVRWEJpZmk4Y1pLNWhYZmdxVUdpTjlCang0ZkJZbG1ITFBhRnVJbm1ydEN6SlhNTVJvQU9ybHhrRWN2SUtNYWZoT3F1RW1peEV4b093cnM4ODdudk1HN1NpdHNWa3BCMFBLUEpBM1pKZ1Nob2FXQjY3bkFTd0E?oc=5",
+      "source": "Prensa AU",
+      "source_id": "au-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-15T06:20:45.000Z",
+      "currencies": [
+        "AUD",
+        "XAU"
+      ],
+      "divisas": [
+        "AUD",
+        "XAU"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Commodities_ToT"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "b033c1f3eb3e111e25fe348c2c14d71e980ad16d4f4da2954da666f35ff6ea9e",
       "sha256": "b033c1f3eb3e111e25fe348c2c14d71e980ad16d4f4da2954da666f35ff6ea9e",
       "title": "2026-12-15 - Management takeover of Landqart AG",
@@ -7419,39 +7483,6 @@
       "mmt_lens": "REPRICING_MONETARIO",
       "sovereignty_mmt": "USUARIO_MONEDA",
       "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "1b2cbaeb8d2e3afd8912c8beeb850975d25822e05e4b98adb443053b6eb91231",
-      "sha256": "1b2cbaeb8d2e3afd8912c8beeb850975d25822e05e4b98adb443053b6eb91231",
-      "title": "Why Australia’s Central Bank Sold Half Its Gold Reserves And What Comes Next - ИФЗ РАН",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTjhMUU80Mzl2Y0lNeFVRWEJpZmk4Y1pLNWhYZmdxVUdpTjlCang0ZkJZbG1ITFBhRnVJbm1ydEN6SlhNTVJvQU9ybHhrRWN2SUtNYWZoT3F1RW1peEV4b093cnM4ODdudk1HN1NpdHNWa3BCMFBLUEpBM1pKZ1Nob2FXQjY3bkFTd0E?oc=5",
-      "source": "Prensa AU",
-      "source_id": "au-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-15T05:49:49.000Z",
-      "currencies": [
-        "AUD",
-        "XAU"
-      ],
-      "divisas": [
-        "AUD",
-        "XAU"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC",
-        "Commodities_ToT"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
       "actual": null,
       "forecast": null,
       "previous": null,
@@ -30029,6 +30060,96 @@
       "z": null
     },
     {
+      "id": "a1aa0a99c1df8fb6e18153d1577978c6b9a6b564f33ab6eb34aaa11072d9b99d",
+      "sha256": "a1aa0a99c1df8fb6e18153d1577978c6b9a6b564f33ab6eb34aaa11072d9b99d",
+      "title": "Convert 1 XRP (XRP) to CHF (Swiss Franc) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TQ2FHTWJyWHlrX3NrZjhNbkdqcm4wNzhrU1BNUy1XZm1YTEFqUWFsdlhrVTVvT3NKbnhTNTJIUEc3V0o3V3NJdWNINEZXMlY2bG8xVDJEUEZuZw?oc=5",
+      "source": "Prensa CH",
+      "source_id": "ch-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-14T00:00:00.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "af5bc4f9c526d5fcb64ce4deef318715fc578863c9b6cb3c8e02412d0a8d16e4",
+      "sha256": "af5bc4f9c526d5fcb64ce4deef318715fc578863c9b6cb3c8e02412d0a8d16e4",
+      "title": "Convert 100 DOT (Polkadot) to CHF (Swiss Franc) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tR2pyQ0JzX1A2U3lCa09Zb2ZOWnBTZUlIYlNPZmY3eXNLZHVoVkhadFNuMXdLb0FTcHJGWl9JTndOWi1ZYUpLY2RiMDUtd1JjM1FRVjk4ajVnVHhO?oc=5",
+      "source": "Prensa CH",
+      "source_id": "ch-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-14T00:00:00.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "18df82c05ce3be58669c631b6d9683d940df0ed5a4ad1c98069c17c471eaa928",
+      "sha256": "18df82c05ce3be58669c631b6d9683d940df0ed5a4ad1c98069c17c471eaa928",
+      "title": "Convert 10 CHF (Swiss Franc) to SPX (SPX6900) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sTUExWDBCd2N2MV9XYWhpUDlpWnlUcWVSY3lIXzRsTXZGUTFhUTlQVEVkRGFUeTg1eWlvUU9NN3VkaXEtMkZva0F2SlA1M2NENmJENV9wNnpCSW8?oc=5",
+      "source": "Prensa CH",
+      "source_id": "ch-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-14T00:00:00.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "da38466472e926195536c4891a99b3677edd8b9ec72d2bd8702252c0c0ce301c",
       "sha256": "da38466472e926195536c4891a99b3677edd8b9ec72d2bd8702252c0c0ce301c",
       "title": "Convert 500 CHF (Swiss Franc) to USDY (Ondo U.S. Dollar Yield) - Bybit",
@@ -30095,36 +30216,6 @@
       "sha256": "76a0080d441cce9395964b62d1cbd3bb96f51aab6f8b97a3ad693fdb0e8ba658",
       "title": "Convert 1 CHF (Swiss Franc) to USDT (Tether USDT) - Bybit",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9lNDBmZGktWWliajU0RV9nMmlzRXNZOFA0eVRUU3F1X1lKNW5xclVnZ3hFeUVyaG5iMEstUXBMU0RUMlhtQzRUOGk3YUNqTGNVWnhSNXlCdkx6blk?oc=5",
-      "source": "Prensa CH",
-      "source_id": "ch-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-14T00:00:00.000Z",
-      "currencies": [
-        "CHF"
-      ],
-      "divisas": [
-        "CHF"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "af5bc4f9c526d5fcb64ce4deef318715fc578863c9b6cb3c8e02412d0a8d16e4",
-      "sha256": "af5bc4f9c526d5fcb64ce4deef318715fc578863c9b6cb3c8e02412d0a8d16e4",
-      "title": "Convert 100 DOT (Polkadot) to CHF (Swiss Franc) - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5tR2pyQ0JzX1A2U3lCa09Zb2ZOWnBTZUlIYlNPZmY3eXNLZHVoVkhadFNuMXdLb0FTcHJGWl9JTndOWi1ZYUpLY2RiMDUtd1JjM1FRVjk4ajVnVHhO?oc=5",
       "source": "Prensa CH",
       "source_id": "ch-press",
       "source_type": "agencia",
@@ -34820,36 +34911,6 @@
       "z": null
     },
     {
-      "id": "a1aa0a99c1df8fb6e18153d1577978c6b9a6b564f33ab6eb34aaa11072d9b99d",
-      "sha256": "a1aa0a99c1df8fb6e18153d1577978c6b9a6b564f33ab6eb34aaa11072d9b99d",
-      "title": "Convert 1 XRP (XRP) to CHF (Swiss Franc) - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TQ2FHTWJyWHlrX3NrZjhNbkdqcm4wNzhrU1BNUy1XZm1YTEFqUWFsdlhrVTVvT3NKbnhTNTJIUEc3V0o3V3NJdWNINEZXMlY2bG8xVDJEUEZuZw?oc=5",
-      "source": "Prensa CH",
-      "source_id": "ch-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-13T02:01:17.000Z",
-      "currencies": [
-        "CHF"
-      ],
-      "divisas": [
-        "CHF"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "d0ba392c07acb7693a5c8ab11851ae68126b2d4eb06c418a06abf216a83f81fc",
       "sha256": "d0ba392c07acb7693a5c8ab11851ae68126b2d4eb06c418a06abf216a83f81fc",
       "title": "Is Australia already in recession? - MacroBusiness",
@@ -35124,36 +35185,6 @@
       "sha256": "3309303d2349b8a332267c3ee2f94b06a12f5a9fc2c81daa289b4a875f1fb8c2",
       "title": "Convert 100 CHF (Swiss Franc) to ZBT (Zerobase) - Bybit",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5iaFJFWEdKWVZrVE5IaE4xNnZXMVdEcGhvOVgyMkpxd2VNQW5oRnpWRDNibjJYWmhPcnVYYjJVNU55NlNVMkpZRXpHbFItMnpxNmJYbFN4clBBTWtv?oc=5",
-      "source": "Prensa CH",
-      "source_id": "ch-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-13T00:00:00.000Z",
-      "currencies": [
-        "CHF"
-      ],
-      "divisas": [
-        "CHF"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "18df82c05ce3be58669c631b6d9683d940df0ed5a4ad1c98069c17c471eaa928",
-      "sha256": "18df82c05ce3be58669c631b6d9683d940df0ed5a4ad1c98069c17c471eaa928",
-      "title": "Convert 10 CHF (Swiss Franc) to SPX (SPX6900) - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sTUExWDBCd2N2MV9XYWhpUDlpWnlUcWVSY3lIXzRsTXZGUTFhUTlQVEVkRGFUeTg1eWlvUU9NN3VkaXEtMkZva0F2SlA1M2NENmJENV9wNnpCSW8?oc=5",
       "source": "Prensa CH",
       "source_id": "ch-press",
       "source_type": "agencia",
@@ -44849,9 +44880,9 @@
       "z": null
     },
     {
-      "id": "48f04d5b607b6551da3b1bb13cc106ca606b1b7d8462ddaa2bc3f576b8775265",
-      "sha256": "48f04d5b607b6551da3b1bb13cc106ca606b1b7d8462ddaa2bc3f576b8775265",
-      "title": "[nama_10_gdp] Gross domestic product (GDP) and main components (output, expenditure and income) - annual data - ec.europa.eu",
+      "id": "e78ce52a4f290f74d7631313ab9c1eb0ba82f3bdc5d321427e03752aca0a53d0",
+      "sha256": "e78ce52a4f290f74d7631313ab9c1eb0ba82f3bdc5d321427e03752aca0a53d0",
+      "title": "[nama_10_gdp] Gross domestic product (GDP) and main components (output, expenditure and income) - annual data - European Commission",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVHl2VUFVNzhjbkt0M2F0aDZRUEt0Z0t5d3dYc0x5ekY0RnI2aXhIbWZCanV6SF9VQVNzMmYyUGR6UHNnWHowUXBtcTRNcVU5bWpGQVhPbmo3WXMwZXN5eW0wcmFBUDBIZFRnYU5FMG96MWxnTEpiNFdlN3FjZXB3Sk1QaTM1TWtubDFlVHp3SmFkSWM?oc=5",
       "source": "Eurostat",
       "source_id": "eurostat",
@@ -45037,9 +45068,9 @@
       "z": null
     },
     {
-      "id": "e78ce52a4f290f74d7631313ab9c1eb0ba82f3bdc5d321427e03752aca0a53d0",
-      "sha256": "e78ce52a4f290f74d7631313ab9c1eb0ba82f3bdc5d321427e03752aca0a53d0",
-      "title": "[nama_10_gdp] Gross domestic product (GDP) and main components (output, expenditure and income) - annual data - European Commission",
+      "id": "48f04d5b607b6551da3b1bb13cc106ca606b1b7d8462ddaa2bc3f576b8775265",
+      "sha256": "48f04d5b607b6551da3b1bb13cc106ca606b1b7d8462ddaa2bc3f576b8775265",
+      "title": "[nama_10_gdp] Gross domestic product (GDP) and main components (output, expenditure and income) - annual data - ec.europa.eu",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOVHl2VUFVNzhjbkt0M2F0aDZRUEt0Z0t5d3dYc0x5ekY0RnI2aXhIbWZCanV6SF9VQVNzMmYyUGR6UHNnWHowUXBtcTRNcVU5bWpGQVhPbmo3WXMwZXN5eW0wcmFBUDBIZFRnYU5FMG96MWxnTEpiNFdlN3FjZXB3Sk1QaTM1TWtubDFlVHp3SmFkSWM?oc=5",
       "source": "Eurostat",
       "source_id": "eurostat",
