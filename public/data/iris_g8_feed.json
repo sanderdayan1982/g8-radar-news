@@ -3,7 +3,7 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-16T06:59:39.487Z",
+  "generated_at": "2026-12-16T07:00:45.714Z",
   "health": {
     "sources_active": 34,
     "sources_live": 34,
@@ -19,8 +19,8 @@
       "count_72h": 455,
       "count_official_45d": 635,
       "last_item_at": "2026-12-16T05:50:37.000Z",
-      "hours_since_last": 1.1,
-      "hours_since_last_business": 1.1,
+      "hours_since_last": 1.2,
+      "hours_since_last_business": 1.2,
       "silence": false
     },
     "EUR": {
@@ -59,8 +59,8 @@
       "count_72h": 77,
       "count_official_45d": 12,
       "last_item_at": "2026-12-16T02:39:12.000Z",
-      "hours_since_last": 4.3,
-      "hours_since_last_business": 4.3,
+      "hours_since_last": 4.4,
+      "hours_since_last_business": 4.4,
       "silence": false
     },
     "AUD": {
@@ -191,21 +191,21 @@
           "lock_class": "DECISION_BC",
           "title": "Main Refinancing Rate",
           "time": "2026-12-17T13:15:00.000Z",
-          "hours_until": 30.3,
+          "hours_until": 30.2,
           "retirar_limitadas": false
         },
         {
           "lock_class": "DECISION_BC",
           "title": "Monetary Policy Statement",
           "time": "2026-12-17T13:15:00.000Z",
-          "hours_until": 30.3,
+          "hours_until": 30.2,
           "retirar_limitadas": false
         },
         {
           "lock_class": "DECISION_BC",
           "title": "ECB Press Conference",
           "time": "2026-12-17T13:45:00.000Z",
-          "hours_until": 30.8,
+          "hours_until": 30.7,
           "retirar_limitadas": false
         }
       ],
@@ -275,13 +275,6 @@
       "lock_level": "TOTAL",
       "lock_events": [
         {
-          "lock_class": "TIER1_DATO",
-          "title": "CPI y/y",
-          "time": "2026-12-16T07:00:00.000Z",
-          "hours_until": 0,
-          "retirar_limitadas": false
-        },
-        {
           "lock_class": "OTRO_HIGH",
           "title": "Monetary Policy Summary",
           "time": "2026-12-17T12:00:00.000Z",
@@ -334,8 +327,7 @@
       ],
       "ea4_24h": false,
       "reasons": [
-        "decisión de tipos",
-        "dato de primer nivel en 24 h"
+        "decisión de tipos"
       ]
     },
     {
@@ -587,7 +579,7 @@
           "lock_class": "TIER1_DATO",
           "title": "GDP q/q",
           "time": "2026-12-16T21:45:00.000Z",
-          "hours_until": 14.8,
+          "hours_until": 14.7,
           "retirar_limitadas": false
         }
       ],
@@ -802,8 +794,7 @@
       },
       "reasons": [
         "decisión de tipos",
-        "silencio con evento",
-        "dato de primer nivel en 24 h"
+        "silencio con evento"
       ]
     },
     {
@@ -884,7 +875,6 @@
       },
       "reasons": [
         "decisión de tipos",
-        "dato de primer nivel en 24 h",
         "intervención en 24 h"
       ]
     },
@@ -897,8 +887,7 @@
         "quote": "CHF"
       },
       "reasons": [
-        "decisión de tipos",
-        "dato de primer nivel en 24 h"
+        "decisión de tipos"
       ]
     },
     {
@@ -910,8 +899,7 @@
         "quote": "CAD"
       },
       "reasons": [
-        "decisión de tipos",
-        "dato de primer nivel en 24 h"
+        "decisión de tipos"
       ]
     },
     {
@@ -1163,7 +1151,7 @@
       "forecast": "0.5%",
       "previous": "0.4%",
       "hours_from_now": -24,
-      "window_status": "✓ POST-EVENTO",
+      "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
       "retirar_limitadas": false
@@ -1178,7 +1166,7 @@
       "forecast": "4.6%",
       "previous": "4.6%",
       "hours_from_now": -24,
-      "window_status": "✓ POST-EVENTO",
+      "window_status": null,
       "lock_class": "TIER1_DATO",
       "lock_level": "NINGUNO",
       "retirar_limitadas": false
@@ -1193,22 +1181,7 @@
       "forecast": "3.4%",
       "previous": "3.6%",
       "hours_from_now": -24,
-      "window_status": "✓ POST-EVENTO",
-      "lock_class": null,
-      "lock_level": "NINGUNO",
-      "retirar_limitadas": false
-    },
-    {
-      "id": "1920061132e5cd13",
-      "currency": "GBP",
-      "title": "Claimant Count Change",
-      "event_at": "2026-12-15T07:00:00.000Z",
-      "impact": "Low",
-      "actual": null,
-      "forecast": "25.3K",
-      "previous": "33.2K",
-      "hours_from_now": -24,
-      "window_status": "✓ POST-EVENTO",
+      "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
       "retirar_limitadas": false
@@ -1223,7 +1196,7 @@
       "forecast": "-10K",
       "previous": "-34K",
       "hours_from_now": -24,
-      "window_status": "✓ POST-EVENTO",
+      "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
       "retirar_limitadas": false
@@ -1312,7 +1285,7 @@
       "actual": null,
       "forecast": "248K",
       "previous": "245K",
-      "hours_from_now": -17.7,
+      "hours_from_now": -17.8,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1327,7 +1300,7 @@
       "actual": "1.25K",
       "forecast": null,
       "previous": "9.0K",
-      "hours_from_now": -17.7,
+      "hours_from_now": -17.8,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1432,7 +1405,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -12.7,
+      "hours_from_now": -12.8,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1507,7 +1480,7 @@
       "actual": null,
       "forecast": "-9.14B",
       "previous": "-1.67B",
-      "hours_from_now": -9.2,
+      "hours_from_now": -9.3,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1628,9 +1601,9 @@
       "forecast": "3.7%",
       "previous": "3.6%",
       "hours_from_now": 0,
-      "window_status": "TIER1",
+      "window_status": "✓ POST-EVENTO",
       "lock_class": "TIER1_DATO",
-      "lock_level": "TIER1",
+      "lock_level": "NINGUNO",
       "retirar_limitadas": false
     },
     {
@@ -1643,7 +1616,7 @@
       "forecast": "2.9%",
       "previous": "2.8%",
       "hours_from_now": 0,
-      "window_status": null,
+      "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
       "retirar_limitadas": false
@@ -1658,7 +1631,7 @@
       "forecast": "-0.5%",
       "previous": "2.2%",
       "hours_from_now": 0,
-      "window_status": null,
+      "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
       "retirar_limitadas": false
@@ -1673,7 +1646,7 @@
       "forecast": "-0.1%",
       "previous": "0.4%",
       "hours_from_now": 0,
-      "window_status": null,
+      "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
       "retirar_limitadas": false
@@ -1688,7 +1661,7 @@
       "forecast": "4.5%",
       "previous": "4.2%",
       "hours_from_now": 0,
-      "window_status": null,
+      "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
       "retirar_limitadas": false
@@ -1702,7 +1675,7 @@
       "actual": null,
       "forecast": "47.9",
       "previous": "47.9",
-      "hours_from_now": 1.3,
+      "hours_from_now": 1.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1717,7 +1690,7 @@
       "actual": null,
       "forecast": "48.1",
       "previous": "46.6",
-      "hours_from_now": 1.3,
+      "hours_from_now": 1.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1927,7 +1900,7 @@
       "actual": null,
       "forecast": "76.7%",
       "previous": "76.4%",
-      "hours_from_now": 7.3,
+      "hours_from_now": 7.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1942,7 +1915,7 @@
       "actual": null,
       "forecast": "0.1%",
       "previous": "-0.4%",
-      "hours_from_now": 7.3,
+      "hours_from_now": 7.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1957,7 +1930,7 @@
       "actual": null,
       "forecast": "54.0",
       "previous": "54.5",
-      "hours_from_now": 7.8,
+      "hours_from_now": 7.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1972,7 +1945,7 @@
       "actual": null,
       "forecast": "54.5",
       "previous": "54.7",
-      "hours_from_now": 7.8,
+      "hours_from_now": 7.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -2032,7 +2005,7 @@
       "actual": null,
       "forecast": "0.5%",
       "previous": "0.2%",
-      "hours_from_now": 14.8,
+      "hours_from_now": 14.7,
       "window_status": "TIER1",
       "lock_class": "TIER1_DATO",
       "lock_level": "TIER1",
@@ -2152,7 +2125,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 28.3,
+      "hours_from_now": 28.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -2227,7 +2200,7 @@
       "actual": null,
       "forecast": "2.90%",
       "previous": "2.65%",
-      "hours_from_now": 30.3,
+      "hours_from_now": 30.2,
       "window_status": "TOTAL",
       "lock_class": "DECISION_BC",
       "lock_level": "TOTAL",
@@ -2242,7 +2215,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 30.3,
+      "hours_from_now": 30.2,
       "window_status": "TOTAL",
       "lock_class": "DECISION_BC",
       "lock_level": "TOTAL",
@@ -2392,7 +2365,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 30.8,
+      "hours_from_now": 30.7,
       "window_status": "TOTAL",
       "lock_class": "DECISION_BC",
       "lock_level": "TOTAL",
@@ -2452,7 +2425,7 @@
       "actual": null,
       "forecast": null,
       "previous": "-0.4%",
-      "hours_from_now": 38.8,
+      "hours_from_now": 38.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -2467,7 +2440,7 @@
       "actual": null,
       "forecast": "-1630M",
       "previous": "-2772M",
-      "hours_from_now": 38.8,
+      "hours_from_now": 38.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -2561,6 +2534,51 @@
       "window_status": "TOTAL",
       "lock_class": "DECISION_BC",
       "lock_level": "TOTAL",
+      "retirar_limitadas": false
+    },
+    {
+      "id": "fa4c20578a6b916a",
+      "currency": "EUR",
+      "title": "German GfK Consumer Climate",
+      "event_at": "2026-12-18T07:00:00.000Z",
+      "impact": "Low",
+      "actual": null,
+      "forecast": "-29.7",
+      "previous": "-30.2",
+      "hours_from_now": 48,
+      "window_status": null,
+      "lock_class": null,
+      "lock_level": "NINGUNO",
+      "retirar_limitadas": false
+    },
+    {
+      "id": "a3b65ff899d06b29",
+      "currency": "EUR",
+      "title": "German PPI m/m",
+      "event_at": "2026-12-18T07:00:00.000Z",
+      "impact": "Low",
+      "actual": null,
+      "forecast": "-0.1%",
+      "previous": "1.4%",
+      "hours_from_now": 48,
+      "window_status": null,
+      "lock_class": null,
+      "lock_level": "NINGUNO",
+      "retirar_limitadas": false
+    },
+    {
+      "id": "b3748aef2f30e01f",
+      "currency": "GBP",
+      "title": "Retail Sales m/m",
+      "event_at": "2026-12-18T07:00:00.000Z",
+      "impact": "Medium",
+      "actual": null,
+      "forecast": "-0.3%",
+      "previous": "0.7%",
+      "hours_from_now": 48,
+      "window_status": null,
+      "lock_class": null,
+      "lock_level": "NINGUNO",
       "retirar_limitadas": false
     }
   ],
@@ -14883,19 +14901,19 @@
       "z": null
     },
     {
-      "id": "2a113ef932c984914b06de70d94f9be44c9f75b5ef3ac342cf8c353693ecf61c",
-      "sha256": "2a113ef932c984914b06de70d94f9be44c9f75b5ef3ac342cf8c353693ecf61c",
-      "title": "Cyber glitches have made me reassess my declutter stance - NZ Herald",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQbTlRSHJySjdZWHd4bTg2WGV5YXBWZUFIcXZGQjU5cWxuem9sMjdxLUh3UHhjaTMxanBoN0JfUnNXQ2VsV3NQdmU4SEVjZG81RGROeHlpb25abEhYNlAzR21LS1k0ZldfdFE0cjlfR1RXdjdZd0VBaUxERm5KZE5BVEtXSUhXNzY3bVNQaWR0akF1aGo3akhSMThvcy1JRjFfSTZRb3lmLXdLbXZLV0RMQzZMSlJoaEwzU0tQTlpURWI5cWpQLUh6YjlVRDliVTN6SjZoYmJVX2c4Z1lrRTFNVlhMZEZxQndjNHVxLUY0NzhCZHBhMkhpSm5lSV9kRVo2M0Nr?oc=5",
-      "source": "Prensa NZ",
-      "source_id": "nz-press",
+      "id": "059f95cf5bfe6aad0f593c49ba0033af22e9e905ddaf619aef4b55d4f9878c3f",
+      "sha256": "059f95cf5bfe6aad0f593c49ba0033af22e9e905ddaf619aef4b55d4f9878c3f",
+      "title": "Argentine Peso - Swiss Franc (ARS - CHF) Exchange Rate - Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kdFNzUV9KRmFnS0NsM2xVdVZxSGpKMVNIMVJFNmxveDA4czV3b2VHdWduYW5YTWJ1cXNJVzBiNUZtaUtmOHZWZk9Ic1F2RTh1a2habkdFNnZsVnNkdzl4LW9BcW5QRTR5X3c?oc=5",
+      "source": "Prensa CH",
+      "source_id": "ch-press",
       "source_type": "agencia",
-      "published_at": "2026-12-15T15:10:21.000Z",
+      "published_at": "2026-12-15T15:06:02.000Z",
       "currencies": [
-        "NZD"
+        "CHF"
       ],
       "divisas": [
-        "NZD"
+        "CHF"
       ],
       "category": "BC",
       "categories": [
@@ -14913,19 +14931,19 @@
       "z": null
     },
     {
-      "id": "059f95cf5bfe6aad0f593c49ba0033af22e9e905ddaf619aef4b55d4f9878c3f",
-      "sha256": "059f95cf5bfe6aad0f593c49ba0033af22e9e905ddaf619aef4b55d4f9878c3f",
-      "title": "Argentine Peso - Swiss Franc (ARS - CHF) Exchange Rate - Business Insider",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1kdFNzUV9KRmFnS0NsM2xVdVZxSGpKMVNIMVJFNmxveDA4czV3b2VHdWduYW5YTWJ1cXNJVzBiNUZtaUtmOHZWZk9Ic1F2RTh1a2habkdFNnZsVnNkdzl4LW9BcW5QRTR5X3c?oc=5",
-      "source": "Prensa CH",
-      "source_id": "ch-press",
+      "id": "cb43f830fc46c1461c8e45c43e3e5526676ec5e747a4404fcc24b5674f8f16e2",
+      "sha256": "cb43f830fc46c1461c8e45c43e3e5526676ec5e747a4404fcc24b5674f8f16e2",
+      "title": "Cyber glitches have made me reassess my declutter stance - NZ Herald",
+      "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNLWRwbmk5Q2RuOE1MNm5SbmNIOWl5XzNNZmoxT1RKekVEdUw1UUgyLUxZQVVYYmRSNmNqNnFFaXFsVk9fTzd1UVZfdl9PQ1A3WWw3V0t0Zmh6M0ZmakNWVG1EWGk4Q1d5alhzMHM3R25ydWRyUlM3Y2U1SlZZN1JzX19yam9VMnUxQUlDS0p1MTZ1NVViRV96TVE0U1dkbjA2b0x5RThJRHZfMjkxMV9rQVQxZXhyYkNYbzhSX0ZiME9ZOFVjTmdvQm5Hd0xBZmVOUW52bk53dll2c1Q1SkpnQlBPaG4zT0hwdzFSNGNWQnpCRjFwRG1yT2dxamJOMmRUa3FDcw?oc=5",
+      "source": "Prensa NZ",
+      "source_id": "nz-press",
       "source_type": "agencia",
-      "published_at": "2026-12-15T15:06:02.000Z",
+      "published_at": "2026-12-15T15:02:28.000Z",
       "currencies": [
-        "CHF"
+        "NZD"
       ],
       "divisas": [
-        "CHF"
+        "NZD"
       ],
       "category": "BC",
       "categories": [
@@ -26892,6 +26910,119 @@
       "z": null
     },
     {
+      "id": "0c3d6d0f9e6475df881630eef649676a035e92698f74cff7bcfa51a508a54dd7",
+      "sha256": "0c3d6d0f9e6475df881630eef649676a035e92698f74cff7bcfa51a508a54dd7",
+      "title": "Introductory remarks by the Governing Board, Swiss National Bank news conference",
+      "url": "https://www.bis.org/speeches/20261215-introductory-remarks-governing-board-swiss-national-bank-news-conference",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "fbdd7f9157fb48689f7bda0387587a86345fa16010c221a66138aef65d1a782b",
+      "sha256": "fbdd7f9157fb48689f7bda0387587a86345fa16010c221a66138aef65d1a782b",
+      "title": "Continuous improvement in financial stability analysis",
+      "url": "https://www.bis.org/speeches/20261215-continuous-improvement-financial-stability-analysis",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Riesgo_Sistemico"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "fd49b64555898370a07899c50706aba10220cea762133a89270fc07be1876914",
+      "sha256": "fd49b64555898370a07899c50706aba10220cea762133a89270fc07be1876914",
+      "title": "From knowledge to innovation - the role of finance",
+      "url": "https://www.bis.org/speeches/20261215-knowledge-innovation-role-finance",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "404c9bb8ba81efa6c7e7d03a48fb4bca927bb769a8b49a1929ef844037e0c7a7",
+      "sha256": "404c9bb8ba81efa6c7e7d03a48fb4bca927bb769a8b49a1929ef844037e0c7a7",
+      "title": "Bank resilience in the age of AI and emerging risks to cryptography",
+      "url": "https://www.bis.org/speeches/20261215-bank-resilience-age-ai-and-emerging-risks-cryptography",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "e24ca348008ce69c5ff6a0cfa6bd34018409b4c090b9ef2dc91ca0c674e7eaf5",
       "sha256": "e24ca348008ce69c5ff6a0cfa6bd34018409b4c090b9ef2dc91ca0c674e7eaf5",
       "title": "Modernising UK financial markets - from experimentation to adoption",
@@ -27165,119 +27296,6 @@
       "z": null
     },
     {
-      "id": "0c3d6d0f9e6475df881630eef649676a035e92698f74cff7bcfa51a508a54dd7",
-      "sha256": "0c3d6d0f9e6475df881630eef649676a035e92698f74cff7bcfa51a508a54dd7",
-      "title": "Introductory remarks by the Governing Board, Swiss National Bank news conference",
-      "url": "https://www.bis.org/speeches/20261215-introductory-remarks-governing-board-swiss-national-bank-news-conference",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-15T00:00:00.000Z",
-      "currencies": [
-        "CHF"
-      ],
-      "divisas": [
-        "CHF"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "fbdd7f9157fb48689f7bda0387587a86345fa16010c221a66138aef65d1a782b",
-      "sha256": "fbdd7f9157fb48689f7bda0387587a86345fa16010c221a66138aef65d1a782b",
-      "title": "Continuous improvement in financial stability analysis",
-      "url": "https://www.bis.org/speeches/20261215-continuous-improvement-financial-stability-analysis",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-15T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC",
-        "Riesgo_Sistemico"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "fd49b64555898370a07899c50706aba10220cea762133a89270fc07be1876914",
-      "sha256": "fd49b64555898370a07899c50706aba10220cea762133a89270fc07be1876914",
-      "title": "From knowledge to innovation - the role of finance",
-      "url": "https://www.bis.org/speeches/20261215-knowledge-innovation-role-finance",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-15T00:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "404c9bb8ba81efa6c7e7d03a48fb4bca927bb769a8b49a1929ef844037e0c7a7",
-      "sha256": "404c9bb8ba81efa6c7e7d03a48fb4bca927bb769a8b49a1929ef844037e0c7a7",
-      "title": "Bank resilience in the age of AI and emerging risks to cryptography",
-      "url": "https://www.bis.org/speeches/20261215-bank-resilience-age-ai-and-emerging-risks-cryptography",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-15T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "883374347530b7c85020081e113d20ff7aa5e967e921ada65672c0ede99c71d6",
       "sha256": "883374347530b7c85020081e113d20ff7aa5e967e921ada65672c0ede99c71d6",
       "title": "Convert 100 CHF (Swiss Franc) to USDC (USD Coin) - Bybit",
@@ -27310,10 +27328,10 @@
       "z": null
     },
     {
-      "id": "ad66892c3842d9fe5c1d99a3c1ba17fa33fa9eab57fdeef0b7295c7f11052bd8",
-      "sha256": "ad66892c3842d9fe5c1d99a3c1ba17fa33fa9eab57fdeef0b7295c7f11052bd8",
-      "title": "Convert 1 CHF (Swiss Franc) to AEDZ (Zand AED) - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95OTJQUHV0X3ZUZ05MOTVkMEVuaVYyclU4OVlpaXd0cjIzWkRLTUpJT1RfbzA2ZUhORGNITzFaeU03dU1IMVlXNkh6a1l6Q2xDb3EtY2c4NUw?oc=5",
+      "id": "eb13c10ff942e56020855b3775bbe312fa19d0701585ebd85e5dd4c14db1ebd6",
+      "sha256": "eb13c10ff942e56020855b3775bbe312fa19d0701585ebd85e5dd4c14db1ebd6",
+      "title": "Convert 100 CHF (Swiss Franc) to VET (VeChain) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uQUkzVU5GSlNSbGI5RWNwcFBCV2lBVkdOWk9vRU8zSUxkQzNVTE9XX0I2bU1iN1Ztck9NVVE3M2JiU21TT1VGVGlRNTY5eTEwSDBkRDVxZG9LRkI1?oc=5",
       "source": "Prensa CH",
       "source_id": "ch-press",
       "source_type": "agencia",
@@ -27340,10 +27358,10 @@
       "z": null
     },
     {
-      "id": "eb13c10ff942e56020855b3775bbe312fa19d0701585ebd85e5dd4c14db1ebd6",
-      "sha256": "eb13c10ff942e56020855b3775bbe312fa19d0701585ebd85e5dd4c14db1ebd6",
-      "title": "Convert 100 CHF (Swiss Franc) to VET (VeChain) - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5uQUkzVU5GSlNSbGI5RWNwcFBCV2lBVkdOWk9vRU8zSUxkQzNVTE9XX0I2bU1iN1Ztck9NVVE3M2JiU21TT1VGVGlRNTY5eTEwSDBkRDVxZG9LRkI1?oc=5",
+      "id": "ad66892c3842d9fe5c1d99a3c1ba17fa33fa9eab57fdeef0b7295c7f11052bd8",
+      "sha256": "ad66892c3842d9fe5c1d99a3c1ba17fa33fa9eab57fdeef0b7295c7f11052bd8",
+      "title": "Convert 1 CHF (Swiss Franc) to AEDZ (Zand AED) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE95OTJQUHV0X3ZUZ05MOTVkMEVuaVYyclU4OVlpaXd0cjIzWkRLTUpJT1RfbzA2ZUhORGNITzFaeU03dU1IMVlXNkh6a1l6Q2xDb3EtY2c4NUw?oc=5",
       "source": "Prensa CH",
       "source_id": "ch-press",
       "source_type": "agencia",
@@ -48926,6 +48944,36 @@
       "z": null
     },
     {
+      "id": "d184447644432cf88074037e4868132b699a6117ed64ea1bac7eaea4de3c788d",
+      "sha256": "d184447644432cf88074037e4868132b699a6117ed64ea1bac7eaea4de3c788d",
+      "title": "The AI opportunity for the euro area and the European Central Bank",
+      "url": "https://www.bis.org/speeches/20261211-ai-opportunity-euro-area-and-european-central-bank",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-11T00:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "d6edf6b61a8065ea230f6746e0c3ce013c81cb5053261867afe2d5c07f0330fc",
       "sha256": "d6edf6b61a8065ea230f6746e0c3ce013c81cb5053261867afe2d5c07f0330fc",
       "title": "Closing remarks - “The quantum transition”",
@@ -49004,36 +49052,6 @@
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "d184447644432cf88074037e4868132b699a6117ed64ea1bac7eaea4de3c788d",
-      "sha256": "d184447644432cf88074037e4868132b699a6117ed64ea1bac7eaea4de3c788d",
-      "title": "The AI opportunity for the euro area and the European Central Bank",
-      "url": "https://www.bis.org/speeches/20261211-ai-opportunity-euro-area-and-european-central-bank",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-11T00:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "USUARIO_MONEDA",
       "impact": 2,
       "actual": null,
       "forecast": null,
@@ -49465,10 +49483,10 @@
       "z": null
     },
     {
-      "id": "8ee0c0f44e63fd721e826a2409c2c7d36a0ce2dffc2eaa8c45e383a77b0c8597",
-      "sha256": "8ee0c0f44e63fd721e826a2409c2c7d36a0ce2dffc2eaa8c45e383a77b0c8597",
-      "title": "[tec00115] Real GDP growth rate - volume - ec.europa.eu",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS1ZEdWxPbGFrUTg2UkRYaXBZSnUtQ296T05VVkpHWlRBRjFWTEg5c0RFcVRaTVNYWkR3Wm1aeVNpMXBFYUhldnpWR2RRbHdGWUI5N2FXNHNKRkpGcWlELTE2azNwTjZoZnF6VHNWME9mQ0k4WGNDT2VrTmRncWtHV2lFY1hGb1ZCMTNtLWR2RQ?oc=5",
+      "id": "62845c4aa45a558589718e66f095d043ef439fdb317c23e93d7259e26ddcb2e3",
+      "sha256": "62845c4aa45a558589718e66f095d043ef439fdb317c23e93d7259e26ddcb2e3",
+      "title": "[tec00001] Gross domestic product at market prices - ec.europa.eu",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU1F2Ny16eXdFMEVxM3ZVREZzN0R0X0pCNE1kMUwybTQ0akY1c2dTYWZjTFZOLXJhZ1Y3SkNuZTVrRnZZZUFFNkVwbDRlT25ScWlaMGliNnZmYjZ0d3psbzlkOFNFSnNPZFFET0ktMmtWaWViUnhqUEVqMnpCYUVnaDA3XzRmNDloZXVBckFPd0JfblhFdDNLWGZvUlVZeWM?oc=5",
       "source": "Eurostat",
       "source_id": "eurostat",
       "source_type": "oficial",
@@ -49479,39 +49497,9 @@
       "divisas": [
         "EUR"
       ],
-      "category": "Inflacion_Empleo",
+      "category": "BC",
       "categories": [
-        "Inflacion_Empleo"
-      ],
-      "legacy_category": "dato_macro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "ed8415ae0447f37f6dad409d90ae6b02ee26098567b68525b0b5deb144cd6566",
-      "sha256": "ed8415ae0447f37f6dad409d90ae6b02ee26098567b68525b0b5deb144cd6566",
-      "title": "Persons in long-term unemployment (12 months or more) by educational attainment level and NUTS 2 region - ec.europa.eu",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLXpyZEQ2YW1iNldWWkROQVp6bHZucndldmJXdzFqSFc2cURvaV8wUE5Ed09ySlBUUFNfQk1PUlA1THRSZVR4TUVoUkJCclFPZUQ0eFU0dmpfRHNEeEZxNXFfUVZoT3FpUmJ3cTVsV2xNRTNuX3F5NzQ4TkNZN2prUS12bGk0U0lT?oc=5",
-      "source": "Eurostat",
-      "source_id": "eurostat",
-      "source_type": "oficial",
-      "published_at": "2026-12-10T08:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "Inflacion_Empleo",
-      "categories": [
-        "Inflacion_Empleo"
+        "BC"
       ],
       "legacy_category": "otro",
       "ficha_v6": null,
@@ -49749,10 +49737,10 @@
       "z": null
     },
     {
-      "id": "62845c4aa45a558589718e66f095d043ef439fdb317c23e93d7259e26ddcb2e3",
-      "sha256": "62845c4aa45a558589718e66f095d043ef439fdb317c23e93d7259e26ddcb2e3",
-      "title": "[tec00001] Gross domestic product at market prices - ec.europa.eu",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU1F2Ny16eXdFMEVxM3ZVREZzN0R0X0pCNE1kMUwybTQ0akY1c2dTYWZjTFZOLXJhZ1Y3SkNuZTVrRnZZZUFFNkVwbDRlT25ScWlaMGliNnZmYjZ0d3psbzlkOFNFSnNPZFFET0ktMmtWaWViUnhqUEVqMnpCYUVnaDA3XzRmNDloZXVBckFPd0JfblhFdDNLWGZvUlVZeWM?oc=5",
+      "id": "8ee0c0f44e63fd721e826a2409c2c7d36a0ce2dffc2eaa8c45e383a77b0c8597",
+      "sha256": "8ee0c0f44e63fd721e826a2409c2c7d36a0ce2dffc2eaa8c45e383a77b0c8597",
+      "title": "[tec00115] Real GDP growth rate - volume - ec.europa.eu",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS1ZEdWxPbGFrUTg2UkRYaXBZSnUtQ296T05VVkpHWlRBRjFWTEg5c0RFcVRaTVNYWkR3Wm1aeVNpMXBFYUhldnpWR2RRbHdGWUI5N2FXNHNKRkpGcWlELTE2azNwTjZoZnF6VHNWME9mQ0k4WGNDT2VrTmRncWtHV2lFY1hGb1ZCMTNtLWR2RQ?oc=5",
       "source": "Eurostat",
       "source_id": "eurostat",
       "source_type": "oficial",
@@ -49763,9 +49751,39 @@
       "divisas": [
         "EUR"
       ],
-      "category": "BC",
+      "category": "Inflacion_Empleo",
       "categories": [
-        "BC"
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "dato_macro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "ed8415ae0447f37f6dad409d90ae6b02ee26098567b68525b0b5deb144cd6566",
+      "sha256": "ed8415ae0447f37f6dad409d90ae6b02ee26098567b68525b0b5deb144cd6566",
+      "title": "Persons in long-term unemployment (12 months or more) by educational attainment level and NUTS 2 region - ec.europa.eu",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOLXpyZEQ2YW1iNldWWkROQVp6bHZucndldmJXdzFqSFc2cURvaV8wUE5Ed09ySlBUUFNfQk1PUlA1THRSZVR4TUVoUkJCclFPZUQ0eFU0dmpfRHNEeEZxNXFfUVZoT3FpUmJ3cTVsV2xNRTNuX3F5NzQ4TkNZN2prUS12bGk0U0lT?oc=5",
+      "source": "Eurostat",
+      "source_id": "eurostat",
+      "source_type": "oficial",
+      "published_at": "2026-12-10T08:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
       ],
       "legacy_category": "otro",
       "ficha_v6": null,
@@ -50207,6 +50225,126 @@
       "z": null
     },
     {
+      "id": "3b82ca920fbf06294536ef792592d6539471d05353e1837faa7753d80cba85c9",
+      "sha256": "3b82ca920fbf06294536ef792592d6539471d05353e1837faa7753d80cba85c9",
+      "title": "Why financial literacy matters for Europe’s future",
+      "url": "https://www.bis.org/speeches/20261210-why-financial-literacy-matters-europes-future",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "4a09b815ee4a7716f5a89c8234f33f3d70628bf664bfe8572ef6084b80ba1b86",
+      "sha256": "4a09b815ee4a7716f5a89c8234f33f3d70628bf664bfe8572ef6084b80ba1b86",
+      "title": "Japan's economy and monetary policy",
+      "url": "https://www.bis.org/speeches/20261210-japans-economy-and-monetary-policy",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "currencies": [
+        "JPY"
+      ],
+      "divisas": [
+        "JPY"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "1ed798b04cc0628ea3d47488e3c535a9cc0cd6714c0dbd053562cdc69ee6d017",
+      "sha256": "1ed798b04cc0628ea3d47488e3c535a9cc0cd6714c0dbd053562cdc69ee6d017",
+      "title": "Third-party risk in the digital age - lessons learned from DORA and future challenges",
+      "url": "https://www.bis.org/speeches/20261210-third-party-risk-digital-age-lessons-learned-dora-and-future-challenges",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "5f4b539583aa76d6df79069b4565331257d99bbea4c6ed39e3536f86d5d03d16",
+      "sha256": "5f4b539583aa76d6df79069b4565331257d99bbea4c6ed39e3536f86d5d03d16",
+      "title": "The euro yield curve - 2026 versus 2019",
+      "url": "https://www.bis.org/speeches/20261210-euro-yield-curve-2026-versus-2019",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "cb9f854d4785eee9bf3c58d4f7bdb9ea57b55d4d99e395ccea6c421a68a669af",
       "sha256": "cb9f854d4785eee9bf3c58d4f7bdb9ea57b55d4d99e395ccea6c421a68a669af",
       "title": "Effective macroprudential policy in an uncertain world",
@@ -50473,126 +50611,6 @@
       "ficha_v6": "A1 / B2",
       "mmt_lens": "REPRICING_MONETARIO",
       "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "3b82ca920fbf06294536ef792592d6539471d05353e1837faa7753d80cba85c9",
-      "sha256": "3b82ca920fbf06294536ef792592d6539471d05353e1837faa7753d80cba85c9",
-      "title": "Why financial literacy matters for Europe’s future",
-      "url": "https://www.bis.org/speeches/20261210-why-financial-literacy-matters-europes-future",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-10T00:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "4a09b815ee4a7716f5a89c8234f33f3d70628bf664bfe8572ef6084b80ba1b86",
-      "sha256": "4a09b815ee4a7716f5a89c8234f33f3d70628bf664bfe8572ef6084b80ba1b86",
-      "title": "Japan's economy and monetary policy",
-      "url": "https://www.bis.org/speeches/20261210-japans-economy-and-monetary-policy",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-10T00:00:00.000Z",
-      "currencies": [
-        "JPY"
-      ],
-      "divisas": [
-        "JPY"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "1ed798b04cc0628ea3d47488e3c535a9cc0cd6714c0dbd053562cdc69ee6d017",
-      "sha256": "1ed798b04cc0628ea3d47488e3c535a9cc0cd6714c0dbd053562cdc69ee6d017",
-      "title": "Third-party risk in the digital age - lessons learned from DORA and future challenges",
-      "url": "https://www.bis.org/speeches/20261210-third-party-risk-digital-age-lessons-learned-dora-and-future-challenges",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-10T00:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "5f4b539583aa76d6df79069b4565331257d99bbea4c6ed39e3536f86d5d03d16",
-      "sha256": "5f4b539583aa76d6df79069b4565331257d99bbea4c6ed39e3536f86d5d03d16",
-      "title": "The euro yield curve - 2026 versus 2019",
-      "url": "https://www.bis.org/speeches/20261210-euro-yield-curve-2026-versus-2019",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-10T00:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "USUARIO_MONEDA",
       "impact": 2,
       "actual": null,
       "forecast": null,
@@ -50967,10 +50985,40 @@
       "z": null
     },
     {
-      "id": "ac5a83fdf060d05e201bc18946fbd0d1a082ec67cf2f240e52efdea2fe647995",
-      "sha256": "ac5a83fdf060d05e201bc18946fbd0d1a082ec67cf2f240e52efdea2fe647995",
-      "title": "[tipsen10] Net trade balance of energy products - % of GDP - ec.europa.eu",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQ1I3blVZakNkaEduU1JUNEotWGFkVUVjY3dIZ0dUei1hY0xNMjBOcG5VVWxERzFob0N5QnExb0RmRHZlX3pJX0V0cndGd0VwRlRSWHIxRnNURlJnanVULXBtdEl1SEFSVW1hUW1Na2kxc0lNc1lDckNaeUtXMk02SmMyQQ?oc=5",
+      "id": "aa4d1011bbe6b98235b50af5eeaa66aac40e41d538f55fb4b5127f26fa7b2934",
+      "sha256": "aa4d1011bbe6b98235b50af5eeaa66aac40e41d538f55fb4b5127f26fa7b2934",
+      "title": "[cei_pc032] Generation of waste excluding major mineral wastes per GDP unit - ec.europa.eu",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNTJXdmpKUk9rcWtDOUlpSUR5S2JfdWVOLXBoeEJXOTdhQ0NwbjF0cWJHVzVBWUczdEptUHY0dmVnR0h0RGJQSVhzempKVXFCdEREVFRCenZPWndGNW5ncU5CUUVJZl8zRW1nSFdjM21sYkJEcFdjQlJnbkNNdHU0QWlnNVg?oc=5",
+      "source": "Eurostat",
+      "source_id": "eurostat",
+      "source_type": "oficial",
+      "published_at": "2026-12-09T08:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "dato_macro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "c27ace79e29eb7ac1efb8009ac165dad6d99a6bcf2d3a3fcdf3e54bfbc60d4a1",
+      "sha256": "c27ace79e29eb7ac1efb8009ac165dad6d99a6bcf2d3a3fcdf3e54bfbc60d4a1",
+      "title": "[tet00003] Exports of goods and services in % of GDP - ec.europa.eu",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbHJ4bHMtb3ExMThzUEZ5V3N3OUdZUE9OaU9mMTJZb3RjR0F5c20yS0tfMk00TDJXZThKWjhLbUp0aXg5c2szSjk1RVJMXzVEUFdJaTVpQkNGaGlhWldlYWY5WmxlSWNSMk1ILWRlMzZUNXl5MVVqQmpaT3c2TV9aX3RGYw?oc=5",
       "source": "Eurostat",
       "source_id": "eurostat",
       "source_type": "oficial",
@@ -50998,10 +51046,10 @@
       "z": null
     },
     {
-      "id": "c27ace79e29eb7ac1efb8009ac165dad6d99a6bcf2d3a3fcdf3e54bfbc60d4a1",
-      "sha256": "c27ace79e29eb7ac1efb8009ac165dad6d99a6bcf2d3a3fcdf3e54bfbc60d4a1",
-      "title": "[tet00003] Exports of goods and services in % of GDP - ec.europa.eu",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbHJ4bHMtb3ExMThzUEZ5V3N3OUdZUE9OaU9mMTJZb3RjR0F5c20yS0tfMk00TDJXZThKWjhLbUp0aXg5c2szSjk1RVJMXzVEUFdJaTVpQkNGaGlhWldlYWY5WmxlSWNSMk1ILWRlMzZUNXl5MVVqQmpaT3c2TV9aX3RGYw?oc=5",
+      "id": "ac5a83fdf060d05e201bc18946fbd0d1a082ec67cf2f240e52efdea2fe647995",
+      "sha256": "ac5a83fdf060d05e201bc18946fbd0d1a082ec67cf2f240e52efdea2fe647995",
+      "title": "[tipsen10] Net trade balance of energy products - % of GDP - ec.europa.eu",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQ1I3blVZakNkaEduU1JUNEotWGFkVUVjY3dIZ0dUei1hY0xNMjBOcG5VVWxERzFob0N5QnExb0RmRHZlX3pJX0V0cndGd0VwRlRSWHIxRnNURlJnanVULXBtdEl1SEFSVW1hUW1Na2kxc0lNc1lDckNaeUtXMk02SmMyQQ?oc=5",
       "source": "Eurostat",
       "source_id": "eurostat",
       "source_type": "oficial",
@@ -51094,36 +51142,6 @@
       "sha256": "7f959b99304126a8648daf2049cb47812467e4534c1e0696274fe894f983d0b6",
       "title": "[namq_10_gdp] Gross domestic product (GDP) and main components (output, expenditure and income) - quarterly data - ec.europa.eu",
       "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQZXhvN3dRaFZSSWJ2b2trRjlxcHo2MHp0alVmdXd0bmFXdDhYakYwTURBT1lacUdNUlhYdlB5QXNhMmRoZDV0UW9JWi10Z0pwaGFjV3ducVBITklXNjI4TWkwQmczclpWelp1cUhscTZfdVEtUy10aXpGS3h1N0VfdWswUUJEcUxhYjl4alQ2ekFNcUZMamIxRmo3UEtPT2lTOWhTYnVQX2djVkNBZ2tqbDNTUGNRZmIyelF1QjFwOWpvaWtp?oc=5",
-      "source": "Eurostat",
-      "source_id": "eurostat",
-      "source_type": "oficial",
-      "published_at": "2026-12-09T08:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "Inflacion_Empleo",
-      "categories": [
-        "Inflacion_Empleo"
-      ],
-      "legacy_category": "dato_macro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "aa4d1011bbe6b98235b50af5eeaa66aac40e41d538f55fb4b5127f26fa7b2934",
-      "sha256": "aa4d1011bbe6b98235b50af5eeaa66aac40e41d538f55fb4b5127f26fa7b2934",
-      "title": "[cei_pc032] Generation of waste excluding major mineral wastes per GDP unit - ec.europa.eu",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNTJXdmpKUk9rcWtDOUlpSUR5S2JfdWVOLXBoeEJXOTdhQ0NwbjF0cWJHVzVBWUczdEptUHY0dmVnR0h0RGJQSVhzempKVXFCdEREVFRCenZPWndGNW5ncU5CUUVJZl8zRW1nSFdjM21sYkJEcFdjQlJnbkNNdHU0QWlnNVg?oc=5",
       "source": "Eurostat",
       "source_id": "eurostat",
       "source_type": "oficial",
@@ -51924,6 +51942,63 @@
       "z": null
     },
     {
+      "id": "98db9ff444916ffed2c0c7397c44e33f6cd97f3edb6fbf275684bcd5e61c92fd",
+      "sha256": "98db9ff444916ffed2c0c7397c44e33f6cd97f3edb6fbf275684bcd5e61c92fd",
+      "title": "Sparks catching and damp squibs - where could we be really wrong?",
+      "url": "https://www.bis.org/speeches/20261208-sparks-catching-and-damp-squibs-where-could-we-be-really-wrong",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-08T00:00:00.000Z",
+      "currencies": [
+        "GBP"
+      ],
+      "divisas": [
+        "GBP"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Riesgo_Sistemico"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "1a2e5e30da58c4f2f3637fcedda5f5b70304f6404ed884c4b5557f631f4a332d",
+      "sha256": "1a2e5e30da58c4f2f3637fcedda5f5b70304f6404ed884c4b5557f631f4a332d",
+      "title": "India’s debt markets - shaping the next chapter",
+      "url": "https://www.bis.org/speeches/20261208-indias-debt-markets-shaping-next-chapter",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-08T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "eae3406cadb2bb32373e4a333254a98c56df4daf6abda7778e160ab1866e992b",
       "sha256": "eae3406cadb2bb32373e4a333254a98c56df4daf6abda7778e160ab1866e992b",
       "title": "Towards a reconstitution of Islamic economics in meeting the challenges of global economics and finance",
@@ -52068,63 +52143,6 @@
       "divisas": [
         "USD"
       ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "98db9ff444916ffed2c0c7397c44e33f6cd97f3edb6fbf275684bcd5e61c92fd",
-      "sha256": "98db9ff444916ffed2c0c7397c44e33f6cd97f3edb6fbf275684bcd5e61c92fd",
-      "title": "Sparks catching and damp squibs - where could we be really wrong?",
-      "url": "https://www.bis.org/speeches/20261208-sparks-catching-and-damp-squibs-where-could-we-be-really-wrong",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-08T00:00:00.000Z",
-      "currencies": [
-        "GBP"
-      ],
-      "divisas": [
-        "GBP"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC",
-        "Riesgo_Sistemico"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "1a2e5e30da58c4f2f3637fcedda5f5b70304f6404ed884c4b5557f631f4a332d",
-      "sha256": "1a2e5e30da58c4f2f3637fcedda5f5b70304f6404ed884c4b5557f631f4a332d",
-      "title": "India’s debt markets - shaping the next chapter",
-      "url": "https://www.bis.org/speeches/20261208-indias-debt-markets-shaping-next-chapter",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-08T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
       "category": "BC",
       "categories": [
         "BC"
@@ -55055,6 +55073,96 @@
       "z": null
     },
     {
+      "id": "1a0c7fbc5ac632659d15d20b7a1e088f04bcce2c2864f96fda202527fb982f89",
+      "sha256": "1a0c7fbc5ac632659d15d20b7a1e088f04bcce2c2864f96fda202527fb982f89",
+      "title": "Funded pensions - a game changer for society",
+      "url": "https://www.bis.org/speeches/20261203-funded-pensions-game-changer-society",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-03T00:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "1e8657e623cbca598182e4c3bd61a5db1f9346a7656eb16ab112b2625ad2c204",
+      "sha256": "1e8657e623cbca598182e4c3bd61a5db1f9346a7656eb16ab112b2625ad2c204",
+      "title": "Canada’s monetary policy framework - a trusted anchor in uncertain waters",
+      "url": "https://www.bis.org/speeches/20261203-canadas-monetary-policy-framework-trusted-anchor-uncertain-waters",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-03T00:00:00.000Z",
+      "currencies": [
+        "CAD"
+      ],
+      "divisas": [
+        "CAD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "292727eb23c10e5d173d49875f5d1f4baf1d134fffaba88c9ea2391866c82cf8",
+      "sha256": "292727eb23c10e5d173d49875f5d1f4baf1d134fffaba88c9ea2391866c82cf8",
+      "title": "The US economy in global context",
+      "url": "https://www.bis.org/speeches/20261203-us-economy-global-context",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-03T00:00:00.000Z",
+      "currencies": [
+        "USD"
+      ],
+      "divisas": [
+        "USD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "3afdebdd9114692081723987af2f9a521e807a236bcd3695875bd3ffd45d2157",
       "sha256": "3afdebdd9114692081723987af2f9a521e807a236bcd3695875bd3ffd45d2157",
       "title": "Address - launch of State of Inclusive Instant Payment Systems in Africa (SIIPS) 2026 Report",
@@ -55269,96 +55377,6 @@
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "1a0c7fbc5ac632659d15d20b7a1e088f04bcce2c2864f96fda202527fb982f89",
-      "sha256": "1a0c7fbc5ac632659d15d20b7a1e088f04bcce2c2864f96fda202527fb982f89",
-      "title": "Funded pensions - a game changer for society",
-      "url": "https://www.bis.org/speeches/20261203-funded-pensions-game-changer-society",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-03T00:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "1e8657e623cbca598182e4c3bd61a5db1f9346a7656eb16ab112b2625ad2c204",
-      "sha256": "1e8657e623cbca598182e4c3bd61a5db1f9346a7656eb16ab112b2625ad2c204",
-      "title": "Canada’s monetary policy framework - a trusted anchor in uncertain waters",
-      "url": "https://www.bis.org/speeches/20261203-canadas-monetary-policy-framework-trusted-anchor-uncertain-waters",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-03T00:00:00.000Z",
-      "currencies": [
-        "CAD"
-      ],
-      "divisas": [
-        "CAD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "292727eb23c10e5d173d49875f5d1f4baf1d134fffaba88c9ea2391866c82cf8",
-      "sha256": "292727eb23c10e5d173d49875f5d1f4baf1d134fffaba88c9ea2391866c82cf8",
-      "title": "The US economy in global context",
-      "url": "https://www.bis.org/speeches/20261203-us-economy-global-context",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-03T00:00:00.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 2,
       "actual": null,
       "forecast": null,
@@ -56091,6 +56109,36 @@
       "z": null
     },
     {
+      "id": "0fad3818c44d48eaae317dfb3f41d5d0438739630abfc3db4b39b26b68bc51b8",
+      "sha256": "0fad3818c44d48eaae317dfb3f41d5d0438739630abfc3db4b39b26b68bc51b8",
+      "title": "Over-the-year change in total nonfarm employment for metropolitan areas, not seasonally adjusted - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nQ1JpTE9SRW9aSjA5SERhb25WTVdaVE03Y0xaejd4Qy1WXzRaZllsNm5fSVhGclBnWEVrOHZfaGtpeThhVUlTdWljUkt2MXg4elJyNl9rLTBmdTJtblVF?oc=5",
+      "source": "BLS / BEA",
+      "source_id": "us-bls-bea",
+      "source_type": "oficial",
+      "published_at": "2026-12-02T08:00:00.000Z",
+      "currencies": [
+        "USD"
+      ],
+      "divisas": [
+        "USD"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "dato_macro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "c63720156e69387ce2bb73013a10d82ffee4389169a3d1944545ebf58b7e491a",
       "sha256": "c63720156e69387ce2bb73013a10d82ffee4389169a3d1944545ebf58b7e491a",
       "title": "Metropolitan Area Employment and Unemployment Summary - Bureau of Labor Statistics (.gov)",
@@ -56151,10 +56199,10 @@
       "z": null
     },
     {
-      "id": "8f2169e80b1a3cef36721c3f534820ad1d9791c19cbdee9351a4622b44bf0016",
-      "sha256": "8f2169e80b1a3cef36721c3f534820ad1d9791c19cbdee9351a4622b44bf0016",
+      "id": "12894693cd75e8e23b5ef06785e43c1cb73642a2af84cf522b8af427afbd05b9",
+      "sha256": "12894693cd75e8e23b5ef06785e43c1cb73642a2af84cf522b8af427afbd05b9",
       "title": "[une_rt_m] Unemployment by sex and age - monthly data - ec.europa.eu",
-      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNa3hHdHg0eFdGWmlNelhvQlUza05FeGEwQW1hbHotYjlIOFlRSnRYT2Jya0pyWEl1WFpNMVIyQjRobG9KZWFyLThsaEVVRTI0LTNHd1JIOEYwazBoTDZrR040ZV9pbjl2QUgtWmY1VWxLVXNYNmVoS1BQdEZ2dE00OHVQNlBacXF6Y0xRRmlqb0NaendjcGFBSWZSTndFdWpHWTFNbE5JLS0teHRiOERMNWhxNFdzbDBxRVJfekRhWkRkdVQ1SnAwOFQ5TzFhN2RrTWZXMHNJOC1DbS1CdzdiNjJiMGM4bGptNXFKLVJ4REFaUnU1QTZaUnhrZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSXdNaEJ2QUYzQUc3QzhzY2dqbjFuYzZJWVVibjZiVlZROVoxT1ZxSWZwMVBLR0F5dmVVbHJTZjhrbFdpZU4yUmw5eHVEVE9RMXptckRzejNLMzZBZkpCbWttMngyTEk0X05rSkJIU0xxc1BYS3l4SmxkWENySWVpdEpKV0puUzh3U1A0Zw?oc=5",
       "source": "Eurostat",
       "source_id": "eurostat",
       "source_type": "oficial",
@@ -56388,36 +56436,6 @@
         "Fiscal"
       ],
       "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "0fad3818c44d48eaae317dfb3f41d5d0438739630abfc3db4b39b26b68bc51b8",
-      "sha256": "0fad3818c44d48eaae317dfb3f41d5d0438739630abfc3db4b39b26b68bc51b8",
-      "title": "Over-the-year change in total nonfarm employment for metropolitan areas, not seasonally adjusted - Bureau of Labor Statistics (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1nQ1JpTE9SRW9aSjA5SERhb25WTVdaVE03Y0xaejd4Qy1WXzRaZllsNm5fSVhGclBnWEVrOHZfaGtpeThhVUlTdWljUkt2MXg4elJyNl9rLTBmdTJtblVF?oc=5",
-      "source": "BLS / BEA",
-      "source_id": "us-bls-bea",
-      "source_type": "oficial",
-      "published_at": "2026-12-02T08:00:00.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "Inflacion_Empleo",
-      "categories": [
-        "Inflacion_Empleo"
-      ],
-      "legacy_category": "dato_macro",
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
