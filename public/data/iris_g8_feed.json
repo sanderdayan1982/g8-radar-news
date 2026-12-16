@@ -3,7 +3,7 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-16T13:27:29.347Z",
+  "generated_at": "2026-12-16T13:28:36.146Z",
   "health": {
     "sources_active": 34,
     "sources_live": 34,
@@ -19,8 +19,8 @@
       "count_72h": 487,
       "count_official_45d": 641,
       "last_item_at": "2026-12-16T13:25:07.000Z",
-      "hours_since_last": 0,
-      "hours_since_last_business": 0,
+      "hours_since_last": 0.1,
+      "hours_since_last_business": 0.1,
       "silence": false
     },
     "EUR": {
@@ -1337,7 +1337,7 @@
       "actual": null,
       "forecast": null,
       "previous": "-3.6%",
-      "hours_from_now": -23.2,
+      "hours_from_now": -23.3,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -2447,7 +2447,7 @@
       "actual": null,
       "forecast": "-21",
       "previous": "-22",
-      "hours_from_now": 34.6,
+      "hours_from_now": 34.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -53080,10 +53080,10 @@
       "z": null
     },
     {
-      "id": "8ee0c0f44e63fd721e826a2409c2c7d36a0ce2dffc2eaa8c45e383a77b0c8597",
-      "sha256": "8ee0c0f44e63fd721e826a2409c2c7d36a0ce2dffc2eaa8c45e383a77b0c8597",
-      "title": "[tec00115] Real GDP growth rate - volume - ec.europa.eu",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS1ZEdWxPbGFrUTg2UkRYaXBZSnUtQ296T05VVkpHWlRBRjFWTEg5c0RFcVRaTVNYWkR3Wm1aeVNpMXBFYUhldnpWR2RRbHdGWUI5N2FXNHNKRkpGcWlELTE2azNwTjZoZnF6VHNWME9mQ0k4WGNDT2VrTmRncWtHV2lFY1hGb1ZCMTNtLWR2RQ?oc=5",
+      "id": "62845c4aa45a558589718e66f095d043ef439fdb317c23e93d7259e26ddcb2e3",
+      "sha256": "62845c4aa45a558589718e66f095d043ef439fdb317c23e93d7259e26ddcb2e3",
+      "title": "[tec00001] Gross domestic product at market prices - ec.europa.eu",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU1F2Ny16eXdFMEVxM3ZVREZzN0R0X0pCNE1kMUwybTQ0akY1c2dTYWZjTFZOLXJhZ1Y3SkNuZTVrRnZZZUFFNkVwbDRlT25ScWlaMGliNnZmYjZ0d3psbzlkOFNFSnNPZFFET0ktMmtWaWViUnhqUEVqMnpCYUVnaDA3XzRmNDloZXVBckFPd0JfblhFdDNLWGZvUlVZeWM?oc=5",
       "source": "Eurostat",
       "source_id": "eurostat",
       "source_type": "oficial",
@@ -53094,11 +53094,11 @@
       "divisas": [
         "EUR"
       ],
-      "category": "Inflacion_Empleo",
+      "category": "BC",
       "categories": [
-        "Inflacion_Empleo"
+        "BC"
       ],
-      "legacy_category": "dato_macro",
+      "legacy_category": "otro",
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "USUARIO_MONEDA",
@@ -53234,6 +53234,38 @@
       "z": null
     },
     {
+      "id": "f3d79df49368a4f8a8ccec206858164333b2a7986d7eb08f2966969d71cdd34b",
+      "sha256": "f3d79df49368a4f8a8ccec206858164333b2a7986d7eb08f2966969d71cdd34b",
+      "title": "Mental health - Australian Bureau of Statistics",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeDRSdlJEVW1yUktyRF9RSXlqdVlvLUUyWHhaaFFvU1lBYUhlWXkyN1cyY1VaYjhpUXowYkdtdFVDYVpaUXRTYW1tNTQ2UEJUTjRwZjAza040OXNjbER5UUN5dWY0d3FBOU9hYkNyN05SQ2xSRVNKY0FWbzRzcTg2NjFHQ0ZFWTd6emVGaS1zVkgwTC1BbTl5ejBXcDBrUlFWRGpsWHF6WXZXTjgxemZ4aDFjdm00eWFzWGxwMWZSUUg?oc=5",
+      "source": "ABS / Australian Treasury",
+      "source_id": "au-abs-treasury",
+      "source_type": "oficial",
+      "published_at": "2026-12-10T08:00:00.000Z",
+      "currencies": [
+        "AUD",
+        "USD"
+      ],
+      "divisas": [
+        "AUD",
+        "USD"
+      ],
+      "category": "Fiscal",
+      "categories": [
+        "Fiscal"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "d652d9392051952dcf0dcbc4718009a8ea7dcf8211e982a072776be4f7c359a3",
       "sha256": "d652d9392051952dcf0dcbc4718009a8ea7dcf8211e982a072776be4f7c359a3",
       "title": "Prosperous - Australian Bureau of Statistics",
@@ -53298,30 +53330,28 @@
       "z": null
     },
     {
-      "id": "f3d79df49368a4f8a8ccec206858164333b2a7986d7eb08f2966969d71cdd34b",
-      "sha256": "f3d79df49368a4f8a8ccec206858164333b2a7986d7eb08f2966969d71cdd34b",
-      "title": "Mental health - Australian Bureau of Statistics",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPeDRSdlJEVW1yUktyRF9RSXlqdVlvLUUyWHhaaFFvU1lBYUhlWXkyN1cyY1VaYjhpUXowYkdtdFVDYVpaUXRTYW1tNTQ2UEJUTjRwZjAza040OXNjbER5UUN5dWY0d3FBOU9hYkNyN05SQ2xSRVNKY0FWbzRzcTg2NjFHQ0ZFWTd6emVGaS1zVkgwTC1BbTl5ejBXcDBrUlFWRGpsWHF6WXZXTjgxemZ4aDFjdm00eWFzWGxwMWZSUUg?oc=5",
-      "source": "ABS / Australian Treasury",
-      "source_id": "au-abs-treasury",
+      "id": "8ee0c0f44e63fd721e826a2409c2c7d36a0ce2dffc2eaa8c45e383a77b0c8597",
+      "sha256": "8ee0c0f44e63fd721e826a2409c2c7d36a0ce2dffc2eaa8c45e383a77b0c8597",
+      "title": "[tec00115] Real GDP growth rate - volume - ec.europa.eu",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS1ZEdWxPbGFrUTg2UkRYaXBZSnUtQ296T05VVkpHWlRBRjFWTEg5c0RFcVRaTVNYWkR3Wm1aeVNpMXBFYUhldnpWR2RRbHdGWUI5N2FXNHNKRkpGcWlELTE2azNwTjZoZnF6VHNWME9mQ0k4WGNDT2VrTmRncWtHV2lFY1hGb1ZCMTNtLWR2RQ?oc=5",
+      "source": "Eurostat",
+      "source_id": "eurostat",
       "source_type": "oficial",
       "published_at": "2026-12-10T08:00:00.000Z",
       "currencies": [
-        "AUD",
-        "USD"
+        "EUR"
       ],
       "divisas": [
-        "AUD",
-        "USD"
+        "EUR"
       ],
-      "category": "Fiscal",
+      "category": "Inflacion_Empleo",
       "categories": [
-        "Fiscal"
+        "Inflacion_Empleo"
       ],
-      "legacy_category": "otro",
+      "legacy_category": "dato_macro",
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "sovereignty_mmt": "USUARIO_MONEDA",
       "impact": 2,
       "actual": null,
       "forecast": null,
@@ -53386,36 +53416,6 @@
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "62845c4aa45a558589718e66f095d043ef439fdb317c23e93d7259e26ddcb2e3",
-      "sha256": "62845c4aa45a558589718e66f095d043ef439fdb317c23e93d7259e26ddcb2e3",
-      "title": "[tec00001] Gross domestic product at market prices - ec.europa.eu",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU1F2Ny16eXdFMEVxM3ZVREZzN0R0X0pCNE1kMUwybTQ0akY1c2dTYWZjTFZOLXJhZ1Y3SkNuZTVrRnZZZUFFNkVwbDRlT25ScWlaMGliNnZmYjZ0d3psbzlkOFNFSnNPZFFET0ktMmtWaWViUnhqUEVqMnpCYUVnaDA3XzRmNDloZXVBckFPd0JfblhFdDNLWGZvUlVZeWM?oc=5",
-      "source": "Eurostat",
-      "source_id": "eurostat",
-      "source_type": "oficial",
-      "published_at": "2026-12-10T08:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "USUARIO_MONEDA",
       "impact": 2,
       "actual": null,
       "forecast": null,
@@ -54644,37 +54644,6 @@
       "z": null
     },
     {
-      "id": "ac5a83fdf060d05e201bc18946fbd0d1a082ec67cf2f240e52efdea2fe647995",
-      "sha256": "ac5a83fdf060d05e201bc18946fbd0d1a082ec67cf2f240e52efdea2fe647995",
-      "title": "[tipsen10] Net trade balance of energy products - % of GDP - ec.europa.eu",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQ1I3blVZakNkaEduU1JUNEotWGFkVUVjY3dIZ0dUei1hY0xNMjBOcG5VVWxERzFob0N5QnExb0RmRHZlX3pJX0V0cndGd0VwRlRSWHIxRnNURlJnanVULXBtdEl1SEFSVW1hUW1Na2kxc0lNc1lDckNaeUtXMk02SmMyQQ?oc=5",
-      "source": "Eurostat",
-      "source_id": "eurostat",
-      "source_type": "oficial",
-      "published_at": "2026-12-09T08:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "Inflacion_Empleo",
-      "categories": [
-        "Inflacion_Empleo",
-        "Commodities_ToT"
-      ],
-      "legacy_category": "dato_macro",
-      "ficha_v6": "EA-1",
-      "mmt_lens": "TOT_COMMODITIES_EA1",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "d7a9cbc99c6397a1388b1ce4ec3d343179064235885f2d112b1b25dac26c615a",
       "sha256": "d7a9cbc99c6397a1388b1ce4ec3d343179064235885f2d112b1b25dac26c615a",
       "title": "[tet00004] Imports of goods and services in % of GDP - ec.europa.eu",
@@ -54757,6 +54726,37 @@
       "legacy_category": "otro",
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "ac5a83fdf060d05e201bc18946fbd0d1a082ec67cf2f240e52efdea2fe647995",
+      "sha256": "ac5a83fdf060d05e201bc18946fbd0d1a082ec67cf2f240e52efdea2fe647995",
+      "title": "[tipsen10] Net trade balance of energy products - % of GDP - ec.europa.eu",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPQ1I3blVZakNkaEduU1JUNEotWGFkVUVjY3dIZ0dUei1hY0xNMjBOcG5VVWxERzFob0N5QnExb0RmRHZlX3pJX0V0cndGd0VwRlRSWHIxRnNURlJnanVULXBtdEl1SEFSVW1hUW1Na2kxc0lNc1lDckNaeUtXMk02SmMyQQ?oc=5",
+      "source": "Eurostat",
+      "source_id": "eurostat",
+      "source_type": "oficial",
+      "published_at": "2026-12-09T08:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo",
+        "Commodities_ToT"
+      ],
+      "legacy_category": "dato_macro",
+      "ficha_v6": "EA-1",
+      "mmt_lens": "TOT_COMMODITIES_EA1",
       "sovereignty_mmt": "USUARIO_MONEDA",
       "impact": 2,
       "actual": null,
@@ -56283,6 +56283,36 @@
       "z": null
     },
     {
+      "id": "6e9eca9834d62a8c05d7c201a98cc8c4e9342b52c1d8719c3d2ed594583cf8d6",
+      "sha256": "6e9eca9834d62a8c05d7c201a98cc8c4e9342b52c1d8719c3d2ed594583cf8d6",
+      "title": "Research and development expenditure by sector of performance - ec.europa.eu",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeXFSZHNLMnNuY3NieVBZTnNOUWdXcEtaQjRKbExKWU9BV3VzUDRsVUFwb0RudnhDeGlRVjJwTFkxR1lraFVLSWZzQlNQTW1RZFp3YTE2MXF3elZxUHBNdzdEV2tWTlNsbUJjN09JM2s3Skk3MnJFSFhXcFA0ZTVBLQ?oc=5",
+      "source": "Eurostat",
+      "source_id": "eurostat",
+      "source_type": "oficial",
+      "published_at": "2026-12-07T08:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "8f4c7d65f2a9ecc9a8439cf0e58d101349324e3e97e7dc42a073400487bc8503",
       "sha256": "8f4c7d65f2a9ecc9a8439cf0e58d101349324e3e97e7dc42a073400487bc8503",
       "title": "Pre-release access - Office for National Statistics",
@@ -56339,36 +56369,6 @@
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "6e9eca9834d62a8c05d7c201a98cc8c4e9342b52c1d8719c3d2ed594583cf8d6",
-      "sha256": "6e9eca9834d62a8c05d7c201a98cc8c4e9342b52c1d8719c3d2ed594583cf8d6",
-      "title": "Research and development expenditure by sector of performance - ec.europa.eu",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeXFSZHNLMnNuY3NieVBZTnNOUWdXcEtaQjRKbExKWU9BV3VzUDRsVUFwb0RudnhDeGlRVjJwTFkxR1lraFVLSWZzQlNQTW1RZFp3YTE2MXF3elZxUHBNdzdEV2tWTlNsbUJjN09JM2s3Skk3MnJFSFhXcFA0ZTVBLQ?oc=5",
-      "source": "Eurostat",
-      "source_id": "eurostat",
-      "source_type": "oficial",
-      "published_at": "2026-12-07T08:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "USUARIO_MONEDA",
       "impact": 2,
       "actual": null,
       "forecast": null,
@@ -57115,10 +57115,10 @@
       "z": null
     },
     {
-      "id": "c986bf22f7f1c978a82c6c5838bb40796d6388e23169990fd3b14dc89ccde304",
-      "sha256": "c986bf22f7f1c978a82c6c5838bb40796d6388e23169990fd3b14dc89ccde304",
-      "title": "Labour Account Australia, September 2026 - Australian Bureau of Statistics",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZFpEU3VZQTN1SWpUUTRjczYyM0x1OUY4VUFFVkdOY2s4aGQxN25Ua1JKdVpfZk5uTHBnRHQ0MEpxelh4WjBxZHFuUFhpSVdVX1ZWckNySFhrSWhnZ1RiVjFsbjNlcEFMSDJSdG5IMGplX3ZVcE5RSktqT2l3RnhGTk0wR2hsSUpGcGFvRTBha1IteXdoWVB6M2pIdUI?oc=5",
+      "id": "8ed954aac637684a48336dc02f2014ac3669e114cc9136961a92e79c0f6345c6",
+      "sha256": "8ed954aac637684a48336dc02f2014ac3669e114cc9136961a92e79c0f6345c6",
+      "title": "Largest fall in filled jobs in five years - Australian Bureau of Statistics",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPckxLVWdpS1plRFRYTXIyQzdmeG9STC1HRjJnbV81V01LX0FzQW1oZXhkSDkzaG9kcXlETTByMEowVUZ1SFRWUHRKTVo3NnNfVzV6ZlBHREZnVjFsRC1JSmIteDRNRzhsTm96VmMwcTV1VFlsRTF1N3JLNzFabksxUEx0alpOelJKQ2Y3a0NDWQ?oc=5",
       "source": "ABS / Australian Treasury",
       "source_id": "au-abs-treasury",
       "source_type": "oficial",
@@ -57179,10 +57179,42 @@
       "z": null
     },
     {
-      "id": "8ed954aac637684a48336dc02f2014ac3669e114cc9136961a92e79c0f6345c6",
-      "sha256": "8ed954aac637684a48336dc02f2014ac3669e114cc9136961a92e79c0f6345c6",
-      "title": "Largest fall in filled jobs in five years - Australian Bureau of Statistics",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPckxLVWdpS1plRFRYTXIyQzdmeG9STC1HRjJnbV81V01LX0FzQW1oZXhkSDkzaG9kcXlETTByMEowVUZ1SFRWUHRKTVo3NnNfVzV6ZlBHREZnVjFsRC1JSmIteDRNRzhsTm96VmMwcTV1VFlsRTF1N3JLNzFabksxUEx0alpOelJKQ2Y3a0NDWQ?oc=5",
+      "id": "86e62e2112242ae9cca1d6cde37faf98ef9cd7cc97e6d371e8527192b4b72855",
+      "sha256": "86e62e2112242ae9cca1d6cde37faf98ef9cd7cc97e6d371e8527192b4b72855",
+      "title": "About Measuring What Matters - Australian Bureau of Statistics",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdy13RHN2S2xtNy1PREZhLWlXajlHZkp0WlY3bzdMaU5faGpudVRBeDBMbkhSSWY4VFpxWEpMYkNOSnhFUGVNZWFkSUVOQU1GUGlZV3pSZ2tfWGNwWU9tU01VY05aVXhJRkZSYjdHWHY3SWxjVkZOUnNBNG5RSDk3X0hvYWw5WjNkYjdqaHZ3?oc=5",
+      "source": "ABS / Australian Treasury",
+      "source_id": "au-abs-treasury",
+      "source_type": "oficial",
+      "published_at": "2026-12-04T08:00:00.000Z",
+      "currencies": [
+        "AUD",
+        "USD"
+      ],
+      "divisas": [
+        "AUD",
+        "USD"
+      ],
+      "category": "Fiscal",
+      "categories": [
+        "Fiscal"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "c986bf22f7f1c978a82c6c5838bb40796d6388e23169990fd3b14dc89ccde304",
+      "sha256": "c986bf22f7f1c978a82c6c5838bb40796d6388e23169990fd3b14dc89ccde304",
+      "title": "Labour Account Australia, September 2026 - Australian Bureau of Statistics",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZFpEU3VZQTN1SWpUUTRjczYyM0x1OUY4VUFFVkdOY2s4aGQxN25Ua1JKdVpfZk5uTHBnRHQ0MEpxelh4WjBxZHFuUFhpSVdVX1ZWckNySFhrSWhnZ1RiVjFsbjNlcEFMSDJSdG5IMGplX3ZVcE5RSktqT2l3RnhGTk0wR2hsSUpGcGFvRTBha1IteXdoWVB6M2pIdUI?oc=5",
       "source": "ABS / Australian Treasury",
       "source_id": "au-abs-treasury",
       "source_type": "oficial",
@@ -57234,38 +57266,6 @@
       "legacy_category": "otro",
       "ficha_v6": "A12 / B10 / C3",
       "mmt_lens": "FLUJO_FISCAL_NFA",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "86e62e2112242ae9cca1d6cde37faf98ef9cd7cc97e6d371e8527192b4b72855",
-      "sha256": "86e62e2112242ae9cca1d6cde37faf98ef9cd7cc97e6d371e8527192b4b72855",
-      "title": "About Measuring What Matters - Australian Bureau of Statistics",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPdy13RHN2S2xtNy1PREZhLWlXajlHZkp0WlY3bzdMaU5faGpudVRBeDBMbkhSSWY4VFpxWEpMYkNOSnhFUGVNZWFkSUVOQU1GUGlZV3pSZ2tfWGNwWU9tU01VY05aVXhJRkZSYjdHWHY3SWxjVkZOUnNBNG5RSDk3X0hvYWw5WjNkYjdqaHZ3?oc=5",
-      "source": "ABS / Australian Treasury",
-      "source_id": "au-abs-treasury",
-      "source_type": "oficial",
-      "published_at": "2026-12-04T08:00:00.000Z",
-      "currencies": [
-        "AUD",
-        "USD"
-      ],
-      "divisas": [
-        "AUD",
-        "USD"
-      ],
-      "category": "Fiscal",
-      "categories": [
-        "Fiscal"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 2,
       "actual": null,
