@@ -3,13 +3,13 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-17T13:57:08.369Z",
+  "generated_at": "2026-12-17T13:58:17.648Z",
   "health": {
-    "sources_active": 34,
-    "sources_live": 34,
+    "sources_active": 33,
+    "sources_live": 33,
     "sources_cached": 0,
     "sources_total": 35,
-    "sources_empty": 1,
+    "sources_empty": 2,
     "sources_error": 0,
     "agenda_events_count": 122,
     "status": "DEGRADED"
@@ -24,9 +24,9 @@
       "silence": false
     },
     "EUR": {
-      "count_72h": 126,
+      "count_72h": 129,
       "count_official_45d": 320,
-      "last_item_at": "2026-12-17T13:55:23.000Z",
+      "last_item_at": "2026-12-17T13:57:45.000Z",
       "hours_since_last": 0,
       "hours_since_last_business": 0,
       "silence": false
@@ -1846,7 +1846,7 @@
       "actual": null,
       "forecast": "-21",
       "previous": "-22",
-      "hours_from_now": 10.1,
+      "hours_from_now": 10,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -2677,6 +2677,98 @@
     }
   },
   "items": [
+    {
+      "id": "b935e84cbe334047222a828cdbf16c81acb13c573528896186748920c6f124bd",
+      "sha256": "b935e84cbe334047222a828cdbf16c81acb13c573528896186748920c6f124bd",
+      "title": "ECB's Lagarde: Will closely monitor wage deals",
+      "url": "https://t.me/FinancialJuice/154238",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-17T13:57:45.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "a2faab1b7ae3be5d6c5afcf0414ba8273cfffacddf41c7abd1fb9a453b254514",
+      "sha256": "a2faab1b7ae3be5d6c5afcf0414ba8273cfffacddf41c7abd1fb9a453b254514",
+      "title": "ECB's Lagarde: Wage pressures remained moderate in 3Q",
+      "url": "https://t.me/FinancialJuice/154237",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-17T13:57:18.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "e11610e06fc69dd0c54916214d136c63e1f296c62dffd7e1d18fc462132dd5d6",
+      "sha256": "e11610e06fc69dd0c54916214d136c63e1f296c62dffd7e1d18fc462132dd5d6",
+      "title": "ECB's Lagarde: Energy shock impact limited, it's driving up production costs for intermediate goods",
+      "url": "https://t.me/FinancialJuice/154236",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-17T13:57:02.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "EA-1",
+      "mmt_lens": "COST_PUSH_STAG_TRAP",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
     {
       "id": "6b17a49102815cec60a861f6946519f05c56d7b5b45294290599697a0a222cd1",
       "sha256": "6b17a49102815cec60a861f6946519f05c56d7b5b45294290599697a0a222cd1",
@@ -5905,36 +5997,6 @@
       "z": null
     },
     {
-      "id": "79f66bd2ccf9f81de503925d83a2e24795a1aa70ecbb299126f5939a638b7744",
-      "sha256": "79f66bd2ccf9f81de503925d83a2e24795a1aa70ecbb299126f5939a638b7744",
-      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
-      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
-      "source": "BoE",
-      "source_id": "boe",
-      "source_type": "oficial",
-      "published_at": "2026-12-17T12:00:00.000Z",
-      "currencies": [
-        "GBP"
-      ],
-      "divisas": [
-        "GBP"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "e871bfedddacbd7202f43aca5140989fd3432b8f23f61141e7e85edd2e527f7d",
       "sha256": "e871bfedddacbd7202f43aca5140989fd3432b8f23f61141e7e85edd2e527f7d",
       "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
@@ -5972,6 +6034,36 @@
       "sha256": "007671e90eaa15ed2612c0b1d46ee5d9246eb248c77a76a24c97e2b935d90d39",
       "title": "Monetary Policy Committee dates for 2028",
       "url": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
+      "source": "BoE",
+      "source_id": "boe",
+      "source_type": "oficial",
+      "published_at": "2026-12-17T12:00:00.000Z",
+      "currencies": [
+        "GBP"
+      ],
+      "divisas": [
+        "GBP"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "79f66bd2ccf9f81de503925d83a2e24795a1aa70ecbb299126f5939a638b7744",
+      "sha256": "79f66bd2ccf9f81de503925d83a2e24795a1aa70ecbb299126f5939a638b7744",
+      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
       "source": "BoE",
       "source_id": "boe",
       "source_type": "oficial",
@@ -52784,66 +52876,6 @@
       "z": null
     },
     {
-      "id": "92b3f6ebe4f98802f7e08a5fbbc550a9691434a52d7fc25b738fe2cc60efeca7",
-      "sha256": "92b3f6ebe4f98802f7e08a5fbbc550a9691434a52d7fc25b738fe2cc60efeca7",
-      "title": "Australia Dec Westpac-MI consumer sentiment index rises 6.7% to 83.5",
-      "url": "https://t.me/FinancialJuice/153348",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-14T23:30:31.000Z",
-      "currencies": [
-        "AUD"
-      ],
-      "divisas": [
-        "AUD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "e6b00226fe8a465438fd8195431536807d6d5e8aca9d3a8db74c31eceb3fd118",
-      "sha256": "e6b00226fe8a465438fd8195431536807d6d5e8aca9d3a8db74c31eceb3fd118",
-      "title": "AUSTRALIAN CONSUMER SENTIMENT ACTUAL 6.7% (FORECAST -, PREVIOUS -2.7%) $MACRO",
-      "url": "https://t.me/FinancialJuice/153347",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-14T23:30:29.000Z",
-      "currencies": [
-        "AUD"
-      ],
-      "divisas": [
-        "AUD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "A5",
-      "mmt_lens": "EXPANSION_REAL_A5",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": "6.7%",
-      "forecast": null,
-      "previous": "-2.7%",
-      "calendar_title": "Westpac Consumer Sentiment",
-      "z": null
-    },
-    {
       "id": "ca24ac5d1968bf74b5ca8452bd0485ded4db797ce232395243e7822e51fd4721",
       "sha256": "ca24ac5d1968bf74b5ca8452bd0485ded4db797ce232395243e7822e51fd4721",
       "title": "In rare move, Australia's central bank sells 36 metric tons of gold reserves - StreetInsider",
@@ -53084,32 +53116,6 @@
       "legacy_category": "otro",
       "ficha_v6": "A1 / B2",
       "mmt_lens": "REPRICING_MONETARIO_A1",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "e71024ff62b30a7adffc230e6b3f0b77d71e3dd2ca1cf3477acedebd6500b66e",
-      "sha256": "e71024ff62b30a7adffc230e6b3f0b77d71e3dd2ca1cf3477acedebd6500b66e",
-      "title": "Venezuela's interim president Delcy Rodriguez declares amnesty for 1,000 prisoners",
-      "url": "https://t.me/FinancialJuice/153346",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-14T23:09:28.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 1,
       "actual": null,
