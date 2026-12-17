@@ -7,6 +7,7 @@ import { buildAgendaWindow } from './lockSeverity.js';
 import { OP_VERSION, SHADOW_VERSION } from './shadowCalibration.js';
 import { fetchCalendar, linkNewsToCalendar, turboEvent } from './calendar.js';
 import { fetchMarket } from './market.js';
+import { isSnbBillsFallback, parseIssuedSnbBillsPdf } from './snbBills.js';
 import { fetchPolymarketGeo } from './polymarketGeo.js';
 import { buildPairRisk, buildRiskMap } from './riskMap.js';
 import { sourceHealth, RELEASE } from './operations.js';
