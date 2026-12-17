@@ -6,11 +6,11 @@ export const SNB_BILLS_RESULTS_PDF_URL =
   'https://www.snb.ch/public/asset/en/www-snb-ch/publications/financial-markets/snb_bills_res/publications0_en/snb_bills_res.n.pdf';
 
 const ROW_RE =
-  /(\d{2}\.\d{2}\.\d{4})\s+(CH\d{10,12})\s+(\S+)\s+([NA])\s+(\d{1,4})\s+(\d{2}\.\d{2}\.\d{4})\s+(\d{2}\.\d{2}\.\d{4})/;
+  /(\d{1,2}\.\d{1,2}\.\d{4})\s+(CH\d{10,12})\s+(\S+)\s+([NA])\s+(\d{1,4})\s+(\d{1,2}\.\d{1,2}\.\d{4})\s+(\d{1,2}\.\d{1,2}\.\d{4})/;
 
 function dmyToIso(dmy) {
   const [dd, mm, yyyy] = dmy.split('.');
-  return `${yyyy}-${mm}-${dd}`;
+  return `${yyyy}-${mm.padStart(2, '0')}-${dd.padStart(2, '0')}`;
 }
 
 function rowFromMatch(m, pageUrl) {
