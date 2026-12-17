@@ -1,14 +1,14 @@
 {
   "schema": "radar-status/v1",
-  "last_check_at": "2026-12-17T00:30:30.814Z",
-  "feed_generated_at": "2026-12-17T00:30:30.709Z",
+  "last_check_at": "2026-12-17T00:31:37.248Z",
+  "feed_generated_at": "2026-12-17T00:31:37.143Z",
   "wrote_full_feed": true,
-  "new_items": 2,
+  "new_items": 8,
   "sources": {
-    "ok": 33,
+    "ok": 32,
     "cached": 0,
     "empty": 2,
-    "error": 0,
+    "error": 1,
     "total": 35
   },
   "failing_sources": [
@@ -17,14 +17,21 @@
       "status": "empty_feed",
       "last_error": "HTTP 200 con 0 titulares extraídos",
       "last_success_at": "2026-11-13T16:57:08.173Z",
-      "consecutive_failures": 9930
+      "consecutive_failures": 9931
+    },
+    {
+      "id": "us-bls-bea",
+      "status": "error",
+      "last_error": "HTTP 429",
+      "last_success_at": "2026-12-17T00:30:25.974Z",
+      "consecutive_failures": 1
     },
     {
       "id": "rnz-business",
       "status": "empty_feed",
       "last_error": "HTTP 200 con 0 titulares extraídos",
       "last_success_at": "2026-12-17T00:04:52.093Z",
-      "consecutive_failures": 10
+      "consecutive_failures": 11
     }
   ],
   "calendar_events": 122,
