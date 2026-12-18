@@ -3,7 +3,7 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-18T06:29:36.338Z",
+  "generated_at": "2026-12-18T06:30:42.713Z",
   "health": {
     "sources_active": 33,
     "sources_live": 33,
@@ -16,11 +16,11 @@
   },
   "coverage": {
     "USD": {
-      "count_72h": 650,
+      "count_72h": 649,
       "count_official_45d": 704,
       "last_item_at": "2026-12-18T05:45:05.000Z",
-      "hours_since_last": 0.7,
-      "hours_since_last_business": 0.7,
+      "hours_since_last": 0.8,
+      "hours_since_last_business": 0.8,
       "silence": false
     },
     "EUR": {
@@ -43,8 +43,8 @@
       "count_72h": 139,
       "count_official_45d": 130,
       "last_item_at": "2026-12-18T06:15:13.000Z",
-      "hours_since_last": 0.2,
-      "hours_since_last_business": 0.2,
+      "hours_since_last": 0.3,
+      "hours_since_last_business": 0.3,
       "silence": false
     },
     "CHF": {
@@ -67,8 +67,8 @@
       "count_72h": 212,
       "count_official_45d": 186,
       "last_item_at": "2026-12-18T05:33:00.000Z",
-      "hours_since_last": 0.9,
-      "hours_since_last_business": 0.9,
+      "hours_since_last": 1,
+      "hours_since_last_business": 1,
       "silence": false
     },
     "NZD": {
@@ -266,17 +266,9 @@
     },
     {
       "currency": "JPY",
-      "risk_level": "ALTO",
-      "lock_level": "TOTAL",
-      "lock_events": [
-        {
-          "lock_class": "DECISION_BC",
-          "title": "BOJ Press Conference",
-          "time": "2026-12-18T06:30:00.000Z",
-          "hours_until": 0,
-          "retirar_limitadas": false
-        }
-      ],
+      "risk_level": "BAJO",
+      "lock_level": "NINGUNO",
+      "lock_events": [],
       "retirar_limitadas": false,
       "silence": false,
       "polymarket": [
@@ -332,9 +324,7 @@
         }
       ],
       "ea4_24h": false,
-      "reasons": [
-        "decisión de tipos"
-      ]
+      "reasons": []
     },
     {
       "currency": "CHF",
@@ -609,15 +599,13 @@
     },
     {
       "pair": "USDJPY",
-      "risk_level": "ALTO",
-      "lock_level": "TOTAL",
+      "risk_level": "BAJO",
+      "lock_level": "NINGUNO",
       "legs": {
         "base": "USD",
         "quote": "JPY"
       },
-      "reasons": [
-        "decisión de tipos"
-      ]
+      "reasons": []
     },
     {
       "pair": "USDCHF",
@@ -671,15 +659,13 @@
     },
     {
       "pair": "EURJPY",
-      "risk_level": "ALTO",
-      "lock_level": "TOTAL",
+      "risk_level": "BAJO",
+      "lock_level": "NINGUNO",
       "legs": {
         "base": "EUR",
         "quote": "JPY"
       },
-      "reasons": [
-        "decisión de tipos"
-      ]
+      "reasons": []
     },
     {
       "pair": "EURCHF",
@@ -723,15 +709,13 @@
     },
     {
       "pair": "GBPJPY",
-      "risk_level": "ALTO",
-      "lock_level": "TOTAL",
+      "risk_level": "BAJO",
+      "lock_level": "NINGUNO",
       "legs": {
         "base": "GBP",
         "quote": "JPY"
       },
-      "reasons": [
-        "decisión de tipos"
-      ]
+      "reasons": []
     },
     {
       "pair": "GBPCHF",
@@ -775,15 +759,13 @@
     },
     {
       "pair": "AUDJPY",
-      "risk_level": "ALTO",
-      "lock_level": "TOTAL",
+      "risk_level": "BAJO",
+      "lock_level": "NINGUNO",
       "legs": {
         "base": "AUD",
         "quote": "JPY"
       },
-      "reasons": [
-        "decisión de tipos"
-      ]
+      "reasons": []
     },
     {
       "pair": "AUDCHF",
@@ -817,15 +799,13 @@
     },
     {
       "pair": "NZDJPY",
-      "risk_level": "ALTO",
-      "lock_level": "TOTAL",
+      "risk_level": "BAJO",
+      "lock_level": "NINGUNO",
       "legs": {
         "base": "NZD",
         "quote": "JPY"
       },
-      "reasons": [
-        "decisión de tipos"
-      ]
+      "reasons": []
     },
     {
       "pair": "NZDCHF",
@@ -849,15 +829,13 @@
     },
     {
       "pair": "CADJPY",
-      "risk_level": "ALTO",
-      "lock_level": "TOTAL",
+      "risk_level": "BAJO",
+      "lock_level": "NINGUNO",
       "legs": {
         "base": "CAD",
         "quote": "JPY"
       },
-      "reasons": [
-        "decisión de tipos"
-      ]
+      "reasons": []
     },
     {
       "pair": "CADCHF",
@@ -871,15 +849,13 @@
     },
     {
       "pair": "CHFJPY",
-      "risk_level": "ALTO",
-      "lock_level": "TOTAL",
+      "risk_level": "BAJO",
+      "lock_level": "NINGUNO",
       "legs": {
         "base": "CHF",
         "quote": "JPY"
       },
-      "reasons": [
-        "decisión de tipos"
-      ]
+      "reasons": []
     },
     {
       "pair": "XAUUSD",
@@ -947,7 +923,7 @@
       "actual": "48.7",
       "forecast": "47.9",
       "previous": "47.9",
-      "hours_from_now": -46.2,
+      "hours_from_now": -46.3,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -962,7 +938,7 @@
       "actual": "45.9",
       "forecast": "48.1",
       "previous": "46.6",
-      "hours_from_now": -46.2,
+      "hours_from_now": -46.3,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1127,7 +1103,7 @@
       "actual": "76.7%",
       "forecast": "76.7%",
       "previous": "76.4%",
-      "hours_from_now": -40.2,
+      "hours_from_now": -40.3,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1142,7 +1118,7 @@
       "actual": "-0.1%",
       "forecast": "0.1%",
       "previous": "-0.4%",
-      "hours_from_now": -40.2,
+      "hours_from_now": -40.3,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1157,7 +1133,7 @@
       "actual": "52.2",
       "forecast": "54.0",
       "previous": "54.5",
-      "hours_from_now": -39.7,
+      "hours_from_now": -39.8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1172,7 +1148,7 @@
       "actual": "51.7",
       "forecast": "54.5",
       "previous": "54.7",
-      "hours_from_now": -39.7,
+      "hours_from_now": -39.8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1217,7 +1193,7 @@
       "actual": "0.3%",
       "forecast": "0.5%",
       "previous": "0.2%",
-      "hours_from_now": -32.7,
+      "hours_from_now": -32.8,
       "window_status": null,
       "lock_class": "TIER1_DATO",
       "lock_level": "NINGUNO",
@@ -1322,7 +1298,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -19.2,
+      "hours_from_now": -19.3,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1397,7 +1373,7 @@
       "actual": null,
       "forecast": "2.90%",
       "previous": "2.65%",
-      "hours_from_now": -17.2,
+      "hours_from_now": -17.3,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DECISION_BC",
       "lock_level": "NINGUNO",
@@ -1412,7 +1388,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -17.2,
+      "hours_from_now": -17.3,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DECISION_BC",
       "lock_level": "NINGUNO",
@@ -1547,7 +1523,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -16.7,
+      "hours_from_now": -16.8,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DECISION_BC",
       "lock_level": "NINGUNO",
@@ -1607,7 +1583,7 @@
       "actual": null,
       "forecast": null,
       "previous": "-0.4%",
-      "hours_from_now": -8.7,
+      "hours_from_now": -8.8,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1622,7 +1598,7 @@
       "actual": "-1,341.0M",
       "forecast": "-1630M",
       "previous": "-2772M",
-      "hours_from_now": -8.7,
+      "hours_from_now": -8.8,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1713,9 +1689,9 @@
       "forecast": null,
       "previous": null,
       "hours_from_now": 0,
-      "window_status": "TOTAL",
+      "window_status": "✓ POST-EVENTO",
       "lock_class": "DECISION_BC",
-      "lock_level": "TOTAL",
+      "lock_level": "NINGUNO",
       "retirar_limitadas": false
     },
     {
@@ -1802,7 +1778,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 4.8,
+      "hours_from_now": 4.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -51550,6 +51526,36 @@
       "z": null
     },
     {
+      "id": "b13d68b60cacd49f95311bf1f7e226515f74c1f45167367826fe5caa60cb8d6f",
+      "sha256": "b13d68b60cacd49f95311bf1f7e226515f74c1f45167367826fe5caa60cb8d6f",
+      "title": "USTR Greer: Want to see more rare earths come to the US from China - Fox News",
+      "url": "https://t.me/FinancialJuice/153608",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-15T18:25:55.000Z",
+      "currencies": [
+        "USD"
+      ],
+      "divisas": [
+        "USD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "EA-1",
+      "mmt_lens": "COST_PUSH_STAG_TRAP",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "631e1a3cd107b2e3349614836db3b15f1a5c1fe018bd55993f00ea6031eaf90d",
       "sha256": "631e1a3cd107b2e3349614836db3b15f1a5c1fe018bd55993f00ea6031eaf90d",
       "title": "Interest rates cuts in 2027: what to watch for on hints of RBA timing - The Australian",
@@ -56175,36 +56181,6 @@
       "divisas": [
         "NZD",
         "GBP"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "211cc65a314b1595e67563fcd44b6d25126f01bd90ad55d52cc2a3f88938f037",
-      "sha256": "211cc65a314b1595e67563fcd44b6d25126f01bd90ad55d52cc2a3f88938f037",
-      "title": "The rise of the chip-dollar",
-      "url": "https://www.ft.com/content/4528dfb5-4061-4600-88ee-2ae4cc3f2235?syn-25a6b1a6=1",
-      "source": "FT",
-      "source_id": "ft-currencies",
-      "source_type": "agencia",
-      "published_at": "2026-12-15T06:30:07.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
       ],
       "category": "BC",
       "categories": [
