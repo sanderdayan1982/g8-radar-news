@@ -3,14 +3,14 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-18T21:53:20.796Z",
+  "generated_at": "2026-12-18T21:54:18.918Z",
   "health": {
-    "sources_active": 32,
-    "sources_live": 32,
+    "sources_active": 34,
+    "sources_live": 34,
     "sources_cached": 0,
     "sources_total": 35,
-    "sources_empty": 2,
-    "sources_error": 1,
+    "sources_empty": 1,
+    "sources_error": 0,
     "agenda_events_count": 121,
     "status": "DEGRADED"
   },
@@ -48,8 +48,8 @@
       "silence": false
     },
     "CHF": {
-      "count_72h": 206,
-      "count_official_45d": 26,
+      "count_72h": 209,
+      "count_official_45d": 40,
       "last_item_at": "2026-12-18T20:18:52.000Z",
       "hours_since_last": 1.6,
       "hours_since_last_business": 1.6,
@@ -998,7 +998,7 @@
       "actual": "-1,341.0M",
       "forecast": "-1630M",
       "previous": "-2772M",
-      "hours_from_now": -24.1,
+      "hours_from_now": -24.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1178,7 +1178,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -10.6,
+      "hours_from_now": -10.7,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -5915,6 +5915,36 @@
       "published_at": "2026-12-18T12:30:10.000Z",
       "currencies": [],
       "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "7f3989273803d0f773d95d3501da43f70b9a61fb44fc382d774b0f315815b2e6",
+      "sha256": "7f3989273803d0f773d95d3501da43f70b9a61fb44fc382d774b0f315815b2e6",
+      "title": "1 CHF to CALLOOOR - Swiss Franc to The Callooor Live Exchange Rate - Bleap",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9UWnBUV0dpcjJxb3lUZmtCajA3VzFBZWloRC1mbExUOTdBNXMtQXBzVXJtNEZSMzdFUkRaTXJzYnUxN3YtVDYwcWlLcFFlcHJXcG9TOEZEMkFvcnp5RUNhU01yQ2lPbnluMkRUTkViaExYRWwyRFJzMVBZemE?oc=5",
+      "source": "Prensa CH",
+      "source_id": "ch-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-18T12:15:49.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
       "category": "BC",
       "categories": [
         "BC"
@@ -17535,6 +17565,68 @@
       "impact": 1,
       "actual": null,
       "forecast": "7.23%",
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "dcf208e015af117a81a26ed9126f7b345f15d6540448162271628d67cce3a1d1",
+      "sha256": "dcf208e015af117a81a26ed9126f7b345f15d6540448162271628d67cce3a1d1",
+      "title": "2026-12-17 - Issued SNB Bills (CH1478193357, Issuance, 28d)",
+      "url": "https://www.snb.ch/en/publications/financial-markets/snb_bills_res",
+      "source": "SNB",
+      "source_id": "snb-bills",
+      "source_type": "oficial",
+      "published_at": "2026-12-17T17:00:00.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Fiscal"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A12 / B10 / C3",
+      "mmt_lens": "FLUJO_FISCAL_NFA",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "98c2cb2665f1108d127f88064efb62926c40e5303fc53e9f89dfc8721fc7bb26",
+      "sha256": "98c2cb2665f1108d127f88064efb62926c40e5303fc53e9f89dfc8721fc7bb26",
+      "title": "2026-12-17 - Issued SNB Bills (CH1478193365, Issuance, 168d)",
+      "url": "https://www.snb.ch/en/publications/financial-markets/snb_bills_res",
+      "source": "SNB",
+      "source_id": "snb-bills",
+      "source_type": "oficial",
+      "published_at": "2026-12-17T17:00:00.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Fiscal"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A12 / B10 / C3",
+      "mmt_lens": "FLUJO_FISCAL_NFA",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
       "previous": null,
       "calendar_title": null,
       "z": null
@@ -52790,19 +52882,19 @@
       "z": null
     },
     {
-      "id": "17178165daf8583859485edee694cb174f701dc5e7ac9a0e704a89924efdb4ba",
-      "sha256": "17178165daf8583859485edee694cb174f701dc5e7ac9a0e704a89924efdb4ba",
-      "title": "Convert 10 CHF (Swiss Franc) to F (SynFutures) - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTT1NoZ2JBUjdTWmxvdFRVRmhwX3F5WVNnczIyLWVrQW9iWkRfekFMSUZqcUViYUdnLVFEQUpqTkplX3Bta2daTkRkWHR3d2xMNHJ6d0NqeVg?oc=5",
-      "source": "Prensa CH",
-      "source_id": "ch-press",
+      "id": "bf92246fbabbd9941338565c5720525f0b25a25845d4a2dbb56730fe51282aaf",
+      "sha256": "bf92246fbabbd9941338565c5720525f0b25a25845d4a2dbb56730fe51282aaf",
+      "title": "AI Risks Hit Home as Australia’s Economy Loses Steam - Selfwealth",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1jeXZfT0FuM29PTUZZeTlKYzdFSU9UV3E3VlJSU3N3N25pZTVhSjJEZW1SenZRdC1teHhFMWhzN2lrbFJXNUNYUlM5b09BV2VpOUpFVWFtWTltSjRrRzhXSURwRVhkZHdycVEtc3N4SmxOVDNkeE8weTNzMnlwUQ?oc=5",
+      "source": "Prensa AU",
+      "source_id": "au-press",
       "source_type": "agencia",
       "published_at": "2026-12-16T00:00:00.000Z",
       "currencies": [
-        "CHF"
+        "AUD"
       ],
       "divisas": [
-        "CHF"
+        "AUD"
       ],
       "category": "BC",
       "categories": [
@@ -52820,19 +52912,19 @@
       "z": null
     },
     {
-      "id": "bf92246fbabbd9941338565c5720525f0b25a25845d4a2dbb56730fe51282aaf",
-      "sha256": "bf92246fbabbd9941338565c5720525f0b25a25845d4a2dbb56730fe51282aaf",
-      "title": "AI Risks Hit Home as Australia’s Economy Loses Steam - Selfwealth",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1jeXZfT0FuM29PTUZZeTlKYzdFSU9UV3E3VlJSU3N3N25pZTVhSjJEZW1SenZRdC1teHhFMWhzN2lrbFJXNUNYUlM5b09BV2VpOUpFVWFtWTltSjRrRzhXSURwRVhkZHdycVEtc3N4SmxOVDNkeE8weTNzMnlwUQ?oc=5",
-      "source": "Prensa AU",
-      "source_id": "au-press",
+      "id": "17178165daf8583859485edee694cb174f701dc5e7ac9a0e704a89924efdb4ba",
+      "sha256": "17178165daf8583859485edee694cb174f701dc5e7ac9a0e704a89924efdb4ba",
+      "title": "Convert 10 CHF (Swiss Franc) to F (SynFutures) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBTT1NoZ2JBUjdTWmxvdFRVRmhwX3F5WVNnczIyLWVrQW9iWkRfekFMSUZqcUViYUdnLVFEQUpqTkplX3Bta2daTkRkWHR3d2xMNHJ6d0NqeVg?oc=5",
+      "source": "Prensa CH",
+      "source_id": "ch-press",
       "source_type": "agencia",
       "published_at": "2026-12-16T00:00:00.000Z",
       "currencies": [
-        "AUD"
+        "CHF"
       ],
       "divisas": [
-        "AUD"
+        "CHF"
       ],
       "category": "BC",
       "categories": [
@@ -53535,59 +53627,6 @@
       "z": null
     },
     {
-      "id": "a7dce3bbe85ebe8ffa7b226773a5c475a6c46075d2151a3289d40d2edf018444",
-      "sha256": "a7dce3bbe85ebe8ffa7b226773a5c475a6c46075d2151a3289d40d2edf018444",
-      "title": "IMF staff report: cuts Argentina 2026 GDP forecast to 1.0% from 2.1% in October WEO",
-      "url": "https://t.me/FinancialJuice/153757",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-15T23:48:51.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "Inflacion_Empleo",
-      "categories": [
-        "Inflacion_Empleo"
-      ],
-      "legacy_category": "dato_macro",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "6faea6dc4aa208d44056ebc3aec46978167a812f3d87e016f1c7f561025ed1c6",
-      "sha256": "6faea6dc4aa208d44056ebc3aec46978167a812f3d87e016f1c7f561025ed1c6",
-      "title": "IMF staff report: Argentina's cash primary surplus projected at 1.4% of GDP in 2026, stable in 2027",
-      "url": "https://t.me/FinancialJuice/153756",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-15T23:45:02.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "Inflacion_Empleo",
-      "categories": [
-        "Inflacion_Empleo",
-        "Fiscal"
-      ],
-      "legacy_category": "dato_macro",
-      "ficha_v6": "A12 / B10 / C3",
-      "mmt_lens": "FLUJO_FISCAL_NFA",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "2a96cd52eae8bebc3b7f63a39cbf5b1eef25a7a73bdc88a689cb0649523a9944",
       "sha256": "2a96cd52eae8bebc3b7f63a39cbf5b1eef25a7a73bdc88a689cb0649523a9944",
       "title": "Strategy has cut its bitcoin floor but the bitcoin price has fallen faster",
@@ -53605,58 +53644,6 @@
       "legacy_category": "otro",
       "ficha_v6": "A1 / B2",
       "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "88f821da48fad89591c488fb4b4031d2123e61196bf8f1934ed3c14964260a98",
-      "sha256": "88f821da48fad89591c488fb4b4031d2123e61196bf8f1934ed3c14964260a98",
-      "title": "IMF staff report: projects Argentina's end-2027 inflation at 20% versus previous 12.5% estimate",
-      "url": "https://t.me/FinancialJuice/153755",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-15T23:43:25.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "Inflacion_Empleo",
-      "categories": [
-        "Inflacion_Empleo"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "C2",
-      "mmt_lens": "INFLATION_PRINT",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": "12.5%",
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "9da3315fb086c36a9fcfa852d72160083121add167e7041cbe47a280cf8dd922",
-      "sha256": "9da3315fb086c36a9fcfa852d72160083121add167e7041cbe47a280cf8dd922",
-      "title": "IMF staff report: Argentina missed end-June primary surplus goal by 574 billion pesos",
-      "url": "https://t.me/FinancialJuice/153754",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-15T23:42:41.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "Fiscal",
-      "categories": [
-        "Fiscal"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "A12 / B10 / C3",
-      "mmt_lens": "FLUJO_FISCAL_NFA",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 1,
       "actual": null,
@@ -53699,114 +53686,6 @@
       "z": null
     },
     {
-      "id": "6e80edc54ed2cea0436aa216864248e387efe4c308652e90fcec6adb13a6734b",
-      "sha256": "6e80edc54ed2cea0436aa216864248e387efe4c308652e90fcec6adb13a6734b",
-      "title": "IMF staff report: Argentina's 2027 financing baseline includes $5 billion in local-law foreign currency bonds, $1.2 billion in loans supported by official creditors",
-      "url": "https://t.me/FinancialJuice/153753",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-15T23:39:38.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "295cd3dfa396f1f50141ddbcbba47af145cc16065acc23a45dc58f86ad2ba027",
-      "sha256": "295cd3dfa396f1f50141ddbcbba47af145cc16065acc23a45dc58f86ad2ba027",
-      "title": "IMF staff report: argentina financing baseline excludes foreign-law bond sales in 2027, $10 billion in 2028",
-      "url": "https://t.me/FinancialJuice/153752",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-15T23:38:52.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "84c0b88b62b5145add58be699c475c6f6ed92632f36ced53bcab0bce611f9c1c",
-      "sha256": "84c0b88b62b5145add58be699c475c6f6ed92632f36ced53bcab0bce611f9c1c",
-      "title": "Japan PM Takaichi: told China's Xi Japan ready to assist in earthquake relief efforts",
-      "url": "https://t.me/FinancialJuice/153751",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-15T23:37:10.000Z",
-      "currencies": [
-        "JPY"
-      ],
-      "divisas": [
-        "JPY"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "e74c3bd7a341bb93dc204d34f0b9011eb884c30ef3742d2a17bce58cac4b60c3",
-      "sha256": "e74c3bd7a341bb93dc204d34f0b9011eb884c30ef3742d2a17bce58cac4b60c3",
-      "title": "IMF: Argentina implements further changes to draw new investment flows",
-      "url": "https://t.me/FinancialJuice/153750",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-15T23:35:21.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "4c552d9fbd9f9ea55170808c3e170543a80e44ea85d5c1ff1dd5961078fdfe5e",
       "sha256": "4c552d9fbd9f9ea55170808c3e170543a80e44ea85d5c1ff1dd5961078fdfe5e",
       "title": "READOUT: Secretary Bessent’s Meeting with Argentina Minister of Economy Luis Caputo - U.S. Department of the Treasury (.gov)",
@@ -53830,64 +53709,6 @@
       "mmt_lens": "FLUJO_FISCAL_NFA",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "acb5f109c6f4cc84e197bd58641050a098e9df3642db5fe1f4234ea4cbb6f430",
-      "sha256": "acb5f109c6f4cc84e197bd58641050a098e9df3642db5fe1f4234ea4cbb6f430",
-      "title": "IMF on Argentina: alterations to fx regime since second review have been limited",
-      "url": "https://t.me/FinancialJuice/153749",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-15T23:34:32.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "c4c158f1aa8110a1083462799c1d53b94ca9908a7e335d250296cdf29845e3cf",
-      "sha256": "c4c158f1aa8110a1083462799c1d53b94ca9908a7e335d250296cdf29845e3cf",
-      "title": "Japan PM Takaichi: requested Trump’s aid to free Japanese journalist held by Russia",
-      "url": "https://t.me/FinancialJuice/153748",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-15T23:34:08.000Z",
-      "currencies": [
-        "USD",
-        "JPY"
-      ],
-      "divisas": [
-        "USD",
-        "JPY"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
       "actual": null,
       "forecast": null,
       "previous": null,
@@ -53928,58 +53749,6 @@
       "z": null
     },
     {
-      "id": "83227f564310372d07a001b5b614aa33bbdefe292b5712a8c33a69b08c244442",
-      "sha256": "83227f564310372d07a001b5b614aa33bbdefe292b5712a8c33a69b08c244442",
-      "title": "IMF on Argentina: also approved waiver for missing end-June 2026 performance target",
-      "url": "https://t.me/FinancialJuice/153747",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-15T23:33:10.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "3771c2a5b6a2456afba232c78c272c34c4e2be0900db0dd081b853cf4a439279",
-      "sha256": "3771c2a5b6a2456afba232c78c272c34c4e2be0900db0dd081b853cf4a439279",
-      "title": "IMF: structural and institutional reform agenda in Argentina has intensified with approval of enhanced central bank charter",
-      "url": "https://t.me/FinancialJuice/153746",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-15T23:33:03.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "64f8a921b7e91327814e836b47845da3a6b0802917202cc704fabbdd3c25288f",
       "sha256": "64f8a921b7e91327814e836b47845da3a6b0802917202cc704fabbdd3c25288f",
       "title": "Australia Central Bank Sells Nearly Half Its Gold Reserves - www.suaralandak.co.id",
@@ -54004,90 +53773,6 @@
       "legacy_category": "otro",
       "ficha_v6": "A1 / B2",
       "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "d0d0eea6e050a2558172a612a9d94b05145a40933d838ed7484d2a7397134203",
-      "sha256": "d0d0eea6e050a2558172a612a9d94b05145a40933d838ed7484d2a7397134203",
-      "title": "IMF on Argentina: board decision allows immediate payout of about $900 million",
-      "url": "https://t.me/FinancialJuice/153745",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-15T23:32:41.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "3192c77af799e57abda1083e524cd9d89b872a0a89329acaa0fd44610c477543",
-      "sha256": "3192c77af799e57abda1083e524cd9d89b872a0a89329acaa0fd44610c477543",
-      "title": "IMF: board finishes third evaluation of extended arrangement under extended fund facility with Argentina",
-      "url": "https://t.me/FinancialJuice/153744",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-15T23:32:10.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "5536f00abbb56d5bfdd09861eb131c7b4c9612a91811c66ea0dd814abeb385f7",
-      "sha256": "5536f00abbb56d5bfdd09861eb131c7b4c9612a91811c66ea0dd814abeb385f7",
-      "title": "Japan PM Takaichi tells Trump Japan to reveal new national security strategy soon",
-      "url": "https://t.me/FinancialJuice/153743",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-15T23:30:56.000Z",
-      "currencies": [
-        "USD",
-        "JPY"
-      ],
-      "divisas": [
-        "USD",
-        "JPY"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 1,
       "actual": null,
@@ -58401,10 +58086,10 @@
       "z": null
     },
     {
-      "id": "904dead88b0f364c7b47882d64387f2b9cc711b20aa20236bd34912df01af4ca",
-      "sha256": "904dead88b0f364c7b47882d64387f2b9cc711b20aa20236bd34912df01af4ca",
+      "id": "d5f7d5f5b6a097ab73f9678f4ae17e0c03dd9e2ac9e7781375c12bd1a8c92551",
+      "sha256": "d5f7d5f5b6a097ab73f9678f4ae17e0c03dd9e2ac9e7781375c12bd1a8c92551",
       "title": "Interview with James Glenday, News Breakfast, ABC - Treasury.gov.au",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNekNnMDFtRi1Ib2JJYnhMTUpOdjlHN1BQRjNZakFNc3FlN0hKRjVYa1owRFd0Vm9uMzBjSVh3VDhSbko2dDFoSWE0WkRVRkkzSi0zM0l3aDBMUmJ0VXVkWnN4cGE0MmxvOWtHakw2MHJfYm1KdGNkQnZGanljOE56Mks3MW9Zc2RrNF85czhNUE1xZHBEZWZRd0wxbktSZXBiNEpWRDVqMGtMUWd0c0s2MVpaVmxGbmEtbmRB?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSTF2VHJPNG9ZTm1ZeXU2WUFXQndzeWxrZ0Fjam5DdFBRcVRnVnhVWDJJbVd2UnE5b0RfdnA4ZjFsSUh4TExheXBiRzlVUW1YYk9OcVAxRWdrbEZXaFRYb1VlRTVCdE1mYUowV3VmN2VINWpwckNmcWJCRGcxUTlXTUR1N3VBbnN0N0NVYmNibWNYZ29yMEhNUFNMUk5ONjlmNUREeTN4Slk3ekxFQ2haejAwSTdBNVNKRWc?oc=5",
       "source": "ABS / Australian Treasury",
       "source_id": "au-abs-treasury",
       "source_type": "oficial",
@@ -58664,6 +58349,68 @@
       "mmt_lens": "FLUJO_FISCAL_NFA",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "5aedbb1b3e75479fa3238357ab552acb08722ca6959420c6e67d9fbbba4243ff",
+      "sha256": "5aedbb1b3e75479fa3238357ab552acb08722ca6959420c6e67d9fbbba4243ff",
+      "title": "2026-12-10 - Issued SNB Bills (CH1478193332, Issuance, 28d)",
+      "url": "https://www.snb.ch/en/publications/financial-markets/snb_bills_res",
+      "source": "SNB",
+      "source_id": "snb-bills",
+      "source_type": "oficial",
+      "published_at": "2026-12-10T17:00:00.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Fiscal"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A12 / B10 / C3",
+      "mmt_lens": "FLUJO_FISCAL_NFA",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "79e22079ce0ceafb70b2eb1ff624482d3565cccd04b3b64226111f0fef94727c",
+      "sha256": "79e22079ce0ceafb70b2eb1ff624482d3565cccd04b3b64226111f0fef94727c",
+      "title": "2026-12-10 - Issued SNB Bills (CH1478193340, Issuance, 84d)",
+      "url": "https://www.snb.ch/en/publications/financial-markets/snb_bills_res",
+      "source": "SNB",
+      "source_id": "snb-bills",
+      "source_type": "oficial",
+      "published_at": "2026-12-10T17:00:00.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Fiscal"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A12 / B10 / C3",
+      "mmt_lens": "FLUJO_FISCAL_NFA",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
       "actual": null,
       "forecast": null,
       "previous": null,
@@ -64765,6 +64512,68 @@
       "z": null
     },
     {
+      "id": "dda57043ae443cce4f3692b6aa25113a57f6fd2dff08b1c8b90b630a948827e0",
+      "sha256": "dda57043ae443cce4f3692b6aa25113a57f6fd2dff08b1c8b90b630a948827e0",
+      "title": "2026-12-03 - Issued SNB Bills (CH1478193316, Issuance, 28d)",
+      "url": "https://www.snb.ch/en/publications/financial-markets/snb_bills_res",
+      "source": "SNB",
+      "source_id": "snb-bills",
+      "source_type": "oficial",
+      "published_at": "2026-12-03T17:00:00.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Fiscal"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A12 / B10 / C3",
+      "mmt_lens": "FLUJO_FISCAL_NFA",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "266a064f7b2a8f7444fcfa5dd904d8d2aa5535ec67142a4a8938d9f32dbfa3b4",
+      "sha256": "266a064f7b2a8f7444fcfa5dd904d8d2aa5535ec67142a4a8938d9f32dbfa3b4",
+      "title": "2026-12-03 - Issued SNB Bills (CH1478193324, Issuance, 336d)",
+      "url": "https://www.snb.ch/en/publications/financial-markets/snb_bills_res",
+      "source": "SNB",
+      "source_id": "snb-bills",
+      "source_type": "oficial",
+      "published_at": "2026-12-03T17:00:00.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Fiscal"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A12 / B10 / C3",
+      "mmt_lens": "FLUJO_FISCAL_NFA",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "70c1afdab0e5145f1c9c211d06240913ab5d5b26e0a9c9b4da0d800b031ba561",
       "sha256": "70c1afdab0e5145f1c9c211d06240913ab5d5b26e0a9c9b4da0d800b031ba561",
       "title": "Auction Result of 10-Year JGBs on December 3, 2026 (For JGB Market Special Participants) : Ministry of Finance - 財務省",
@@ -70752,6 +70561,68 @@
       "z": null
     },
     {
+      "id": "f48014529a066f3a0518ff6954b6155808e4516de6d9771b2532bf78563dc53c",
+      "sha256": "f48014529a066f3a0518ff6954b6155808e4516de6d9771b2532bf78563dc53c",
+      "title": "2026-11-26 - Issued SNB Bills (CH1478193290, Issuance, 28d)",
+      "url": "https://www.snb.ch/en/publications/financial-markets/snb_bills_res",
+      "source": "SNB",
+      "source_id": "snb-bills",
+      "source_type": "oficial",
+      "published_at": "2026-11-26T17:00:00.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Fiscal"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A12 / B10 / C3",
+      "mmt_lens": "FLUJO_FISCAL_NFA",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "6a3b736826583459b4ec0a7da1018aaa816dd37062e0edd6b7d6ef0e6df6df34",
+      "sha256": "6a3b736826583459b4ec0a7da1018aaa816dd37062e0edd6b7d6ef0e6df6df34",
+      "title": "2026-11-26 - Issued SNB Bills (CH1478193308, Issuance, 84d)",
+      "url": "https://www.snb.ch/en/publications/financial-markets/snb_bills_res",
+      "source": "SNB",
+      "source_id": "snb-bills",
+      "source_type": "oficial",
+      "published_at": "2026-11-26T17:00:00.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Fiscal"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A12 / B10 / C3",
+      "mmt_lens": "FLUJO_FISCAL_NFA",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "75d0181e5dc1a34d68d8f034f00ac7eba3626381c90e33ea59b8345bb5c5054b",
       "sha256": "75d0181e5dc1a34d68d8f034f00ac7eba3626381c90e33ea59b8345bb5c5054b",
       "title": "Number of deaths by year and place of death, Pembrokeshire, deaths occurring between 2010 and 2025 - Office for National Statistics",
@@ -76728,6 +76599,68 @@
       "legacy_category": "geopolitica",
       "ficha_v6": "EA-1",
       "mmt_lens": "COST_PUSH_STAG_TRAP",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "8704e34e70687d3485bac1c5ecd6fe5aae9ce1491d726158ebef8b02508ae2e1",
+      "sha256": "8704e34e70687d3485bac1c5ecd6fe5aae9ce1491d726158ebef8b02508ae2e1",
+      "title": "2026-11-19 - Issued SNB Bills (CH1478193274, Issuance, 28d)",
+      "url": "https://www.snb.ch/en/publications/financial-markets/snb_bills_res",
+      "source": "SNB",
+      "source_id": "snb-bills",
+      "source_type": "oficial",
+      "published_at": "2026-11-19T17:00:00.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Fiscal"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A12 / B10 / C3",
+      "mmt_lens": "FLUJO_FISCAL_NFA",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "22ea9f706b394f8f8801ba8a2e33770b6e5cc62d32224b02f14a839fb08caca5",
+      "sha256": "22ea9f706b394f8f8801ba8a2e33770b6e5cc62d32224b02f14a839fb08caca5",
+      "title": "2026-11-19 - Issued SNB Bills (CH1478193282, Issuance, 168d)",
+      "url": "https://www.snb.ch/en/publications/financial-markets/snb_bills_res",
+      "source": "SNB",
+      "source_id": "snb-bills",
+      "source_type": "oficial",
+      "published_at": "2026-11-19T17:00:00.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Fiscal"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A12 / B10 / C3",
+      "mmt_lens": "FLUJO_FISCAL_NFA",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 3,
       "actual": null,
@@ -84021,6 +83954,68 @@
       "z": null
     },
     {
+      "id": "b4d3ffd2565c8c6c150808803809e798ffbbf15b0e2dcc77866cc38762eb7092",
+      "sha256": "b4d3ffd2565c8c6c150808803809e798ffbbf15b0e2dcc77866cc38762eb7092",
+      "title": "2026-11-12 - Issued SNB Bills (CH1478193258, Issuance, 28d)",
+      "url": "https://www.snb.ch/en/publications/financial-markets/snb_bills_res",
+      "source": "SNB",
+      "source_id": "snb-bills",
+      "source_type": "oficial",
+      "published_at": "2026-11-12T17:00:00.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Fiscal"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A12 / B10 / C3",
+      "mmt_lens": "FLUJO_FISCAL_NFA",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "3eb803ea5076cbfe3e1d35a5291b31f6c4d3ccb56afd428037c0ca4d7bff6f73",
+      "sha256": "3eb803ea5076cbfe3e1d35a5291b31f6c4d3ccb56afd428037c0ca4d7bff6f73",
+      "title": "2026-11-12 - Issued SNB Bills (CH1478193266, Issuance, 84d)",
+      "url": "https://www.snb.ch/en/publications/financial-markets/snb_bills_res",
+      "source": "SNB",
+      "source_id": "snb-bills",
+      "source_type": "oficial",
+      "published_at": "2026-11-12T17:00:00.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Fiscal"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A12 / B10 / C3",
+      "mmt_lens": "FLUJO_FISCAL_NFA",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "30bccc72dd70a0ff111df39ba00a81d7448062a4a9acf8cd60d6ef29dbd9decc",
       "sha256": "30bccc72dd70a0ff111df39ba00a81d7448062a4a9acf8cd60d6ef29dbd9decc",
       "title": "Federal Reserve Board issues enforcement action with former employee of United Community Bank",
@@ -89983,6 +89978,68 @@
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "016c01e9760fe51a6538e06274dca71d8bca8e7f8471d0edbacd6045d70b2fe6",
+      "sha256": "016c01e9760fe51a6538e06274dca71d8bca8e7f8471d0edbacd6045d70b2fe6",
+      "title": "2026-11-05 - Issued SNB Bills (CH1478193233, Issuance, 28d)",
+      "url": "https://www.snb.ch/en/publications/financial-markets/snb_bills_res",
+      "source": "SNB",
+      "source_id": "snb-bills",
+      "source_type": "oficial",
+      "published_at": "2026-11-05T17:00:00.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Fiscal"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A12 / B10 / C3",
+      "mmt_lens": "FLUJO_FISCAL_NFA",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "47238a6d809d6902755951d8673e34d130e2bcf41b6d261618e7854d7cde8a58",
+      "sha256": "47238a6d809d6902755951d8673e34d130e2bcf41b6d261618e7854d7cde8a58",
+      "title": "2026-11-05 - Issued SNB Bills (CH1478193241, Issuance, 336d)",
+      "url": "https://www.snb.ch/en/publications/financial-markets/snb_bills_res",
+      "source": "SNB",
+      "source_id": "snb-bills",
+      "source_type": "oficial",
+      "published_at": "2026-11-05T17:00:00.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Fiscal"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A12 / B10 / C3",
+      "mmt_lens": "FLUJO_FISCAL_NFA",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
       "actual": null,
       "forecast": null,
       "previous": null,
