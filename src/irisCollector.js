@@ -274,6 +274,7 @@ export async function pullSingleSourceFast(source, nowMs = Date.now(), timeoutMs
     }, 0);
     const primaryStale = latestPrimaryMs > 0 && (nowMs - latestPrimaryMs > 45 * 86400_000);
 
+    let fallbackFailure = null;
     if ((raw.length === 0 || primaryStale) && source.fallbackUrl) {
       try {
         const fb = await fetchFeedWithTimeout(source.fallbackUrl, timeoutMs);
@@ -285,8 +286,9 @@ export async function pullSingleSourceFast(source, nowMs = Date.now(), timeoutMs
           finalUrl = fb.finalUrl;
           baseHealth.last_http_status = fb.httpStatus;
         }
-      } catch {
-        // Ignore fallback failure if primary had items
+      } catch (fallbackErr) {
+        fallbackFailure = String(fallbackErr?.message || fallbackErr).replace(/\s+/g, ' ').trim();
+        console.error(`[${source.id}] fallback error (${source.fallbackUrl}): ${fallbackFailure}`);
       }
     }
 
@@ -301,7 +303,8 @@ export async function pullSingleSourceFast(source, nowMs = Date.now(), timeoutMs
     if (enriched.length === 0) {
       baseHealth.status = 'empty_feed';
       baseHealth.ok = false;
-      baseHealth.last_error = `HTTP ${baseHealth.last_http_status} con 0 titulares extraídos`;
+      const httpMsg = `HTTP ${baseHealth.last_http_status} con 0 titulares extraídos`;
+      baseHealth.last_error = fallbackFailure ? `${httpMsg}: ${fallbackFailure}`.slice(0, 180) : httpMsg;
       return { health: sourceHealth(baseHealth, nowMs), items: [] };
     }
 

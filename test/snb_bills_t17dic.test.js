@@ -6,11 +6,47 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { parseIssuedSnbBillsText } from '../src/snbBills.js';
+import { pullSingleSourceFast } from '../src/irisCollector.js';
 
 test('irisCollector importa el respaldo oficial de SNB Bills', () => {
   const src = readFileSync(new URL('../src/irisCollector.js', import.meta.url), 'utf8');
   assert.match(src, /import \{[^}]*\bisSnbBillsFallback\b[^}]*\} from '\.\/snbBills\.js'/);
   assert.match(src, /import \{[^}]*\bparseIssuedSnbBillsPdf\b[^}]*\} from '\.\/snbBills\.js'/);
+});
+
+test('un fallo del respaldo se registra y queda en last_error', async () => {
+  const src = readFileSync(new URL('../src/irisCollector.js', import.meta.url), 'utf8');
+  assert.match(src, /console\.error\(`\[\$\{source\.id\}\] fallback error/);
+  const origFetch = globalThis.fetch;
+  const logs = [];
+  const origErr = console.error;
+  console.error = (...args) => { logs.push(args.map((a) => String(a)).join(' ')); };
+  try {
+    globalThis.fetch = async (url) => {
+      const u = String(url);
+      if (u.includes('.pdf')) throw new Error('pdfjs-dist missing');
+      throw new Error('primary down');
+    };
+    const source = {
+      id: 'snb-bills',
+      name: 'SNB · Bills',
+      type: 'oficial',
+      kind: 'rss',
+      url: 'https://www.snb.ch/public/rss/en/snbbbills',
+      fallbackUrl: 'https://www.snb.ch/example/snb_bills_res.n.pdf',
+      fallbackKind: 'snb_bills_results',
+    };
+    const { health, items } = await pullSingleSourceFast(source, Date.now(), 1000);
+    assert.equal(items.length, 0);
+    assert.equal(health.ok, false);
+    assert.match(logs.join('\n'), /\[snb-bills\] fallback error/);
+    assert.match(logs.join('\n'), /pdfjs-dist missing/);
+    assert.match(health.last_error, /0 titulares/);
+    assert.match(health.last_error, /pdfjs-dist missing/);
+  } finally {
+    globalThis.fetch = origFetch;
+    console.error = origErr;
+  }
 });
 
 test('filas con día o mes sin cero inicial se leen y se normalizan a ISO', () => {

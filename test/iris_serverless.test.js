@@ -122,8 +122,16 @@ test('Candado Anti-Cobro Netlify ([skip netlify]) presente en workflow y netlify
   assert.match(ignoreCmd, /'public\/\*\*'/);
   assert.match(ignoreCmd, /':!public\/data\/\*\*'/);
   assert.match(ignoreCmd, /'netlify\/\*\*'/);
+  assert.match(ignoreCmd, /'src\/\*\*'/);
+  assert.match(ignoreCmd, /'scripts\/\*\*'/);
+  assert.match(ignoreCmd, /package\.json/);
   assert.match(ignoreCmd, /netlify\.toml/);
   assert.match(ignoreCmd, /SPEC\.md/);
+  const installAt = wf.search(/npm install --omit=dev/);
+  const syncAt = wf.indexOf('name: Sync loop');
+  assert.ok(installAt > 0 && syncAt > installAt, 'npm install --omit=dev corre antes del Sync loop');
+  assert.match(wf, /package-lock\.json/);
+  assert.match(wf, /npm ci --omit=dev/);
 
   const tmp = mkdtempSync(join(tmpdir(), 't395u-ignore-'));
   const gitEnv = {
@@ -166,6 +174,27 @@ test('Candado Anti-Cobro Netlify ([skip netlify]) presente en workflow y netlify
     const codeSha = git('rev-parse', 'HEAD').trim();
     const codeRun = runIgnore(base, codeSha);
     assert.equal(codeRun.status, 1, 'commit de código debe publicar (exit 1)');
+
+    const expectPublish = (label, mutate) => {
+      git('checkout', '-q', '-B', 'probe', base);
+      mutate();
+      git('add', '-A');
+      git('commit', '-qm', label);
+      const sha = git('rev-parse', 'HEAD').trim();
+      const run = runIgnore(base, sha);
+      assert.equal(run.status, 1, `${label} debe publicar (exit 1)`);
+    };
+    expectPublish('src', () => {
+      mkdirSync(join(tmp, 'src'), { recursive: true });
+      writeFileSync(join(tmp, 'src/irisCollector.js'), 'v2\n');
+    });
+    expectPublish('package.json', () => {
+      writeFileSync(join(tmp, 'package.json'), '{"dependencies":{}}\n');
+    });
+    expectPublish('scripts', () => {
+      mkdirSync(join(tmp, 'scripts'), { recursive: true });
+      writeFileSync(join(tmp, 'scripts/sync_loop.sh'), 'echo v2\n');
+    });
   } finally {
     rmSync(tmp, { recursive: true, force: true });
   }
