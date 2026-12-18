@@ -3,14 +3,14 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-18T06:56:11.858Z",
+  "generated_at": "2026-12-18T07:01:18.369Z",
   "health": {
-    "sources_active": 34,
-    "sources_live": 34,
+    "sources_active": 32,
+    "sources_live": 32,
     "sources_cached": 0,
     "sources_total": 35,
-    "sources_empty": 1,
-    "sources_error": 0,
+    "sources_empty": 2,
+    "sources_error": 1,
     "agenda_events_count": 121,
     "status": "DEGRADED"
   },
@@ -18,57 +18,57 @@
     "USD": {
       "count_72h": 649,
       "count_official_45d": 704,
-      "last_item_at": "2026-12-18T05:45:05.000Z",
-      "hours_since_last": 1.2,
-      "hours_since_last_business": 1.2,
+      "last_item_at": "2026-12-18T06:58:16.000Z",
+      "hours_since_last": 0,
+      "hours_since_last_business": 0,
       "silence": false
     },
     "EUR": {
-      "count_72h": 162,
+      "count_72h": 163,
       "count_official_45d": 320,
-      "last_item_at": "2026-12-18T06:00:02.000Z",
-      "hours_since_last": 0.9,
-      "hours_since_last_business": 0.9,
+      "last_item_at": "2026-12-18T07:00:54.000Z",
+      "hours_since_last": 0,
+      "hours_since_last_business": 0,
       "silence": false
     },
     "GBP": {
-      "count_72h": 158,
+      "count_72h": 155,
       "count_official_45d": 295,
-      "last_item_at": "2026-12-18T06:30:02.000Z",
-      "hours_since_last": 0.4,
-      "hours_since_last_business": 0.4,
+      "last_item_at": "2026-12-18T07:00:44.000Z",
+      "hours_since_last": 0,
+      "hours_since_last_business": 0,
       "silence": false
     },
     "JPY": {
       "count_72h": 149,
       "count_official_45d": 130,
       "last_item_at": "2026-12-18T06:55:44.000Z",
-      "hours_since_last": 0,
-      "hours_since_last_business": 0,
+      "hours_since_last": 0.1,
+      "hours_since_last_business": 0.1,
       "silence": false
     },
     "CHF": {
-      "count_72h": 199,
+      "count_72h": 200,
       "count_official_45d": 25,
-      "last_item_at": "2026-12-18T05:37:54.000Z",
-      "hours_since_last": 1.3,
-      "hours_since_last_business": 1.3,
+      "last_item_at": "2026-12-18T06:58:16.000Z",
+      "hours_since_last": 0,
+      "hours_since_last_business": 0,
       "silence": false
     },
     "CAD": {
       "count_72h": 76,
       "count_official_45d": 13,
       "last_item_at": "2026-12-18T02:32:31.000Z",
-      "hours_since_last": 4.4,
-      "hours_since_last_business": 4.4,
+      "hours_since_last": 4.5,
+      "hours_since_last_business": 4.5,
       "silence": false
     },
     "AUD": {
-      "count_72h": 213,
+      "count_72h": 212,
       "count_official_45d": 186,
       "last_item_at": "2026-12-18T05:33:00.000Z",
-      "hours_since_last": 1.4,
-      "hours_since_last_business": 1.4,
+      "hours_since_last": 1.5,
+      "hours_since_last_business": 1.5,
       "silence": false
     },
     "NZD": {
@@ -80,11 +80,11 @@
       "silence": false
     },
     "XAU": {
-      "count_72h": 94,
+      "count_72h": 93,
       "count_official_45d": 6,
       "last_item_at": "2026-12-17T22:31:03.000Z",
-      "hours_since_last": 8.4,
-      "hours_since_last_business": 8.4
+      "hours_since_last": 8.5,
+      "hours_since_last_business": 8.5
     }
   },
   "risk_map": [
@@ -870,51 +870,6 @@
   ],
   "agenda_window": [
     {
-      "id": "7fe5b2028bb91990",
-      "currency": "GBP",
-      "title": "CPI y/y",
-      "event_at": "2026-12-16T07:00:00.000Z",
-      "impact": "High",
-      "actual": "3.6%",
-      "forecast": "3.7%",
-      "previous": "3.6%",
-      "hours_from_now": -47.9,
-      "window_status": null,
-      "lock_class": "TIER1_DATO",
-      "lock_level": "NINGUNO",
-      "retirar_limitadas": false
-    },
-    {
-      "id": "3ec908877ea2e3c1",
-      "currency": "GBP",
-      "title": "Core CPI y/y",
-      "event_at": "2026-12-16T07:00:00.000Z",
-      "impact": "Low",
-      "actual": "2.8%",
-      "forecast": "2.9%",
-      "previous": "2.8%",
-      "hours_from_now": -47.9,
-      "window_status": null,
-      "lock_class": null,
-      "lock_level": "NINGUNO",
-      "retirar_limitadas": false
-    },
-    {
-      "id": "abd809eca5b643e4",
-      "currency": "GBP",
-      "title": "PPI Input m/m",
-      "event_at": "2026-12-16T07:00:00.000Z",
-      "impact": "Low",
-      "actual": "0.1%",
-      "forecast": "-0.5%",
-      "previous": "2.2%",
-      "hours_from_now": -47.9,
-      "window_status": null,
-      "lock_class": null,
-      "lock_level": "NINGUNO",
-      "retirar_limitadas": false
-    },
-    {
       "id": "01e8b0539a4b1568",
       "currency": "EUR",
       "title": "French Flash Manufacturing PMI",
@@ -923,7 +878,7 @@
       "actual": "48.7",
       "forecast": "47.9",
       "previous": "47.9",
-      "hours_from_now": -46.7,
+      "hours_from_now": -46.8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -938,7 +893,7 @@
       "actual": "45.9",
       "forecast": "48.1",
       "previous": "46.6",
-      "hours_from_now": -46.7,
+      "hours_from_now": -46.8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -953,7 +908,7 @@
       "actual": "52.1",
       "forecast": "54.8",
       "previous": "55.0",
-      "hours_from_now": -46.4,
+      "hours_from_now": -46.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -968,7 +923,7 @@
       "actual": "52.3",
       "forecast": "54.6",
       "previous": "54.0",
-      "hours_from_now": -46.4,
+      "hours_from_now": -46.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -983,7 +938,7 @@
       "actual": "52.1",
       "forecast": "52.9",
       "previous": "52.9",
-      "hours_from_now": -45.9,
+      "hours_from_now": -46,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -998,7 +953,7 @@
       "actual": "50.9",
       "forecast": "51.6",
       "previous": "51.2",
-      "hours_from_now": -45.9,
+      "hours_from_now": -46,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1013,7 +968,7 @@
       "actual": "51.5",
       "forecast": "52.9",
       "previous": "52.7",
-      "hours_from_now": -45.4,
+      "hours_from_now": -45.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1028,7 +983,7 @@
       "actual": "50.5",
       "forecast": "53.0",
       "previous": "52.0",
-      "hours_from_now": -45.4,
+      "hours_from_now": -45.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1043,7 +998,7 @@
       "actual": "0.913B",
       "forecast": "2.87B",
       "previous": "2.08B",
-      "hours_from_now": -44.9,
+      "hours_from_now": -45,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1058,7 +1013,7 @@
       "actual": "-18.3B",
       "forecast": "-5.2B",
       "previous": "-8.7B",
-      "hours_from_now": -44.9,
+      "hours_from_now": -45,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1073,7 +1028,7 @@
       "actual": "0%",
       "forecast": "-0.1%",
       "previous": "0.6%",
-      "hours_from_now": -41.4,
+      "hours_from_now": -41.5,
       "window_status": null,
       "lock_class": "TIER1_DATO",
       "lock_level": "NINGUNO",
@@ -1088,7 +1043,7 @@
       "actual": "0%",
       "forecast": "0.0%",
       "previous": "0.2%",
-      "hours_from_now": -41.4,
+      "hours_from_now": -41.5,
       "window_status": null,
       "lock_class": "TIER1_DATO",
       "lock_level": "NINGUNO",
@@ -1103,7 +1058,7 @@
       "actual": "76.7%",
       "forecast": "76.7%",
       "previous": "76.4%",
-      "hours_from_now": -40.7,
+      "hours_from_now": -40.8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1118,7 +1073,7 @@
       "actual": "-0.1%",
       "forecast": "0.1%",
       "previous": "-0.4%",
-      "hours_from_now": -40.7,
+      "hours_from_now": -40.8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1133,7 +1088,7 @@
       "actual": "52.2",
       "forecast": "54.0",
       "previous": "54.5",
-      "hours_from_now": -40.2,
+      "hours_from_now": -40.3,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1148,7 +1103,7 @@
       "actual": "51.7",
       "forecast": "54.5",
       "previous": "54.7",
-      "hours_from_now": -40.2,
+      "hours_from_now": -40.3,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1163,7 +1118,7 @@
       "actual": "0.7%",
       "forecast": "0.7%",
       "previous": "0.5%",
-      "hours_from_now": -39.9,
+      "hours_from_now": -40,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1178,7 +1133,7 @@
       "actual": "24",
       "forecast": "25",
       "previous": "25",
-      "hours_from_now": -39.9,
+      "hours_from_now": -40,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1193,7 +1148,7 @@
       "actual": "0.3%",
       "forecast": "0.5%",
       "previous": "0.2%",
-      "hours_from_now": -33.2,
+      "hours_from_now": -33.3,
       "window_status": null,
       "lock_class": "TIER1_DATO",
       "lock_level": "NINGUNO",
@@ -1208,7 +1163,7 @@
       "actual": "-41.8K",
       "forecast": "21.5K",
       "previous": "-43.5K",
-      "hours_from_now": -30.4,
+      "hours_from_now": -30.5,
       "window_status": null,
       "lock_class": "TIER1_DATO",
       "lock_level": "NINGUNO",
@@ -1223,7 +1178,7 @@
       "actual": "4.8%",
       "forecast": "4.9%",
       "previous": "4.9%",
-      "hours_from_now": -30.4,
+      "hours_from_now": -30.5,
       "window_status": null,
       "lock_class": "TIER1_DATO",
       "lock_level": "NINGUNO",
@@ -1238,7 +1193,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -22.9,
+      "hours_from_now": -23,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1253,7 +1208,7 @@
       "actual": "90.7",
       "forecast": "90.9",
       "previous": "90.6",
-      "hours_from_now": -21.9,
+      "hours_from_now": -22,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1268,7 +1223,7 @@
       "actual": "2.4%",
       "forecast": "2.4%",
       "previous": "2.4%",
-      "hours_from_now": -20.9,
+      "hours_from_now": -21,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1283,7 +1238,7 @@
       "actual": "3.7%",
       "forecast": "3.7%",
       "previous": "3.7%",
-      "hours_from_now": -20.9,
+      "hours_from_now": -21,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1298,7 +1253,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -19.7,
+      "hours_from_now": -19.8,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1313,7 +1268,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -18.9,
+      "hours_from_now": -19,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "OTRO_HIGH",
       "lock_level": "NINGUNO",
@@ -1328,7 +1283,7 @@
       "actual": "4%",
       "forecast": "5-0-4",
       "previous": "9-0-0",
-      "hours_from_now": -18.9,
+      "hours_from_now": -19,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DECISION_BC",
       "lock_level": "NINGUNO",
@@ -1343,7 +1298,7 @@
       "actual": null,
       "forecast": "4.25%",
       "previous": "4.00%",
-      "hours_from_now": -18.9,
+      "hours_from_now": -19,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DECISION_BC",
       "lock_level": "NINGUNO",
@@ -1358,7 +1313,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -18.9,
+      "hours_from_now": -19,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1373,7 +1328,7 @@
       "actual": null,
       "forecast": "2.90%",
       "previous": "2.65%",
-      "hours_from_now": -17.7,
+      "hours_from_now": -17.8,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DECISION_BC",
       "lock_level": "NINGUNO",
@@ -1388,7 +1343,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -17.7,
+      "hours_from_now": -17.8,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DECISION_BC",
       "lock_level": "NINGUNO",
@@ -1403,7 +1358,7 @@
       "actual": null,
       "forecast": "15.48B",
       "previous": "19.46B",
-      "hours_from_now": -17.4,
+      "hours_from_now": -17.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1418,7 +1373,7 @@
       "actual": null,
       "forecast": "-0.1%",
       "previous": "0.3%",
-      "hours_from_now": -17.4,
+      "hours_from_now": -17.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1433,7 +1388,7 @@
       "actual": null,
       "forecast": "-2.3%",
       "previous": "-1.0%",
-      "hours_from_now": -17.4,
+      "hours_from_now": -17.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1448,7 +1403,7 @@
       "actual": null,
       "forecast": "12.3",
       "previous": "6.3",
-      "hours_from_now": -17.4,
+      "hours_from_now": -17.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1463,7 +1418,7 @@
       "actual": "1.191M",
       "forecast": "1.31M",
       "previous": "1.30M",
-      "hours_from_now": -17.4,
+      "hours_from_now": -17.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1478,7 +1433,7 @@
       "actual": null,
       "forecast": "1.26M",
       "previous": "1.31M",
-      "hours_from_now": -17.4,
+      "hours_from_now": -17.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1493,7 +1448,7 @@
       "actual": null,
       "forecast": "-0.4%",
       "previous": "1.1%",
-      "hours_from_now": -17.4,
+      "hours_from_now": -17.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1508,7 +1463,7 @@
       "actual": null,
       "forecast": "195K",
       "previous": "193K",
-      "hours_from_now": -17.4,
+      "hours_from_now": -17.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1523,7 +1478,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -17.2,
+      "hours_from_now": -17.3,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DECISION_BC",
       "lock_level": "NINGUNO",
@@ -1538,7 +1493,7 @@
       "actual": "-0.6%",
       "forecast": "0.2%",
       "previous": "-4.7%",
-      "hours_from_now": -15.9,
+      "hours_from_now": -16,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1553,7 +1508,7 @@
       "actual": null,
       "forecast": "-43B",
       "previous": "-23B",
-      "hours_from_now": -15.4,
+      "hours_from_now": -15.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1568,7 +1523,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -11.9,
+      "hours_from_now": -12,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1583,7 +1538,7 @@
       "actual": null,
       "forecast": null,
       "previous": "-0.4%",
-      "hours_from_now": -9.2,
+      "hours_from_now": -9.3,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1598,7 +1553,7 @@
       "actual": "-1,341.0M",
       "forecast": "-1630M",
       "previous": "-2772M",
-      "hours_from_now": -9.2,
+      "hours_from_now": -9.3,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1613,7 +1568,7 @@
       "actual": "2.6%",
       "forecast": "2.6%",
       "previous": "2.2%",
-      "hours_from_now": -7.4,
+      "hours_from_now": -7.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1628,7 +1583,7 @@
       "actual": null,
       "forecast": null,
       "previous": "57.0",
-      "hours_from_now": -6.9,
+      "hours_from_now": -7,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1643,7 +1598,7 @@
       "actual": null,
       "forecast": "-21",
       "previous": "-22",
-      "hours_from_now": -6.9,
+      "hours_from_now": -7,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1688,7 +1643,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -0.4,
+      "hours_from_now": -0.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DECISION_BC",
       "lock_level": "NINGUNO",
@@ -1700,11 +1655,11 @@
       "title": "German GfK Consumer Climate",
       "event_at": "2026-12-18T07:00:00.000Z",
       "impact": "Low",
-      "actual": null,
+      "actual": "-31.2",
       "forecast": "-29.7",
       "previous": "-30.2",
-      "hours_from_now": 0.1,
-      "window_status": null,
+      "hours_from_now": 0,
+      "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
       "retirar_limitadas": false
@@ -1715,11 +1670,11 @@
       "title": "German PPI m/m",
       "event_at": "2026-12-18T07:00:00.000Z",
       "impact": "Low",
-      "actual": null,
+      "actual": "0.4%",
       "forecast": "-0.1%",
       "previous": "1.4%",
-      "hours_from_now": 0.1,
-      "window_status": null,
+      "hours_from_now": 0,
+      "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
       "retirar_limitadas": false
@@ -1730,11 +1685,11 @@
       "title": "Retail Sales m/m",
       "event_at": "2026-12-18T07:00:00.000Z",
       "impact": "Medium",
-      "actual": null,
+      "actual": "0.3%",
       "forecast": "-0.3%",
       "previous": "0.7%",
-      "hours_from_now": 0.1,
-      "window_status": null,
+      "hours_from_now": 0,
+      "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
       "retirar_limitadas": false
@@ -1748,7 +1703,7 @@
       "actual": null,
       "forecast": "10.2B",
       "previous": "12.5B",
-      "hours_from_now": 2.1,
+      "hours_from_now": 2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1763,7 +1718,7 @@
       "actual": null,
       "forecast": "-13",
       "previous": "-12",
-      "hours_from_now": 4.1,
+      "hours_from_now": 4,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1778,7 +1733,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 4.3,
+      "hours_from_now": 4.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1793,7 +1748,7 @@
       "actual": null,
       "forecast": "-1.1%",
       "previous": "1.0%",
-      "hours_from_now": 6.6,
+      "hours_from_now": 6.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1808,7 +1763,7 @@
       "actual": null,
       "forecast": "-1.4%",
       "previous": "0.8%",
-      "hours_from_now": 6.6,
+      "hours_from_now": 6.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1823,7 +1778,7 @@
       "actual": null,
       "forecast": "-328B",
       "previous": "-246B",
-      "hours_from_now": 6.6,
+      "hours_from_now": 6.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1838,7 +1793,7 @@
       "actual": null,
       "forecast": "-14.1",
       "previous": "-14.7",
-      "hours_from_now": 7.1,
+      "hours_from_now": 7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1853,7 +1808,7 @@
       "actual": null,
       "forecast": "55.8",
       "previous": "55.7",
-      "hours_from_now": 8.1,
+      "hours_from_now": 8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1868,7 +1823,7 @@
       "actual": "2.5%",
       "forecast": null,
       "previous": "3.5%",
-      "hours_from_now": 8.1,
+      "hours_from_now": 8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1883,7 +1838,7 @@
       "actual": null,
       "forecast": "-0.1%",
       "previous": "-0.3%",
-      "hours_from_now": 8.1,
+      "hours_from_now": 8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -2498,6 +2453,326 @@
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "e5a8a65a63efbda09f71b10b04e10a10d7a5c77552a5aa3ae74333b4d8931582",
+      "sha256": "e5a8a65a63efbda09f71b10b04e10a10d7a5c77552a5aa3ae74333b4d8931582",
+      "title": "NORWEGIAN UNEMPLOYMENT RATE NSA ACTUAL 2% (FORECAST -, PREVIOUS 2.0%) $MACRO",
+      "url": "https://t.me/FinancialJuice/154586",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-18T07:01:08.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": "2%",
+      "forecast": null,
+      "previous": "2.0%",
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "1206812ec2e3bfc06f9bbb0034320d98a768db30b2c4fd024c16135dc6a86a73",
+      "sha256": "1206812ec2e3bfc06f9bbb0034320d98a768db30b2c4fd024c16135dc6a86a73",
+      "title": "SWEDISH UNEMPLOYMENT RATE ACTUAL 7.9% (FORECAST -, PREVIOUS 7.7%) $MACRO",
+      "url": "https://t.me/FinancialJuice/154585",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-18T07:01:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "B2",
+      "mmt_lens": "CONTRACCION_LABORAL_B2",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": "7.9%",
+      "forecast": null,
+      "previous": "7.7%",
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "4e4dae4bb88324167abe4c7b675540b1465604fec408015741bb7559209ba83b",
+      "sha256": "4e4dae4bb88324167abe4c7b675540b1465604fec408015741bb7559209ba83b",
+      "title": "SWEDISH UNEMPLOYMENT RATE SA ACTUAL 8.6% (FORECAST 8.5%, PREVIOUS 8.2%) $MACRO",
+      "url": "https://t.me/FinancialJuice/154584",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-18T07:00:57.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "B2",
+      "mmt_lens": "CONTRACCION_LABORAL_B2",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": "8.6%",
+      "forecast": "8.5%",
+      "previous": "8.2%",
+      "calendar_title": null,
+      "z": -0.3
+    },
+    {
+      "id": "96ca89959c668702a2af58e5b9422a1b52e9dca7d3861e47ca61738fb2ef2e9d",
+      "sha256": "96ca89959c668702a2af58e5b9422a1b52e9dca7d3861e47ca61738fb2ef2e9d",
+      "title": "GERMAN PPI MOM ACTUAL 0.4% (FORECAST -0.1%, PREVIOUS 1.4%) $MACRO",
+      "url": "https://t.me/FinancialJuice/154583",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-18T07:00:54.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "dato_macro",
+      "ficha_v6": "A1",
+      "mmt_lens": "INFLATION_PRINT",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 4,
+      "actual": "0.4%",
+      "forecast": "-0.1%",
+      "previous": "1.4%",
+      "calendar_title": "German PPI m/m",
+      "z": 3.3
+    },
+    {
+      "id": "61f2eaa167802f9bede98985ccd01861e9f2429d8c5e3c0b4a190769341e235e",
+      "sha256": "61f2eaa167802f9bede98985ccd01861e9f2429d8c5e3c0b4a190769341e235e",
+      "title": "GERMAN PPI YOY ACTUAL 8.5% (FORECAST 8.1%, PREVIOUS 8.1%) $MACRO",
+      "url": "https://t.me/FinancialJuice/154582",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-18T07:00:51.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "dato_macro",
+      "ficha_v6": "A1",
+      "mmt_lens": "INFLATION_PRINT",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 4,
+      "actual": "8.5%",
+      "forecast": "8.1%",
+      "previous": "8.1%",
+      "calendar_title": null,
+      "z": 1.2
+    },
+    {
+      "id": "43b1d69bfa6f8508eb7ef9eea3a70e61c31046e87e15034e7244de8f29891852",
+      "sha256": "43b1d69bfa6f8508eb7ef9eea3a70e61c31046e87e15034e7244de8f29891852",
+      "title": "‼ BREAKING: UK RETAIL SALES MOM ACTUAL 0.3% (FORECAST -0.3%, PREVIOUS 0.7%) $MACRO",
+      "url": "https://t.me/FinancialJuice/154581",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-18T07:00:44.000Z",
+      "currencies": [
+        "GBP"
+      ],
+      "divisas": [
+        "GBP"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "dato_macro",
+      "ficha_v6": "A5",
+      "mmt_lens": "EXPANSION_REAL_A5",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 4,
+      "actual": "0.3%",
+      "forecast": "-0.3%",
+      "previous": "0.7%",
+      "calendar_title": "Retail Sales m/m",
+      "z": 4
+    },
+    {
+      "id": "92737b5efc438a556324402d522840d6d2933311f3b9110c5c3b5eb28fd08185",
+      "sha256": "92737b5efc438a556324402d522840d6d2933311f3b9110c5c3b5eb28fd08185",
+      "title": "❗ UK CORE RETAIL SALES MOM ACTUAL 0.1% (FORECAST -0.5%, PREVIOUS 0.9%) $MACRO",
+      "url": "https://t.me/FinancialJuice/154580",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-18T07:00:39.000Z",
+      "currencies": [
+        "GBP"
+      ],
+      "divisas": [
+        "GBP"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "dato_macro",
+      "ficha_v6": "A5",
+      "mmt_lens": "EXPANSION_REAL_A5",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 4,
+      "actual": "0.1%",
+      "forecast": "-0.5%",
+      "previous": "0.9%",
+      "calendar_title": null,
+      "z": 4
+    },
+    {
+      "id": "9755dcda9784c2ffc9feea258bb161e26dfb6a490d3b4fcab1172239ddabff54",
+      "sha256": "9755dcda9784c2ffc9feea258bb161e26dfb6a490d3b4fcab1172239ddabff54",
+      "title": "❗ UK RETAIL SALES YOY ACTUAL 2.7% (FORECAST 2.4%, PREVIOUS 2.3%) $MACRO",
+      "url": "https://t.me/FinancialJuice/154579",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-18T07:00:37.000Z",
+      "currencies": [
+        "GBP"
+      ],
+      "divisas": [
+        "GBP"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "dato_macro",
+      "ficha_v6": "A5",
+      "mmt_lens": "EXPANSION_REAL_A5",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 4,
+      "actual": "2.7%",
+      "forecast": "2.4%",
+      "previous": "2.3%",
+      "calendar_title": null,
+      "z": 2
+    },
+    {
+      "id": "4db8be9f4ff1f0c5fa71c2e0f18689180c474691f53ca7abf23fb0893e51c42c",
+      "sha256": "4db8be9f4ff1f0c5fa71c2e0f18689180c474691f53ca7abf23fb0893e51c42c",
+      "title": "UK CORE RETAIL SALES YOY ACTUAL 2.9% (FORECAST 2.6%, PREVIOUS 2.5%) $MACRO",
+      "url": "https://t.me/FinancialJuice/154578",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-18T07:00:31.000Z",
+      "currencies": [
+        "GBP"
+      ],
+      "divisas": [
+        "GBP"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "dato_macro",
+      "ficha_v6": "A5",
+      "mmt_lens": "EXPANSION_REAL_A5",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 4,
+      "actual": "2.9%",
+      "forecast": "2.6%",
+      "previous": "2.5%",
+      "calendar_title": null,
+      "z": 2
+    },
+    {
+      "id": "c99b719515088a8c75e5251bbcb6737283030754b39e5cbd56a177da2cc1ceca",
+      "sha256": "c99b719515088a8c75e5251bbcb6737283030754b39e5cbd56a177da2cc1ceca",
+      "title": "GERMAN GFK CONSUMER SENTIMENT ACTUAL -31.2 (FORECAST -29.8, PREVIOUS -30.2) $MACRO",
+      "url": "https://t.me/FinancialJuice/154577",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-18T07:00:29.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "B2",
+      "mmt_lens": "CONTRACCION_REAL",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 1,
+      "actual": "-31.2",
+      "forecast": "-29.8,",
+      "previous": "-30.2",
+      "calendar_title": "German GfK Consumer Climate",
+      "z": -1.2
+    },
+    {
+      "id": "e100fd43d16892ad7cbb8a02b3afa11c33582002061577a0f03def63103fa191",
+      "sha256": "e100fd43d16892ad7cbb8a02b3afa11c33582002061577a0f03def63103fa191",
+      "title": "Swiss Franc rises against US Dollar despite wide rate differentials - FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPWExoZDgyeVY3dFkxQW40akRBdXpObHZZTWRTalNMV2xVcWI5dUNwNlV0YTNsckE0X1lGQ1VBXzZKbS0yZnNmVWJfNFRKSmphNlJYNnhnZk9GQ2V3cUl1OUNPZUZ5YzBtS0VsM3lWVEIxTXZROVA2OUFnVS01T2RQejYzRlh2Z2dxVUkzblJZb1BGcEpRR1BMVmlMaXpXR0pUUDI0Wk9yeUl5RXFpQzlv?oc=5",
+      "source": "Prensa CH",
+      "source_id": "ch-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-18T06:58:16.000Z",
+      "currencies": [
+        "USD",
+        "CHF"
+      ],
+      "divisas": [
+        "USD",
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
       "actual": null,
       "forecast": null,
       "previous": null,
@@ -3682,7 +3957,7 @@
       "id": "ee6442b64d0b1c0f15e98c12d5d4bf78163ac68e35edb2326d0eb8b4ed712ea8",
       "sha256": "ee6442b64d0b1c0f15e98c12d5d4bf78163ac68e35edb2326d0eb8b4ed712ea8",
       "title": "Change in the Guideline for Money Market Operations",
-      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
+      "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -3948,7 +4223,7 @@
       "id": "eb063393acf8ecf0884f17cf7b4b8d6f9fa0d6c67ae67c0f3ff041e58956263a",
       "sha256": "eb063393acf8ecf0884f17cf7b4b8d6f9fa0d6c67ae67c0f3ff041e58956263a",
       "title": "Amendment to \"Principal Terms and Conditions of Complementary Deposit Facility\"",
-      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261218a.pdf",
+      "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261218a.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -4789,7 +5064,7 @@
       "id": "24159a5b0a498b1caf1791b4e9b5ff8c867f3ea17590381294d087e56c835d85",
       "sha256": "24159a5b0a498b1caf1791b4e9b5ff8c867f3ea17590381294d087e56c835d85",
       "title": "(Reference) Change in the Guideline for Money Market Operations (December 2026 MPM)",
-      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+      "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -19947,6 +20222,36 @@
       "z": null
     },
     {
+      "id": "79f66bd2ccf9f81de503925d83a2e24795a1aa70ecbb299126f5939a638b7744",
+      "sha256": "79f66bd2ccf9f81de503925d83a2e24795a1aa70ecbb299126f5939a638b7744",
+      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "source": "BoE",
+      "source_id": "boe",
+      "source_type": "oficial",
+      "published_at": "2026-12-17T12:00:00.000Z",
+      "currencies": [
+        "GBP"
+      ],
+      "divisas": [
+        "GBP"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "e871bfedddacbd7202f43aca5140989fd3432b8f23f61141e7e85edd2e527f7d",
       "sha256": "e871bfedddacbd7202f43aca5140989fd3432b8f23f61141e7e85edd2e527f7d",
       "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
@@ -19984,36 +20289,6 @@
       "sha256": "007671e90eaa15ed2612c0b1d46ee5d9246eb248c77a76a24c97e2b935d90d39",
       "title": "Monetary Policy Committee dates for 2028",
       "url": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
-      "source": "BoE",
-      "source_id": "boe",
-      "source_type": "oficial",
-      "published_at": "2026-12-17T12:00:00.000Z",
-      "currencies": [
-        "GBP"
-      ],
-      "divisas": [
-        "GBP"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "79f66bd2ccf9f81de503925d83a2e24795a1aa70ecbb299126f5939a638b7744",
-      "sha256": "79f66bd2ccf9f81de503925d83a2e24795a1aa70ecbb299126f5939a638b7744",
-      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
-      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
       "source": "BoE",
       "source_id": "boe",
       "source_type": "oficial",
@@ -22209,7 +22484,7 @@
       "id": "067d08d81162986fab0281f4666f48001d5616e5ab252c808e6be7f299e7f21f",
       "sha256": "067d08d81162986fab0281f4666f48001d5616e5ab252c808e6be7f299e7f21f",
       "title": "Developments in Real Exports and Real Imports",
-      "url": "https://www.boj.or.jp/en/research/research_data/reri/index.htm",
+      "url": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -26443,14 +26718,14 @@
       "z": null
     },
     {
-      "id": "c253a87dc0c87c32c31b3b8b59a90854e29de2682a1b8c7e03660bad2913b457",
-      "sha256": "c253a87dc0c87c32c31b3b8b59a90854e29de2682a1b8c7e03660bad2913b457",
+      "id": "6f3a181f5b435c817ba48de67c6931f46f7303fe14d0884ba0f559b8cadbaa10",
+      "sha256": "6f3a181f5b435c817ba48de67c6931f46f7303fe14d0884ba0f559b8cadbaa10",
       "title": "New Zealand economy grows in Q3 but misses forecasts - KLSE Screener",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOWlhCQl9uQy1xSzlNeFRnWjZKLTBhQk0xTjlOaTZfMlFrLWVkN3BUYTZCdzBvRGFPZ0VET19SYVQ4cjVKczd2RTR3T21jWG5ueU9BN0FEVmc0U01xdXhYYzdVLVRKakpPa2RCdy1PemxGLTlVVU1fYUlCbk1KdVZzSTN6dTV5WTUtbGwzbHpRY2UwSDRFYVJudlZsUjVTUDE3YUhHNA?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVWZTWVR0N0xkMEZZSTIzVnFvaGZIZ2VyeWFPNGdnZVVyMVZzWWIwdi1YeWtzMFo2YkRNdEVxbnkxejF2ZEdoSTlXN1YtbzE0SW42ZTAzMVl6MmpLSjVHXzFDRHBUTkJaWGJWNE5tMEVIVVlCbWlNLWg0N0FmVVMzaTZXNFVSQmozX3BKb1QyYlM3blVOdE5jYU4yMVZkd0VuM1FtMA?oc=5",
       "source": "Prensa NZ",
       "source_id": "nz-press",
       "source_type": "agencia",
-      "published_at": "2026-12-17T00:18:39.000Z",
+      "published_at": "2026-12-17T00:18:38.000Z",
       "currencies": [
         "NZD"
       ],
@@ -27267,7 +27542,7 @@
       "id": "8d8eb655cd07df504cff42bb02bc75e1cefafe03823cb768cf42ffc6d153217b",
       "sha256": "8d8eb655cd07df504cff42bb02bc75e1cefafe03823cb768cf42ffc6d153217b",
       "title": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
-      "url": "https://www.boj.or.jp/en/statistics/sj/sj.htm",
+      "url": "http://www.boj.or.jp/en/statistics/sj/sj.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -40671,7 +40946,7 @@
       "id": "6a1547bb9e1dd06e380e96142ad4b5256a2b0c5c775e97a360d1403855c95386",
       "sha256": "6a1547bb9e1dd06e380e96142ad4b5256a2b0c5c775e97a360d1403855c95386",
       "title": "BOJ Current Account Balances by Sector (Nov.)",
-      "url": "https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+      "url": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -45039,6 +45314,36 @@
       "z": null
     },
     {
+      "id": "bf92246fbabbd9941338565c5720525f0b25a25845d4a2dbb56730fe51282aaf",
+      "sha256": "bf92246fbabbd9941338565c5720525f0b25a25845d4a2dbb56730fe51282aaf",
+      "title": "AI Risks Hit Home as Australia’s Economy Loses Steam - Selfwealth",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1jeXZfT0FuM29PTUZZeTlKYzdFSU9UV3E3VlJSU3N3N25pZTVhSjJEZW1SenZRdC1teHhFMWhzN2lrbFJXNUNYUlM5b09BV2VpOUpFVWFtWTltSjRrRzhXSURwRVhkZHdycVEtc3N4SmxOVDNkeE8weTNzMnlwUQ?oc=5",
+      "source": "Prensa AU",
+      "source_id": "au-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-16T00:00:00.000Z",
+      "currencies": [
+        "AUD"
+      ],
+      "divisas": [
+        "AUD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "2803a0227078e2426a95e0c8170f6a34fa752402e9dbdb71f79dd4ff31944566",
       "sha256": "2803a0227078e2426a95e0c8170f6a34fa752402e9dbdb71f79dd4ff31944566",
       "title": "Convert 5 AR (Arweave) to CHF (Swiss Franc) - Bybit",
@@ -45082,36 +45387,6 @@
       ],
       "divisas": [
         "CHF"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "bf92246fbabbd9941338565c5720525f0b25a25845d4a2dbb56730fe51282aaf",
-      "sha256": "bf92246fbabbd9941338565c5720525f0b25a25845d4a2dbb56730fe51282aaf",
-      "title": "AI Risks Hit Home as Australia’s Economy Loses Steam - Selfwealth",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1jeXZfT0FuM29PTUZZeTlKYzdFSU9UV3E3VlJSU3N3N25pZTVhSjJEZW1SenZRdC1teHhFMWhzN2lrbFJXNUNYUlM5b09BV2VpOUpFVWFtWTltSjRrRzhXSURwRVhkZHdycVEtc3N4SmxOVDNkeE8weTNzMnlwUQ?oc=5",
-      "source": "Prensa AU",
-      "source_id": "au-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-16T00:00:00.000Z",
-      "currencies": [
-        "AUD"
-      ],
-      "divisas": [
-        "AUD"
       ],
       "category": "BC",
       "categories": [
@@ -51332,68 +51607,6 @@
       "z": null
     },
     {
-      "id": "c7d3af114a0b2e5b8c3f6ad143e5243ef9b9c670a3e9a7a16f94b8c6bb441da9",
-      "sha256": "c7d3af114a0b2e5b8c3f6ad143e5243ef9b9c670a3e9a7a16f94b8c6bb441da9",
-      "title": "Fed's Williams: Tariffs drove up US inflation, not inflation in other countries",
-      "url": "https://t.me/FinancialJuice/153633",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-15T18:53:01.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC",
-        "Inflacion_Empleo",
-        "Commodities_ToT"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "EA-1",
-      "mmt_lens": "COST_PUSH_STAG_TRAP",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "72940c532a05d2886a2169cf246890a6d8081f720358e53300316f7a88d8de80",
-      "sha256": "72940c532a05d2886a2169cf246890a6d8081f720358e53300316f7a88d8de80",
-      "title": "Fed's Williams: Critical for monetary policy to limit pass-through of supply shocks",
-      "url": "https://t.me/FinancialJuice/153632",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-15T18:50:49.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "2e4451aa199fb4f2ccd5217af3281a7f703890eeade47e0d891f38a7df4685f8",
       "sha256": "2e4451aa199fb4f2ccd5217af3281a7f703890eeade47e0d891f38a7df4685f8",
       "title": "Oracle offers some compelling evidence against one of the biggest ai bear cases",
@@ -51413,36 +51626,6 @@
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "cc0ba6230dbfd57e3f11a500bcabeb8e7f0f601eea2040ab2d5e4253b789176d",
-      "sha256": "cc0ba6230dbfd57e3f11a500bcabeb8e7f0f601eea2040ab2d5e4253b789176d",
-      "title": "Fed's Williams: Pass-through of supply shocks takes longer to move through the system than once thought",
-      "url": "https://t.me/FinancialJuice/153631",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-15T18:49:29.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
       "actual": null,
       "forecast": null,
       "previous": null,
@@ -51482,37 +51665,6 @@
       "z": null
     },
     {
-      "id": "01b6c123bbfe36c7d697a4d59a94b5234592b75f144d97c7cf8fc7c2afd35a70",
-      "sha256": "01b6c123bbfe36c7d697a4d59a94b5234592b75f144d97c7cf8fc7c2afd35a70",
-      "title": "Fitch Ratings: Uncertainty persists about timing & nature of de-escalation of tensions between US & Iran",
-      "url": "https://t.me/FinancialJuice/153630",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-15T18:46:38.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "Fiscal",
-      "categories": [
-        "Fiscal",
-        "Riesgo_Sistemico"
-      ],
-      "legacy_category": "geopolitica",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "c2116f5cc57fbfe215db1faeca21989bcebc5130070dee6d237fab02a4af2afc",
       "sha256": "c2116f5cc57fbfe215db1faeca21989bcebc5130070dee6d237fab02a4af2afc",
       "title": "1 CHF to MDFP - Swiss Franc to motion-defined from perception Live Exchange Rate - Bleap",
@@ -51536,190 +51688,6 @@
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "703eba43ffce229697b87681efa73ef8aca39fa516cdfe01cdd5ee45b9a360d7",
-      "sha256": "703eba43ffce229697b87681efa73ef8aca39fa516cdfe01cdd5ee45b9a360d7",
-      "title": "Fitch Ratings: Geopolitical disruption to global credit eases under 2027 base case; expects de-escalating US-Iran tensions to ease strains on global credit conditions",
-      "url": "https://t.me/FinancialJuice/153629",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-15T18:45:50.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "Fiscal",
-      "categories": [
-        "Fiscal",
-        "Riesgo_Sistemico"
-      ],
-      "legacy_category": "geopolitica",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "9a1de47bc9313b7a28c76c8be07ccbf5aa7d87ca2aa44809f3edf175f6c49d22",
-      "sha256": "9a1de47bc9313b7a28c76c8be07ccbf5aa7d87ca2aa44809f3edf175f6c49d22",
-      "title": "Fed's Williams: The natural rate of unemployment is a little bit under 4%",
-      "url": "https://t.me/FinancialJuice/153627",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-15T18:42:54.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC",
-        "Inflacion_Empleo"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "8c3d945d6b9383d80f7f2684ca40f01702c77ee45dedefbff2c81eb7ff8afff5",
-      "sha256": "8c3d945d6b9383d80f7f2684ca40f01702c77ee45dedefbff2c81eb7ff8afff5",
-      "title": "Fed's Williams: Labor market is solid but not growing at all",
-      "url": "https://t.me/FinancialJuice/153626",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-15T18:41:47.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC",
-        "Inflacion_Empleo"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "ddc11eb786b528b7adf6b4506f09adbb48aaf06f09431aa82249b58f94465bf5",
-      "sha256": "ddc11eb786b528b7adf6b4506f09adbb48aaf06f09431aa82249b58f94465bf5",
-      "title": "Fed's Williams: Expects to see lower payroll growth numbers in a stable, solid sector",
-      "url": "https://t.me/FinancialJuice/153625",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-15T18:41:22.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC",
-        "Inflacion_Empleo"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "63f6431cc9bb3c75c56c188fb680bed78a2b2b0227e43342d3fa5c0b964b4d7f",
-      "sha256": "63f6431cc9bb3c75c56c188fb680bed78a2b2b0227e43342d3fa5c0b964b4d7f",
-      "title": "Fed's Williams: No labor force growth is a big change for the job market, unclear what breakeven is now.",
-      "url": "https://t.me/FinancialJuice/153624",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-15T18:40:38.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "7d1623ab2d6b1c1dd24e5f9009d8131f38ca0bf8949d38ce869231430521da8f",
-      "sha256": "7d1623ab2d6b1c1dd24e5f9009d8131f38ca0bf8949d38ce869231430521da8f",
-      "title": "Fed's Williams: Stock market moves are reflecting uncertainty around AI",
-      "url": "https://t.me/FinancialJuice/153623",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-15T18:39:03.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
       "actual": null,
       "forecast": null,
       "previous": null,
@@ -55489,36 +55457,6 @@
       "z": null
     },
     {
-      "id": "51e112515c9aa202679628ba3a84918b05f234fe69e3bcc3e03601f4316a835a",
-      "sha256": "51e112515c9aa202679628ba3a84918b05f234fe69e3bcc3e03601f4316a835a",
-      "title": "Producer Price Index News Release summary - 2026 M11 Results - Bureau of Labor Statistics (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1nT1M3VkpMZGMzaGFrb1FPZndnTVRldFBENXBOYVpMQkhmREk5U29Ycm5tVElaSEFUVVJrVlEtZWY0YkJDcGpmRWMzaDdVd2V6dkRBM3lhbw?oc=5",
-      "source": "BLS / BEA",
-      "source_id": "us-bls-bea",
-      "source_type": "oficial",
-      "published_at": "2026-12-15T08:00:00.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "892d6d6c5154a43103f1c11cff8a5b625319ee1f9b53732ff51150f7312a9ed4",
       "sha256": "892d6d6c5154a43103f1c11cff8a5b625319ee1f9b53732ff51150f7312a9ed4",
       "title": "Average weekly earnings in Great Britain: December 2026 - Office for National Statistics",
@@ -55699,6 +55637,36 @@
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "51e112515c9aa202679628ba3a84918b05f234fe69e3bcc3e03601f4316a835a",
+      "sha256": "51e112515c9aa202679628ba3a84918b05f234fe69e3bcc3e03601f4316a835a",
+      "title": "Producer Price Index News Release summary - 2026 M11 Results - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1nT1M3VkpMZGMzaGFrb1FPZndnTVRldFBENXBOYVpMQkhmREk5U29Ycm5tVElaSEFUVVJrVlEtZWY0YkJDcGpmRWMzaDdVd2V6dkRBM3lhbw?oc=5",
+      "source": "BLS / BEA",
+      "source_id": "us-bls-bea",
+      "source_type": "oficial",
+      "published_at": "2026-12-15T08:00:00.000Z",
+      "currencies": [
+        "USD"
+      ],
+      "divisas": [
+        "USD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
       "actual": null,
       "forecast": null,
       "previous": null,
@@ -56142,38 +56110,6 @@
       "category": "BC",
       "categories": [
         "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "ccfa81d9deb5c62c0bbaa453b241c641b816f5df9f1ce60f2a446e6130e5e99f",
-      "sha256": "ccfa81d9deb5c62c0bbaa453b241c641b816f5df9f1ce60f2a446e6130e5e99f",
-      "title": "Reserve Bank of Australia Sells Nearly Half of Its Gold Reserves - WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb25OczV1UGlsTU9KLTM3MTFqa0gzQ2UteTA5VzRlM1JtanZmSzhDSUFHQ3FzVnduaktTVExHUE5wck9EVkV1R3lKWVBzbTlvbEhkMGIydFN3ekpyXzZ4SE5GN2R0ODlfeWpLUk1pN0VRVkw2Wk5oMEg0RklZTnVrTVZDazJYUUhjeGp2bW5aQ24yS2pPZXNRM05OU05DRjVScWdmR04yNW8zV0lNVmhRM3hnMVdkTDZ6?oc=5",
-      "source": "Prensa AU",
-      "source_id": "au-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-15T07:01:00.000Z",
-      "currencies": [
-        "AUD",
-        "XAU"
-      ],
-      "divisas": [
-        "AUD",
-        "XAU"
-      ],
-      "category": "Commodities_ToT",
-      "categories": [
-        "Commodities_ToT"
       ],
       "legacy_category": "otro",
       "ficha_v6": null,
@@ -56754,7 +56690,7 @@
       "id": "cbf4a4c27699f3cb877fd5566218e6302f8545c5e06376f806e1f740af05cc49",
       "sha256": "cbf4a4c27699f3cb877fd5566218e6302f8545c5e06376f806e1f740af05cc49",
       "title": "Tankan (Dec.): Comprehensive Data Set",
-      "url": "https://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
+      "url": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -57187,7 +57123,7 @@
       "id": "8a287bd0de2fbf3e1a54de321824595a9b014bd42c685c953052ad14acd6fedc",
       "sha256": "8a287bd0de2fbf3e1a54de321824595a9b014bd42c685c953052ad14acd6fedc",
       "title": "Japanese Government Bonds Held by the Bank of Japan",
-      "url": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
+      "url": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -57249,7 +57185,7 @@
       "id": "1e37e5dd01a1114f5d8f6ff735c0137ebcf9ace3e67904fc0f93d5f091b5ca2b",
       "sha256": "1e37e5dd01a1114f5d8f6ff735c0137ebcf9ace3e67904fc0f93d5f091b5ca2b",
       "title": "Bank of Japan Accounts (December 10)",
-      "url": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
+      "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -57309,7 +57245,7 @@
       "id": "ee8ee1069b52d8d42b6e43a5a7fc97d37e8d9573552d42072a926d3eae3e37bc",
       "sha256": "ee8ee1069b52d8d42b6e43a5a7fc97d37e8d9573552d42072a926d3eae3e37bc",
       "title": "Tankan (Dec.): Summary and Outline",
-      "url": "https://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
+      "url": "http://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -58180,66 +58116,6 @@
       "z": null
     },
     {
-      "id": "686c2ba2435eb884e8d22c68ea017d453e8e7d481f61ccff85dc002c3f24c740",
-      "sha256": "686c2ba2435eb884e8d22c68ea017d453e8e7d481f61ccff85dc002c3f24c740",
-      "title": "Response Rates for the Consumer Price Indexes - Bureau of Labor Statistics (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OaTlud2Jkc1RSdTNnMk8teGVuNE1UT2VwT3JlWTRsR2dOeWd5TVpIMHdSZk14WXowdkFOcnp4V1lySVpKTFkycHZGbEx4ZXRaRUJ2R3FVMFhveFNJSVBtbEhWQm0?oc=5",
-      "source": "BLS / BEA",
-      "source_id": "us-bls-bea",
-      "source_type": "oficial",
-      "published_at": "2026-12-11T08:00:00.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "fa75e6e336cfa58dc05fd885ed8ad7fabebf045f3894d5aa8d6842f29fa9a042",
-      "sha256": "fa75e6e336cfa58dc05fd885ed8ad7fabebf045f3894d5aa8d6842f29fa9a042",
-      "title": "Employment Cost Index News Release - Bureau of Labor Statistics (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uMzV6RFpJLWZsVTh3enFrUnhuOGl1UmxBSkNNampqTVB1VVl3SnY0UExyYWVyYzJZRDU5QkJtZ3BfMlJjRXE0YTNMNHVhclYwV3c?oc=5",
-      "source": "BLS / BEA",
-      "source_id": "us-bls-bea",
-      "source_type": "oficial",
-      "published_at": "2026-12-11T08:00:00.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "Inflacion_Empleo",
-      "categories": [
-        "Inflacion_Empleo"
-      ],
-      "legacy_category": "dato_macro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "94be9edc3e06829ed4e81729f944c99ffce89f8f9681484fdc3f6d4e2e946bb4",
       "sha256": "94be9edc3e06829ed4e81729f944c99ffce89f8f9681484fdc3f6d4e2e946bb4",
       "title": "Labour market flows in Q3 2026 - ec.europa.eu",
@@ -58431,6 +58307,66 @@
       "z": null
     },
     {
+      "id": "686c2ba2435eb884e8d22c68ea017d453e8e7d481f61ccff85dc002c3f24c740",
+      "sha256": "686c2ba2435eb884e8d22c68ea017d453e8e7d481f61ccff85dc002c3f24c740",
+      "title": "Response Rates for the Consumer Price Indexes - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5OaTlud2Jkc1RSdTNnMk8teGVuNE1UT2VwT3JlWTRsR2dOeWd5TVpIMHdSZk14WXowdkFOcnp4V1lySVpKTFkycHZGbEx4ZXRaRUJ2R3FVMFhveFNJSVBtbEhWQm0?oc=5",
+      "source": "BLS / BEA",
+      "source_id": "us-bls-bea",
+      "source_type": "oficial",
+      "published_at": "2026-12-11T08:00:00.000Z",
+      "currencies": [
+        "USD"
+      ],
+      "divisas": [
+        "USD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "fa75e6e336cfa58dc05fd885ed8ad7fabebf045f3894d5aa8d6842f29fa9a042",
+      "sha256": "fa75e6e336cfa58dc05fd885ed8ad7fabebf045f3894d5aa8d6842f29fa9a042",
+      "title": "Employment Cost Index News Release - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9uMzV6RFpJLWZsVTh3enFrUnhuOGl1UmxBSkNNampqTVB1VVl3SnY0UExyYWVyYzJZRDU5QkJtZ3BfMlJjRXE0YTNMNHVhclYwV3c?oc=5",
+      "source": "BLS / BEA",
+      "source_id": "us-bls-bea",
+      "source_type": "oficial",
+      "published_at": "2026-12-11T08:00:00.000Z",
+      "currencies": [
+        "USD"
+      ],
+      "divisas": [
+        "USD"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "dato_macro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "efab1de99ee534b148dd084b3f8a7f89a2e06781ed0ce3d273785b6d84238fa5",
       "sha256": "efab1de99ee534b148dd084b3f8a7f89a2e06781ed0ce3d273785b6d84238fa5",
       "title": "Estimates of Industry Level KLEMS Multifactor Productivity, 2024-25 financial year - Australian Bureau of Statistics",
@@ -58593,7 +58529,7 @@
       "id": "dbad01fc7fbba7d408070097209adb9ef3cfd58180be6a568f13d23e5308c714",
       "sha256": "dbad01fc7fbba7d408070097209adb9ef3cfd58180be6a568f13d23e5308c714",
       "title": "Semiannual Report on Currency and Monetary Control (Summary)",
-      "url": "https://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
+      "url": "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -59384,186 +59320,6 @@
       "z": null
     },
     {
-      "id": "c3ee0a039a4eb1a8e6ca5ff5c8ef6e2fb5e310411bb370bb8e56f0fac0b70604",
-      "sha256": "c3ee0a039a4eb1a8e6ca5ff5c8ef6e2fb5e310411bb370bb8e56f0fac0b70604",
-      "title": "Table 1. Consumer Price Index for All Urban Consumers (CPI-U): U. S. city average, by expenditure category - Bureau of Labor Statistics (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQRVgyamd4ZUpuV3JGcVRxRGFGU1pLeVZnM0tEYTdRVWx0NnBjT2ZiZkJUM1R3ZXhwUGtfS0xDR0NrZHVpYTFtdllsMTh1WUNiQm01Q0FCSQ?oc=5",
-      "source": "BLS / BEA",
-      "source_id": "us-bls-bea",
-      "source_type": "oficial",
-      "published_at": "2026-12-10T08:00:00.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "Inflacion_Empleo",
-      "categories": [
-        "Inflacion_Empleo"
-      ],
-      "legacy_category": "dato_macro",
-      "ficha_v6": "C2",
-      "mmt_lens": "INFLATION_PRINT",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "ddf2ef4a9d85cdd871486ee44b027bd46628bf2163e7f68be347a7056c5ca7f1",
-      "sha256": "ddf2ef4a9d85cdd871486ee44b027bd46628bf2163e7f68be347a7056c5ca7f1",
-      "title": "Consumer Price Index, Northeast region — November 2026 - Bureau of Labor Statistics (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ2lPN2JNZ19uSTZtbGJmMWZhUWRjVU5Mc3NTdnBDdHI4ejRYM1BRRU9DUTJ2Um5MLVV0RGFiMVN4NmlaYjJiWnBwSkVkNGNqX1MxeTlodkh4WUNpQ2dUZXZTLWZqRjlqd3FZZVNlVkl5QjFhaEhkaHFyTWdOSGx4bnhYUjlNNGdWSnQySGZ0TQ?oc=5",
-      "source": "BLS / BEA",
-      "source_id": "us-bls-bea",
-      "source_type": "oficial",
-      "published_at": "2026-12-10T08:00:00.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "f5f75340a7ab2bcfa3d51bd2fe87a82efd44dafcc2edcc08f51bdb519e8054a4",
-      "sha256": "f5f75340a7ab2bcfa3d51bd2fe87a82efd44dafcc2edcc08f51bdb519e8054a4",
-      "title": "Consumer Price Index, Washington-Arlington-Alexandria — November 2026 - Bureau of Labor Statistics (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVjJoVm9mMjA0cWpJRTktQjdkN1Y1QzJ6QkNUUzRiR3ZFNGFEcHoteVh6b2hxNnRhTU1MWWlJVjAxS0hJNEJ4SkxGSXl3RVhiZnYzb0FGN0ZERDJrcElQVHRvZ3hMX29Zb3RrdnhWZW10TWdLZjBPeUFsTldmV25HQkxka3BpdGtEVThwVlNVa2R0UUE?oc=5",
-      "source": "BLS / BEA",
-      "source_id": "us-bls-bea",
-      "source_type": "oficial",
-      "published_at": "2026-12-10T08:00:00.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "fad890c172f248c2bf67e04cae8447159ea4b5947703db402809f06dc8921235",
-      "sha256": "fad890c172f248c2bf67e04cae8447159ea4b5947703db402809f06dc8921235",
-      "title": "Consumer Price Index, Chicago-Naperville-Elgin area – November 2026 - Bureau of Labor Statistics (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTGNEVUNHdU9MdE40cDZJb0xUbGxHRV85a2s4MWUwSjB1UEYxMHliX0RrTU9JT0pPb1plMUd3aEFFM0cwakpPVE5rNGxwLUpZWG5LWEowdjV1TDc5RnhHLUtOd3Y0cy1VVlhscE4tR2oza2tiM0FReDYtXzA3RURVLWRxS2JRQQ?oc=5",
-      "source": "BLS / BEA",
-      "source_id": "us-bls-bea",
-      "source_type": "oficial",
-      "published_at": "2026-12-10T08:00:00.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "d850b95451b9cf57baa7b1871134fbcf8f8563f8b083fab9a809ec93ab8dd1a7",
-      "sha256": "d850b95451b9cf57baa7b1871134fbcf8f8563f8b083fab9a809ec93ab8dd1a7",
-      "title": "Consumer Price Index | November 2026 - Bureau of Labor Statistics (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcmJiZFprODVhREd0a0xBd1VQUFRPbFBoWXVBbERsVVZZQVMyM1RZRXktT0JoczE0TDFycy0zRF9rZlZERHdmTUwtQndVOUpxbVFqZ3FjQ1pqbWt3UGw2Ukl5TjhDWnpCV3pqbl9YalBycnFSWV9FQlctT1FaX1N1UmRBc19pN0RzYVNGRFBGcEVlRFRE?oc=5",
-      "source": "BLS / BEA",
-      "source_id": "us-bls-bea",
-      "source_type": "oficial",
-      "published_at": "2026-12-10T08:00:00.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "12f5c43fd8ea4b1717e1d3155fdda8f3a0f8b95a26714ef7dc0a1b2beca6a26a",
-      "sha256": "12f5c43fd8ea4b1717e1d3155fdda8f3a0f8b95a26714ef7dc0a1b2beca6a26a",
-      "title": "Technical Notes on Regional Price Parities and Implicit Regional Price Deflators - Bureau of Economic Analysis (BEA) (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNENya3lKeFlDd0doSF80ZDVwQTZPM1JES3RodFU3NTBycTZsb0ZXcnUwcm5GZGxCdG5ObWdLbkFYY2daTktYMjF2eXI4YW8xc0xpcU1HeXBselZmYmNjcndmZXRQRGFtYTFfeW5NMWJrQXVsTXBKVHktX2lCNHAxY1piV25jcHBmZmRhaFR0aHk4NVZlcWEzMDk0WmZ0SU1PLVpDeA?oc=5",
-      "source": "BLS / BEA",
-      "source_id": "us-bls-bea",
-      "source_type": "oficial",
-      "published_at": "2026-12-10T08:00:00.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "9b93d210e97f7fc966b59d4bf53b1e015560b7256db1fefd4455d608f52ff45c",
       "sha256": "9b93d210e97f7fc966b59d4bf53b1e015560b7256db1fefd4455d608f52ff45c",
       "title": "[nama_10_pc] Gross domestic product (GDP) and main components per capita - annual data - ec.europa.eu",
@@ -59923,6 +59679,186 @@
       "category": "Fiscal",
       "categories": [
         "Fiscal"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "c3ee0a039a4eb1a8e6ca5ff5c8ef6e2fb5e310411bb370bb8e56f0fac0b70604",
+      "sha256": "c3ee0a039a4eb1a8e6ca5ff5c8ef6e2fb5e310411bb370bb8e56f0fac0b70604",
+      "title": "Table 1. Consumer Price Index for All Urban Consumers (CPI-U): U. S. city average, by expenditure category - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBQRVgyamd4ZUpuV3JGcVRxRGFGU1pLeVZnM0tEYTdRVWx0NnBjT2ZiZkJUM1R3ZXhwUGtfS0xDR0NrZHVpYTFtdllsMTh1WUNiQm01Q0FCSQ?oc=5",
+      "source": "BLS / BEA",
+      "source_id": "us-bls-bea",
+      "source_type": "oficial",
+      "published_at": "2026-12-10T08:00:00.000Z",
+      "currencies": [
+        "USD"
+      ],
+      "divisas": [
+        "USD"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "dato_macro",
+      "ficha_v6": "C2",
+      "mmt_lens": "INFLATION_PRINT",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "ddf2ef4a9d85cdd871486ee44b027bd46628bf2163e7f68be347a7056c5ca7f1",
+      "sha256": "ddf2ef4a9d85cdd871486ee44b027bd46628bf2163e7f68be347a7056c5ca7f1",
+      "title": "Consumer Price Index, Northeast region — November 2026 - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNZ2lPN2JNZ19uSTZtbGJmMWZhUWRjVU5Mc3NTdnBDdHI4ejRYM1BRRU9DUTJ2Um5MLVV0RGFiMVN4NmlaYjJiWnBwSkVkNGNqX1MxeTlodkh4WUNpQ2dUZXZTLWZqRjlqd3FZZVNlVkl5QjFhaEhkaHFyTWdOSGx4bnhYUjlNNGdWSnQySGZ0TQ?oc=5",
+      "source": "BLS / BEA",
+      "source_id": "us-bls-bea",
+      "source_type": "oficial",
+      "published_at": "2026-12-10T08:00:00.000Z",
+      "currencies": [
+        "USD"
+      ],
+      "divisas": [
+        "USD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "f5f75340a7ab2bcfa3d51bd2fe87a82efd44dafcc2edcc08f51bdb519e8054a4",
+      "sha256": "f5f75340a7ab2bcfa3d51bd2fe87a82efd44dafcc2edcc08f51bdb519e8054a4",
+      "title": "Consumer Price Index, Washington-Arlington-Alexandria — November 2026 - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQVjJoVm9mMjA0cWpJRTktQjdkN1Y1QzJ6QkNUUzRiR3ZFNGFEcHoteVh6b2hxNnRhTU1MWWlJVjAxS0hJNEJ4SkxGSXl3RVhiZnYzb0FGN0ZERDJrcElQVHRvZ3hMX29Zb3RrdnhWZW10TWdLZjBPeUFsTldmV25HQkxka3BpdGtEVThwVlNVa2R0UUE?oc=5",
+      "source": "BLS / BEA",
+      "source_id": "us-bls-bea",
+      "source_type": "oficial",
+      "published_at": "2026-12-10T08:00:00.000Z",
+      "currencies": [
+        "USD"
+      ],
+      "divisas": [
+        "USD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "fad890c172f248c2bf67e04cae8447159ea4b5947703db402809f06dc8921235",
+      "sha256": "fad890c172f248c2bf67e04cae8447159ea4b5947703db402809f06dc8921235",
+      "title": "Consumer Price Index, Chicago-Naperville-Elgin area – November 2026 - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPTGNEVUNHdU9MdE40cDZJb0xUbGxHRV85a2s4MWUwSjB1UEYxMHliX0RrTU9JT0pPb1plMUd3aEFFM0cwakpPVE5rNGxwLUpZWG5LWEowdjV1TDc5RnhHLUtOd3Y0cy1VVlhscE4tR2oza2tiM0FReDYtXzA3RURVLWRxS2JRQQ?oc=5",
+      "source": "BLS / BEA",
+      "source_id": "us-bls-bea",
+      "source_type": "oficial",
+      "published_at": "2026-12-10T08:00:00.000Z",
+      "currencies": [
+        "USD"
+      ],
+      "divisas": [
+        "USD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "d850b95451b9cf57baa7b1871134fbcf8f8563f8b083fab9a809ec93ab8dd1a7",
+      "sha256": "d850b95451b9cf57baa7b1871134fbcf8f8563f8b083fab9a809ec93ab8dd1a7",
+      "title": "Consumer Price Index | November 2026 - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQcmJiZFprODVhREd0a0xBd1VQUFRPbFBoWXVBbERsVVZZQVMyM1RZRXktT0JoczE0TDFycy0zRF9rZlZERHdmTUwtQndVOUpxbVFqZ3FjQ1pqbWt3UGw2Ukl5TjhDWnpCV3pqbl9YalBycnFSWV9FQlctT1FaX1N1UmRBc19pN0RzYVNGRFBGcEVlRFRE?oc=5",
+      "source": "BLS / BEA",
+      "source_id": "us-bls-bea",
+      "source_type": "oficial",
+      "published_at": "2026-12-10T08:00:00.000Z",
+      "currencies": [
+        "USD"
+      ],
+      "divisas": [
+        "USD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "12f5c43fd8ea4b1717e1d3155fdda8f3a0f8b95a26714ef7dc0a1b2beca6a26a",
+      "sha256": "12f5c43fd8ea4b1717e1d3155fdda8f3a0f8b95a26714ef7dc0a1b2beca6a26a",
+      "title": "Technical Notes on Regional Price Parities and Implicit Regional Price Deflators - Bureau of Economic Analysis (BEA) (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQNENya3lKeFlDd0doSF80ZDVwQTZPM1JES3RodFU3NTBycTZsb0ZXcnUwcm5GZGxCdG5ObWdLbkFYY2daTktYMjF2eXI4YW8xc0xpcU1HeXBselZmYmNjcndmZXRQRGFtYTFfeW5NMWJrQXVsTXBKVHktX2lCNHAxY1piV25jcHBmZmRhaFR0aHk4NVZlcWEzMDk0WmZ0SU1PLVpDeA?oc=5",
+      "source": "BLS / BEA",
+      "source_id": "us-bls-bea",
+      "source_type": "oficial",
+      "published_at": "2026-12-10T08:00:00.000Z",
+      "currencies": [
+        "USD"
+      ],
+      "divisas": [
+        "USD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
       ],
       "legacy_category": "otro",
       "ficha_v6": null,
@@ -60341,7 +60277,7 @@
       "id": "6b50d07222b337f8d3ecd25a66b85c4478691ff037c60fe179d9f0ae88e42904",
       "sha256": "6b50d07222b337f8d3ecd25a66b85c4478691ff037c60fe179d9f0ae88e42904",
       "title": "Basic Figures on Fails (Nov.)",
-      "url": "https://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf",
+      "url": "http://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -60495,7 +60431,7 @@
       "id": "7ce4c4449d8ec4f0e19c8333ce7d42a54e597000015753df68f9f2ce04adb240",
       "sha256": "7ce4c4449d8ec4f0e19c8333ce7d42a54e597000015753df68f9f2ce04adb240",
       "title": "(Research Paper) IMES DPS: Estimating the Effects of Bank Lending Attitude on Corporate Credit: A Machine Learning Approach",
-      "url": "https://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
+      "url": "http://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -60525,7 +60461,7 @@
       "id": "87b29d69eae72623ad206748fb9102e210dd477617fa83ad252fda618de439cf",
       "sha256": "87b29d69eae72623ad206748fb9102e210dd477617fa83ad252fda618de439cf",
       "title": "(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases",
-      "url": "https://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
+      "url": "http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -61013,7 +60949,7 @@
       "id": "8d381a2563fe67f628cadbc557a802b8e1e8abe9558a3d0b6b930c8f8df51132",
       "sha256": "8d381a2563fe67f628cadbc557a802b8e1e8abe9558a3d0b6b930c8f8df51132",
       "title": "Corporate Goods Price Index (Nov.)",
-      "url": "https://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
+      "url": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -61721,7 +61657,7 @@
       "id": "98182d3d93e5f40fd68afc13cbadead86d900c4a85a3275ed93ed1f776aee59c",
       "sha256": "98182d3d93e5f40fd68afc13cbadead86d900c4a85a3275ed93ed1f776aee59c",
       "title": "Trends in the Money Market in Japan",
-      "url": "https://www.boj.or.jp/en/paym/market/market2612.htm",
+      "url": "http://www.boj.or.jp/en/paym/market/market2612.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -61911,7 +61847,7 @@
       "id": "f00522ce9f8b5e7113af279737b0e5aa6400eddd11ff1dc4ece2a6e35548ac7a",
       "sha256": "f00522ce9f8b5e7113af279737b0e5aa6400eddd11ff1dc4ece2a6e35548ac7a",
       "title": "Money Stock (Nov.)",
-      "url": "https://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
+      "url": "http://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -62628,7 +62564,7 @@
       "id": "9e5697239960e314f531e26b712ffc05be60d47aab2d7b80ab1900eddf77fc8f",
       "sha256": "9e5697239960e314f531e26b712ffc05be60d47aab2d7b80ab1900eddf77fc8f",
       "title": "Warning against Scams Using the Bank of Japan's Name",
-      "url": "https://www.boj.or.jp/en/about/organization/notice/index.htm",
+      "url": "http://www.boj.or.jp/en/about/organization/notice/index.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -62871,7 +62807,7 @@
       "id": "245f4ea13f02be00c79e3ab5976c8f87e9d74c12ecb3fba3c0e836f8fe024624",
       "sha256": "245f4ea13f02be00c79e3ab5976c8f87e9d74c12ecb3fba3c0e836f8fe024624",
       "title": "Principal Figures of Financial Institutions (Nov.)",
-      "url": "https://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
+      "url": "http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -63460,7 +63396,7 @@
       "id": "e8992bc6262c2a84d25ee1156abf4345d366ad23dcb3bdd373de2d9a0fc3b3f4",
       "sha256": "e8992bc6262c2a84d25ee1156abf4345d366ad23dcb3bdd373de2d9a0fc3b3f4",
       "title": "Amounts Outstanding in the Call Money Market (Nov.)",
-      "url": "https://www.boj.or.jp/en/statistics/market/short/call/call.xlsx",
+      "url": "http://www.boj.or.jp/en/statistics/market/short/call/call.xlsx",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -63490,7 +63426,7 @@
       "id": "78dae62664edf58560c8068ef90550e498d1392168fa404b5c0731220ce2be6d",
       "sha256": "78dae62664edf58560c8068ef90550e498d1392168fa404b5c0731220ce2be6d",
       "title": "Consumption Activity Index",
-      "url": "https://www.boj.or.jp/en/research/research_data/cai/index.htm",
+      "url": "http://www.boj.or.jp/en/research/research_data/cai/index.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -63546,7 +63482,7 @@
       "id": "7be648170d2fcdc38b21c91c6f5f77cd5231115791c5930f3a71cba8ee7d71b5",
       "sha256": "7be648170d2fcdc38b21c91c6f5f77cd5231115791c5930f3a71cba8ee7d71b5",
       "title": "Monetary Base and the Bank of Japan's Transactions (Nov.)",
-      "url": "https://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
+      "url": "http://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -63576,7 +63512,7 @@
       "id": "9e7c38ae64ffb73e70114bf1b9cb9ea2947ba419b147604d0c8d0ae6decc52b2",
       "sha256": "9e7c38ae64ffb73e70114bf1b9cb9ea2947ba419b147604d0c8d0ae6decc52b2",
       "title": "Bank of Japan's Transactions with the Government (Nov.)",
-      "url": "https://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
+      "url": "http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -63606,7 +63542,7 @@
       "id": "e68f94a7ca5ed5dc6bfdea8cfa8074de60f1f9392e0ce0522362bb22b42de864",
       "sha256": "e68f94a7ca5ed5dc6bfdea8cfa8074de60f1f9392e0ce0522362bb22b42de864",
       "title": "Market Operations by the Bank of Japan (Nov.)",
-      "url": "https://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+      "url": "http://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -64131,66 +64067,6 @@
       "z": null
     },
     {
-      "id": "0dbdd8a9467a0a4a7fa6449859afb6f2fcfb79dd011bc8d44f7426b9c7d26a66",
-      "sha256": "0dbdd8a9467a0a4a7fa6449859afb6f2fcfb79dd011bc8d44f7426b9c7d26a66",
-      "title": "The Employment Situation - November 2026 - Bureau of Labor Statistics (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rTk5tMWdqT1RYNWFob0w5bzZQY00xRkkxX3Y1VHNORXJLaG1JcVI0WkVUNDVjQUNQV29EMDdGR21ZQkFBWkx3by1Ydmh6eDhpT0dIQ0hDcUpuRGM?oc=5",
-      "source": "BLS / BEA",
-      "source_id": "us-bls-bea",
-      "source_type": "oficial",
-      "published_at": "2026-12-04T08:00:00.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "Inflacion_Empleo",
-      "categories": [
-        "Inflacion_Empleo"
-      ],
-      "legacy_category": "dato_macro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "1c4b717ca81f905d2a0a127af1dce32fca782c7bf7bab5ee49b9adc1388176f4",
-      "sha256": "1c4b717ca81f905d2a0a127af1dce32fca782c7bf7bab5ee49b9adc1388176f4",
-      "title": "CES Net Birth-Death Model - Bureau of Labor Statistics (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KRGdEVTJILU5QckxoZEJQSE9lSTktb0x2c3lsQms2cTRlUDRwV1JOVHFQS1IyZFNBdFdONjdCUDBVU09Yd2ZmWWkxLU9SOVN1Znc?oc=5",
-      "source": "BLS / BEA",
-      "source_id": "us-bls-bea",
-      "source_type": "oficial",
-      "published_at": "2026-12-04T08:00:00.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "8ed954aac637684a48336dc02f2014ac3669e114cc9136961a92e79c0f6345c6",
       "sha256": "8ed954aac637684a48336dc02f2014ac3669e114cc9136961a92e79c0f6345c6",
       "title": "Largest fall in filled jobs in five years - Australian Bureau of Statistics",
@@ -64447,6 +64323,66 @@
       "z": null
     },
     {
+      "id": "0dbdd8a9467a0a4a7fa6449859afb6f2fcfb79dd011bc8d44f7426b9c7d26a66",
+      "sha256": "0dbdd8a9467a0a4a7fa6449859afb6f2fcfb79dd011bc8d44f7426b9c7d26a66",
+      "title": "The Employment Situation - November 2026 - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5rTk5tMWdqT1RYNWFob0w5bzZQY00xRkkxX3Y1VHNORXJLaG1JcVI0WkVUNDVjQUNQV29EMDdGR21ZQkFBWkx3by1Ydmh6eDhpT0dIQ0hDcUpuRGM?oc=5",
+      "source": "BLS / BEA",
+      "source_id": "us-bls-bea",
+      "source_type": "oficial",
+      "published_at": "2026-12-04T08:00:00.000Z",
+      "currencies": [
+        "USD"
+      ],
+      "divisas": [
+        "USD"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "dato_macro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "1c4b717ca81f905d2a0a127af1dce32fca782c7bf7bab5ee49b9adc1388176f4",
+      "sha256": "1c4b717ca81f905d2a0a127af1dce32fca782c7bf7bab5ee49b9adc1388176f4",
+      "title": "CES Net Birth-Death Model - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5KRGdEVTJILU5QckxoZEJQSE9lSTktb0x2c3lsQms2cTRlUDRwV1JOVHFQS1IyZFNBdFdONjdCUDBVU09Yd2ZmWWkxLU9SOVN1Znc?oc=5",
+      "source": "BLS / BEA",
+      "source_id": "us-bls-bea",
+      "source_type": "oficial",
+      "published_at": "2026-12-04T08:00:00.000Z",
+      "currencies": [
+        "USD"
+      ],
+      "divisas": [
+        "USD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "57e63f3744def4c637ecc2e102d72dcdcad0bda85b945cbc7ad0f1abcdcd1bbb",
       "sha256": "57e63f3744def4c637ecc2e102d72dcdcad0bda85b945cbc7ad0f1abcdcd1bbb",
       "title": "Life expectancy - Australian Bureau of Statistics",
@@ -64670,7 +64606,7 @@
       "id": "3e6a7fbf4340ef8165685faaeb401761803ba109acae7b5d4b54b4a973caf592",
       "sha256": "3e6a7fbf4340ef8165685faaeb401761803ba109acae7b5d4b54b4a973caf592",
       "title": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
-      "url": "https://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
+      "url": "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -66373,7 +66309,7 @@
       "id": "cb57d494c81fe92ba2d56900877b76da9f65cef22acf80ba419aa50adac12343",
       "sha256": "cb57d494c81fe92ba2d56900877b76da9f65cef22acf80ba419aa50adac12343",
       "title": "Sources of Changes in Current Account Balances (Projections for Dec.)",
-      "url": "https://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx",
+      "url": "http://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -67163,7 +67099,7 @@
       "id": "f3395f201193386be686f048317b60918b6085b16ad1b42ba1926d3c3ea45688",
       "sha256": "f3395f201193386be686f048317b60918b6085b16ad1b42ba1926d3c3ea45688",
       "title": "Collateral Accepted by the Bank of Japan (End of Nov.)",
-      "url": "https://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx",
+      "url": "http://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -67811,7 +67747,7 @@
       "id": "80a2178d3fc395253b07157468c13a6e1cec0bbdbcf107437e52c0304951d975",
       "sha256": "80a2178d3fc395253b07157468c13a6e1cec0bbdbcf107437e52c0304951d975",
       "title": "Bank of Japan Accounts (November 30)",
-      "url": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm",
+      "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -67900,7 +67836,7 @@
       "id": "566fd804da2e4ab5cb8742c62a93c6d69e789806faac5681fd29737093ee8ade",
       "sha256": "566fd804da2e4ab5cb8742c62a93c6d69e789806faac5681fd29737093ee8ade",
       "title": "Average Contract Interest Rates on Loans and Discounts (Oct.)",
-      "url": "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf",
+      "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -67930,7 +67866,7 @@
       "id": "349b955e0f01bef8c66a966bdd67f2af6b567533ac3abd44c826eae0e8b40dd6",
       "sha256": "349b955e0f01bef8c66a966bdd67f2af6b567533ac3abd44c826eae0e8b40dd6",
       "title": "Monetary Base (Nov.)",
-      "url": "https://www.boj.or.jp/en/statistics/boj/other/mb/mb.htm",
+      "url": "http://www.boj.or.jp/en/statistics/boj/other/mb/mb.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -68920,7 +68856,7 @@
       "id": "5602eea38c984d999de9f17ce857dd1e6c89fd8ef1050dcd0ae3ddfc6e9d93e6",
       "sha256": "5602eea38c984d999de9f17ce857dd1e6c89fd8ef1050dcd0ae3ddfc6e9d93e6",
       "title": "Bond Market Survey (November 2026)",
-      "url": "https://www.boj.or.jp/en/paym/bond/bond_list/bond2611.pdf",
+      "url": "http://www.boj.or.jp/en/paym/bond/bond_list/bond2611.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -68950,7 +68886,7 @@
       "id": "40ce3de78f22ad1c5edf5b3ca7f3bb5e8d2cbd8bf5576d328d7f9cd5ab499cd8",
       "sha256": "40ce3de78f22ad1c5edf5b3ca7f3bb5e8d2cbd8bf5576d328d7f9cd5ab499cd8",
       "title": "Renewal of Bilateral Swap Arrangement between Japan and Korea",
-      "url": "https://www.boj.or.jp/en/intl_finance/cooperate/coop261201a.pdf",
+      "url": "http://www.boj.or.jp/en/intl_finance/cooperate/coop261201a.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -68980,7 +68916,7 @@
       "id": "c11f525015fa9a229c04b4b320163e81062fc2152f0870795c303179c34acf26",
       "sha256": "c11f525015fa9a229c04b4b320163e81062fc2152f0870795c303179c34acf26",
       "title": "Sources of Changes in Current Account Balances and Market Operations (Nov.)",
-      "url": "https://www.boj.or.jp/en/statistics/boj/fm/juqf/juqf11.xlsx",
+      "url": "http://www.boj.or.jp/en/statistics/boj/fm/juqf/juqf11.xlsx",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -69532,7 +69468,7 @@
       "id": "242959115914d9d43fe1bfe26b46b0ee480a07736fa798327582be44fd2ec4af",
       "sha256": "242959115914d9d43fe1bfe26b46b0ee480a07736fa798327582be44fd2ec4af",
       "title": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (October-December 2026)(Schedule Updates)",
-      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261130a.pdf",
+      "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261130a.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -69935,7 +69871,7 @@
       "id": "19dad94d604437e6efebef74f7a255e4ece555478d276f4c184b24342c1f8551",
       "sha256": "19dad94d604437e6efebef74f7a255e4ece555478d276f4c184b24342c1f8551",
       "title": "Payment and Settlement Statistics (Oct.)",
-      "url": "https://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2610.pdf",
+      "url": "http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2610.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -70923,7 +70859,7 @@
       "id": "930009d580586f86f36942a9359b7210fa13c351841e07b1fe8418525461d2e0",
       "sha256": "930009d580586f86f36942a9359b7210fa13c351841e07b1fe8418525461d2e0",
       "title": "(BOJ Review) Developments in JGB Market-Making Business by Securities Companies",
-      "url": "https://www.boj.or.jp/en/research/wps_rev/rev_2026/rev26e14.htm",
+      "url": "http://www.boj.or.jp/en/research/wps_rev/rev_2026/rev26e14.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -73686,7 +73622,7 @@
       "id": "c238f36f3a2b16f4417d31fc1d93c689ce721d4eca4ba86331e02bdfc736e0c8",
       "sha256": "c238f36f3a2b16f4417d31fc1d93c689ce721d4eca4ba86331e02bdfc736e0c8",
       "title": "Indicators for Core CPI",
-      "url": "https://www.boj.or.jp/en/research/research_data/cpi/index.htm",
+      "url": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -73751,7 +73687,7 @@
       "id": "bfc9632319c784b91710c2e5528e99fdb808c60fb7bbcf196ddb3c816b247596",
       "sha256": "bfc9632319c784b91710c2e5528e99fdb808c60fb7bbcf196ddb3c816b247596",
       "title": "Bank of Japan Accounts (November 20)",
-      "url": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261120.htm",
+      "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261120.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -73807,7 +73743,7 @@
       "id": "d4bcec4df85c598f20e88357c57c8ee1a888971bb74b90977b1e56c0dce2810c",
       "sha256": "d4bcec4df85c598f20e88357c57c8ee1a888971bb74b90977b1e56c0dce2810c",
       "title": "Average Contract Interest Rates on Loans and Discounts (Sept.)",
-      "url": "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2609.pdf",
+      "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2609.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -73837,7 +73773,7 @@
       "id": "b78e6255207247946ac734d770862c44896c9af2493d67e70f14f849ad19c9c4",
       "sha256": "b78e6255207247946ac734d770862c44896c9af2493d67e70f14f849ad19c9c4",
       "title": "Services Producer Price Index (Oct.)",
-      "url": "https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2610.pdf",
+      "url": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2610.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -74911,7 +74847,7 @@
       "id": "215d1176d27bcff662d77164eeace19e556571d8f61d2b7cd3fae5de2e20b866",
       "sha256": "215d1176d27bcff662d77164eeace19e556571d8f61d2b7cd3fae5de2e20b866",
       "title": "Statistics on Securities Financing Transactions in Japan",
-      "url": "https://www.boj.or.jp/en/statistics/bis/repo/index.htm",
+      "url": "http://www.boj.or.jp/en/statistics/bis/repo/index.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -77024,7 +76960,7 @@
       "id": "558f6fa52dd5cf6bf93f6d804fd2d1756969950883cc6d3e2d28cd5809ceb309",
       "sha256": "558f6fa52dd5cf6bf93f6d804fd2d1756969950883cc6d3e2d28cd5809ceb309",
       "title": "Monetary and Economic Studies (2026)",
-      "url": "https://www.boj.or.jp/en/research/imes/mes/mes26.htm",
+      "url": "http://www.boj.or.jp/en/research/imes/mes/mes26.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -82214,7 +82150,7 @@
       "id": "ea8501124139b9e72d3a6859f70953f1329e9c6f42fa6a83577e9c6bdaa0526f",
       "sha256": "ea8501124139b9e72d3a6859f70953f1329e9c6f42fa6a83577e9c6bdaa0526f",
       "title": "Release of Latest \"Loans and Bills Discounted by Sector\" and \"Loans to Households\" Data",
-      "url": "https://www.boj.or.jp/en/statistics/outline/notice_2026/not261117a.htm",
+      "url": "http://www.boj.or.jp/en/statistics/outline/notice_2026/not261117a.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -82707,7 +82643,7 @@
       "id": "c4d59b11c62a77b31bfa9e005c1a54bb47ecea28f1415014fe3a896970e83242",
       "sha256": "c4d59b11c62a77b31bfa9e005c1a54bb47ecea28f1415014fe3a896970e83242",
       "title": "Highlights of the Outlook for Economic Activity and Prices (October 2026)",
-      "url": "https://www.boj.or.jp/en/mopo/outlook/highlight/ten202610.htm",
+      "url": "http://www.boj.or.jp/en/mopo/outlook/highlight/ten202610.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
