@@ -1,14 +1,14 @@
 {
   "schema": "radar-status/v1",
-  "last_check_at": "2026-12-18T03:34:59.914Z",
-  "feed_generated_at": "2026-12-18T03:34:59.755Z",
+  "last_check_at": "2026-12-18T03:36:06.134Z",
+  "feed_generated_at": "2026-12-18T03:36:06.023Z",
   "wrote_full_feed": true,
   "new_items": 1,
   "sources": {
-    "ok": 33,
+    "ok": 32,
     "cached": 0,
     "empty": 2,
-    "error": 0,
+    "error": 1,
     "total": 35
   },
   "failing_sources": [
@@ -17,14 +17,21 @@
       "status": "empty_feed",
       "last_error": "HTTP null con 0 titulares extraídos",
       "last_success_at": "2026-11-13T16:57:08.173Z",
-      "consecutive_failures": 10338
+      "consecutive_failures": 10339
+    },
+    {
+      "id": "au-press",
+      "status": "error",
+      "last_error": "HTTP 429",
+      "last_success_at": "2026-12-18T03:34:56.028Z",
+      "consecutive_failures": 1
     },
     {
       "id": "rnz-business",
       "status": "empty_feed",
       "last_error": "HTTP 200 con 0 titulares extraídos",
       "last_success_at": "2026-12-18T03:19:22.810Z",
-      "consecutive_failures": 11
+      "consecutive_failures": 12
     }
   ],
   "calendar_events": 121,
