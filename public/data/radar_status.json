@@ -1,17 +1,25 @@
 {
   "schema": "radar-status/v1",
-  "last_check_at": "2026-12-18T23:01:55.907Z",
-  "feed_generated_at": "2026-12-18T23:01:55.777Z",
+  "last_check_at": "2026-12-18T23:07:03.072Z",
+  "feed_generated_at": "2026-12-18T23:07:02.962Z",
   "wrote_full_feed": true,
-  "new_items": 3,
+  "new_items": 1,
   "sources": {
-    "ok": 35,
+    "ok": 34,
     "cached": 0,
-    "empty": 0,
+    "empty": 1,
     "error": 0,
     "total": 35
   },
-  "failing_sources": [],
+  "failing_sources": [
+    {
+      "id": "rnz-business",
+      "status": "empty_feed",
+      "last_error": "HTTP 200 con 0 titulares extraídos",
+      "last_success_at": "2026-12-18T23:01:52.072Z",
+      "consecutive_failures": 1
+    }
+  ],
   "calendar_events": 121,
   "cadence": "Hourly GitHub Actions trigger + self-clocked loop: every 5 min, every 60 s within 15 min of a High-impact event"
 }
