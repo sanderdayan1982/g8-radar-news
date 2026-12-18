@@ -3,7 +3,7 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-18T06:34:05.009Z",
+  "generated_at": "2026-12-18T06:35:11.322Z",
   "health": {
     "sources_active": 33,
     "sources_live": 33,
@@ -40,19 +40,19 @@
       "silence": false
     },
     "JPY": {
-      "count_72h": 139,
+      "count_72h": 141,
       "count_official_45d": 130,
-      "last_item_at": "2026-12-18T06:15:13.000Z",
-      "hours_since_last": 0.3,
-      "hours_since_last_business": 0.3,
+      "last_item_at": "2026-12-18T06:34:38.000Z",
+      "hours_since_last": 0,
+      "hours_since_last_business": 0,
       "silence": false
     },
     "CHF": {
       "count_72h": 201,
       "count_official_45d": 25,
       "last_item_at": "2026-12-18T05:37:54.000Z",
-      "hours_since_last": 0.9,
-      "hours_since_last_business": 0.9,
+      "hours_since_last": 1,
+      "hours_since_last_business": 1,
       "silence": false
     },
     "CAD": {
@@ -83,8 +83,8 @@
       "count_72h": 94,
       "count_official_45d": 6,
       "last_item_at": "2026-12-17T22:31:03.000Z",
-      "hours_since_last": 8,
-      "hours_since_last_business": 8
+      "hours_since_last": 8.1,
+      "hours_since_last_business": 8.1
     }
   },
   "risk_map": [
@@ -1643,7 +1643,7 @@
       "actual": null,
       "forecast": "-21",
       "previous": "-22",
-      "hours_from_now": -6.5,
+      "hours_from_now": -6.6,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -2498,6 +2498,67 @@
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "6d8debecf189d7a9351afd0a6667bbeb797f681a34ec6b81aeb58736fb6add69",
+      "sha256": "6d8debecf189d7a9351afd0a6667bbeb797f681a34ec6b81aeb58736fb6add69",
+      "title": "BoJ's Governor Ueda: We need to keep paying attention to impact of middle east situation, AI development, Forex moves on Japan's economy, prices.",
+      "url": "https://t.me/FinancialJuice/154567",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-18T06:34:38.000Z",
+      "currencies": [
+        "JPY"
+      ],
+      "divisas": [
+        "JPY"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "b18028c152e4644dabb2f78f20e660eead4eb19633bcd38f1c46057d09210e7b",
+      "sha256": "b18028c152e4644dabb2f78f20e660eead4eb19633bcd38f1c46057d09210e7b",
+      "title": "BoJ's Governor Ueda: Underlying inflation is consistent with price goal.",
+      "url": "https://t.me/FinancialJuice/154566",
+      "source": "FinancialJuice",
+      "source_id": "financialjuice",
+      "source_type": "breaking",
+      "published_at": "2026-12-18T06:34:18.000Z",
+      "currencies": [
+        "JPY"
+      ],
+      "divisas": [
+        "JPY"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "C2",
+      "mmt_lens": "INFLATION_PRINT",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
       "actual": null,
       "forecast": null,
       "previous": null,
@@ -19502,6 +19563,36 @@
       "z": null
     },
     {
+      "id": "79f66bd2ccf9f81de503925d83a2e24795a1aa70ecbb299126f5939a638b7744",
+      "sha256": "79f66bd2ccf9f81de503925d83a2e24795a1aa70ecbb299126f5939a638b7744",
+      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
+      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
+      "source": "BoE",
+      "source_id": "boe",
+      "source_type": "oficial",
+      "published_at": "2026-12-17T12:00:00.000Z",
+      "currencies": [
+        "GBP"
+      ],
+      "divisas": [
+        "GBP"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "e871bfedddacbd7202f43aca5140989fd3432b8f23f61141e7e85edd2e527f7d",
       "sha256": "e871bfedddacbd7202f43aca5140989fd3432b8f23f61141e7e85edd2e527f7d",
       "title": "Exchange of letters between the Governor and the Chancellor regarding CPI Inflation - December 2026",
@@ -19539,36 +19630,6 @@
       "sha256": "007671e90eaa15ed2612c0b1d46ee5d9246eb248c77a76a24c97e2b935d90d39",
       "title": "Monetary Policy Committee dates for 2028",
       "url": "https://www.bankofengland.co.uk/news/2026/december/mpc-dates-for-2028",
-      "source": "BoE",
-      "source_id": "boe",
-      "source_type": "oficial",
-      "published_at": "2026-12-17T12:00:00.000Z",
-      "currencies": [
-        "GBP"
-      ],
-      "divisas": [
-        "GBP"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "79f66bd2ccf9f81de503925d83a2e24795a1aa70ecbb299126f5939a638b7744",
-      "sha256": "79f66bd2ccf9f81de503925d83a2e24795a1aa70ecbb299126f5939a638b7744",
-      "title": "Bank Rate maintained at 4% - December 2026 Monetary Policy Summary and Minutes",
-      "url": "https://www.bankofengland.co.uk/monetary-policy-summary-and-minutes/2026/december-2026",
       "source": "BoE",
       "source_id": "boe",
       "source_type": "oficial",
@@ -51514,62 +51575,6 @@
       "published_at": "2026-12-15T18:26:53.000Z",
       "currencies": [],
       "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "EA-1",
-      "mmt_lens": "COST_PUSH_STAG_TRAP",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "1a3d240041f881bfa85e535d20338c371af7adb5b399791aeca145e695697e16",
-      "sha256": "1a3d240041f881bfa85e535d20338c371af7adb5b399791aeca145e695697e16",
-      "title": "USTR Greer: China is in the market for things like sorghum.",
-      "url": "https://t.me/FinancialJuice/153609",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-15T18:26:24.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "EA-1",
-      "mmt_lens": "COST_PUSH_STAG_TRAP",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "b13d68b60cacd49f95311bf1f7e226515f74c1f45167367826fe5caa60cb8d6f",
-      "sha256": "b13d68b60cacd49f95311bf1f7e226515f74c1f45167367826fe5caa60cb8d6f",
-      "title": "USTR Greer: Want to see more rare earths come to the US from China - Fox News",
-      "url": "https://t.me/FinancialJuice/153608",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-15T18:25:55.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
       "category": "BC",
       "categories": [
         "BC"
