@@ -3,23 +3,23 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-19T13:27:07.713Z",
+  "generated_at": "2026-12-19T13:32:14.962Z",
   "health": {
-    "sources_active": 35,
-    "sources_live": 35,
+    "sources_active": 34,
+    "sources_live": 34,
     "sources_cached": 0,
     "sources_total": 35,
     "sources_empty": 0,
-    "sources_error": 0,
+    "sources_error": 1,
     "agenda_events_count": 121,
-    "status": "CLEAN"
+    "status": "DEGRADED"
   },
   "coverage": {
     "USD": {
-      "count_72h": 496,
+      "count_72h": 491,
       "count_official_45d": 707,
       "last_item_at": "2026-12-19T08:57:44.000Z",
-      "hours_since_last": 4.5,
+      "hours_since_last": 4.6,
       "hours_since_last_business": 0,
       "silence": false
     },
@@ -27,15 +27,15 @@
       "count_72h": 167,
       "count_official_45d": 329,
       "last_item_at": "2026-12-19T09:35:09.000Z",
-      "hours_since_last": 3.9,
+      "hours_since_last": 4,
       "hours_since_last_business": 0,
       "silence": false
     },
     "GBP": {
-      "count_72h": 116,
+      "count_72h": 115,
       "count_official_45d": 295,
       "last_item_at": "2026-12-19T04:19:51.000Z",
-      "hours_since_last": 9.1,
+      "hours_since_last": 9.2,
       "hours_since_last_business": 0,
       "silence": false
     },
@@ -43,7 +43,7 @@
       "count_72h": 120,
       "count_official_45d": 127,
       "last_item_at": "2026-12-18T17:43:00.000Z",
-      "hours_since_last": 19.7,
+      "hours_since_last": 19.8,
       "hours_since_last_business": 6.3,
       "silence": false
     },
@@ -51,7 +51,7 @@
       "count_72h": 194,
       "count_official_45d": 39,
       "last_item_at": "2026-12-19T07:32:00.000Z",
-      "hours_since_last": 5.9,
+      "hours_since_last": 6,
       "hours_since_last_business": 0,
       "silence": false
     },
@@ -59,7 +59,7 @@
       "count_72h": 37,
       "count_official_45d": 13,
       "last_item_at": "2026-12-18T21:30:17.000Z",
-      "hours_since_last": 15.9,
+      "hours_since_last": 16,
       "hours_since_last_business": 2.5,
       "silence": false
     },
@@ -67,7 +67,7 @@
       "count_72h": 128,
       "count_official_45d": 182,
       "last_item_at": "2026-12-19T07:25:56.000Z",
-      "hours_since_last": 6,
+      "hours_since_last": 6.1,
       "hours_since_last_business": 0,
       "silence": false
     },
@@ -75,7 +75,7 @@
       "count_72h": 128,
       "count_official_45d": 87,
       "last_item_at": "2026-12-19T00:01:33.000Z",
-      "hours_since_last": 13.4,
+      "hours_since_last": 13.5,
       "hours_since_last_business": 0,
       "silence": false
     },
@@ -83,7 +83,7 @@
       "count_72h": 23,
       "count_official_45d": 6,
       "last_item_at": "2026-12-18T17:07:57.000Z",
-      "hours_since_last": 20.3,
+      "hours_since_last": 20.4,
       "hours_since_last_business": 6.9
     }
   },
@@ -870,21 +870,6 @@
   ],
   "agenda_window": [
     {
-      "id": "8a46c6c34a898fad",
-      "currency": "USD",
-      "title": "Building Permits",
-      "event_at": "2026-12-17T13:30:00.000Z",
-      "impact": "Low",
-      "actual": "1.191M",
-      "forecast": "1.31M",
-      "previous": "1.30M",
-      "hours_from_now": -48,
-      "window_status": null,
-      "lock_class": null,
-      "lock_level": "NINGUNO",
-      "retirar_limitadas": false
-    },
-    {
       "id": "929e7695e6d5bf73",
       "currency": "USD",
       "title": "Pending Home Sales m/m",
@@ -908,7 +893,7 @@
       "actual": "-1,341.0M",
       "forecast": "-1630M",
       "previous": "-2772M",
-      "hours_from_now": -39.7,
+      "hours_from_now": -39.8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -999,7 +984,7 @@
       "forecast": "-1.1%",
       "previous": "1.0%",
       "hours_from_now": -24,
-      "window_status": "✓ POST-EVENTO",
+      "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
       "retirar_limitadas": false
@@ -1014,7 +999,7 @@
       "forecast": "-1.4%",
       "previous": "0.8%",
       "hours_from_now": -24,
-      "window_status": "✓ POST-EVENTO",
+      "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
       "retirar_limitadas": false
@@ -1029,7 +1014,7 @@
       "forecast": "-328B",
       "previous": "-246B",
       "hours_from_now": -24,
-      "window_status": "✓ POST-EVENTO",
+      "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
       "retirar_limitadas": false
@@ -46422,126 +46407,6 @@
       "previous": null,
       "calendar_title": null,
       "z": null
-    },
-    {
-      "id": "65e2510b158d927ebfa1296c810e4abf11ccc81307e5c6abc7d7baff07add42c",
-      "sha256": "65e2510b158d927ebfa1296c810e4abf11ccc81307e5c6abc7d7baff07add42c",
-      "title": "US Retail Sales November Report",
-      "url": "https://t.me/FinancialJuice/153868",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-16T13:31:51.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "Inflacion_Empleo",
-      "categories": [
-        "Inflacion_Empleo"
-      ],
-      "legacy_category": "dato_macro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "d9766c20d82613840a53d290b7c0fd634c12cecb385a9d9161cd1950269661d6",
-      "sha256": "d9766c20d82613840a53d290b7c0fd634c12cecb385a9d9161cd1950269661d6",
-      "title": "US RETAIL SALES YOY ACTUAL 6.2% (FORECAST -, PREVIOUS 6.82%) $MACRO",
-      "url": "https://t.me/FinancialJuice/153867",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-16T13:31:24.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "Inflacion_Empleo",
-      "categories": [
-        "Inflacion_Empleo"
-      ],
-      "legacy_category": "dato_macro",
-      "ficha_v6": "B2",
-      "mmt_lens": "CONTRACCION_REAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 4,
-      "actual": "6.2%",
-      "forecast": null,
-      "previous": "6.82%",
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "21b4dbf2e45d31f5d40381772abf80568a6e5a075a8186fbc0c97a90214ee965",
-      "sha256": "21b4dbf2e45d31f5d40381772abf80568a6e5a075a8186fbc0c97a90214ee965",
-      "title": "US CORE RETAIL SALES MOM ACTUAL 0% (FORECAST -0.1%, PREVIOUS 0.6%) $MACRO",
-      "url": "https://t.me/FinancialJuice/153866",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-16T13:30:34.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "Inflacion_Empleo",
-      "categories": [
-        "Inflacion_Empleo"
-      ],
-      "legacy_category": "dato_macro",
-      "ficha_v6": "A5",
-      "mmt_lens": "EXPANSION_REAL_A5",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 4,
-      "actual": "0%",
-      "forecast": "-0.1%",
-      "previous": "0.6%",
-      "calendar_title": "Core Retail Sales m/m",
-      "z": 0.7
-    },
-    {
-      "id": "72d23ea44f5eea04fced96403acb713bd581cbe6d2e40f05247bb9fb3ab404b5",
-      "sha256": "72d23ea44f5eea04fced96403acb713bd581cbe6d2e40f05247bb9fb3ab404b5",
-      "title": "‼ BREAKING: US RETAIL SALES MOM ACTUAL 0% (FORECAST 0%, PREVIOUS 0.2%) $MACRO",
-      "url": "https://t.me/FinancialJuice/153865",
-      "source": "FinancialJuice",
-      "source_id": "financialjuice",
-      "source_type": "breaking",
-      "published_at": "2026-12-16T13:30:25.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "Inflacion_Empleo",
-      "categories": [
-        "Inflacion_Empleo"
-      ],
-      "legacy_category": "dato_macro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 4,
-      "actual": "0%",
-      "forecast": "0%",
-      "previous": "0.2%",
-      "calendar_title": "Retail Sales m/m",
-      "z": 0
     },
     {
       "id": "ee06f993bd95a0fbbe671e10c337520ee4b13cd46ca7eb6a893e03329abc48aa",
