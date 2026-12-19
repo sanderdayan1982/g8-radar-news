@@ -1,22 +1,29 @@
 {
   "schema": "radar-status/v1",
-  "last_check_at": "2026-12-19T02:56:27.744Z",
-  "feed_generated_at": "2026-12-19T02:56:27.679Z",
+  "last_check_at": "2026-12-19T03:01:35.473Z",
+  "feed_generated_at": "2026-12-19T03:01:35.404Z",
   "wrote_full_feed": true,
-  "new_items": 3,
+  "new_items": 2,
   "sources": {
-    "ok": 34,
+    "ok": 33,
     "cached": 0,
-    "empty": 1,
-    "error": 0,
+    "empty": 0,
+    "error": 2,
     "total": 35
   },
   "failing_sources": [
     {
-      "id": "rnz-business",
-      "status": "empty_feed",
-      "last_error": "HTTP 200 con 0 titulares extraídos",
-      "last_success_at": "2026-12-19T02:51:17.165Z",
+      "id": "eurostat",
+      "status": "error",
+      "last_error": "HTTP 429",
+      "last_success_at": "2026-12-19T02:56:23.856Z",
+      "consecutive_failures": 1
+    },
+    {
+      "id": "jp-mof",
+      "status": "error",
+      "last_error": "HTTP 429",
+      "last_success_at": "2026-12-19T02:56:23.856Z",
       "consecutive_failures": 1
     }
   ],
