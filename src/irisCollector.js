@@ -1,4 +1,5 @@
 import { isPromotional } from './sourceHealth.js';
+import { splitNoise, isNoiseItem } from './noiseFilter.js';
 import { createHash } from 'node:crypto';
 import { assignsUsd, SOURCES, UA, ENGINE_NAME } from './config.js';
 import { enrichRaw, parseRss, parseTelegram, parseHtmlList } from './enrich.js';
@@ -329,15 +330,20 @@ export async function pullSingleSourceFast(source, nowMs = Date.now(), timeoutMs
       }
     }
 
-    const enriched = raw
+    const parsed = raw
       .map((r) => enrichRaw({ ...r, url: r.url || finalUrl }, source))
-      .filter((it) => it && it.title)
-      .map((it) => classifyIrisItem(it));
+      .filter((it) => it && it.title);
+    // Ruido (conversores cripto, prop trading, homónimos): se descarta antes de clasificar y se
+    // registra en la salud de la fuente. Una fuente que responde solo con ruido sigue «ok».
+    const noise = splitNoise(parsed, source);
+    const enriched = noise.kept.map((it) => classifyIrisItem(it));
 
-    baseHealth.last_fetched_count = enriched.length;
+    baseHealth.last_fetched_count = parsed.length;
     baseHealth.stored_count = enriched.length;
+    baseHealth.noise_filtered_count = noise.dropped;
+    baseHealth.noise_filtered_reasons = noise.reasons;
 
-    if (enriched.length === 0) {
+    if (parsed.length === 0) {
       baseHealth.status = 'empty_feed';
       baseHealth.ok = false;
       const httpMsg = `HTTP ${baseHealth.last_http_status} con 0 titulares extraídos`;
@@ -382,6 +388,8 @@ export function deduplicateAndFilterWindow(items, existingItems = [], nowMs = Da
   const allInput = [...items, ...existingItems];
   for (const raw of allInput) {
     if (!raw?.title) continue;
+    // También purga del almacén los titulares de ruido capturados antes del filtro.
+    if (isNoiseItem(raw)) continue;
     const item = classifyIrisItem(raw);
     const pubMs = Date.parse(item.published_at || '');
     const isOfficial = item.source_type === 'oficial';

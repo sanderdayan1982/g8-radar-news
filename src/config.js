@@ -208,6 +208,8 @@ export const SOURCES = [
     currency: 'NZD',
     pollMs: 300_000,
     channel_note: 'Consulta Google News (when:3d) sobre el RBNZ, Anna Breman y la official cash rate de Nueva Zelanda.',
+    // Guardia temática (acta T20DIC-NOISE): solo titulares con algún término macro/BC; evita homónimos y conversores.
+    topicGuard: /\b(rbnz|reserve bank|ocr|cash rate|breman|hawkesby|kiwi|nzd|inflation|cpi|gdp|economy|economic|recession|growth|unemployment|jobs|wages|budget|treasury|fiscal|bonds?|yields?|rates?|housing|house prices|dollar|exports?|dairy|trade|central banks?|confidence|consumer|business|prices?|property|home|housing|lending|mortgage|gold|fuel|oil|stress test|apra|fed|ecb|boe|boj|sterling|euro|yen|currency|forex|fx|markets? wrap|week ahead|recovery)\b/i,
   },
   {
     id: 'ch-press',
@@ -218,6 +220,8 @@ export const SOURCES = [
     currency: 'CHF',
     pollMs: 300_000,
     channel_note: 'Consulta Google News (when:3d) sobre el SNB, Schlegel, Tschudin y el franco suizo.',
+    // Guardia temática (acta T20DIC-NOISE): solo titulares con algún término macro/BC; evita homónimos y conversores.
+    topicGuard: /\b(snb|swiss national bank|chf|swiss franc|franc|switzerland|swiss|inflation|cpi|gdp|economy|rates?|interest|negative rates?|intervention|sight deposits|reserves|seco|tariffs?|central banks?|confidence|consumer|business|prices?|property|home|housing|lending|mortgage|gold|fuel|oil|stress test|apra|fed|ecb|boe|boj|sterling|euro|yen|currency|forex|fx|markets? wrap|week ahead|recovery)\b/i,
   },
   {
     id: 'au-press',
@@ -228,6 +232,8 @@ export const SOURCES = [
     currency: 'AUD',
     pollMs: 300_000,
     channel_note: 'Consulta Google News (when:3d) sobre el RBA, Bullock, Hauser y la cash rate de Australia.',
+    // Guardia temática (acta T20DIC-NOISE): solo titulares con algún término macro/BC; evita homónimos y conversores.
+    topicGuard: /\b(rba|reserve bank|cash rate|aud|aussie|australian dollar|inflation|cpi|gdp|economy|economic|recession|unemployment|jobless|jobs|wages|budget|treasury|fiscal|bonds?|yields?|rates?|rate cut|rate hike|housing|gold reserves|central banks?|confidence|consumer|business|prices?|property|home|housing|lending|mortgage|gold|fuel|oil|stress test|apra|fed|ecb|boe|boj|sterling|euro|yen|currency|forex|fx|markets? wrap|week ahead|recovery)\b/i,
   },
   {
     id: 'rnz-business',

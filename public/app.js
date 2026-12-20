@@ -1,4 +1,4 @@
-import { inverseChange, connectionState, nextCalendarEvent, safeUrl, sourceFetchedLive } from './domain.js';
+import { inverseChange, connectionState, nextCalendarEvent, safeUrl, sourceFetchedLive, sourcesSummary } from './domain.js';
 import { classifyEventLock, lockSeverityIndex } from './lockSeverity.js';
 import { buildExecutionWindows, executionWindowHeader } from './executionWindows.js';
 const CURRENCIES = ['USD', 'EUR', 'GBP', 'JPY', 'CHF', 'CAD', 'AUD', 'NZD'];
@@ -195,7 +195,8 @@ function renderLive() {
   if (summary) {
     const d=ui.data;
     const zone=Intl.DateTimeFormat().resolvedOptions().timeZone;
-    summary.textContent=d ? `${d.sources?.filter(sourceFetchedLive).length || 0}/${d.sources?.length || 0} fuentes responden · ${d.news?.length || 0} noticias recientes · ${detail} · ${zone}` : `Conectando con la mesa · ${zone}`;
+    const ss=sourcesSummary(d?.sources || []);
+    summary.textContent=d ? `${ss.active}/${ss.total} fuentes activas${ss.cached ? ` (${ss.cached} en caché)` : ''} · ${d.news?.length || 0} noticias recientes · ${detail} · ${zone}` : `Conectando con la mesa · ${zone}`;
   }
 }
 
@@ -832,15 +833,15 @@ async function scheduleClosedAppTest() {
 function renderHealth() {
   const rows = ui.data.sources || [];
   const checked = rows.filter((r) => r.last_attempt_at);
-  const ok = rows.filter((r) => sourceFetchedLive(r)).length;
+  const ss = sourcesSummary(rows);
   const emptyCount = rows.filter((r) => r.status === 'empty_feed').length;
   const errCount = rows.filter((r) => r.status === 'error').length;
   const cal = ui.data.calendar_sync;
   const cov = liveCoverage();
-  const covText = cov.total ? ` · Cobertura Act ${cov.matched}/${cov.total}` : '';
+  const covText = cov.total ? ` · Actual publicado ${cov.matched}/${cov.total} eventos` : '';
   const el = $('#health');
   el.className = `health ${errCount > 0 || emptyCount > 0 || !checked.length ? 'warn' : ''}`;
-  el.innerHTML = `<span class="d"></span>${checked.length ? `${ok}/${rows.length} fuentes con titulares (${emptyCount} vacías, ${errCount} errores)` : 'Fuentes pendientes'} · Agenda ${cal ? `${cal.events} eventos` : 'no disponible'}${covText}`;
+  el.innerHTML = `<span class="d"></span>${checked.length ? `${ss.active}/${ss.total} fuentes activas${ss.cached ? ` (${ss.cached} en caché)` : ''} · ${emptyCount} vacías · ${errCount} errores` : 'Fuentes pendientes'} · Agenda ${cal ? `${cal.events} eventos` : 'no disponible'}${covText}`;
 
   $('#engines-status').textContent = `Motor único: ${ENGINE_NAME} (${ui.data.engine_meta?.op_version || 'MMT/Mosler'})`;
 

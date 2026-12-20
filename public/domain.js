@@ -18,6 +18,17 @@ export function rankRows(rows) {
 export function sourceFetchedLive(source) {
   return source?.status === 'ok' || source?.status === 'live';
 }
+// Mismo contrato que health.sources_active de la API IRIS (sourceHealth.irisHealth): una fuente
+// en caché cuenta como activa; solo error y empty_feed degradan la cobertura.
+export function sourceActive(source) {
+  return sourceFetchedLive(source) || source?.status === 'cached';
+}
+export function sourcesSummary(sources = []) {
+  const total = sources.length;
+  const live = sources.filter(sourceFetchedLive).length;
+  const active = sources.filter(sourceActive).length;
+  return { total, live, active, cached: active - live };
+}
 export function connectionState(data, error, lastReceived, now = Date.now()) {
   if (error || (lastReceived && now-lastReceived > 90_000)) return {kind:'offline',label:'Sin conexión'};
   if (!data) return {kind:'loading',label:'Conectando'};
@@ -25,7 +36,7 @@ export function connectionState(data, error, lastReceived, now = Date.now()) {
   const sync = Date.parse(data.last_sync?.finished_at);
   if (!Number.isFinite(sync)) return {kind:'loading',label:'Primera sincronización'};
   if (now-sync > 15*60_000) return {kind:'stale',label:'Datos desactualizados'};
-  if (data.sources?.some(s => !sourceFetchedLive(s) || (s.freshness === 'review' && !s.channel_note))) return {kind:'partial',label:'Cobertura parcial'};
+  if (data.sources?.some(s => !sourceActive(s) || (s.freshness === 'review' && !s.channel_note))) return {kind:'partial',label:'Cobertura parcial'};
   return data.syncing ? {kind:'syncing',label:'Actualizando'} : {kind:'ready',label:'Actualizado'};
 }
 export function nextCalendarEvent(events, now = Date.now()) {
