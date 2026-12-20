@@ -1,3 +1,4 @@
+import { LEGACY_FJ_SOURCE } from './fixtures/legacyFjSource.js';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { mkdtempSync } from 'node:fs';
@@ -14,7 +15,7 @@ import { classifyAgent, attachRanks } from '../src/classifyCurrencies.js';
 import { SOURCES } from '../src/config.js';
 
 const IL = SOURCES.find((s) => s.id === 'investinglive');
-const FJ = SOURCES.find((s) => s.id === 'financialjuice');
+const FJ = LEGACY_FJ_SOURCE;
 const FED = SOURCES.find((s) => s.id === 'fed');
 
 test('InvestingLive URL+anuncio se convierte en titular y cifras, no en URL', () => {

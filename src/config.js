@@ -54,20 +54,10 @@ const BURBUJA = process.env.RADARNEWS_BURBUJA_CHANNEL || 'BrujulaDeMercados';
 
 /**
  * Institutional G8 sources. The count is `SOURCES.length` (35 after v5.1 Parte C).
- * Note on FinancialJuice: `https://www.financialjuice.com/home` is a client-side SPA requiring SignalR/user authentication
- * and does not expose a public RSS feed (`404`). The configured public channel `https://t.me/s/FinancialJuice` is an
- * automated Twitter-to-Telegram mirror that explicitly declares "no affiliation" with financialjuice.com.
+ * FinancialJuice: retirado el espejo de Telegram no oficial (T20DIC-FJ). FinancialJuice Elite v2.0 llega por el
+ * conector privado del VPS (sesión de Sander) a netlify/functions/fj_elite.mjs y nunca entra en estas fuentes públicas.
  */
 export const SOURCES = [
-  {
-    id: 'financialjuice',
-    name: 'FinancialJuice (Telegram · no afiliado)',
-    type: 'breaking',
-    kind: 'telegram',
-    url: 'https://t.me/s/FinancialJuice',
-    pollMs: 60_000,
-    channel_note: 'Espejo público en Telegram (t.me/s/FinancialJuice, declara no afiliación); cobertura parcial e independiente de la sesión de pago de FinancialJuice.',
-  },
   { id: 'fed', name: 'Fed', type: 'oficial', kind: 'rss', url: 'https://www.federalreserve.gov/feeds/press_all.xml', currency: 'USD', pollMs: 180_000 },
   { id: 'ecb', name: 'BCE', type: 'oficial', kind: 'rss', url: 'https://www.ecb.europa.eu/rss/press.html', currency: 'EUR', pollMs: 180_000 },
   { id: 'boe', name: 'BoE', type: 'oficial', kind: 'rss', url: 'https://www.bankofengland.co.uk/rss/news', currency: 'GBP', pollMs: 180_000 },
@@ -305,7 +295,7 @@ export const SOURCES = [
 ];
 
 export const PRESERVED_SOURCE_IDS = [
-  'financialjuice', 'fed', 'ecb', 'boe', 'boj', 'boc', 'rba',
+  'fed', 'ecb', 'boe', 'boj', 'boc', 'rba',
   'investinglive', 'ft-economy', 'ft-markets', 'ft-currencies',
 ];
 

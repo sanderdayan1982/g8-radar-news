@@ -70,7 +70,7 @@ test('la tabla y los umbrales congelados viven en config, sin dirección', () =>
   assert.equal(POLYMARKET_CADENCE_MS, 30 * 60 * 1000);
   assert.equal(POLYMARKET_BACKOFF_START_MS, 15 * 60 * 1000);
   assert.equal(POLYMARKET_BACKOFF_MAX_MS, 6 * 60 * 60 * 1000);
-  assert.equal(SOURCES.length, 35);
+  assert.equal(SOURCES.length, 34); // T20DIC-FJ: retirado el espejo de Telegram de FinancialJuice (orden del dueño)
   assert.equal(SOURCES.some((source) => /polymarket|fedwatch/i.test(source.id)), false);
 });
 

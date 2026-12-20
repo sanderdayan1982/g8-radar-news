@@ -6,7 +6,7 @@
 
 Un terminal privado (estilo Bloomberg simplificado, pensado para una mesa macro) que:
 
-1. **Agrega** todos los titulares publicados por las 35 fuentes seleccionadas (canales de breaking, feeds oficiales de bancos centrales y fuentes de análisis).
+1. **Agrega** todos los titulares publicados por las 34 fuentes públicas (más FinancialJuice Elite v2.0, privada) seleccionadas (canales de breaking, feeds oficiales de bancos centrales y fuentes de análisis).
 2. **Conserva en la cinta y notifica cada noticia nueva** sin descartes por impacto o divisa en la recepción; los filtros de relevancia macro/MMT se aplican únicamente a la capa de análisis.
 3. **Clasifica cada titular** (ficha v6.0, lente MMT, categoría IRIS, impacto) con el motor determinista **Agente MMT**, según noticias, no precios, bajo Soft Currency Economics (Mosler / MMT).
 4. **Publica un mapa de riesgo de evento** para USD, EUR, GBP, JPY, CHF, CAD, AUD, NZD y XAU. El mapa no ordena divisas y no asigna dirección.
@@ -48,7 +48,7 @@ Las fuentes que ya estaban en producción **no se quitan**.
 
 | Fuente | Tipo | Canal | Estado |
 |--------|------|-------|--------|
-| **FinancialJuice** | breaking | Telegram público `t.me/s/FinancialJuice` | Activo. Datos ACTUAL/FORECAST/PREVIOUS, agencia, geopolítica y **posts de Trump en Truth Social** (vía FJ; no hay API pública de Truth Social). Ventana: 3 días. |
+| **FinancialJuice Elite v2.0** | breaking | Conector privado del VPS (sesión Elite de Sander, canal en tiempo real `ai:feed:elite`) → `/api/fj-elite` (solo el dueño, con contraseña) | Activo desde el 20-dic-2026 (T20DIC-FJ). Nunca entra en `/api/iris-feed`, `/api/radar-full` ni en el repo. Sustituye al espejo de Telegram no oficial, retirado. |
 
 ### 3.2 Oficiales G3/G8 ya activos
 

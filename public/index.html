@@ -76,6 +76,7 @@
         </div>
         <select id="ccy-filter" class="select" aria-label="Filtrar por divisa"></select>
       </div>
+      <div id="elite" class="elite" aria-live="polite"></div>
       <div id="tape" class="tape-body">
         <div class="state-msg"><span class="spinner"></span>Cargando titulares…</div>
       </div>
@@ -191,7 +192,7 @@
         </div>
         <h4>Qué genera una alerta</h4>
         <ul class="rules">
-          <li><b>Titulares de alto impacto o breaking</b> de las 35 fuentes (los anuncios promocionales sin divisa ni dato se excluyen)</li>
+          <li><b>Titulares de alto impacto o breaking</b> de las 34 fuentes (los anuncios promocionales sin divisa ni dato se excluyen)</li>
           <li><b>Agenda</b>: aviso 15 minutos antes de cada dato de alto impacto</li>
           <li><b>Titular de intervención</b> (categoría IRIS) en la ventana reciente</li>
         </ul>
@@ -263,5 +264,6 @@
   </dialog>
 
   <script type="module" src="/app.js?v=flujos-01"></script>
+  <script type="module" src="/elite.js?v=fj-2.0"></script>
 </body>
 </html>

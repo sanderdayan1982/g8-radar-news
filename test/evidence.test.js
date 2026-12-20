@@ -1,3 +1,4 @@
+import { LEGACY_FJ_SOURCE } from './fixtures/legacyFjSource.js';
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { selectEvidence, evidenceContract } from '../src/evidence.js';
@@ -142,7 +143,7 @@ test('production data hygiene: original dates resolved before temporal filter, r
   assert.equal(dePmiRows[0].published_at, '2026-10-24T07:30:11.000Z');
 
   // 3. Historical commemoration false positive excluded in production enrich + classifyAgent
-  const fjSource = SOURCES.find((s) => s.id === 'financialjuice');
+  const fjSource = LEGACY_FJ_SOURCE;
   const memorialTitle = 'Chinese media says North Korean leader Kim Jong Un visited Korean War memorial in Dandong';
   assert.equal(isHistoricalCommemoration(memorialTitle), true);
   const enrichedMemorial = enrichRaw({
@@ -381,7 +382,7 @@ test('Cases 2 & 3: Outcome temporal anchoring excludes pre-signal movement and T
 });
 
 test('Case 4: Active attacks at memorials, museums, or anniversaries are protected and never discarded as historical commemorations', () => {
-  const fjSource = SOURCES.find((s) => s.id === 'financialjuice');
+  const fjSource = LEGACY_FJ_SOURCE;
   const activeIncidentTitles = [
     'Breaking: Terror attack and explosion reported at war memorial in Jerusalem',
     'Missile strike hits near national museum on war anniversary, casualties reported',

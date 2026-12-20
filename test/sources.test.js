@@ -29,7 +29,7 @@ test('Telegram Negocios TV y Brújula de Mercados se añaden sin quitar FJ', () 
   assert.equal(brujula.name, 'Brújula de Mercados');
   assert.equal(brujula.fallbackUrl, 'https://www.brujulademercados.net/rss/');
   assert.equal(brujula.fallbackIfOlderDays, 3);
-  assert.ok(SOURCES.some((s) => s.id === 'financialjuice'));
+  assert.ok(!SOURCES.some((s) => s.id === 'financialjuice'), 'T20DIC-FJ: espejo de Telegram retirado');
 });
 
 test('ruido oficial se descarta; política monetaria entra', () => {
@@ -84,8 +84,8 @@ test('enrich asigna fuente oficial NZD', () => {
 });
 
 test('Parte C: prensa NZD/CHF/AUD por Google News y RNZ negocios; swissinfo queda fuera', () => {
-  assert.equal(SOURCES.length, 35);
-  assert.equal(new Set(SOURCES.map((s) => s.id)).size, 35);
+  assert.equal(SOURCES.length, 34); // T20DIC-FJ: retirado el espejo de Telegram de FinancialJuice (orden del dueño)
+  assert.equal(new Set(SOURCES.map((s) => s.id)).size, 34);
 
   const expected = {
     'nz-press': {
@@ -147,7 +147,7 @@ test('Parte C: prensa NZD/CHF/AUD por Google News y RNZ negocios; swissinfo qued
   }
 
   const spec = readFileSync(new URL('../SPEC.md', import.meta.url), 'utf8');
-  assert.match(spec, /35 fuentes/);
+  assert.match(spec, /34 fuentes/);
   assert.match(spec, /nz-press/);
   assert.match(spec, /ch-press/);
   assert.match(spec, /au-press/);
@@ -156,7 +156,7 @@ test('Parte C: prensa NZD/CHF/AUD por Google News y RNZ negocios; swissinfo qued
   assert.match(spec, /HTTP 410/);
   assert.match(spec, /### 3\.7 Descartadas/);
   const html = readFileSync(new URL('../public/index.html', import.meta.url), 'utf8');
-  assert.match(html, /35 fuentes/);
+  assert.match(html, /34 fuentes/);
   assert.doesNotMatch(html, /31 fuentes/);
   const live = readFileSync(new URL('../netlify/functions/radar_live.mjs', import.meta.url), 'utf8');
   assert.match(live, /SOURCES\.length/);

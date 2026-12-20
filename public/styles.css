@@ -920,3 +920,24 @@ button.pair {text-align:left;color:inherit;font:inherit;}
   .ccy-detail,.pair-col ul,.pair small {font-size:13px;line-height:1.55;}
   .notification-guide {font-size:14px;}
 }
+
+/* FinancialJuice Elite v2.0 (T20DIC-FJ): bloque privado de la Cinta */
+.elite { border-bottom: 1px solid #1c2530; padding: 8px 12px; font-size: 12px; }
+.elite:empty { display: none; }
+.elite-head, .elite-login { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.elite-badge { font-weight: 700; letter-spacing: .02em; color: #f0c15a; border: 1px solid #5a4720; border-radius: 4px; padding: 1px 6px; font-size: 11px; }
+.elite-dot { width: 8px; height: 8px; border-radius: 50%; background: #6b7785; }
+.elite-dot.ok { background: #2ecc71; } .elite-dot.warn { background: #f0a020; } .elite-dot.down { background: #e5484d; }
+.elite-state { color: var(--muted); } .elite-state.down { color: #ff8d8f; font-weight: 600; } .elite-state.warn { color: #f5b84a; }
+.elite-out { margin-left: auto; background: none; border: 1px solid #2a3340; color: var(--muted); border-radius: 4px; font-size: 11px; cursor: pointer; }
+.elite-login input { background: #0f141a; border: 1px solid #2a3340; color: inherit; border-radius: 4px; padding: 4px 8px; }
+.elite-login button { background: #2a3340; border: 0; color: inherit; border-radius: 4px; padding: 4px 10px; cursor: pointer; }
+.elite-err { color: #ff8d8f; }
+.elite-list { list-style: none; margin: 6px 0 0; padding: 0; max-height: 300px; overflow-y: auto; }
+.elite-list li { display: flex; gap: 8px; align-items: baseline; padding: 4px 0; border-top: 1px solid #141b23; line-height: 1.35; }
+.elite-list li.hot { border-left: 3px solid #e5484d; padding-left: 6px; }
+.elite-list li.new span, .elite-list li.new a { font-weight: 600; }
+.elite-list time { color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; font-size: 11px; }
+.elite-list a, .elite-list span { color: inherit; text-decoration: none; flex: 1; }
+.elite-list em { font-style: normal; font-size: 10px; color: var(--muted); border: 1px solid #2a3340; border-radius: 3px; padding: 0 4px; white-space: nowrap; }
+.elite-list em.sent.riskoff { color: #ff8d8f; border-color: #5a2a2c; } .elite-list em.sent.riskon { color: #6ee7a0; border-color: #24513a; }

@@ -6,7 +6,6 @@
  * de la cola push importan processPushQueue y dispatchAlertsNow; no leen un
  * ranking de este archivo. No borrar y no volver a conectarlo desde la función live.
  */
-import { startFinancialJuice } from './financialjuice.js';
 import { createAccess } from './access.js';
 import { RELEASE, endpointHash, sourceHealth, validPushSubscription, sameOriginMutation } from './operations.js';
 import { randomUUID } from 'node:crypto';
@@ -521,11 +520,6 @@ if (!IS_TEST) {
   ensureVapid();
   app.listen(PORT, HOST, () => {
     console.log(`RadarNews http://${HOST}:${PORT}`);
-    startFinancialJuice(db,DATA_DIR,{onNews:({alert})=>{
-      if(alert)broadcast('alerts',{alerts:[alert]});
-      broadcast('sync_done',{source:'financialjuice-live'});
-      processPushQueue(db).catch(()=>{});
-    }});
     processPushQueue(db).catch(() => {});
     runSync().catch((err) => console.error('initial sync', err.message));
     loop();
