@@ -184,7 +184,7 @@ Solo in-app + push. Sin correo. Breaking, dato, agenda −15 min High, cambio de
 
 ## 8. Despliegue
 
-**Producción actual (serverless, coste cero):** Netlify sirve `public/` y la función `radar_live`; GitHub Actions ejecuta `scripts/sync_feeds.mjs` y publica los JSON con `[skip netlify]`. Antes de publicar, el workflow pasa las pruebas del motor y de los contratos; si fallan, no se publica (fallo cerrado) y `radar_status.json` deja de avanzar. `/api/refresh` está limitado a una actualización forzada por minuto.
+**Producción actual (serverless, coste cero):** Netlify sirve `public/` y la función `radar_live`; GitHub Actions ejecuta `scripts/sync_feeds.mjs` y publica los JSON con `[skip netlify]`. El `ignore` de `netlify.toml` llama a `scripts/netlify_ignore.sh`: sale 0 solo si el diff respecto al último deploy publicado está vacío o solo toca `public/data/`. Si `$CACHED_COMMIT_REF` falta o no se puede resolver, sale 1 y publica. Antes de publicar, el workflow pasa las pruebas del motor y de los contratos; si fallan, no se publica (fallo cerrado) y `radar_status.json` deja de avanzar. `/api/refresh` está limitado a una actualización forzada por minuto.
 
 **Limitaciones conocidas del modo serverless:** no hay envío Web Push (solo existe en el servidor Node descrito abajo); no hay sesión de acceso (el repositorio y los datos son públicos).
 

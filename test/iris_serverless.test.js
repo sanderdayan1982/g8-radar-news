@@ -118,15 +118,12 @@ test('Candado Anti-Cobro Netlify ([skip netlify]) presente en workflow y netlify
   const ignoreMatch = toml.match(/^\s*ignore\s*=\s*"([^"]+)"/m);
   assert.ok(ignoreMatch, 'netlify.toml debe definir una regla ignore');
   const ignoreCmd = ignoreMatch[1];
-  assert.match(ignoreCmd, /git diff --quiet \$CACHED_COMMIT_REF \$COMMIT_REF/);
-  assert.match(ignoreCmd, /'public\/\*\*'/);
-  assert.match(ignoreCmd, /':!public\/data\/\*\*'/);
-  assert.match(ignoreCmd, /'netlify\/\*\*'/);
-  assert.match(ignoreCmd, /'src\/\*\*'/);
-  assert.match(ignoreCmd, /'scripts\/\*\*'/);
-  assert.match(ignoreCmd, /package\.json/);
-  assert.match(ignoreCmd, /netlify\.toml/);
-  assert.match(ignoreCmd, /SPEC\.md/);
+  assert.equal(ignoreCmd, 'bash scripts/netlify_ignore.sh');
+  const ignoreScript = readFileSync(new URL('../scripts/netlify_ignore.sh', import.meta.url), 'utf8');
+  assert.match(ignoreScript, /CACHED_COMMIT_REF/);
+  assert.match(ignoreScript, /COMMIT_REF/);
+  assert.match(ignoreScript, /public\/data/);
+  assert.match(ignoreScript, /exit 1/);
   const installAt = wf.search(/npm install --omit=dev/);
   const syncAt = wf.indexOf('name: Sync loop');
   assert.ok(installAt > 0 && syncAt > installAt, 'npm install --omit=dev corre antes del Sync loop');
@@ -142,7 +139,8 @@ test('Candado Anti-Cobro Netlify ([skip netlify]) presente en workflow y netlify
     GIT_COMMITTER_EMAIL: 't395u@test',
   };
   const git = (...args) => execFileSync('git', args, { cwd: tmp, env: gitEnv, encoding: 'utf8' });
-  const runIgnore = (cached, commit) => spawnSync('bash', ['-c', ignoreCmd], {
+  const ignoreScriptPath = new URL('../scripts/netlify_ignore.sh', import.meta.url).pathname;
+  const runIgnore = (cached, commit) => spawnSync('bash', [ignoreScriptPath], {
     cwd: tmp,
     env: { ...gitEnv, CACHED_COMMIT_REF: cached, COMMIT_REF: commit },
     encoding: 'utf8',
@@ -195,8 +193,61 @@ test('Candado Anti-Cobro Netlify ([skip netlify]) presente en workflow y netlify
       mkdirSync(join(tmp, 'scripts'), { recursive: true });
       writeFileSync(join(tmp, 'scripts/sync_loop.sh'), 'echo v2\n');
     });
+    expectPublish('package-lock.json', () => {
+      writeFileSync(join(tmp, 'package-lock.json'), '{"lockfileVersion":3}\n');
+    });
+
+    const emptyCached = runIgnore('', dataSha);
+    assert.equal(emptyCached.status, 1, 'CACHED_COMMIT_REF vacío debe publicar (exit 1)');
+    const missingCached = runIgnore('deadbeefdeadbeefdeadbeefdeadbeefdeadbeef', dataSha);
+    assert.equal(missingCached.status, 1, 'CACHED_COMMIT_REF irresoluble debe publicar (exit 1)');
   } finally {
     rmSync(tmp, { recursive: true, force: true });
+  }
+});
+
+test('ignore de Netlify publica d8556be8..HEAD y salta un commit solo de public/data', () => {
+  const repo = new URL('..', import.meta.url).pathname;
+  const script = new URL('../scripts/netlify_ignore.sh', import.meta.url).pathname;
+  const run = (cached, commit) => spawnSync('bash', [script], {
+    cwd: repo,
+    env: { ...process.env, CACHED_COMMIT_REF: cached, COMMIT_REF: commit },
+    encoding: 'utf8',
+  });
+
+  const head = execFileSync('git', ['rev-parse', 'HEAD'], { cwd: repo, encoding: 'utf8' }).trim();
+  let stale = '';
+  try {
+    stale = execFileSync('git', ['rev-parse', 'd8556be8'], { cwd: repo, encoding: 'utf8' }).trim();
+  } catch {
+    stale = '';
+  }
+  if (stale) {
+    const codeRun = run(stale, head);
+    assert.equal(codeRun.status, 1, `d8556be8..HEAD debe publicar (exit 1), obtuve ${codeRun.status} ${codeRun.stderr}`);
+  }
+
+  const dataSha = execFileSync('git', ['log', '-1', '--format=%H', '--', 'public/data/radar_status.json'], {
+    cwd: repo,
+    encoding: 'utf8',
+  }).trim();
+  if (dataSha) {
+    let parent = '';
+    try {
+      parent = execFileSync('git', ['rev-parse', `${dataSha}^`], { cwd: repo, encoding: 'utf8' }).trim();
+    } catch {
+      parent = '';
+    }
+    if (parent) {
+      const names = execFileSync('git', ['diff', '--name-only', parent, dataSha], { cwd: repo, encoding: 'utf8' })
+        .trim()
+        .split('\n')
+        .filter(Boolean);
+      if (names.length && names.every((name) => name.startsWith('public/data/'))) {
+        const dataRun = run(parent, dataSha);
+        assert.equal(dataRun.status, 0, `commit solo public/data debe saltar el build (exit 0), obtuve ${dataRun.status}`);
+      }
+    }
   }
 });
 

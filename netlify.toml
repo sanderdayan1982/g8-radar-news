@@ -2,10 +2,11 @@
   publish = "public"
   functions = "netlify/functions"
   command = "echo 'Static + Serverless Functions deploy (0 build minutes)'"
-  # t389u: mismo criterio que h8-h15-monitor #6 y dts-tracker #15.
-  # Publica si cambia la UI, las funciones, src, scripts, package.json, netlify.toml o SPEC.md.
-  # public/data no dispara un deploy.
-  ignore = "git diff --quiet $CACHED_COMMIT_REF $COMMIT_REF -- 'public/**' ':!public/data/**' 'netlify/**' 'src/**' 'scripts/**' package.json netlify.toml SPEC.md"
+  # Publica cualquier cambio fuera de public/data. Un CACHED_COMMIT_REF vacío
+  # o irresoluble también publica: si no, git diff --quiet $COMMIT_REF sale 0
+  # en un checkout limpio y producción se queda congelada.
+  # Solo public/data/* sale 0 (0 minutos de build).
+  ignore = "bash scripts/netlify_ignore.sh"
 
 [functions]
   node_bundler = "esbuild"
