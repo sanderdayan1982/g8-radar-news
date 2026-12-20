@@ -27,6 +27,8 @@ test('Telegram Negocios TV y Brújula de Mercados se añaden sin quitar FJ', () 
   const brujula = SOURCES.find((s) => s.id === 'burbuja-mercados');
   assert.equal(brujula.url, 'https://t.me/s/BrujulaDeMercados');
   assert.equal(brujula.name, 'Brújula de Mercados');
+  assert.equal(brujula.fallbackUrl, 'https://www.brujulademercados.net/rss/');
+  assert.equal(brujula.fallbackIfOlderDays, 3);
   assert.ok(SOURCES.some((s) => s.id === 'financialjuice'));
 });
 
@@ -128,6 +130,14 @@ test('Parte C: prensa NZD/CHF/AUD por Google News y RNZ negocios; swissinfo qued
   assert.equal(rnz.kind, 'rss');
   assert.equal(rnz.currency, 'NZD');
   assert.equal(rnz.url, 'https://www.rnz.co.nz/rss/business.xml');
+  assert.match(rnz.fallbackUrl, /site:rnz\.co\.nz\/news\/business/);
+
+  const mof = SOURCES.find((s) => s.id === 'jp-mof');
+  assert.equal(mof.url, 'https://www.mof.go.jp/english/news.rss');
+  assert.match(mof.fallbackUrl, /site:mof\.go\.jp/);
+
+  const snbBills = SOURCES.find((s) => s.id === 'snb-bills');
+  assert.equal(snbBills.fetchTimeoutMs, 8000);
 
   assert.equal(SOURCES.some((s) => /swissinfo/i.test(`${s.id} ${s.url} ${s.name}`)), false);
   const discarded = /zerohedge|fxstreet|marketwatch|investing\.com|cincodias|bloomberg\.com|wsj\.com|truthsocial|reuters|deitaone|firstsquawk/i;

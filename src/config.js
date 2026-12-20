@@ -111,6 +111,8 @@ export const SOURCES = [
     fallbackKind: 'snb_bills_results',
     currency: 'CHF',
     pollMs: 300_000,
+    // Live Netlify uses 700 ms per source; the Issued SNB Bills PDF is ~450 KB and needs a longer budget.
+    fetchTimeoutMs: 8000,
     channel_note: 'El RSS snbbbills puede llegar vacío; el registro oficial vigente está en Issued SNB Bills (PDF).',
   },
   {
@@ -181,10 +183,11 @@ export const SOURCES = [
     name: 'Japan MoF · Finanzas y Divisas',
     type: 'oficial',
     kind: 'rss',
-    url: 'https://news.google.com/rss/search?q=site:mof.go.jp+OR+%22Ministry+of+Finance%22+Japan+yen+OR+JGB+OR+intervention+when:14d&hl=en-US&gl=US&ceid=US:en',
+    url: 'https://www.mof.go.jp/english/news.rss',
+    fallbackUrl: 'https://news.google.com/rss/search?q=site:mof.go.jp+when:14d&hl=en-US&gl=JP&ceid=JP:en',
     currency: 'JPY',
     pollMs: 300_000,
-    channel_note: 'Seguimiento oficial del Ministerio de Finanzas de Japón (MoF), JGBs y vigilancia cambiaria.',
+    channel_note: 'RSS oficial en inglés del Ministerio de Finanzas de Japón (mof.go.jp/english/news.rss). La consulta Google News anterior quedó demasiado estrecha y dejó de recoger subastas JGB posteriores al 8-dic-2026.',
   },
   {
     id: 'au-abs-treasury',
@@ -232,9 +235,10 @@ export const SOURCES = [
     type: 'agencia',
     kind: 'rss',
     url: 'https://www.rnz.co.nz/rss/business.xml',
+    fallbackUrl: 'https://news.google.com/rss/search?q=site:rnz.co.nz/news/business+when:3d&hl=en-NZ&gl=NZ&ceid=NZ:en',
     currency: 'NZD',
     pollMs: 180_000,
-    channel_note: 'Titulares de negocios de Radio New Zealand (rnz.co.nz/rss/business.xml).',
+    channel_note: 'Titulares de negocios de Radio New Zealand (rnz.co.nz/rss/business.xml). Si el RSS oficial responde HTTP 200 sin ítems, se reintenta y, si sigue vacío, se usa Google News site:rnz.co.nz/news/business.',
   },
   {
     id: 'investinglive',
@@ -287,8 +291,10 @@ export const SOURCES = [
     type: 'agencia',
     kind: 'telegram',
     url: `https://t.me/s/${BURBUJA}`,
+    fallbackUrl: 'https://www.brujulademercados.net/rss/',
+    fallbackIfOlderDays: 3,
     pollMs: 90_000,
-    channel_note: `Canal público de Telegram t.me/s/${BURBUJA}.`,
+    channel_note: `Canal público de Telegram t.me/s/${BURBUJA}. Si el canal lleva más de 3 días sin un mensaje nuevo, se completa con el RSS oficial del sitio brujulademercados.net.`,
   },
 ];
 
