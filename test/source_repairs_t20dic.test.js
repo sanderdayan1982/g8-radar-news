@@ -214,3 +214,33 @@ test('la función Netlify radar_live se puede empaquetar con esbuild e incluye p
     rmSync(dir, { recursive: true, force: true });
   }
 });
+
+test('el bundle de snb-bills parsea el PDF oficial sin DOMMatrix nativo ni canvas', () => {
+  const dir = mkdtempSync(join(tmpdir(), 'snb-bills-bundle-'));
+  const outfile = join(dir, 'snbBills.bundle.mjs');
+  try {
+    const built = spawnSync('./node_modules/.bin/esbuild', [
+      'src/snbBills.js',
+      '--bundle',
+      '--platform=node',
+      '--format=esm',
+      `--outfile=${outfile}`,
+    ], { encoding: 'utf8' });
+    assert.equal(built.status, 0, built.stderr || built.stdout);
+    const pdfPath = new URL('./fixtures/snb_bills_min.pdf', import.meta.url).pathname;
+    const run = spawnSync(process.execPath, ['--input-type=module', '-e', `
+      delete globalThis.DOMMatrix;
+      delete globalThis.ImageData;
+      delete globalThis.Path2D;
+      const { parseIssuedSnbBillsPdf } = await import(${JSON.stringify(outfile)});
+      const { readFileSync } = await import('node:fs');
+      const rows = await parseIssuedSnbBillsPdf(readFileSync(${JSON.stringify(pdfPath)}));
+      if (!rows.length) throw new Error('0 rows');
+      process.stdout.write(rows[0].title);
+    `], { encoding: 'utf8' });
+    assert.equal(run.status, 0, run.stderr || run.stdout);
+    assert.match(run.stdout, /Issued SNB Bills/);
+  } finally {
+    rmSync(dir, { recursive: true, force: true });
+  }
+});
