@@ -66,3 +66,13 @@ test('UI: las fuentes en caché cuentan como activas (mismo contrato que health.
   const bad = { ...data, sources: [...sources, { status: 'error' }] };
   assert.equal(connectionState(bad, null, Date.now()).kind, 'partial');
 });
+
+test('T20DIC-COV: el banner cuenta las fuentes en caché como activas y nombra las fuentes sin publicar', async () => {
+  const { readFileSync } = await import('node:fs');
+  const app = readFileSync(new URL('../public/app.js', import.meta.url), 'utf8');
+  const fn = app.slice(app.indexOf('function isSourceActiveWithinWindow'), app.indexOf('function liveCoverage'));
+  assert.match(fn, /!sourceActive\(s\)/);
+  assert.doesNotMatch(app, /Datos degradados: cobertura Act/);
+  assert.match(app, /sin publicar: /);
+  assert.doesNotMatch(app, /Actual publicado \$\{cov\.matched\}/);
+});

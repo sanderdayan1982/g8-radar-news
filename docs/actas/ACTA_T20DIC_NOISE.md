@@ -23,3 +23,15 @@ filtro quita 118 de 2.449 ítems y deja CHF en 50 ítems/72 h. Revisados uno a u
 
 **Siguiente.** ENZO vigila `noise_filtered_count` por fuente. Si una fuente oficial o una noticia macro aparece
 filtrada, se amplía `topicGuard` (es mantenimiento de fuentes, no metodología).
+
+## Adenda T20DIC-COV (20-dic-2026, tarde): «Datos degradados: cobertura Act 25/35»
+**Hallazgo.** El banner contaba como no activas las fuentes en `cached`, es decir, las servidas desde la base de
+Actions (≤5 min) cuando la Function en vivo no llega a tiempo. A las 10:50 WAT había 4 en caché (BoE, SECO, Prensa CH
+y NegociosTV), y en picos más. La API las cuenta como activas (`health.sources_active`), así que el aviso de
+«degradado» saltaba con el sistema sano. Además, **Brújula de Mercados está callada en origen**. Verificado el
+20-dic: t.me/s/BrujulaDeMercados tiene el último mensaje el 06-dic, y https://www.brujulademercados.net/rss/
+responde 200 con el último ítem del 09-dic. No es una avería nuestra; el respaldo RSS funciona.
+**Arreglo.** `isSourceActiveWithinWindow` usa `sourceActive` (live o cached). El banner conserva «Datos degradados»
+(lo exige test/ui.test.js), pero ahora dice «solo X/Y fuentes con titulares recientes · sin publicar: …» y nombra las
+fuentes calladas. El pie deja de llamar «Actual publicado … eventos» a lo que en realidad es un recuento de fuentes
+(error de rotulado de esta misma acta). Las ventanas (45 d oficiales / 7 d agencia) no cambian. Tests: 310/310.

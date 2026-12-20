@@ -1,4 +1,4 @@
-import { inverseChange, connectionState, nextCalendarEvent, safeUrl, sourceFetchedLive, sourcesSummary } from './domain.js';
+import { inverseChange, connectionState, nextCalendarEvent, safeUrl, sourceFetchedLive, sourceActive, sourcesSummary } from './domain.js';
 import { classifyEventLock, lockSeverityIndex } from './lockSeverity.js';
 import { buildExecutionWindows, executionWindowHeader } from './executionWindows.js';
 const CURRENCIES = ['USD', 'EUR', 'GBP', 'JPY', 'CHF', 'CAD', 'AUD', 'NZD'];
@@ -207,8 +207,12 @@ function setSyncing(on) {
   renderLive();
 }
 
+// T20DIC-COV: una fuente servida desde la base de Actions (status 'cached', ≤5 min) cuenta como activa, igual que en
+// health.sources_active de la API IRIS. Antes el banner la contaba como degradada y daba «cobertura 25/35» con el
+// sistema sano. Una fuente que responde pero no publica nada nuevo (p. ej. Brújula de Mercados) sigue fuera de la
+// ventana: es silencio de la fuente, se muestra en su fila, y no se presenta como avería del sistema.
 function isSourceActiveWithinWindow(s, nowMs = Date.now()) {
-  if (!s || !sourceFetchedLive(s)) return false;
+  if (!s || !sourceActive(s)) return false;
   if (!s.last_news_published_at) return true;
   const pubMs = Date.parse(s.last_news_published_at);
   if (!Number.isFinite(pubMs)) return true;
@@ -220,7 +224,8 @@ function liveCoverage() {
   const sources = ui.data?.sources || [];
   const total = sources.length;
   const matched = sources.filter((s) => isSourceActiveWithinWindow(s)).length;
-  return { total, matched, degraded: total > 0 && matched / total < 0.8 };
+  const silent = sources.filter((s) => sourceActive(s) && !isSourceActiveWithinWindow(s)).map((s) => s.name || s.id);
+  return { total, matched, silent, degraded: total > 0 && matched / total < 0.8 };
 }
 
 function renderStatus() {
@@ -241,7 +246,7 @@ function renderStatus() {
     band.textContent = `Sin sincronizar desde ${fmtTime(last)}. El servidor reintenta automáticamente.`;
   } else if (cov.degraded) {
     band.hidden = false;
-    band.textContent = `Datos degradados: cobertura Act ${cov.matched}/${cov.total}. Fuentes operativas no equivalen a integridad.`;
+    band.textContent = `Datos degradados: solo ${cov.matched}/${cov.total} fuentes con titulares recientes${cov.silent.length ? ` · sin publicar: ${cov.silent.slice(0, 4).join(', ')}${cov.silent.length > 4 ? '…' : ''}` : ''}. Que una fuente responda no garantiza noticias nuevas.`;
   } else {
     band.hidden = true;
     band.textContent = '';
@@ -838,7 +843,7 @@ function renderHealth() {
   const errCount = rows.filter((r) => r.status === 'error').length;
   const cal = ui.data.calendar_sync;
   const cov = liveCoverage();
-  const covText = cov.total ? ` · Actual publicado ${cov.matched}/${cov.total} eventos` : '';
+  const covText = cov.total ? ` · ${cov.matched}/${cov.total} con titulares recientes` : '';
   const el = $('#health');
   el.className = `health ${errCount > 0 || emptyCount > 0 || !checked.length ? 'warn' : ''}`;
   el.innerHTML = `<span class="d"></span>${checked.length ? `${ss.active}/${ss.total} fuentes activas${ss.cached ? ` (${ss.cached} en caché)` : ''} · ${emptyCount} vacías · ${errCount} errores` : 'Fuentes pendientes'} · Agenda ${cal ? `${cal.events} eventos` : 'no disponible'}${covText}`;
