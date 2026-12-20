@@ -303,7 +303,8 @@ function tagText(block, tag) {
 
 export function parseRss(xml) {
   const items = [];
-  const chunks = String(xml).match(/<item[\s\S]*?<\/item>/gi) || String(xml).match(/<rdf:li[\s\S]*?<\/rdf:li>/gi) || [];
+  // `<item(?:\s|>)` so RDF `<items>` wrappers (RBA RSS 1.0) are not treated as a headline.
+  const chunks = String(xml).match(/<item(?:\s[^>]*)?>[\s\S]*?<\/item>/gi) || String(xml).match(/<rdf:li[\s\S]*?<\/rdf:li>/gi) || [];
   for (const block of chunks) {
     const title = tagText(block, 'title');
     const url = (tagText(block, 'link')

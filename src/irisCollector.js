@@ -229,7 +229,28 @@ function parseByKind(source, text) {
   return parseRss(text);
 }
 
+export function sourceFetchTimeoutMs(source, timeoutMs = 4000) {
+  const requested = Number(timeoutMs);
+  const base = Number.isFinite(requested) && requested > 0 ? requested : 4000;
+  const floor = Number(source?.fetchTimeoutMs);
+  return Number.isFinite(floor) && floor > base ? floor : base;
+}
+
+function mergeRawItems(primary, extra) {
+  const seen = new Set();
+  const out = [];
+  for (const item of [...(primary || []), ...(extra || [])]) {
+    if (!item?.title) continue;
+    const key = `${String(item.title).trim().toLowerCase()}|${String(item.url || '').trim()}`;
+    if (seen.has(key)) continue;
+    seen.add(key);
+    out.push(item);
+  }
+  return out;
+}
+
 export async function pullSingleSourceFast(source, nowMs = Date.now(), timeoutMs = 4000) {
+  timeoutMs = sourceFetchTimeoutMs(source, timeoutMs);
   const attemptAt = new Date(nowMs).toISOString();
   const baseHealth = {
     id: source.id,
@@ -264,6 +285,21 @@ export async function pullSingleSourceFast(source, nowMs = Date.now(), timeoutMs
       baseHealth.last_http_status = primary.httpStatus;
       finalUrl = primary.finalUrl;
       raw = parseByKind(source, primary.text);
+      // RNZ and similar RSS endpoints sometimes answer HTTP 200 with an empty channel.
+      // One retry keeps a transient empty body from being published as empty_feed.
+      if (raw.length === 0 && source.kind === 'rss') {
+        try {
+          const retry = await fetchFeedWithTimeout(source.url, timeoutMs, 0);
+          const retryRaw = parseByKind(source, retry.text);
+          if (retryRaw.length > 0) {
+            raw = retryRaw;
+            finalUrl = retry.finalUrl;
+            baseHealth.last_http_status = retry.httpStatus;
+          }
+        } catch {
+          // Keep the first successful empty parse; fallback may still recover headlines.
+        }
+      }
     } catch (primaryErr) {
       if (!source.fallbackUrl) throw primaryErr;
     }
@@ -272,7 +308,8 @@ export async function pullSingleSourceFast(source, nowMs = Date.now(), timeoutMs
       const ms = Date.parse(r.published_at || r.pubDate || '');
       return Number.isFinite(ms) && ms > acc ? ms : acc;
     }, 0);
-    const primaryStale = latestPrimaryMs > 0 && (nowMs - latestPrimaryMs > 45 * 86400_000);
+    const staleAfterDays = Number(source.fallbackIfOlderDays) > 0 ? Number(source.fallbackIfOlderDays) : 45;
+    const primaryStale = latestPrimaryMs > 0 && (nowMs - latestPrimaryMs > staleAfterDays * 86400_000);
 
     let fallbackFailure = null;
     if ((raw.length === 0 || primaryStale) && source.fallbackUrl) {
@@ -282,7 +319,7 @@ export async function pullSingleSourceFast(source, nowMs = Date.now(), timeoutMs
           ? await parseIssuedSnbBillsPdf(fb.buf || fb.text)
           : parseByKind({ ...source, kind: source.fallbackKind || 'rss', url: source.fallbackUrl }, fb.text);
         if (fbItems.length > 0) {
-          raw = fbItems;
+          raw = raw.length === 0 ? fbItems : mergeRawItems(raw, fbItems);
           finalUrl = fb.finalUrl;
           baseHealth.last_http_status = fb.httpStatus;
         }
