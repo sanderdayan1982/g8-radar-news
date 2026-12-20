@@ -3,23 +3,23 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-20T05:15:29.316Z",
+  "generated_at": "2026-12-20T05:20:37.096Z",
   "health": {
-    "sources_active": 34,
-    "sources_live": 34,
+    "sources_active": 35,
+    "sources_live": 35,
     "sources_cached": 0,
     "sources_total": 35,
-    "sources_empty": 1,
+    "sources_empty": 0,
     "sources_error": 0,
     "agenda_events_count": 121,
-    "status": "DEGRADED"
+    "status": "CLEAN"
   },
   "coverage": {
     "USD": {
       "count_72h": 323,
       "count_official_45d": 723,
       "last_item_at": "2026-12-19T21:53:06.000Z",
-      "hours_since_last": 7.4,
+      "hours_since_last": 7.5,
       "hours_since_last_business": 0,
       "silence": false
     },
@@ -27,7 +27,7 @@
       "count_72h": 163,
       "count_official_45d": 335,
       "last_item_at": "2026-12-20T05:04:31.000Z",
-      "hours_since_last": 0.2,
+      "hours_since_last": 0.3,
       "hours_since_last_business": 0,
       "silence": false
     },
@@ -35,7 +35,7 @@
       "count_72h": 103,
       "count_official_45d": 294,
       "last_item_at": "2026-12-19T16:15:00.000Z",
-      "hours_since_last": 13,
+      "hours_since_last": 13.1,
       "hours_since_last_business": 0,
       "silence": false
     },
@@ -43,15 +43,15 @@
       "count_72h": 93,
       "count_official_45d": 123,
       "last_item_at": "2026-12-18T17:43:00.000Z",
-      "hours_since_last": 35.5,
+      "hours_since_last": 35.6,
       "hours_since_last_business": 6.3,
       "silence": false
     },
     "CHF": {
-      "count_72h": 152,
+      "count_72h": 151,
       "count_official_45d": 39,
       "last_item_at": "2026-12-20T02:30:52.000Z",
-      "hours_since_last": 2.7,
+      "hours_since_last": 2.8,
       "hours_since_last_business": 0,
       "silence": false
     },
@@ -83,7 +83,7 @@
       "count_72h": 14,
       "count_official_45d": 6,
       "last_item_at": "2026-12-18T17:07:57.000Z",
-      "hours_since_last": 36.1,
+      "hours_since_last": 36.2,
       "hours_since_last_business": 6.9
     }
   },
@@ -32638,36 +32638,6 @@
       "z": null
     },
     {
-      "id": "8ffde3c9d2bf2db940938bdf931fc6914f82fac22376e7417ad54abc30f19be2",
-      "sha256": "8ffde3c9d2bf2db940938bdf931fc6914f82fac22376e7417ad54abc30f19be2",
-      "title": "Inflation in the euro area - ec.europa.eu",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNEZ4YnBQSE85eXotRjZFUTJJS3IwcGduU190Vlc0bGR5Q0xwYmkzU25mQlNuRHB6NnZPMlNIX3dvQmhTWndRLXpIZ1JNZ0RYOUpUcXlia0pSekxNbVdaZk9nTnc0NVZBQzVUa3kxY0NDbzYtaFJKZURZVWF0aTFRSkVMc3haVl92bUU3cU84ZENBdzY3STl4OA?oc=5",
-      "source": "Eurostat",
-      "source_id": "eurostat",
-      "source_type": "oficial",
-      "published_at": "2026-12-17T08:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "Inflacion_Empleo",
-      "categories": [
-        "Inflacion_Empleo"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "C2",
-      "mmt_lens": "INFLATION_PRINT",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "73c4fe5b22c7c20a8adfd6ce6d277ee2ec531721d75b8c9c1c594b9b234bea0f",
       "sha256": "73c4fe5b22c7c20a8adfd6ce6d277ee2ec531721d75b8c9c1c594b9b234bea0f",
       "title": "Harmonised index of consumer prices (HICP) - ECOICOP ver.2 - indices and rates of change, monthly data - ec.europa.eu",
@@ -32788,6 +32758,36 @@
       "mmt_lens": "REPRICING_MONETARIO",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "8ffde3c9d2bf2db940938bdf931fc6914f82fac22376e7417ad54abc30f19be2",
+      "sha256": "8ffde3c9d2bf2db940938bdf931fc6914f82fac22376e7417ad54abc30f19be2",
+      "title": "Inflation in the euro area - ec.europa.eu",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNNEZ4YnBQSE85eXotRjZFUTJJS3IwcGduU190Vlc0bGR5Q0xwYmkzU25mQlNuRHB6NnZPMlNIX3dvQmhTWndRLXpIZ1JNZ0RYOUpUcXlia0pSekxNbVdaZk9nTnc0NVZBQzVUa3kxY0NDbzYtaFJKZURZVWF0aTFRSkVMc3haVl92bUU3cU84ZENBdzY3STl4OA?oc=5",
+      "source": "Eurostat",
+      "source_id": "eurostat",
+      "source_type": "oficial",
+      "published_at": "2026-12-17T08:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "C2",
+      "mmt_lens": "INFLATION_PRINT",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
       "actual": null,
       "forecast": null,
       "previous": null,
@@ -34204,36 +34204,6 @@
       ],
       "divisas": [
         "NZD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "26411f66c5af4a8a404b638c597b08aac63ce5ee97033a52a72e5685fa12a389",
-      "sha256": "26411f66c5af4a8a404b638c597b08aac63ce5ee97033a52a72e5685fa12a389",
-      "title": "1 R.I.P FRANK to CHF - Frank Miller Legacy to Swiss Franc Live Exchange Rate - Bleap",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN0JUSVp4NFBPQmh6MWVydG83eEpxY2t5Z3NUWC1oaDV1ckNXSzdqcV9YaU82eU9ib3MtZnBzUHAtUUpLQTBMaTF2UGp2Tm1EckprU0dhS3pzQlFmUkZoODVQdG4yVEt4bWl4SEoyRVNDNmFUOXpyRTZ2Y2pqNy1vUEU0TDlzMndsZlE?oc=5",
-      "source": "Prensa CH",
-      "source_id": "ch-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-17T05:20:14.000Z",
-      "currencies": [
-        "CHF"
-      ],
-      "divisas": [
-        "CHF"
       ],
       "category": "BC",
       "categories": [
@@ -40977,38 +40947,6 @@
       "z": null
     },
     {
-      "id": "88082e017edc7a5247b1aa7b6cf5a9fd92700bdc8037dcff43bde176c72e6e87",
-      "sha256": "88082e017edc7a5247b1aa7b6cf5a9fd92700bdc8037dcff43bde176c72e6e87",
-      "title": "Life expectancy for local areas of the UK: between 2001 to 2003 and 2023 to 2025 - Office for National Statistics",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNN3d0YzRMZmdBUTk1bHhrWDBMa0o3R0hPd3hwZ2Q0SVpncUFVSHE5alNJaXJqOFViSjFPd1VqdXgxelk5Mm1rRFJwMG5zdEZzcVlDM2JKbm9iTkNvMTBDOVg2Y3ZoXzJZbGF2RHViRU4xMXlDRWZtSGI5T1pVNGhlcklUdUlJT21HVkxVcFFYZUlpRjRwVHQ1VHJwRWxvcWZncjBKQTlIbmtwUW9TX0tiYWMyUkJlM1VQS05ZalhnanF5aXptendnd1ZqYkN4MWNTQUVTNlY1b0gxaU9LcENsa1JKM1pLVDI5WGl2T3VQcjJ6Nkt2ZXZJQ0ZvQ20zZ3M0VkdN?oc=5",
-      "source": "HM Treasury / ONS",
-      "source_id": "uk-ons-hmt",
-      "source_type": "oficial",
-      "published_at": "2026-12-10T08:00:00.000Z",
-      "currencies": [
-        "GBP",
-        "USD"
-      ],
-      "divisas": [
-        "GBP",
-        "USD"
-      ],
-      "category": "Fiscal",
-      "categories": [
-        "Fiscal"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "c330ae5c95f34d46bcc82c2912381d347a413570874aa74f4c99252ffe242f1a",
       "sha256": "c330ae5c95f34d46bcc82c2912381d347a413570874aa74f4c99252ffe242f1a",
       "title": "Table 6.1 Estimate - Australian Bureau of Statistics - Australian Bureau of Statistics",
@@ -41183,6 +41121,38 @@
       ],
       "divisas": [
         "AUD",
+        "USD"
+      ],
+      "category": "Fiscal",
+      "categories": [
+        "Fiscal"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "88082e017edc7a5247b1aa7b6cf5a9fd92700bdc8037dcff43bde176c72e6e87",
+      "sha256": "88082e017edc7a5247b1aa7b6cf5a9fd92700bdc8037dcff43bde176c72e6e87",
+      "title": "Life expectancy for local areas of the UK: between 2001 to 2003 and 2023 to 2025 - Office for National Statistics",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNN3d0YzRMZmdBUTk1bHhrWDBMa0o3R0hPd3hwZ2Q0SVpncUFVSHE5alNJaXJqOFViSjFPd1VqdXgxelk5Mm1rRFJwMG5zdEZzcVlDM2JKbm9iTkNvMTBDOVg2Y3ZoXzJZbGF2RHViRU4xMXlDRWZtSGI5T1pVNGhlcklUdUlJT21HVkxVcFFYZUlpRjRwVHQ1VHJwRWxvcWZncjBKQTlIbmtwUW9TX0tiYWMyUkJlM1VQS05ZalhnanF5aXptendnd1ZqYkN4MWNTQUVTNlY1b0gxaU9LcENsa1JKM1pLVDI5WGl2T3VQcjJ6Nkt2ZXZJQ0ZvQ20zZ3M0VkdN?oc=5",
+      "source": "HM Treasury / ONS",
+      "source_id": "uk-ons-hmt",
+      "source_type": "oficial",
+      "published_at": "2026-12-10T08:00:00.000Z",
+      "currencies": [
+        "GBP",
+        "USD"
+      ],
+      "divisas": [
+        "GBP",
         "USD"
       ],
       "category": "Fiscal",
@@ -42948,6 +42918,36 @@
       "z": null
     },
     {
+      "id": "37e06878a2d697eaa28132348d632c10992a19be9cee349edbd6151d3fe485a1",
+      "sha256": "37e06878a2d697eaa28132348d632c10992a19be9cee349edbd6151d3fe485a1",
+      "title": "County Employment and Wages in Idaho — Second Quarter 2026 - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObEZYOF9oTmlCN0pNWmtVeUxyV1NLLTFRYk95UlMwUXZhSm82TzVDR3hsUWU2WV9QZ2dfenJNbW5rZnBNaHIyaXNyRlppM2tpTzFUak5BenFZZDBCYzAzOC1QaGhYUVpiWHpubWh0RTNDWXB0bU1GX1ZjRklOSjAwMGk2U0ZIeHM?oc=5",
+      "source": "BLS / BEA",
+      "source_id": "us-bls-bea",
+      "source_type": "oficial",
+      "published_at": "2026-12-09T08:00:00.000Z",
+      "currencies": [
+        "USD"
+      ],
+      "divisas": [
+        "USD"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "dato_macro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "dbec963d3aadbe84bed388c4850a521fc5a8b9ad0cb407dc1f0df44d8177224c",
       "sha256": "dbec963d3aadbe84bed388c4850a521fc5a8b9ad0cb407dc1f0df44d8177224c",
       "title": "County Employment and Wages in Alaska — Second Quarter 2026 - Bureau of Labor Statistics (.gov)",
@@ -43182,36 +43182,6 @@
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "37e06878a2d697eaa28132348d632c10992a19be9cee349edbd6151d3fe485a1",
-      "sha256": "37e06878a2d697eaa28132348d632c10992a19be9cee349edbd6151d3fe485a1",
-      "title": "County Employment and Wages in Idaho — Second Quarter 2026 - Bureau of Labor Statistics (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxObEZYOF9oTmlCN0pNWmtVeUxyV1NLLTFRYk95UlMwUXZhSm82TzVDR3hsUWU2WV9QZ2dfenJNbW5rZnBNaHIyaXNyRlppM2tpTzFUak5BenFZZDBCYzAzOC1QaGhYUVpiWHpubWh0RTNDWXB0bU1GX1ZjRklOSjAwMGk2U0ZIeHM?oc=5",
-      "source": "BLS / BEA",
-      "source_id": "us-bls-bea",
-      "source_type": "oficial",
-      "published_at": "2026-12-09T08:00:00.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "Inflacion_Empleo",
-      "categories": [
-        "Inflacion_Empleo"
-      ],
-      "legacy_category": "dato_macro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 2,
       "actual": null,
       "forecast": null,
