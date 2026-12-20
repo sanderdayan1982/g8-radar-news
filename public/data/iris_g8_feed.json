@@ -3,16 +3,16 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-20T14:59:15.799Z",
+  "generated_at": "2026-12-20T15:00:17.125Z",
   "health": {
-    "sources_active": 34,
-    "sources_live": 34,
+    "sources_active": 33,
+    "sources_live": 33,
     "sources_cached": 0,
     "sources_total": 34,
-    "sources_empty": 0,
+    "sources_empty": 1,
     "sources_error": 0,
     "agenda_events_count": 45,
-    "status": "CLEAN"
+    "status": "DEGRADED"
   },
   "coverage": {
     "USD": {
@@ -32,10 +32,10 @@
       "silence": false
     },
     "GBP": {
-      "count_72h": 48,
+      "count_72h": 47,
       "count_official_45d": 292,
       "last_item_at": "2026-12-19T16:15:00.000Z",
-      "hours_since_last": 22.7,
+      "hours_since_last": 22.8,
       "hours_since_last_business": 0,
       "silence": false
     },
@@ -51,7 +51,7 @@
       "count_72h": 35,
       "count_official_45d": 37,
       "last_item_at": "2026-12-19T12:56:41.000Z",
-      "hours_since_last": 26,
+      "hours_since_last": 26.1,
       "hours_since_last_business": 0,
       "silence": false
     },
@@ -67,7 +67,7 @@
       "count_72h": 56,
       "count_official_45d": 183,
       "last_item_at": "2026-12-20T14:15:03.000Z",
-      "hours_since_last": 0.7,
+      "hours_since_last": 0.8,
       "hours_since_last_business": 0,
       "silence": false
     },
@@ -75,7 +75,7 @@
       "count_72h": 96,
       "count_official_45d": 85,
       "last_item_at": "2026-12-20T06:20:44.000Z",
-      "hours_since_last": 8.6,
+      "hours_since_last": 8.7,
       "hours_since_last_business": 0,
       "silence": false
     },
@@ -1028,7 +1028,7 @@
       "actual": null,
       "forecast": null,
       "previous": "1.3K",
-      "hours_from_now": 46.3,
+      "hours_from_now": 46.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1044,6 +1044,36 @@
       "forecast": "-0.1%",
       "previous": "-0.2%",
       "hours_from_now": 46.5,
+      "window_status": null,
+      "lock_class": null,
+      "lock_level": "NINGUNO",
+      "retirar_limitadas": false
+    },
+    {
+      "id": "b39cc94548225720",
+      "currency": "USD",
+      "title": "CB Consumer Confidence",
+      "event_at": "2026-12-22T15:00:00.000Z",
+      "impact": "Medium",
+      "actual": null,
+      "forecast": "101.6",
+      "previous": "103.3",
+      "hours_from_now": 48,
+      "window_status": null,
+      "lock_class": null,
+      "lock_level": "NINGUNO",
+      "retirar_limitadas": false
+    },
+    {
+      "id": "d588eeced622a3ed",
+      "currency": "USD",
+      "title": "Richmond Manufacturing Index",
+      "event_at": "2026-12-22T15:00:00.000Z",
+      "impact": "Low",
+      "actual": null,
+      "forecast": "4",
+      "previous": "3",
+      "hours_from_now": 48,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -23628,36 +23658,6 @@
       "z": null
     },
     {
-      "id": "8d8eb655cd07df504cff42bb02bc75e1cefafe03823cb768cf42ffc6d153217b",
-      "sha256": "8d8eb655cd07df504cff42bb02bc75e1cefafe03823cb768cf42ffc6d153217b",
-      "title": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
-      "url": "http://www.boj.or.jp/en/statistics/sj/sj.htm",
-      "source": "BoJ",
-      "source_id": "boj",
-      "source_type": "oficial",
-      "published_at": "2026-12-16T23:50:00.000Z",
-      "currencies": [
-        "JPY"
-      ],
-      "divisas": [
-        "JPY"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "03abe55920a98781055a855ff64243a6e913f32d4586a7dff9e439b8894766f3",
       "sha256": "03abe55920a98781055a855ff64243a6e913f32d4586a7dff9e439b8894766f3",
       "title": "International Transactions in Securities (Weekly; based on reports from designated major investors)",
@@ -23694,6 +23694,36 @@
       "url": "https://www.mof.go.jp/english/policy/international_policy/reference/offshore/offshore.pdf",
       "source": "Japan MoF",
       "source_id": "jp-mof",
+      "source_type": "oficial",
+      "published_at": "2026-12-16T23:50:00.000Z",
+      "currencies": [
+        "JPY"
+      ],
+      "divisas": [
+        "JPY"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "8d8eb655cd07df504cff42bb02bc75e1cefafe03823cb768cf42ffc6d153217b",
+      "sha256": "8d8eb655cd07df504cff42bb02bc75e1cefafe03823cb768cf42ffc6d153217b",
+      "title": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
+      "url": "http://www.boj.or.jp/en/statistics/sj/sj.htm",
+      "source": "BoJ",
+      "source_id": "boj",
       "source_type": "oficial",
       "published_at": "2026-12-16T23:50:00.000Z",
       "currencies": [
@@ -24594,36 +24624,6 @@
       "z": null
     },
     {
-      "id": "6a1547bb9e1dd06e380e96142ad4b5256a2b0c5c775e97a360d1403855c95386",
-      "sha256": "6a1547bb9e1dd06e380e96142ad4b5256a2b0c5c775e97a360d1403855c95386",
-      "title": "BOJ Current Account Balances by Sector (Nov.)",
-      "url": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
-      "source": "BoJ",
-      "source_id": "boj",
-      "source_type": "oficial",
-      "published_at": "2026-12-16T08:00:00.000Z",
-      "currencies": [
-        "JPY"
-      ],
-      "divisas": [
-        "JPY"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "EA-1",
-      "mmt_lens": "TOT_COMMODITIES_EA1",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "395e7ee44ed7d867f7b1274a74aec1b2f3373ae9cedabe834568bb98257d55c1",
       "sha256": "395e7ee44ed7d867f7b1274a74aec1b2f3373ae9cedabe834568bb98257d55c1",
       "title": "Archived News Releases - Bureau of Labor Statistics (.gov)",
@@ -24932,6 +24932,36 @@
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "6a1547bb9e1dd06e380e96142ad4b5256a2b0c5c775e97a360d1403855c95386",
+      "sha256": "6a1547bb9e1dd06e380e96142ad4b5256a2b0c5c775e97a360d1403855c95386",
+      "title": "BOJ Current Account Balances by Sector (Nov.)",
+      "url": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+      "source": "BoJ",
+      "source_id": "boj",
+      "source_type": "oficial",
+      "published_at": "2026-12-16T08:00:00.000Z",
+      "currencies": [
+        "JPY"
+      ],
+      "divisas": [
+        "JPY"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "EA-1",
+      "mmt_lens": "TOT_COMMODITIES_EA1",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
       "actual": null,
       "forecast": null,
       "previous": null,
@@ -27324,36 +27354,6 @@
       "z": null
     },
     {
-      "id": "8a287bd0de2fbf3e1a54de321824595a9b014bd42c685c953052ad14acd6fedc",
-      "sha256": "8a287bd0de2fbf3e1a54de321824595a9b014bd42c685c953052ad14acd6fedc",
-      "title": "Japanese Government Bonds Held by the Bank of Japan",
-      "url": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
-      "source": "BoJ",
-      "source_id": "boj",
-      "source_type": "oficial",
-      "published_at": "2026-12-14T08:00:00.000Z",
-      "currencies": [
-        "JPY"
-      ],
-      "divisas": [
-        "JPY"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "0ac9c59fbf3110d1a232bb81c707c3891edf56c05a37c7c66bfc29d9d420dfd9",
       "sha256": "0ac9c59fbf3110d1a232bb81c707c3891edf56c05a37c7c66bfc29d9d420dfd9",
       "title": "Personal transfers and compensation of - ec.europa.eu",
@@ -27376,6 +27376,36 @@
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "8a287bd0de2fbf3e1a54de321824595a9b014bd42c685c953052ad14acd6fedc",
+      "sha256": "8a287bd0de2fbf3e1a54de321824595a9b014bd42c685c953052ad14acd6fedc",
+      "title": "Japanese Government Bonds Held by the Bank of Japan",
+      "url": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261210.xlsx",
+      "source": "BoJ",
+      "source_id": "boj",
+      "source_type": "oficial",
+      "published_at": "2026-12-14T08:00:00.000Z",
+      "currencies": [
+        "JPY"
+      ],
+      "divisas": [
+        "JPY"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 2,
       "actual": null,
       "forecast": null,
@@ -30102,6 +30132,38 @@
       "z": null
     },
     {
+      "id": "88082e017edc7a5247b1aa7b6cf5a9fd92700bdc8037dcff43bde176c72e6e87",
+      "sha256": "88082e017edc7a5247b1aa7b6cf5a9fd92700bdc8037dcff43bde176c72e6e87",
+      "title": "Life expectancy for local areas of the UK: between 2001 to 2003 and 2023 to 2025 - Office for National Statistics",
+      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNN3d0YzRMZmdBUTk1bHhrWDBMa0o3R0hPd3hwZ2Q0SVpncUFVSHE5alNJaXJqOFViSjFPd1VqdXgxelk5Mm1rRFJwMG5zdEZzcVlDM2JKbm9iTkNvMTBDOVg2Y3ZoXzJZbGF2RHViRU4xMXlDRWZtSGI5T1pVNGhlcklUdUlJT21HVkxVcFFYZUlpRjRwVHQ1VHJwRWxvcWZncjBKQTlIbmtwUW9TX0tiYWMyUkJlM1VQS05ZalhnanF5aXptendnd1ZqYkN4MWNTQUVTNlY1b0gxaU9LcENsa1JKM1pLVDI5WGl2T3VQcjJ6Nkt2ZXZJQ0ZvQ20zZ3M0VkdN?oc=5",
+      "source": "HM Treasury / ONS",
+      "source_id": "uk-ons-hmt",
+      "source_type": "oficial",
+      "published_at": "2026-12-10T08:00:00.000Z",
+      "currencies": [
+        "GBP",
+        "USD"
+      ],
+      "divisas": [
+        "GBP",
+        "USD"
+      ],
+      "category": "Fiscal",
+      "categories": [
+        "Fiscal"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "a42bcf4b0c54f81f2a42d00e45b3d6cd419e5edf793b62b9e0ab2782e578e2eb",
       "sha256": "a42bcf4b0c54f81f2a42d00e45b3d6cd419e5edf793b62b9e0ab2782e578e2eb",
       "title": "Prisoners in Australia, 2026 - Australian Bureau of Statistics",
@@ -30244,38 +30306,6 @@
       ],
       "divisas": [
         "AUD",
-        "USD"
-      ],
-      "category": "Fiscal",
-      "categories": [
-        "Fiscal"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "88082e017edc7a5247b1aa7b6cf5a9fd92700bdc8037dcff43bde176c72e6e87",
-      "sha256": "88082e017edc7a5247b1aa7b6cf5a9fd92700bdc8037dcff43bde176c72e6e87",
-      "title": "Life expectancy for local areas of the UK: between 2001 to 2003 and 2023 to 2025 - Office for National Statistics",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNN3d0YzRMZmdBUTk1bHhrWDBMa0o3R0hPd3hwZ2Q0SVpncUFVSHE5alNJaXJqOFViSjFPd1VqdXgxelk5Mm1rRFJwMG5zdEZzcVlDM2JKbm9iTkNvMTBDOVg2Y3ZoXzJZbGF2RHViRU4xMXlDRWZtSGI5T1pVNGhlcklUdUlJT21HVkxVcFFYZUlpRjRwVHQ1VHJwRWxvcWZncjBKQTlIbmtwUW9TX0tiYWMyUkJlM1VQS05ZalhnanF5aXptendnd1ZqYkN4MWNTQUVTNlY1b0gxaU9LcENsa1JKM1pLVDI5WGl2T3VQcjJ6Nkt2ZXZJQ0ZvQ20zZ3M0VkdN?oc=5",
-      "source": "HM Treasury / ONS",
-      "source_id": "uk-ons-hmt",
-      "source_type": "oficial",
-      "published_at": "2026-12-10T08:00:00.000Z",
-      "currencies": [
-        "GBP",
-        "USD"
-      ],
-      "divisas": [
-        "GBP",
         "USD"
       ],
       "category": "Fiscal",
@@ -31678,36 +31708,6 @@
       "z": null
     },
     {
-      "id": "8d381a2563fe67f628cadbc557a802b8e1e8abe9558a3d0b6b930c8f8df51132",
-      "sha256": "8d381a2563fe67f628cadbc557a802b8e1e8abe9558a3d0b6b930c8f8df51132",
-      "title": "Corporate Goods Price Index (Nov.)",
-      "url": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
-      "source": "BoJ",
-      "source_id": "boj",
-      "source_type": "oficial",
-      "published_at": "2026-12-09T23:50:00.000Z",
-      "currencies": [
-        "JPY"
-      ],
-      "divisas": [
-        "JPY"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "3ae964a60dc448d9652d7bf97e87b89be463a2cc3675617c7f46869c4ddb11a3",
       "sha256": "3ae964a60dc448d9652d7bf97e87b89be463a2cc3675617c7f46869c4ddb11a3",
       "title": "Business Outlook Survey(October-December 2026)",
@@ -31727,6 +31727,36 @@
         "BC"
       ],
       "legacy_category": "analisis",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "8d381a2563fe67f628cadbc557a802b8e1e8abe9558a3d0b6b930c8f8df51132",
+      "sha256": "8d381a2563fe67f628cadbc557a802b8e1e8abe9558a3d0b6b930c8f8df51132",
+      "title": "Corporate Goods Price Index (Nov.)",
+      "url": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
+      "source": "BoJ",
+      "source_id": "boj",
+      "source_type": "oficial",
+      "published_at": "2026-12-09T23:50:00.000Z",
+      "currencies": [
+        "JPY"
+      ],
+      "divisas": [
+        "JPY"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
@@ -34109,36 +34139,6 @@
       "z": null
     },
     {
-      "id": "245f4ea13f02be00c79e3ab5976c8f87e9d74c12ecb3fba3c0e836f8fe024624",
-      "sha256": "245f4ea13f02be00c79e3ab5976c8f87e9d74c12ecb3fba3c0e836f8fe024624",
-      "title": "Principal Figures of Financial Institutions (Nov.)",
-      "url": "http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
-      "source": "BoJ",
-      "source_id": "boj",
-      "source_type": "oficial",
-      "published_at": "2026-12-07T23:50:00.000Z",
-      "currencies": [
-        "JPY"
-      ],
-      "divisas": [
-        "JPY"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "c2b133f1d11d53c01a963b33a9b339cc41bf728a61a49fce7fec6ab9a3cc8a58",
       "sha256": "c2b133f1d11d53c01a963b33a9b339cc41bf728a61a49fce7fec6ab9a3cc8a58",
       "title": "Trade Statistics (First 20 Days of November 2026 [Provisional])",
@@ -34205,6 +34205,36 @@
       "url": "https://www.mof.go.jp/english/policy/international_policy/reference/itn_transactions_in_securities/monthEng.pdf",
       "source": "Japan MoF",
       "source_id": "jp-mof",
+      "source_type": "oficial",
+      "published_at": "2026-12-07T23:50:00.000Z",
+      "currencies": [
+        "JPY"
+      ],
+      "divisas": [
+        "JPY"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "245f4ea13f02be00c79e3ab5976c8f87e9d74c12ecb3fba3c0e836f8fe024624",
+      "sha256": "245f4ea13f02be00c79e3ab5976c8f87e9d74c12ecb3fba3c0e836f8fe024624",
+      "title": "Principal Figures of Financial Institutions (Nov.)",
+      "url": "http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
+      "source": "BoJ",
+      "source_id": "boj",
       "source_type": "oficial",
       "published_at": "2026-12-07T23:50:00.000Z",
       "currencies": [
@@ -34934,6 +34964,36 @@
       "z": null
     },
     {
+      "id": "3479b08fd9baabb3d5601e154a02a34d20b59c218b74aa983fcb0619d4814be5",
+      "sha256": "3479b08fd9baabb3d5601e154a02a34d20b59c218b74aa983fcb0619d4814be5",
+      "title": "International Reserves/Foreign Currency Liquidity (as of the end of November 2026)",
+      "url": "https://www.mof.go.jp/english/policy/international_policy/reference/official_reserve_assets/e0811.html",
+      "source": "Japan MoF",
+      "source_id": "jp-mof",
+      "source_type": "oficial",
+      "published_at": "2026-12-06T23:50:00.000Z",
+      "currencies": [
+        "JPY"
+      ],
+      "divisas": [
+        "JPY"
+      ],
+      "category": "Riesgo_Sistemico",
+      "categories": [
+        "Riesgo_Sistemico"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "7be648170d2fcdc38b21c91c6f5f77cd5231115791c5930f3a71cba8ee7d71b5",
       "sha256": "7be648170d2fcdc38b21c91c6f5f77cd5231115791c5930f3a71cba8ee7d71b5",
       "title": "Monetary Base and the Bank of Japan's Transactions (Nov.)",
@@ -35011,36 +35071,6 @@
       "category": "BC",
       "categories": [
         "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "3479b08fd9baabb3d5601e154a02a34d20b59c218b74aa983fcb0619d4814be5",
-      "sha256": "3479b08fd9baabb3d5601e154a02a34d20b59c218b74aa983fcb0619d4814be5",
-      "title": "International Reserves/Foreign Currency Liquidity (as of the end of November 2026)",
-      "url": "https://www.mof.go.jp/english/policy/international_policy/reference/official_reserve_assets/e0811.html",
-      "source": "Japan MoF",
-      "source_id": "jp-mof",
-      "source_type": "oficial",
-      "published_at": "2026-12-06T23:50:00.000Z",
-      "currencies": [
-        "JPY"
-      ],
-      "divisas": [
-        "JPY"
-      ],
-      "category": "Riesgo_Sistemico",
-      "categories": [
-        "Riesgo_Sistemico"
       ],
       "legacy_category": "otro",
       "ficha_v6": null,
@@ -38797,36 +38827,6 @@
       "z": null
     },
     {
-      "id": "f3395f201193386be686f048317b60918b6085b16ad1b42ba1926d3c3ea45688",
-      "sha256": "f3395f201193386be686f048317b60918b6085b16ad1b42ba1926d3c3ea45688",
-      "title": "Collateral Accepted by the Bank of Japan (End of Nov.)",
-      "url": "http://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx",
-      "source": "BoJ",
-      "source_id": "boj",
-      "source_type": "oficial",
-      "published_at": "2026-12-02T08:00:00.000Z",
-      "currencies": [
-        "JPY"
-      ],
-      "divisas": [
-        "JPY"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "a3fa647b49eae051058d32fdaee6a0aff082519f760144ac5b19673868670017",
       "sha256": "a3fa647b49eae051058d32fdaee6a0aff082519f760144ac5b19673868670017",
       "title": "Key Points of the 101st Meeting of JGB Investors",
@@ -38844,6 +38844,36 @@
       "category": "Fiscal",
       "categories": [
         "Fiscal"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "f3395f201193386be686f048317b60918b6085b16ad1b42ba1926d3c3ea45688",
+      "sha256": "f3395f201193386be686f048317b60918b6085b16ad1b42ba1926d3c3ea45688",
+      "title": "Collateral Accepted by the Bank of Japan (End of Nov.)",
+      "url": "http://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx",
+      "source": "BoJ",
+      "source_id": "boj",
+      "source_type": "oficial",
+      "published_at": "2026-12-02T08:00:00.000Z",
+      "currencies": [
+        "JPY"
+      ],
+      "divisas": [
+        "JPY"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
       ],
       "legacy_category": "otro",
       "ficha_v6": null,
@@ -40678,36 +40708,6 @@
       "z": null
     },
     {
-      "id": "40ce3de78f22ad1c5edf5b3ca7f3bb5e8d2cbd8bf5576d328d7f9cd5ab499cd8",
-      "sha256": "40ce3de78f22ad1c5edf5b3ca7f3bb5e8d2cbd8bf5576d328d7f9cd5ab499cd8",
-      "title": "Renewal of Bilateral Swap Arrangement between Japan and Korea",
-      "url": "http://www.boj.or.jp/en/intl_finance/cooperate/coop261201a.pdf",
-      "source": "BoJ",
-      "source_id": "boj",
-      "source_type": "oficial",
-      "published_at": "2026-12-01T05:00:00.000Z",
-      "currencies": [
-        "JPY"
-      ],
-      "divisas": [
-        "JPY"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "c11f525015fa9a229c04b4b320163e81062fc2152f0870795c303179c34acf26",
       "sha256": "c11f525015fa9a229c04b4b320163e81062fc2152f0870795c303179c34acf26",
       "title": "Sources of Changes in Current Account Balances and Market Operations (Nov.)",
@@ -42066,6 +42066,36 @@
       "category": "Fiscal",
       "categories": [
         "Fiscal"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "e2bd34ca1e40136ed245559af53d1dc40815b25a906d828032721231bdce8a56",
+      "sha256": "e2bd34ca1e40136ed245559af53d1dc40815b25a906d828032721231bdce8a56",
+      "title": "Renewal of Bilateral Swap Arrangement between Japan and Korea",
+      "url": "https://www.mof.go.jp/english/policy/international_policy/financial_cooperation_in_asia/bsa/20261127203257.html",
+      "source": "Japan MoF",
+      "source_id": "jp-mof",
+      "source_type": "oficial",
+      "published_at": "2026-11-27T12:00:00.000Z",
+      "currencies": [
+        "JPY"
+      ],
+      "divisas": [
+        "JPY"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
       ],
       "legacy_category": "otro",
       "ficha_v6": null,
