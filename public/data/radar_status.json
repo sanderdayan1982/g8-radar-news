@@ -1,22 +1,29 @@
 {
   "schema": "radar-status/v1",
-  "last_check_at": "2026-12-21T01:06:02.688Z",
-  "feed_generated_at": "2026-12-21T01:06:02.620Z",
+  "last_check_at": "2026-12-21T01:11:09.765Z",
+  "feed_generated_at": "2026-12-21T01:11:09.694Z",
   "wrote_full_feed": true,
-  "new_items": 1,
+  "new_items": 2,
   "sources": {
-    "ok": 33,
+    "ok": 32,
     "cached": 0,
     "empty": 0,
-    "error": 1,
+    "error": 2,
     "total": 34
   },
   "failing_sources": [
     {
-      "id": "au-abs-treasury",
+      "id": "us-treasury",
       "status": "error",
       "last_error": "HTTP 429",
-      "last_success_at": "2026-12-21T01:00:49.654Z",
+      "last_success_at": "2026-12-21T01:05:56.329Z",
+      "consecutive_failures": 1
+    },
+    {
+      "id": "uk-ons-hmt",
+      "status": "error",
+      "last_error": "HTTP 429",
+      "last_success_at": "2026-12-21T01:05:56.329Z",
       "consecutive_failures": 1
     }
   ],
