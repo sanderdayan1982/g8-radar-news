@@ -3,16 +3,16 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-21T15:04:51.852Z",
+  "generated_at": "2026-12-21T15:05:48.250Z",
   "health": {
-    "sources_active": 34,
-    "sources_live": 34,
+    "sources_active": 33,
+    "sources_live": 33,
     "sources_cached": 0,
     "sources_total": 34,
     "sources_empty": 0,
-    "sources_error": 0,
+    "sources_error": 1,
     "agenda_events_count": 46,
-    "status": "CLEAN"
+    "status": "DEGRADED"
   },
   "coverage": {
     "USD": {
@@ -1181,7 +1181,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 32.8,
+      "hours_from_now": 32.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -18543,6 +18543,36 @@
       "z": null
     },
     {
+      "id": "9b93d210e97f7fc966b59d4bf53b1e015560b7256db1fefd4455d608f52ff45c",
+      "sha256": "9b93d210e97f7fc966b59d4bf53b1e015560b7256db1fefd4455d608f52ff45c",
+      "title": "[nama_10_pc] Gross domestic product (GDP) and main components per capita - annual data - ec.europa.eu",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaldOT3FkYWlyUnUzaDFBM2c1WnpkaEhsbWhXb2FHX1dBR2tRaC1QWXNuMWVJV2hUTUNGZ1BHMFhPNUsyYTg0dnZIMzhKMHlsSUhiSVFMVWVuYVUtU1lQYmJzMTZFZ01sQTc3YS05Tzh2OUhBZmh6WkNMZDJBQ1l0dXhCQ0FPZlZlaGRwWVNHVm5qN0RNUmxzSGZ2dXNWMk55emt5aFZhMnhzckl1Vmp0T3FORHhFZXRicGJobGMzd3g5UUlJ?oc=5",
+      "source": "Eurostat",
+      "source_id": "eurostat",
+      "source_type": "oficial",
+      "published_at": "2026-12-10T08:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "dato_macro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "ed5f1e8440e98df1a496d4f23c8be5422e9e2762e126a05ea07c4c3e20d6e272",
       "sha256": "ed5f1e8440e98df1a496d4f23c8be5422e9e2762e126a05ea07c4c3e20d6e272",
       "title": "[sdg_08_10] Real GDP per capita - ec.europa.eu",
@@ -18783,36 +18813,6 @@
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "9b93d210e97f7fc966b59d4bf53b1e015560b7256db1fefd4455d608f52ff45c",
-      "sha256": "9b93d210e97f7fc966b59d4bf53b1e015560b7256db1fefd4455d608f52ff45c",
-      "title": "[nama_10_pc] Gross domestic product (GDP) and main components per capita - annual data - ec.europa.eu",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaldOT3FkYWlyUnUzaDFBM2c1WnpkaEhsbWhXb2FHX1dBR2tRaC1QWXNuMWVJV2hUTUNGZ1BHMFhPNUsyYTg0dnZIMzhKMHlsSUhiSVFMVWVuYVUtU1lQYmJzMTZFZ01sQTc3YS05Tzh2OUhBZmh6WkNMZDJBQ1l0dXhCQ0FPZlZlaGRwWVNHVm5qN0RNUmxzSGZ2dXNWMk55emt5aFZhMnhzckl1Vmp0T3FORHhFZXRicGJobGMzd3g5UUlJ?oc=5",
-      "source": "Eurostat",
-      "source_id": "eurostat",
-      "source_type": "oficial",
-      "published_at": "2026-12-10T08:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "Inflacion_Empleo",
-      "categories": [
-        "Inflacion_Empleo"
-      ],
-      "legacy_category": "dato_macro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "USUARIO_MONEDA",
       "impact": 2,
       "actual": null,
       "forecast": null,
