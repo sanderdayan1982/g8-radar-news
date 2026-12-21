@@ -13,10 +13,11 @@
 
 import { SOURCES } from './config.js';
 
-export const NOISE_FILTER_VERSION = 'noise-1.0 (2026-12-20)';
+export const NOISE_FILTER_VERSION = 'noise-1.1 (2026-12-21)';
 
 // Páginas de cotización/conversión (no son noticias).
-const CONVERTER_PAGE = /\blive exchange rate\b|^\s*convert\s+[\d.,]+\s+\S+/i;
+// Incluye consultas tipo «USD to CHF Currency Converter» y fichas «(CHF - USD) Exchange Rate».
+const CONVERTER_PAGE = /\blive exchange rate\b|^\s*convert\s+[\d.,]+\s+\S+|\bcurrency converter\b|\bconvert(?:er)?\s+\d[\d.,]*\s+[A-Za-z]{3}\s+to\s+[A-Za-z]{3}\b|\([A-Z]{3}\s*[-–/]\s*[A-Z]{3}\)\s+exchange rate\b/i;
 // Publicador final del titular de Google News («… - Bleap»).
 const CRYPTO_PUBLISHER = /\s-\s*(bleap|bybit|binance|coinbase|coingecko|coinmarketcap|kraken|mexc|okx|kucoin|gate\.io|bitget|crypto\.com|htx|bingx|changelly|currency\.com)\s*$/i;
 // Contenido de «prop trading» / retos de cuentas fondeadas.
