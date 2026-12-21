@@ -3,7 +3,8 @@ import { CCY_KEYWORDS, CURRENCIES, SOURCES } from './config.js';
 
 const INVERTED = /unemployment|jobless|claims|paro|desempleo/i;
 const BREAKING = /\b(breaking|última hora|flash|urgent|alert)\b/i;
-const GEO = /\b(war|attack|missile|sanction|invasion|strike|iran|israel|hormuz|taiwan|nato|geopol|tanker|naval mine|drone|civil defense|riyadh|jeddah|saudi|togliatti|oil hits|hostilit)/i;
+// Trailing \b so «war» no entra en «warehouse». Los tallos geopol/hostilit conservan geopolitics/hostilities.
+const GEO = /\b(?:wars?|attacks?|missiles?|sanctions?|invasions?|strikes?|iran(?:ians?)?|israel(?:is?)?|hormuz|taiwan|nato|geopol\w*|tankers?|naval mines?|drones?|civil defense|riyadh|jeddah|saudis?|togliatti|oil hits|hostilit(?:y|ies))\b/i;
 const CB = /\b(fed|fomc|ecb|bce|boe|boj|snb|rbnz|rba|boc|powell|lagarde|bailey|ueda|ocr|rate decision|monetary policy)\b/i;
 const MARKET = /\b(auction|tender|bill|repo|issuance|syndication|bond programme|prefu)\b/i;
 const ANALYSIS = /\b(preview|preview:|wrap|recap|what to watch|análisis|outlook)\b/i;
@@ -149,11 +150,18 @@ export function preferPublishedAt(url = '', feedIso = null) {
 
 const DELAYED_FEED = /this is a delayed news feed[\s\S]*$/i;
 const FJ_TAIL = /\s*\|\s*FJ\s*$/i;
+const RNZ_SUFFIX = /\s+[-–—]\s+RNZ\s*$/i;
+
+/** Google News añade « - RNZ» al titular; el RSS oficial de rnz.co.nz no. */
+export function stripRnzSuffix(title = '') {
+  return String(title || '').replace(RNZ_SUFFIX, '').trim();
+}
 
 export function cleanHeadline(title = '', url = '', source = '') {
   let t = String(title || '').replace(/\s+/g, ' ').trim();
   t = t.replace(DELAYED_FEED, '').trim();
   t = t.replace(FJ_TAIL, '').trim();
+  t = stripRnzSuffix(t);
   const urlInTitle = t.match(/https?:\/\/[^\s]+/i)?.[0];
   if (urlInTitle) {
     const isMediaShortlink = /(?:youtu\.be|youtube\.com|t\.me|twitter\.com|x\.com|bit\.ly)\//i.test(urlInTitle);
@@ -220,7 +228,7 @@ export function surpriseZ(item) {
   return { z: Math.round(z * 10) / 10, absZ: Math.abs(z) };
 }
 
-export const HISTORICAL_COMMEMORATION = /\b(memorial|monument|martyrs['’]?|cemetery|museum|commemorat(?:e|ed|es|ion|ing)|wreath|remembrance|anniversary)\b/i;
+export const HISTORICAL_COMMEMORATION = /\b(memorial|monument|martyrs['’]?|cemetery|museum|commemorat(?:e|ed|es|ion|ing)|wreath|remembrance|anniversary|second world war|world war)\b/i;
 const ACTIVE_HOSTILITY = /\b(missile|invasion|strike|airstrike|shelling|bomb(?:ing|s|ed)?|hormuz closed|drone|terror(?:ist)?|attack(?:s|ed|ing)?|explosi(?:on|ve)|blast|shoot(?:ing|s)?|gunm[ae]n|killed|casualt(?:y|ies)|wounded|injured|hostage|sabotage|ambush|raid|clash(?:es)?|evacuat(?:e|ed|ion)|lockdown|assault|armed)\b/i;
 
 export function isHistoricalCommemoration(text = '') {
@@ -249,9 +257,16 @@ export function categorize(text) {
   return 'otro';
 }
 
+function isOfficialSpeechItem(item) {
+  if (item?.source_type !== 'oficial') return false;
+  return /\/speech(?:es)?\//i.test(String(item.url || '')) || /\bspeeches?\b/i.test(String(item.title || ''));
+}
+
 export function impactOf(item) {
-  const t = `${item.title || ''} ${item.body || ''}`;
-  if (item.calendar_impact === 'High' || (BREAKING.test(t) && item.currencies?.length)) return item.category === 'geopolitica' ? 5 : 4;
+  // BREAKING solo mira el titular: «urgent» en el cuerpo de un discurso no es flash.
+  // Los discursos oficiales nunca suben a 4/5 por esa regex.
+  const breaking = BREAKING.test(String(item.title || '')) && !isOfficialSpeechItem(item);
+  if (item.calendar_impact === 'High' || (breaking && item.currencies?.length)) return item.category === 'geopolitica' ? 5 : 4;
   if (item.category === 'dato_macro' && item.actual) return 4;
   if (item.category === 'banco_central') return 3;
   if (item.category === 'geopolitica') return 3;
@@ -276,7 +291,7 @@ export function isRelevant(item) {
     if (!item.currencies?.length && !MACRO.test(t) && !CB.test(t) && !GEO.test(t)) return false;
     if (/\b(psoe|vox|sánchez|abascal|feijóo|españa(?!ola))\b/i.test(t) && !item.currencies?.length) return false;
   }
-  return item.currencies?.length > 0 || MACRO.test(t) || BREAKING.test(t) || GEO.test(t) || CB.test(t);
+  return item.currencies?.length > 0 || MACRO.test(t) || BREAKING.test(String(item.title || '')) || GEO.test(t) || CB.test(t);
 }
 
 export function decodeEntities(s) {
@@ -606,8 +621,8 @@ export function isSameReleaseDuplicate(a, b) {
   const fpB = (b.fingerprint && b._fpTitle === b.title && b._fpUrl === b.url)
     ? b.fingerprint
     : (b._fpTitle = b.title, b._fpUrl = b.url, b.fingerprint = fingerprint(b.title, b.url));
-  const titleA = a._normTitle !== undefined ? a._normTitle : (a._normTitle = (a.title || '').trim().toLowerCase().replace(/\s+/g, ' '));
-  const titleB = b._normTitle !== undefined ? b._normTitle : (b._normTitle = (b.title || '').trim().toLowerCase().replace(/\s+/g, ' '));
+  const titleA = a._normTitle !== undefined ? a._normTitle : (a._normTitle = stripRnzSuffix(a.title || '').trim().toLowerCase().replace(/\s+/g, ' '));
+  const titleB = b._normTitle !== undefined ? b._normTitle : (b._normTitle = stripRnzSuffix(b.title || '').trim().toLowerCase().replace(/\s+/g, ' '));
   const hasBothActuals = metaA.country !== 'GLOBAL' && metaA.indicator !== 'GENERAL' && a.actual != null && b.actual != null;
 
   if (fpA !== fpB && titleA !== titleB && !hasBothActuals) {
@@ -735,6 +750,7 @@ export function normalizeStoredNews(row) {
     previous,
     published_at,
   };
+  out.impact = impactOf(out);
   out.release_meta = extractReleaseIdentity(out);
   return out;
 }
@@ -745,8 +761,8 @@ function mergeNewsRow(prev, r) {
   const prevSpec = urlSpecificity(prev.url);
   const rSpec = urlSpecificity(r.url);
   const keep = rSpec > prevSpec
-    ? { ...prev, ...r, url: r.url, title: (prev.title || '').length >= (r.title || '').length ? prev.title : r.title }
-    : { ...r, ...prev, url: prev.url };
+    ? { ...prev, ...r, url: r.url, title: stripRnzSuffix((prev.title || '').length >= (r.title || '').length ? prev.title : r.title) }
+    : { ...r, ...prev, url: prev.url, title: stripRnzSuffix(prev.title || r.title) };
   if (r.actual && !keep.actual) keep.actual = r.actual;
   if (r.forecast && !keep.forecast) keep.forecast = r.forecast;
   if (r.previous && !keep.previous) keep.previous = r.previous;

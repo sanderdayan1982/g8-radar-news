@@ -2,7 +2,7 @@ import { isPromotional } from './sourceHealth.js';
 import { splitNoise, isNoiseItem } from './noiseFilter.js';
 import { createHash } from 'node:crypto';
 import { assignsUsd, SOURCES, UA, ENGINE_NAME } from './config.js';
-import { enrichRaw, parseRss, parseTelegram, parseHtmlList } from './enrich.js';
+import { enrichRaw, parseRss, parseTelegram, parseHtmlList, stripRnzSuffix, categorize, impactOf } from './enrich.js';
 import { classifyItemMmtV4 } from './classifyCurrencies.js';
 import { buildAgendaWindow } from './lockSeverity.js';
 import { OP_VERSION, SHADOW_VERSION } from './shadowCalibration.js';
@@ -386,11 +386,16 @@ export function deduplicateAndFilterWindow(items, existingItems = [], nowMs = Da
   const byNormTitle = new Map();
 
   const allInput = [...items, ...existingItems];
-  for (const raw of allInput) {
-    if (!raw?.title) continue;
+  for (const incoming of allInput) {
+    if (!incoming?.title) continue;
     // También purga del almacén los titulares de ruido capturados antes del filtro.
-    if (isNoiseItem(raw)) continue;
-    const item = classifyIrisItem(raw);
+    if (isNoiseItem(incoming)) continue;
+    const title = stripRnzSuffix(incoming.title);
+    const text = `${title} ${incoming.body || ''}`;
+    const category = categorize(text);
+    const rescored = { ...incoming, title, category };
+    rescored.impact = impactOf(rescored);
+    const item = classifyIrisItem(rescored);
     const pubMs = Date.parse(item.published_at || '');
     const isOfficial = item.source_type === 'oficial';
     const minAllowedMs = isOfficial ? officialCutoffMs : windowCutoffMs;
@@ -398,7 +403,17 @@ export function deduplicateAndFilterWindow(items, existingItems = [], nowMs = Da
 
     const normTitle = String(item.title).trim().toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
     if (bySha.has(item.sha256)) continue;
-    if (normTitle.length >= 18 && byNormTitle.has(normTitle)) continue;
+    if (normTitle.length >= 18 && byNormTitle.has(normTitle)) {
+      const prev = byNormTitle.get(normTitle);
+      const prevOfficialHost = /rnz\.co\.nz/i.test(prev.url || '');
+      const nextOfficialHost = /rnz\.co\.nz/i.test(item.url || '');
+      if (nextOfficialHost && !prevOfficialHost) {
+        bySha.delete(prev.sha256);
+        bySha.set(item.sha256, item);
+        byNormTitle.set(normTitle, item);
+      }
+      continue;
+    }
 
     bySha.set(item.sha256, item);
     if (normTitle.length >= 18) byNormTitle.set(normTitle, item);
