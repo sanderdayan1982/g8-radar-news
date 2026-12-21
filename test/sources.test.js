@@ -97,7 +97,7 @@ test('Parte C: prensa NZD/CHF/AUD por Google News y RNZ negocios; swissinfo qued
     },
     'ch-press': {
       currency: 'CHF',
-      q: 'SNB OR "Swiss National Bank" OR Schlegel OR Tschudin OR "Swiss franc" when:3d',
+      q: 'SNB OR "Swiss National Bank" OR Schlegel OR Tschudin OR "Swiss franc" when:3d -"Live Exchange Rate" -Convert -"Exchange Rate"',
       hl: 'en-US',
       gl: 'CH',
       ceid: 'CH:en',

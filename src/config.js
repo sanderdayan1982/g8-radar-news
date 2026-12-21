@@ -206,7 +206,7 @@ export const SOURCES = [
     name: 'Prensa CH · SNB',
     type: 'agencia',
     kind: 'rss',
-    url: 'https://news.google.com/rss/search?q=SNB+OR+%22Swiss+National+Bank%22+OR+Schlegel+OR+Tschudin+OR+%22Swiss+franc%22+when:3d&hl=en-US&gl=CH&ceid=CH:en',
+    url: 'https://news.google.com/rss/search?q=SNB+OR+%22Swiss+National+Bank%22+OR+Schlegel+OR+Tschudin+OR+%22Swiss+franc%22+when:3d+-%22Live+Exchange+Rate%22+-Convert+-%22Exchange+Rate%22&hl=en-US&gl=CH&ceid=CH:en',
     currency: 'CHF',
     pollMs: 300_000,
     channel_note: 'Consulta Google News (when:3d) sobre el SNB, Schlegel, Tschudin y el franco suizo.',
