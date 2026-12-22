@@ -245,11 +245,25 @@ export function detectCurrencies(text, sourceCurrency = null) {
 
 const ACTIVE_GEO_EVENT = /\b(explosion|blast|shoot(?:ing|s)?|open fire|gunm[ae]n|terror(?:ist)?|bomb(?:ing|s|ed)?|hostage|casualt(?:y|ies)|airstrike|shelling|assault|ambush)\b/i;
 
+// Ataque cinético a energía, petroleros o estrechos: impacto crítico aunque el titular no diga BREAKING.
+const CRITICAL_ATTACK_VERB = /\b(attacks?|attacked|attacking|strikes?|struck|missiles?|drones?|seize[sd]?|seizing|hits?|hitting|bomb(?:ing|s|ed)?|sabotage|blockade|closes?|closed|disrupt(?:s|ed|ing)?)\b/i;
+const CRITICAL_ENERGY_TARGET = /\b(saudi energy|gulf energy|energy infrastructure|energy facilit(?:y|ies)|aramco|abqaiq|refiner(?:y|ies)|pipelines?|oil (?:facilit(?:y|ies)|fields?|output|supply|terminals?)|crude (?:facilit(?:y|ies)|exports?)|lng (?:plants?|terminals?))\b/i;
+const CRITICAL_MARITIME_TARGET = /\b(shipping|tankers?|vessels?|red sea|hormuz|bab[- ]el[- ]mandeb|suez|strait of hormuz|maritime)\b/i;
+const CRITICAL_ATTACK_COMMENTARY = /\b(analysts?|outlook|preview|what to watch|could rise|may rise|traders weigh|comments on|little changed)\b/i;
+
+export function isCriticalEnergyMaritimeAttack(text = '') {
+  const t = String(text || '');
+  if (!t || isHistoricalCommemoration(t)) return false;
+  if (CRITICAL_ATTACK_COMMENTARY.test(t) && !CRITICAL_ATTACK_VERB.test(t)) return false;
+  if (!CRITICAL_ATTACK_VERB.test(t)) return false;
+  return CRITICAL_ENERGY_TARGET.test(t) || CRITICAL_MARITIME_TARGET.test(t);
+}
+
 export function categorize(text) {
   const t = String(text || '');
   // H6: a central-bank headline (FOMC, BoC, ...) stays central bank unless it describes active hostilities
-  if (CB.test(t) && !ACTIVE_HOSTILITY.test(t) && !ACTIVE_GEO_EVENT.test(t)) return 'banco_central';
-  if ((GEO.test(t) || ACTIVE_GEO_EVENT.test(t)) && !isHistoricalCommemoration(t)) return 'geopolitica';
+  if (CB.test(t) && !ACTIVE_HOSTILITY.test(t) && !ACTIVE_GEO_EVENT.test(t) && !isCriticalEnergyMaritimeAttack(t)) return 'banco_central';
+  if ((GEO.test(t) || ACTIVE_GEO_EVENT.test(t) || isCriticalEnergyMaritimeAttack(t)) && !isHistoricalCommemoration(t)) return 'geopolitica';
   if (CB.test(t)) return 'banco_central';
   if (MACRO.test(t)) return 'dato_macro';
   if (MARKET.test(t)) return 'mercado';
@@ -265,8 +279,11 @@ function isOfficialSpeechItem(item) {
 export function impactOf(item) {
   // BREAKING solo mira el titular: «urgent» en el cuerpo de un discurso no es flash.
   // Los discursos oficiales nunca suben a 4/5 por esa regex.
-  const breaking = BREAKING.test(String(item.title || '')) && !isOfficialSpeechItem(item);
+  const title = String(item.title || '');
+  const breaking = BREAKING.test(title) && !isOfficialSpeechItem(item);
   if (item.calendar_impact === 'High' || (breaking && item.currencies?.length)) return item.category === 'geopolitica' ? 5 : 4;
+  // Ataques a infraestructura energética/marítima mueven petróleo y FX aunque InvestingLive no marque BREAKING.
+  if (!isOfficialSpeechItem(item) && isCriticalEnergyMaritimeAttack(`${title} ${item.body || ''}`)) return 5;
   if (item.category === 'dato_macro' && item.actual) return 4;
   if (item.category === 'banco_central') return 3;
   if (item.category === 'geopolitica') return 3;
