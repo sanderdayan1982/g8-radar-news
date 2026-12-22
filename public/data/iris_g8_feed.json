@@ -3,7 +3,7 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-22T13:24:52.387Z",
+  "generated_at": "2026-12-22T13:29:59.324Z",
   "health": {
     "sources_active": 34,
     "sources_live": 34,
@@ -19,92 +19,92 @@
       "count_72h": 111,
       "count_official_45d": 750,
       "last_item_at": "2026-12-22T13:13:04.000Z",
-      "hours_since_last": 0.2,
-      "hours_since_last_business": 0.2,
+      "hours_since_last": 0.3,
+      "hours_since_last_business": 0.3,
       "silence": false
     },
     "EUR": {
       "count_72h": 18,
       "count_official_45d": 337,
       "last_item_at": "2026-12-22T10:53:38.000Z",
-      "hours_since_last": 2.5,
-      "hours_since_last_business": 2.5,
+      "hours_since_last": 2.6,
+      "hours_since_last_business": 2.6,
       "silence": false
     },
     "GBP": {
       "count_72h": 24,
       "count_official_45d": 300,
       "last_item_at": "2026-12-22T10:32:09.000Z",
-      "hours_since_last": 2.9,
-      "hours_since_last_business": 2.9,
+      "hours_since_last": 3,
+      "hours_since_last_business": 3,
       "silence": false
     },
     "JPY": {
       "count_72h": 23,
       "count_official_45d": 214,
       "last_item_at": "2026-12-22T08:14:55.000Z",
-      "hours_since_last": 5.2,
-      "hours_since_last_business": 5.2,
+      "hours_since_last": 5.3,
+      "hours_since_last_business": 5.3,
       "silence": false
     },
     "CHF": {
       "count_72h": 14,
       "count_official_45d": 36,
       "last_item_at": "2026-12-22T12:00:00.000Z",
-      "hours_since_last": 1.4,
-      "hours_since_last_business": 1.4,
+      "hours_since_last": 1.5,
+      "hours_since_last_business": 1.5,
       "silence": false
     },
     "CAD": {
       "count_72h": 3,
       "count_official_45d": 10,
       "last_item_at": "2026-12-22T09:34:41.000Z",
-      "hours_since_last": 3.8,
-      "hours_since_last_business": 3.8,
+      "hours_since_last": 3.9,
+      "hours_since_last_business": 3.9,
       "silence": false
     },
     "AUD": {
       "count_72h": 138,
       "count_official_45d": 182,
       "last_item_at": "2026-12-22T13:13:04.000Z",
-      "hours_since_last": 0.2,
-      "hours_since_last_business": 0.2,
+      "hours_since_last": 0.3,
+      "hours_since_last_business": 0.3,
       "silence": false
     },
     "NZD": {
-      "count_72h": 60,
+      "count_72h": 61,
       "count_official_45d": 83,
-      "last_item_at": "2026-12-22T10:45:00.000Z",
-      "hours_since_last": 2.7,
-      "hours_since_last_business": 2.7,
+      "last_item_at": "2026-12-22T11:37:15.000Z",
+      "hours_since_last": 1.9,
+      "hours_since_last_business": 1.9,
       "silence": false
     },
     "XAU": {
       "count_72h": 14,
       "count_official_45d": 6,
       "last_item_at": "2026-12-22T09:40:27.000Z",
-      "hours_since_last": 3.7,
-      "hours_since_last_business": 3.7
+      "hours_since_last": 3.8,
+      "hours_since_last_business": 3.8
     }
   },
   "risk_map": [
     {
       "currency": "USD",
-      "risk_level": "MEDIO",
+      "risk_level": "ALTO",
       "lock_level": "TIER1",
       "lock_events": [
         {
           "lock_class": "TIER1_DATO",
           "title": "Core PCE Price Index m/m",
           "time": "2026-12-23T13:30:00.000Z",
-          "hours_until": 24.1,
+          "hours_until": 24,
           "retirar_limitadas": false
         },
         {
           "lock_class": "TIER1_DATO",
           "title": "Final GDP q/q",
           "time": "2026-12-23T13:30:00.000Z",
-          "hours_until": 24.1,
+          "hours_until": 24,
           "retirar_limitadas": false
         }
       ],
@@ -184,7 +184,7 @@
       ],
       "ea4_24h": false,
       "reasons": [
-        "dato de primer nivel entre 24 y 48 h"
+        "dato de primer nivel en 24 h"
       ]
     },
     {
@@ -300,7 +300,7 @@
           "lock_class": "DISCURSO",
           "title": "BOJ Gov Ueda Speaks",
           "time": "2026-12-24T01:05:00.000Z",
-          "hours_until": 35.7,
+          "hours_until": 35.6,
           "retirar_limitadas": false
         }
       ],
@@ -437,14 +437,14 @@
     },
     {
       "currency": "CAD",
-      "risk_level": "MEDIO",
+      "risk_level": "ALTO",
       "lock_level": "TIER1",
       "lock_events": [
         {
           "lock_class": "TIER1_DATO",
           "title": "GDP m/m",
           "time": "2026-12-23T13:30:00.000Z",
-          "hours_until": 24.1,
+          "hours_until": 24,
           "retirar_limitadas": false
         }
       ],
@@ -484,7 +484,7 @@
       ],
       "ea4_24h": false,
       "reasons": [
-        "dato de primer nivel entre 24 y 48 h"
+        "dato de primer nivel en 24 h"
       ]
     },
     {
@@ -656,87 +656,87 @@
   "pair_risk": [
     {
       "pair": "EURUSD",
-      "risk_level": "MEDIO",
+      "risk_level": "ALTO",
       "lock_level": "TIER1",
       "legs": {
         "base": "EUR",
         "quote": "USD"
       },
       "reasons": [
-        "dato de primer nivel entre 24 y 48 h"
+        "dato de primer nivel en 24 h"
       ]
     },
     {
       "pair": "GBPUSD",
-      "risk_level": "MEDIO",
+      "risk_level": "ALTO",
       "lock_level": "TIER1",
       "legs": {
         "base": "GBP",
         "quote": "USD"
       },
       "reasons": [
-        "dato de primer nivel entre 24 y 48 h"
+        "dato de primer nivel en 24 h"
       ]
     },
     {
       "pair": "USDJPY",
-      "risk_level": "MEDIO",
+      "risk_level": "ALTO",
       "lock_level": "TIER1",
       "legs": {
         "base": "USD",
         "quote": "JPY"
       },
       "reasons": [
-        "dato de primer nivel entre 24 y 48 h",
+        "dato de primer nivel en 24 h",
         "discurso"
       ]
     },
     {
       "pair": "USDCHF",
-      "risk_level": "MEDIO",
+      "risk_level": "ALTO",
       "lock_level": "TIER1",
       "legs": {
         "base": "USD",
         "quote": "CHF"
       },
       "reasons": [
-        "dato de primer nivel entre 24 y 48 h"
+        "dato de primer nivel en 24 h"
       ]
     },
     {
       "pair": "USDCAD",
-      "risk_level": "MEDIO",
+      "risk_level": "ALTO",
       "lock_level": "TIER1",
       "legs": {
         "base": "USD",
         "quote": "CAD"
       },
       "reasons": [
-        "dato de primer nivel entre 24 y 48 h"
+        "dato de primer nivel en 24 h"
       ]
     },
     {
       "pair": "AUDUSD",
-      "risk_level": "MEDIO",
+      "risk_level": "ALTO",
       "lock_level": "TIER1",
       "legs": {
         "base": "AUD",
         "quote": "USD"
       },
       "reasons": [
-        "dato de primer nivel entre 24 y 48 h"
+        "dato de primer nivel en 24 h"
       ]
     },
     {
       "pair": "NZDUSD",
-      "risk_level": "MEDIO",
+      "risk_level": "ALTO",
       "lock_level": "TIER1",
       "legs": {
         "base": "NZD",
         "quote": "USD"
       },
       "reasons": [
-        "dato de primer nivel entre 24 y 48 h"
+        "dato de primer nivel en 24 h"
       ]
     },
     {
@@ -773,14 +773,14 @@
     },
     {
       "pair": "EURCAD",
-      "risk_level": "MEDIO",
+      "risk_level": "ALTO",
       "lock_level": "TIER1",
       "legs": {
         "base": "EUR",
         "quote": "CAD"
       },
       "reasons": [
-        "dato de primer nivel entre 24 y 48 h"
+        "dato de primer nivel en 24 h"
       ]
     },
     {
@@ -827,14 +827,14 @@
     },
     {
       "pair": "GBPCAD",
-      "risk_level": "MEDIO",
+      "risk_level": "ALTO",
       "lock_level": "TIER1",
       "legs": {
         "base": "GBP",
         "quote": "CAD"
       },
       "reasons": [
-        "dato de primer nivel entre 24 y 48 h"
+        "dato de primer nivel en 24 h"
       ]
     },
     {
@@ -881,14 +881,14 @@
     },
     {
       "pair": "AUDCAD",
-      "risk_level": "MEDIO",
+      "risk_level": "ALTO",
       "lock_level": "TIER1",
       "legs": {
         "base": "AUD",
         "quote": "CAD"
       },
       "reasons": [
-        "dato de primer nivel entre 24 y 48 h"
+        "dato de primer nivel en 24 h"
       ]
     },
     {
@@ -925,39 +925,39 @@
     },
     {
       "pair": "NZDCAD",
-      "risk_level": "MEDIO",
+      "risk_level": "ALTO",
       "lock_level": "TIER1",
       "legs": {
         "base": "NZD",
         "quote": "CAD"
       },
       "reasons": [
-        "dato de primer nivel entre 24 y 48 h"
+        "dato de primer nivel en 24 h"
       ]
     },
     {
       "pair": "CADJPY",
-      "risk_level": "MEDIO",
+      "risk_level": "ALTO",
       "lock_level": "TIER1",
       "legs": {
         "base": "CAD",
         "quote": "JPY"
       },
       "reasons": [
-        "dato de primer nivel entre 24 y 48 h",
+        "dato de primer nivel en 24 h",
         "discurso"
       ]
     },
     {
       "pair": "CADCHF",
-      "risk_level": "MEDIO",
+      "risk_level": "ALTO",
       "lock_level": "TIER1",
       "legs": {
         "base": "CAD",
         "quote": "CHF"
       },
       "reasons": [
-        "dato de primer nivel entre 24 y 48 h"
+        "dato de primer nivel en 24 h"
       ]
     },
     {
@@ -974,14 +974,14 @@
     },
     {
       "pair": "XAUUSD",
-      "risk_level": "MEDIO",
+      "risk_level": "ALTO",
       "lock_level": "TIER1",
       "legs": {
         "base": "XAU",
         "quote": "USD"
       },
       "reasons": [
-        "dato de primer nivel entre 24 y 48 h"
+        "dato de primer nivel en 24 h"
       ]
     }
   ],
@@ -995,7 +995,7 @@
       "actual": null,
       "forecast": "-17",
       "previous": "-17",
-      "hours_from_now": -22.4,
+      "hours_from_now": -22.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1010,7 +1010,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -12.9,
+      "hours_from_now": -13,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1025,7 +1025,7 @@
       "actual": null,
       "forecast": null,
       "previous": "2.3%",
-      "hours_from_now": -8.4,
+      "hours_from_now": -8.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1040,7 +1040,7 @@
       "actual": null,
       "forecast": "-20.1B",
       "previous": "-19.9B",
-      "hours_from_now": -6.4,
+      "hours_from_now": -6.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1055,7 +1055,7 @@
       "actual": "0.6%",
       "forecast": "0.7%",
       "previous": "0.7%",
-      "hours_from_now": -6.4,
+      "hours_from_now": -6.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1070,7 +1070,7 @@
       "actual": null,
       "forecast": "10.9B",
       "previous": "17.0B",
-      "hours_from_now": -6.4,
+      "hours_from_now": -6.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1085,7 +1085,7 @@
       "actual": null,
       "forecast": "0.4%",
       "previous": "0.4%",
-      "hours_from_now": -6.4,
+      "hours_from_now": -6.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1115,7 +1115,7 @@
       "actual": null,
       "forecast": "-0.1%",
       "previous": "-0.2%",
-      "hours_from_now": 0.1,
+      "hours_from_now": 0,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1130,7 +1130,7 @@
       "actual": null,
       "forecast": "101.6",
       "previous": "103.3",
-      "hours_from_now": 1.6,
+      "hours_from_now": 1.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1145,7 +1145,7 @@
       "actual": null,
       "forecast": "4",
       "previous": "3",
-      "hours_from_now": 1.6,
+      "hours_from_now": 1.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1160,7 +1160,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 8.1,
+      "hours_from_now": 8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1175,7 +1175,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 10.4,
+      "hours_from_now": 10.3,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1190,7 +1190,7 @@
       "actual": null,
       "forecast": null,
       "previous": "2.3",
-      "hours_from_now": 19.6,
+      "hours_from_now": 19.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1205,7 +1205,7 @@
       "actual": null,
       "forecast": "0.2%",
       "previous": "-0.3%",
-      "hours_from_now": 24.1,
+      "hours_from_now": 24,
       "window_status": "TIER1",
       "lock_class": "TIER1_DATO",
       "lock_level": "TIER1",
@@ -1220,7 +1220,7 @@
       "actual": null,
       "forecast": "0.2%",
       "previous": "0.3%",
-      "hours_from_now": 24.1,
+      "hours_from_now": 24,
       "window_status": "TIER1",
       "lock_class": "TIER1_DATO",
       "lock_level": "TIER1",
@@ -1235,7 +1235,7 @@
       "actual": null,
       "forecast": "4.3%",
       "previous": "4.3%",
-      "hours_from_now": 24.1,
+      "hours_from_now": 24,
       "window_status": "TIER1",
       "lock_class": "TIER1_DATO",
       "lock_level": "TIER1",
@@ -1250,7 +1250,7 @@
       "actual": null,
       "forecast": "1.9%",
       "previous": "1.9%",
-      "hours_from_now": 24.1,
+      "hours_from_now": 24,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1265,7 +1265,7 @@
       "actual": null,
       "forecast": "0.4%",
       "previous": "0.5%",
-      "hours_from_now": 24.1,
+      "hours_from_now": 24,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1280,7 +1280,7 @@
       "actual": null,
       "forecast": "-0.5%",
       "previous": "0.2%",
-      "hours_from_now": 24.1,
+      "hours_from_now": 24,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1295,7 +1295,7 @@
       "actual": null,
       "forecast": "0.3%",
       "previous": "0.7%",
-      "hours_from_now": 24.1,
+      "hours_from_now": 24,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1310,7 +1310,7 @@
       "actual": null,
       "forecast": "0.3%",
       "previous": "0.3%",
-      "hours_from_now": 24.1,
+      "hours_from_now": 24,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1325,7 +1325,7 @@
       "actual": null,
       "forecast": "655K",
       "previous": "701K",
-      "hours_from_now": 25.6,
+      "hours_from_now": 25.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1340,7 +1340,7 @@
       "actual": null,
       "forecast": null,
       "previous": "-2.1M",
-      "hours_from_now": 26.1,
+      "hours_from_now": 26,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1355,7 +1355,7 @@
       "actual": null,
       "forecast": null,
       "previous": "-55B",
-      "hours_from_now": 27.6,
+      "hours_from_now": 27.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1370,7 +1370,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 29.1,
+      "hours_from_now": 29,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1385,7 +1385,7 @@
       "actual": null,
       "forecast": "4.0%",
       "previous": "4.2%",
-      "hours_from_now": 34.4,
+      "hours_from_now": 34.3,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1400,7 +1400,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 35.7,
+      "hours_from_now": 35.6,
       "window_status": "NO_AMPLIAR",
       "lock_class": "DISCURSO",
       "lock_level": "NO_AMPLIAR",
@@ -1415,7 +1415,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 41.6,
+      "hours_from_now": 41.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -2152,6 +2152,36 @@
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "5ca53cd62bf806171ebb5f62053c2c7b6db97caa1712df7f59b46c89c29305fa",
+      "sha256": "5ca53cd62bf806171ebb5f62053c2c7b6db97caa1712df7f59b46c89c29305fa",
+      "title": "Report: insurer AI adoption doubles as soft market bites - Insurance Business",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYm83RlZyRktjdXBVVXBCa3JXWm5NTXFSTEotM0oyajZ5WWNZYUtwUkxCYUpWcDlROGI1ODJSdklQMXgtZE50VE9VWGRmQ2hhUnFmV1c5bi10alZHcW8yNkdqa3JkSjJWUndUUUlieDVvNkZwV0J4eDBBaFM4YW1PUF9yUk13OWlkaW1BbHFkYWd6T2FMVC1ENHdNRmRoaGNOaHFGbWJDbTA0X2ZldkczUFR3eVNhNEhNRHBOVER5SXhSTU94?oc=5",
+      "source": "Prensa NZ",
+      "source_id": "nz-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-22T11:37:15.000Z",
+      "currencies": [
+        "NZD"
+      ],
+      "divisas": [
+        "NZD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
       "actual": null,
       "forecast": null,
       "previous": null,
@@ -7945,10 +7975,10 @@
       "z": null
     },
     {
-      "id": "a42c9d466129021ff6b3553b559efa846c7bb3461382861d2ee266fa693df7c0",
-      "sha256": "a42c9d466129021ff6b3553b559efa846c7bb3461382861d2ee266fa693df7c0",
-      "title": "Homeowners urged not to pressure tradespeople to meet unrealistic timeframes",
-      "url": "https://www.rnz.co.nz/news/business/3307819/homeowners-urged-not-to-pressure-tradespeople-to-meet-unrealistic-timeframes",
+      "id": "b37083d475b0213af1ad583ad954bfc00e335abc3212bfb3e42cf21c8a1924c4",
+      "sha256": "b37083d475b0213af1ad583ad954bfc00e335abc3212bfb3e42cf21c8a1924c4",
+      "title": "Greymouth hillside developer hits back at 'nothing but impossible' West Coast councils",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUzh5RzhKVnFpcWlSLXF4YkllUERFZjAxdWU0bFlINE5TYmQ0SkItelYzbHAtb0h5UXlQSWdfNE5TcEdpYU5kV29WQ0F0UUROU3hIdXowMFJKdjRYbUFFaTA5Y2haZUdzdU5YUEN2OEMxVHhGSzRJQUFkSlVGN1VZb2YtVEEyV1VBeWNoZ0tnVnM3WjBneTVEVHVPZ3R1em9FYTZQTFcwRHJ3WkVVTVJZamlIZjFMM2JNOEgydkZ4Z3ozSDZBVm9B?oc=5",
       "source": "RNZ",
       "source_id": "rnz-business",
       "source_type": "agencia",
@@ -7975,10 +8005,10 @@
       "z": null
     },
     {
-      "id": "b37083d475b0213af1ad583ad954bfc00e335abc3212bfb3e42cf21c8a1924c4",
-      "sha256": "b37083d475b0213af1ad583ad954bfc00e335abc3212bfb3e42cf21c8a1924c4",
-      "title": "Greymouth hillside developer hits back at 'nothing but impossible' West Coast councils",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQUzh5RzhKVnFpcWlSLXF4YkllUERFZjAxdWU0bFlINE5TYmQ0SkItelYzbHAtb0h5UXlQSWdfNE5TcEdpYU5kV29WQ0F0UUROU3hIdXowMFJKdjRYbUFFaTA5Y2haZUdzdU5YUEN2OEMxVHhGSzRJQUFkSlVGN1VZb2YtVEEyV1VBeWNoZ0tnVnM3WjBneTVEVHVPZ3R1em9FYTZQTFcwRHJ3WkVVTVJZamlIZjFMM2JNOEgydkZ4Z3ozSDZBVm9B?oc=5",
+      "id": "a42c9d466129021ff6b3553b559efa846c7bb3461382861d2ee266fa693df7c0",
+      "sha256": "a42c9d466129021ff6b3553b559efa846c7bb3461382861d2ee266fa693df7c0",
+      "title": "Homeowners urged not to pressure tradespeople to meet unrealistic timeframes",
+      "url": "https://www.rnz.co.nz/news/business/3307819/homeowners-urged-not-to-pressure-tradespeople-to-meet-unrealistic-timeframes",
       "source": "RNZ",
       "source_id": "rnz-business",
       "source_type": "agencia",
@@ -18661,10 +18691,10 @@
       "z": null
     },
     {
-      "id": "979f6002ae357a2d6a8552eb8bfd7863f0937c0a9cb1440733238c6b0accb873",
-      "sha256": "979f6002ae357a2d6a8552eb8bfd7863f0937c0a9cb1440733238c6b0accb873",
-      "title": "[spr_exp_func] Expenditure on social benefits by function - ec.europa.eu",
-      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOd0RIdGJqNW4tWlQ3TzdxeUZTQ0ltb1p0RkhWRGlncDBWOXc2MVJxcFlzTGptMWNkSWhrUjlubHk2Qm9DNGxuLWhPejlHWnFBNl90eVY1YTYzY2dXSGlLSE1xV2VHV29BQnFfSjU1N1lVOHVja09BaThWR3l1cmp4SU9hZXJEMnkzbUdOaHEweDZObGpmR0JjNW15X2lHNWlWd25VeUhYVl9JMC03UGpyWFBSQVhNQUlZZzhIVVNhNnlkaGxBcmJEbWNsNkpjS2xXajhVV0pRSGU4VFk3cmpRZ1dMN2hoRUhnelQzcjJMRFFrUE0?oc=5",
+      "id": "690b373e86e7d024e421d995529d973c91f3b4dc987b48ca96a421e7c4bc2a38",
+      "sha256": "690b373e86e7d024e421d995529d973c91f3b4dc987b48ca96a421e7c4bc2a38",
+      "title": "[spr_exp_fun] Expenditure on unemployment function by type of benefit and means-testing - ec.europa.eu",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONFFwYjEyRnIxb2JlV2FuLTZveGtWek5RNVozcUpFMzJsOUFZdzBwdERBU1E2OHJYeFZ0YzZ4ME5HY3ZaQ01XT0diRkxsLS0xYUhvUWhrbW8xMnlJYzFrSmNHWEZZLXhGMFNKaTQxUV9VRjJXN18wMmVaUWdka0RremVIT2x3QQ?oc=5",
       "source": "Eurostat",
       "source_id": "eurostat",
       "source_type": "oficial",
@@ -18675,9 +18705,9 @@
       "divisas": [
         "EUR"
       ],
-      "category": "BC",
+      "category": "Inflacion_Empleo",
       "categories": [
-        "BC"
+        "Inflacion_Empleo"
       ],
       "legacy_category": "otro",
       "ficha_v6": null,
@@ -18820,6 +18850,36 @@
       "z": null
     },
     {
+      "id": "979f6002ae357a2d6a8552eb8bfd7863f0937c0a9cb1440733238c6b0accb873",
+      "sha256": "979f6002ae357a2d6a8552eb8bfd7863f0937c0a9cb1440733238c6b0accb873",
+      "title": "[spr_exp_func] Expenditure on social benefits by function - ec.europa.eu",
+      "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOd0RIdGJqNW4tWlQ3TzdxeUZTQ0ltb1p0RkhWRGlncDBWOXc2MVJxcFlzTGptMWNkSWhrUjlubHk2Qm9DNGxuLWhPejlHWnFBNl90eVY1YTYzY2dXSGlLSE1xV2VHV29BQnFfSjU1N1lVOHVja09BaThWR3l1cmp4SU9hZXJEMnkzbUdOaHEweDZObGpmR0JjNW15X2lHNWlWd25VeUhYVl9JMC03UGpyWFBSQVhNQUlZZzhIVVNhNnlkaGxBcmJEbWNsNkpjS2xXajhVV0pRSGU4VFk3cmpRZ1dMN2hoRUhnelQzcjJMRFFrUE0?oc=5",
+      "source": "Eurostat",
+      "source_id": "eurostat",
+      "source_type": "oficial",
+      "published_at": "2026-12-15T08:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "892d6d6c5154a43103f1c11cff8a5b625319ee1f9b53732ff51150f7312a9ed4",
       "sha256": "892d6d6c5154a43103f1c11cff8a5b625319ee1f9b53732ff51150f7312a9ed4",
       "title": "Average weekly earnings in Great Britain: December 2026 - Office for National Statistics",
@@ -18844,36 +18904,6 @@
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "690b373e86e7d024e421d995529d973c91f3b4dc987b48ca96a421e7c4bc2a38",
-      "sha256": "690b373e86e7d024e421d995529d973c91f3b4dc987b48ca96a421e7c4bc2a38",
-      "title": "[spr_exp_fun] Expenditure on unemployment function by type of benefit and means-testing - ec.europa.eu",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONFFwYjEyRnIxb2JlV2FuLTZveGtWek5RNVozcUpFMzJsOUFZdzBwdERBU1E2OHJYeFZ0YzZ4ME5HY3ZaQ01XT0diRkxsLS0xYUhvUWhrbW8xMnlJYzFrSmNHWEZZLXhGMFNKaTQxUV9VRjJXN18wMmVaUWdka0RremVIT2x3QQ?oc=5",
-      "source": "Eurostat",
-      "source_id": "eurostat",
-      "source_type": "oficial",
-      "published_at": "2026-12-15T08:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "Inflacion_Empleo",
-      "categories": [
-        "Inflacion_Empleo"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "USUARIO_MONEDA",
       "impact": 2,
       "actual": null,
       "forecast": null,
@@ -21251,6 +21281,38 @@
       "z": null
     },
     {
+      "id": "ed555f1ff1610cc016e29e1ff10a2e6b9f7d1406380b644693db7cad699991e9",
+      "sha256": "ed555f1ff1610cc016e29e1ff10a2e6b9f7d1406380b644693db7cad699991e9",
+      "title": "Updated underutilisation (u-series) framework - Australian Bureau of Statistics",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTHZacmVNbzMzUTN3UTFMMWl2RjNPNnNDMGFLcmlaYS1sdHVLbmlRVy1BNkRvNmRnR3RHWVdvLWZhcXlTVms2WGhnUVFEVnB5c1ZLMUtIamU0XzlBcmRjTG03NVVmRm5VLWRQQ3JId213Z0hIbGwzTGNSOXYwaDlSTw?oc=5",
+      "source": "ABS / Australian Treasury",
+      "source_id": "au-abs-treasury",
+      "source_type": "oficial",
+      "published_at": "2026-12-11T08:00:00.000Z",
+      "currencies": [
+        "AUD",
+        "USD"
+      ],
+      "divisas": [
+        "AUD",
+        "USD"
+      ],
+      "category": "Fiscal",
+      "categories": [
+        "Fiscal"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "746dc91abe0bc33c95d15098e21e1945da5a7268950ab55fbd7229be8f575ca6",
       "sha256": "746dc91abe0bc33c95d15098e21e1945da5a7268950ab55fbd7229be8f575ca6",
       "title": "2026–27 Mid‑Year Economic and Fiscal Outlook - Treasury.gov.au",
@@ -21283,10 +21345,42 @@
       "z": null
     },
     {
-      "id": "ed555f1ff1610cc016e29e1ff10a2e6b9f7d1406380b644693db7cad699991e9",
-      "sha256": "ed555f1ff1610cc016e29e1ff10a2e6b9f7d1406380b644693db7cad699991e9",
-      "title": "Updated underutilisation (u-series) framework - Australian Bureau of Statistics",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTHZacmVNbzMzUTN3UTFMMWl2RjNPNnNDMGFLcmlaYS1sdHVLbmlRVy1BNkRvNmRnR3RHWVdvLWZhcXlTVms2WGhnUVFEVnB5c1ZLMUtIamU0XzlBcmRjTG03NVVmRm5VLWRQQ3JId213Z0hIbGwzTGNSOXYwaDlSTw?oc=5",
+      "id": "efab1de99ee534b148dd084b3f8a7f89a2e06781ed0ce3d273785b6d84238fa5",
+      "sha256": "efab1de99ee534b148dd084b3f8a7f89a2e06781ed0ce3d273785b6d84238fa5",
+      "title": "Estimates of Industry Level KLEMS Multifactor Productivity, 2024-25 financial year - Australian Bureau of Statistics",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMEp4SzlOQmg0REVLTVdpWDJnVHFMRW0waWJLSTlScmVpR3RIVE14NFNKU1VhRmJ1Vm5TSGFROEhNT1ppVlI1RWJJUFdwR1NyaHNTQTBlaUpQQUxnRXRnQV9kVEs2NlhlS1plaGpHRDNoZWFqM1J5MWFid3ZNWXRnMGVqb3NFU0FDY0FfSWpRQV9lMk1xZzVfNVBzVlVrU2Z4UnoyTzRWbWh2R0N6bGhNajJGREtPM1FmSGpFcHFDN01jVXNtcGFSUVU0Yw?oc=5",
+      "source": "ABS / Australian Treasury",
+      "source_id": "au-abs-treasury",
+      "source_type": "oficial",
+      "published_at": "2026-12-11T08:00:00.000Z",
+      "currencies": [
+        "AUD",
+        "USD"
+      ],
+      "divisas": [
+        "AUD",
+        "USD"
+      ],
+      "category": "Fiscal",
+      "categories": [
+        "Fiscal"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "3cac8ee74fde0550c4e64420079060f9cf99cff43f3ec17e6b20cb2cff145663",
+      "sha256": "3cac8ee74fde0550c4e64420079060f9cf99cff43f3ec17e6b20cb2cff145663",
+      "title": "An experimental indicator of complex and ongoing abuse in partner relationships - Australian Bureau of Statistics",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOS1N5MGtxbGpoVGRpNmtZbTdSV0hwS3l5V1ZfUFhlbjRTYkJLOHdpakRQb2RRcG9vMm1QYmxXeVlRVmNPYnpiTGlnU291ZExSa2NUVlRpc0c2V25NdXNGdlZnWnYyaGEwRGZKTDU2V090cy1iQXJjVzVFUDItcXVZVzVLcTRCb0tlZXJtZmpoX191NUhESVlBSEVnNm5keW1kdlUxTw?oc=5",
       "source": "ABS / Australian Treasury",
       "source_id": "au-abs-treasury",
       "source_type": "oficial",
@@ -21370,70 +21464,6 @@
       "legacy_category": "otro",
       "ficha_v6": "A12 / B10 / C3",
       "mmt_lens": "FLUJO_FISCAL_NFA",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "efab1de99ee534b148dd084b3f8a7f89a2e06781ed0ce3d273785b6d84238fa5",
-      "sha256": "efab1de99ee534b148dd084b3f8a7f89a2e06781ed0ce3d273785b6d84238fa5",
-      "title": "Estimates of Industry Level KLEMS Multifactor Productivity, 2024-25 financial year - Australian Bureau of Statistics",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMEp4SzlOQmg0REVLTVdpWDJnVHFMRW0waWJLSTlScmVpR3RIVE14NFNKU1VhRmJ1Vm5TSGFROEhNT1ppVlI1RWJJUFdwR1NyaHNTQTBlaUpQQUxnRXRnQV9kVEs2NlhlS1plaGpHRDNoZWFqM1J5MWFid3ZNWXRnMGVqb3NFU0FDY0FfSWpRQV9lMk1xZzVfNVBzVlVrU2Z4UnoyTzRWbWh2R0N6bGhNajJGREtPM1FmSGpFcHFDN01jVXNtcGFSUVU0Yw?oc=5",
-      "source": "ABS / Australian Treasury",
-      "source_id": "au-abs-treasury",
-      "source_type": "oficial",
-      "published_at": "2026-12-11T08:00:00.000Z",
-      "currencies": [
-        "AUD",
-        "USD"
-      ],
-      "divisas": [
-        "AUD",
-        "USD"
-      ],
-      "category": "Fiscal",
-      "categories": [
-        "Fiscal"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "3cac8ee74fde0550c4e64420079060f9cf99cff43f3ec17e6b20cb2cff145663",
-      "sha256": "3cac8ee74fde0550c4e64420079060f9cf99cff43f3ec17e6b20cb2cff145663",
-      "title": "An experimental indicator of complex and ongoing abuse in partner relationships - Australian Bureau of Statistics",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOS1N5MGtxbGpoVGRpNmtZbTdSV0hwS3l5V1ZfUFhlbjRTYkJLOHdpakRQb2RRcG9vMm1QYmxXeVlRVmNPYnpiTGlnU291ZExSa2NUVlRpc0c2V25NdXNGdlZnWnYyaGEwRGZKTDU2V090cy1iQXJjVzVFUDItcXVZVzVLcTRCb0tlZXJtZmpoX191NUhESVlBSEVnNm5keW1kdlUxTw?oc=5",
-      "source": "ABS / Australian Treasury",
-      "source_id": "au-abs-treasury",
-      "source_type": "oficial",
-      "published_at": "2026-12-11T08:00:00.000Z",
-      "currencies": [
-        "AUD",
-        "USD"
-      ],
-      "divisas": [
-        "AUD",
-        "USD"
-      ],
-      "category": "Fiscal",
-      "categories": [
-        "Fiscal"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 2,
       "actual": null,
@@ -22634,6 +22664,36 @@
       "z": null
     },
     {
+      "id": "7bb7fe73d2fca3e5c7355599d237c686f7a745968d8ded2b9edc695f5e59f376",
+      "sha256": "7bb7fe73d2fca3e5c7355599d237c686f7a745968d8ded2b9edc695f5e59f376",
+      "title": "[lfsa_urgan] Unemployment rates by citizenship - ec.europa.eu",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORWZUbUN3anZaQm85MW04U002TU1vQVRxNU9SS0dWNUtGd1A1THluaHpMeUExd1BVVlR2RHMwYmdfdjVnUlVOLUtTRWI3UzlySnFIdVI3WVk1MzhkWHJSd25JNUhnTGkxdkVRazJhNElUTGJGcDR2NjJNbWhKM284NldwdjNDUHd1YkVxTWN6NDlxZw?oc=5",
+      "source": "Eurostat",
+      "source_id": "eurostat",
+      "source_type": "oficial",
+      "published_at": "2026-12-10T08:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "ed5f1e8440e98df1a496d4f23c8be5422e9e2762e126a05ea07c4c3e20d6e272",
       "sha256": "ed5f1e8440e98df1a496d4f23c8be5422e9e2762e126a05ea07c4c3e20d6e272",
       "title": "[sdg_08_10] Real GDP per capita - ec.europa.eu",
@@ -22758,6 +22818,70 @@
       "sha256": "a42bcf4b0c54f81f2a42d00e45b3d6cd419e5edf793b62b9e0ab2782e578e2eb",
       "title": "Prisoners in Australia, 2026 - Australian Bureau of Statistics",
       "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNallvMk10VXVBY0gwVXlYYlRJUXNETzhaV3IweW5pV2xuLTV5SDk4dmFLcGszSm1CYWxfYUJmM1YyeUwxcU1LWEpnb0VtMDZvMGVPSkxhUnFwd0lvYTBuZlV3LURTYmpVWWpBOW1YaVEzbXl4c29OdlhwOHQ0UlVRdzdwbHJMTG02QXR4NHB0bXJYLVZQTnRlbA?oc=5",
+      "source": "ABS / Australian Treasury",
+      "source_id": "au-abs-treasury",
+      "source_type": "oficial",
+      "published_at": "2026-12-10T08:00:00.000Z",
+      "currencies": [
+        "AUD",
+        "USD"
+      ],
+      "divisas": [
+        "AUD",
+        "USD"
+      ],
+      "category": "Fiscal",
+      "categories": [
+        "Fiscal"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "6d20d3075916bbb48e094be65c1711bf3b3fa712196a4f9e5a1aa24a5109e1b0",
+      "sha256": "6d20d3075916bbb48e094be65c1711bf3b3fa712196a4f9e5a1aa24a5109e1b0",
+      "title": "General Social Survey: Summary Results, Australia, 2026 - Australian Bureau of Statistics",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcTA1VEFkTVBuT2RuSkRzMGl5WEc0RlBCaGN5TnA0ZmlseWNBczlXVjQ5akUxYWNTZWE1YXk5RWdpTl9RNU1FQW5McDRsYWFYRDZmY1JrM2poR0JBLUN2aGZhQzdBMXZDb3BuenMxOG0tcjRZcUNOQTdzRDY4enBVcnNpS1RvcUgzamdSczIwMGlNUjFQNnBRNldZRzNOaVVKS05NaDdyWGpxOTNPYXRIUmdSU1lXVXJGMXFaLXJuWEpFRGNw?oc=5",
+      "source": "ABS / Australian Treasury",
+      "source_id": "au-abs-treasury",
+      "source_type": "oficial",
+      "published_at": "2026-12-10T08:00:00.000Z",
+      "currencies": [
+        "AUD",
+        "USD"
+      ],
+      "divisas": [
+        "AUD",
+        "USD"
+      ],
+      "category": "Fiscal",
+      "categories": [
+        "Fiscal"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "93f338cde822bcb4477e059b9472e1cf4353b0b264ae599dc067902e4e89420f",
+      "sha256": "93f338cde822bcb4477e059b9472e1cf4353b0b264ae599dc067902e4e89420f",
+      "title": "Overall life satisfaction - Australian Bureau of Statistics",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSi1iYmFuUXVabm1HcUkyZl8xYTJ3VDdRZGF5cjE1TGVlVjdQX3gxeXJobFotaDMyaDFXNXZ5YUZkMmcxSmZmekM2NDdwOUFnLXBQSWhjZE9tbDJfUElqbFBNeU8xNEdTTWppaVJpY21TNnhVQ3labDVHSEtxdklaaXlBRC1XQ3hoODNZRzI2UzRQTl9RVGFmM0syZDd6NXU1VWZMa2gwQ2w1dXMwTFo0ODZwa1BhWEhjRGlWbzBZNFhIQkpvX1E?oc=5",
       "source": "ABS / Australian Treasury",
       "source_id": "au-abs-treasury",
       "source_type": "oficial",
@@ -22912,36 +23036,6 @@
       "z": null
     },
     {
-      "id": "7bb7fe73d2fca3e5c7355599d237c686f7a745968d8ded2b9edc695f5e59f376",
-      "sha256": "7bb7fe73d2fca3e5c7355599d237c686f7a745968d8ded2b9edc695f5e59f376",
-      "title": "[lfsa_urgan] Unemployment rates by citizenship - ec.europa.eu",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxORWZUbUN3anZaQm85MW04U002TU1vQVRxNU9SS0dWNUtGd1A1THluaHpMeUExd1BVVlR2RHMwYmdfdjVnUlVOLUtTRWI3UzlySnFIdVI3WVk1MzhkWHJSd25JNUhnTGkxdkVRazJhNElUTGJGcDR2NjJNbWhKM284NldwdjNDUHd1YkVxTWN6NDlxZw?oc=5",
-      "source": "Eurostat",
-      "source_id": "eurostat",
-      "source_type": "oficial",
-      "published_at": "2026-12-10T08:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "Inflacion_Empleo",
-      "categories": [
-        "Inflacion_Empleo"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "c3ee0a039a4eb1a8e6ca5ff5c8ef6e2fb5e310411bb370bb8e56f0fac0b70604",
       "sha256": "c3ee0a039a4eb1a8e6ca5ff5c8ef6e2fb5e310411bb370bb8e56f0fac0b70604",
       "title": "Table 1. Consumer Price Index for All Urban Consumers (CPI-U): U. S. city average, by expenditure category - Bureau of Labor Statistics (.gov)",
@@ -22986,70 +23080,6 @@
       ],
       "divisas": [
         "GBP",
-        "USD"
-      ],
-      "category": "Fiscal",
-      "categories": [
-        "Fiscal"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "6d20d3075916bbb48e094be65c1711bf3b3fa712196a4f9e5a1aa24a5109e1b0",
-      "sha256": "6d20d3075916bbb48e094be65c1711bf3b3fa712196a4f9e5a1aa24a5109e1b0",
-      "title": "General Social Survey: Summary Results, Australia, 2026 - Australian Bureau of Statistics",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNcTA1VEFkTVBuT2RuSkRzMGl5WEc0RlBCaGN5TnA0ZmlseWNBczlXVjQ5akUxYWNTZWE1YXk5RWdpTl9RNU1FQW5McDRsYWFYRDZmY1JrM2poR0JBLUN2aGZhQzdBMXZDb3BuenMxOG0tcjRZcUNOQTdzRDY4enBVcnNpS1RvcUgzamdSczIwMGlNUjFQNnBRNldZRzNOaVVKS05NaDdyWGpxOTNPYXRIUmdSU1lXVXJGMXFaLXJuWEpFRGNw?oc=5",
-      "source": "ABS / Australian Treasury",
-      "source_id": "au-abs-treasury",
-      "source_type": "oficial",
-      "published_at": "2026-12-10T08:00:00.000Z",
-      "currencies": [
-        "AUD",
-        "USD"
-      ],
-      "divisas": [
-        "AUD",
-        "USD"
-      ],
-      "category": "Fiscal",
-      "categories": [
-        "Fiscal"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "93f338cde822bcb4477e059b9472e1cf4353b0b264ae599dc067902e4e89420f",
-      "sha256": "93f338cde822bcb4477e059b9472e1cf4353b0b264ae599dc067902e4e89420f",
-      "title": "Overall life satisfaction - Australian Bureau of Statistics",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOSi1iYmFuUXVabm1HcUkyZl8xYTJ3VDdRZGF5cjE1TGVlVjdQX3gxeXJobFotaDMyaDFXNXZ5YUZkMmcxSmZmekM2NDdwOUFnLXBQSWhjZE9tbDJfUElqbFBNeU8xNEdTTWppaVJpY21TNnhVQ3labDVHSEtxdklaaXlBRC1XQ3hoODNZRzI2UzRQTl9RVGFmM0syZDd6NXU1VWZMa2gwQ2w1dXMwTFo0ODZwa1BhWEhjRGlWbzBZNFhIQkpvX1E?oc=5",
-      "source": "ABS / Australian Treasury",
-      "source_id": "au-abs-treasury",
-      "source_type": "oficial",
-      "published_at": "2026-12-10T08:00:00.000Z",
-      "currencies": [
-        "AUD",
-        "USD"
-      ],
-      "divisas": [
-        "AUD",
         "USD"
       ],
       "category": "Fiscal",
