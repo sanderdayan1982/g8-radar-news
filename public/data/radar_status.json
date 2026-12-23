@@ -1,17 +1,25 @@
 {
   "schema": "radar-status/v1",
-  "last_check_at": "2026-12-23T07:56:01.464Z",
-  "feed_generated_at": "2026-12-23T07:56:01.389Z",
+  "last_check_at": "2026-12-23T08:01:08.522Z",
+  "feed_generated_at": "2026-12-23T08:01:08.460Z",
   "wrote_full_feed": true,
-  "new_items": 3,
+  "new_items": 2,
   "sources": {
-    "ok": 34,
+    "ok": 33,
     "cached": 0,
     "empty": 0,
-    "error": 0,
+    "error": 1,
     "total": 34
   },
-  "failing_sources": [],
+  "failing_sources": [
+    {
+      "id": "uk-ons-hmt",
+      "status": "error",
+      "last_error": "HTTP 429",
+      "last_success_at": "2026-12-23T07:55:57.662Z",
+      "consecutive_failures": 1
+    }
+  ],
   "calendar_events": 47,
   "cadence": "Hourly GitHub Actions trigger + self-clocked loop: every 5 min, every 60 s within 15 min of a High-impact event"
 }
