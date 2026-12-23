@@ -1,17 +1,32 @@
 {
   "schema": "radar-status/v1",
-  "last_check_at": "2026-12-23T15:56:20.235Z",
-  "feed_generated_at": "2026-12-23T15:56:20.166Z",
+  "last_check_at": "2026-12-23T16:01:27.984Z",
+  "feed_generated_at": "2026-12-23T16:01:27.909Z",
   "wrote_full_feed": true,
-  "new_items": 1,
+  "new_items": 2,
   "sources": {
-    "ok": 34,
+    "ok": 32,
     "cached": 0,
     "empty": 0,
-    "error": 0,
+    "error": 2,
     "total": 34
   },
-  "failing_sources": [],
+  "failing_sources": [
+    {
+      "id": "ch-press",
+      "status": "error",
+      "last_error": "HTTP 429",
+      "last_success_at": "2026-12-23T15:56:15.976Z",
+      "consecutive_failures": 1
+    },
+    {
+      "id": "au-press",
+      "status": "error",
+      "last_error": "HTTP 429",
+      "last_success_at": "2026-12-23T15:56:15.976Z",
+      "consecutive_failures": 1
+    }
+  ],
   "calendar_events": 47,
   "cadence": "Hourly GitHub Actions trigger + self-clocked loop: every 5 min, every 60 s within 15 min of a High-impact event"
 }
