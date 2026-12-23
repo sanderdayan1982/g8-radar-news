@@ -3,7 +3,7 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-23T13:28:26.067Z",
+  "generated_at": "2026-12-23T13:30:38.306Z",
   "health": {
     "sources_active": 34,
     "sources_live": 34,
@@ -19,8 +19,8 @@
       "count_72h": 168,
       "count_official_45d": 766,
       "last_item_at": "2026-12-23T10:50:47.000Z",
-      "hours_since_last": 2.6,
-      "hours_since_last_business": 2.6,
+      "hours_since_last": 2.7,
+      "hours_since_last_business": 2.7,
       "silence": false
     },
     "EUR": {
@@ -35,16 +35,16 @@
       "count_72h": 30,
       "count_official_45d": 298,
       "last_item_at": "2026-12-23T07:15:00.000Z",
-      "hours_since_last": 6.2,
-      "hours_since_last_business": 6.2,
+      "hours_since_last": 6.3,
+      "hours_since_last_business": 6.3,
       "silence": false
     },
     "JPY": {
       "count_72h": 40,
       "count_official_45d": 220,
       "last_item_at": "2026-12-23T10:50:47.000Z",
-      "hours_since_last": 2.6,
-      "hours_since_last_business": 2.6,
+      "hours_since_last": 2.7,
+      "hours_since_last_business": 2.7,
       "silence": false
     },
     "CHF": {
@@ -59,8 +59,8 @@
       "count_72h": 7,
       "count_official_45d": 10,
       "last_item_at": "2026-12-23T07:55:46.000Z",
-      "hours_since_last": 5.5,
-      "hours_since_last_business": 5.5,
+      "hours_since_last": 5.6,
+      "hours_since_last_business": 5.6,
       "silence": false
     },
     "AUD": {
@@ -75,8 +75,8 @@
       "count_72h": 82,
       "count_official_45d": 84,
       "last_item_at": "2026-12-23T09:20:21.000Z",
-      "hours_since_last": 4.1,
-      "hours_since_last_business": 4.1,
+      "hours_since_last": 4.2,
+      "hours_since_last_business": 4.2,
       "silence": false
     },
     "XAU": {
@@ -90,24 +90,9 @@
   "risk_map": [
     {
       "currency": "USD",
-      "risk_level": "ALTO",
-      "lock_level": "TIER1",
-      "lock_events": [
-        {
-          "lock_class": "TIER1_DATO",
-          "title": "Core PCE Price Index m/m",
-          "time": "2026-12-23T13:30:00.000Z",
-          "hours_until": 0,
-          "retirar_limitadas": false
-        },
-        {
-          "lock_class": "TIER1_DATO",
-          "title": "Final GDP q/q",
-          "time": "2026-12-23T13:30:00.000Z",
-          "hours_until": 0,
-          "retirar_limitadas": false
-        }
-      ],
+      "risk_level": "BAJO",
+      "lock_level": "NINGUNO",
+      "lock_events": [],
       "retirar_limitadas": false,
       "silence": false,
       "polymarket": [
@@ -183,9 +168,7 @@
         }
       ],
       "ea4_24h": false,
-      "reasons": [
-        "dato de primer nivel en 24 h"
-      ]
+      "reasons": []
     },
     {
       "currency": "EUR",
@@ -422,17 +405,9 @@
     },
     {
       "currency": "CAD",
-      "risk_level": "ALTO",
-      "lock_level": "TIER1",
-      "lock_events": [
-        {
-          "lock_class": "TIER1_DATO",
-          "title": "GDP m/m",
-          "time": "2026-12-23T13:30:00.000Z",
-          "hours_until": 0,
-          "retirar_limitadas": false
-        }
-      ],
+      "risk_level": "BAJO",
+      "lock_level": "NINGUNO",
+      "lock_events": [],
       "retirar_limitadas": false,
       "silence": false,
       "polymarket": [
@@ -463,9 +438,7 @@
         }
       ],
       "ea4_24h": false,
-      "reasons": [
-        "dato de primer nivel en 24 h"
-      ]
+      "reasons": []
     },
     {
       "currency": "AUD",
@@ -626,88 +599,75 @@
   "pair_risk": [
     {
       "pair": "EURUSD",
-      "risk_level": "ALTO",
-      "lock_level": "TIER1",
+      "risk_level": "BAJO",
+      "lock_level": "NINGUNO",
       "legs": {
         "base": "EUR",
         "quote": "USD"
       },
-      "reasons": [
-        "dato de primer nivel en 24 h"
-      ]
+      "reasons": []
     },
     {
       "pair": "GBPUSD",
-      "risk_level": "ALTO",
-      "lock_level": "TIER1",
+      "risk_level": "BAJO",
+      "lock_level": "NINGUNO",
       "legs": {
         "base": "GBP",
         "quote": "USD"
       },
-      "reasons": [
-        "dato de primer nivel en 24 h"
-      ]
+      "reasons": []
     },
     {
       "pair": "USDJPY",
-      "risk_level": "ALTO",
-      "lock_level": "TIER1",
+      "risk_level": "MEDIO",
+      "lock_level": "NO_AMPLIAR",
       "legs": {
         "base": "USD",
         "quote": "JPY"
       },
       "reasons": [
-        "dato de primer nivel en 24 h",
         "discurso"
       ]
     },
     {
       "pair": "USDCHF",
-      "risk_level": "ALTO",
-      "lock_level": "TIER1",
+      "risk_level": "BAJO",
+      "lock_level": "NINGUNO",
       "legs": {
         "base": "USD",
         "quote": "CHF"
       },
-      "reasons": [
-        "dato de primer nivel en 24 h"
-      ]
+      "reasons": []
     },
     {
       "pair": "USDCAD",
-      "risk_level": "ALTO",
-      "lock_level": "TIER1",
+      "risk_level": "BAJO",
+      "lock_level": "NINGUNO",
       "legs": {
         "base": "USD",
         "quote": "CAD"
       },
-      "reasons": [
-        "dato de primer nivel en 24 h"
-      ]
+      "reasons": []
     },
     {
       "pair": "AUDUSD",
-      "risk_level": "ALTO",
-      "lock_level": "TIER1",
+      "risk_level": "BAJO",
+      "lock_level": "NINGUNO",
       "legs": {
         "base": "AUD",
         "quote": "USD"
       },
-      "reasons": [
-        "dato de primer nivel en 24 h"
-      ]
+      "reasons": []
     },
     {
       "pair": "NZDUSD",
-      "risk_level": "ALTO",
-      "lock_level": "TIER1",
+      "risk_level": "BAJO",
+      "lock_level": "NINGUNO",
       "legs": {
         "base": "NZD",
         "quote": "USD"
       },
-      "reasons": [
-        "dato de primer nivel en 24 h"
-      ]
+      "reasons": []
     },
     {
       "pair": "EURGBP",
@@ -743,15 +703,13 @@
     },
     {
       "pair": "EURCAD",
-      "risk_level": "ALTO",
-      "lock_level": "TIER1",
+      "risk_level": "BAJO",
+      "lock_level": "NINGUNO",
       "legs": {
         "base": "EUR",
         "quote": "CAD"
       },
-      "reasons": [
-        "dato de primer nivel en 24 h"
-      ]
+      "reasons": []
     },
     {
       "pair": "EURAUD",
@@ -797,15 +755,13 @@
     },
     {
       "pair": "GBPCAD",
-      "risk_level": "ALTO",
-      "lock_level": "TIER1",
+      "risk_level": "BAJO",
+      "lock_level": "NINGUNO",
       "legs": {
         "base": "GBP",
         "quote": "CAD"
       },
-      "reasons": [
-        "dato de primer nivel en 24 h"
-      ]
+      "reasons": []
     },
     {
       "pair": "GBPAUD",
@@ -851,15 +807,13 @@
     },
     {
       "pair": "AUDCAD",
-      "risk_level": "ALTO",
-      "lock_level": "TIER1",
+      "risk_level": "BAJO",
+      "lock_level": "NINGUNO",
       "legs": {
         "base": "AUD",
         "quote": "CAD"
       },
-      "reasons": [
-        "dato de primer nivel en 24 h"
-      ]
+      "reasons": []
     },
     {
       "pair": "AUDNZD",
@@ -895,40 +849,35 @@
     },
     {
       "pair": "NZDCAD",
-      "risk_level": "ALTO",
-      "lock_level": "TIER1",
+      "risk_level": "BAJO",
+      "lock_level": "NINGUNO",
       "legs": {
         "base": "NZD",
         "quote": "CAD"
       },
-      "reasons": [
-        "dato de primer nivel en 24 h"
-      ]
+      "reasons": []
     },
     {
       "pair": "CADJPY",
-      "risk_level": "ALTO",
-      "lock_level": "TIER1",
+      "risk_level": "MEDIO",
+      "lock_level": "NO_AMPLIAR",
       "legs": {
         "base": "CAD",
         "quote": "JPY"
       },
       "reasons": [
-        "dato de primer nivel en 24 h",
         "discurso"
       ]
     },
     {
       "pair": "CADCHF",
-      "risk_level": "ALTO",
-      "lock_level": "TIER1",
+      "risk_level": "BAJO",
+      "lock_level": "NINGUNO",
       "legs": {
         "base": "CAD",
         "quote": "CHF"
       },
-      "reasons": [
-        "dato de primer nivel en 24 h"
-      ]
+      "reasons": []
     },
     {
       "pair": "CHFJPY",
@@ -944,15 +893,13 @@
     },
     {
       "pair": "XAUUSD",
-      "risk_level": "ALTO",
-      "lock_level": "TIER1",
+      "risk_level": "BAJO",
+      "lock_level": "NINGUNO",
       "legs": {
         "base": "XAU",
         "quote": "USD"
       },
-      "reasons": [
-        "dato de primer nivel en 24 h"
-      ]
+      "reasons": []
     }
   ],
   "agenda_window": [
@@ -967,21 +914,6 @@
       "previous": "0.7%",
       "hours_from_now": -30.5,
       "window_status": null,
-      "lock_class": null,
-      "lock_level": "NINGUNO",
-      "retirar_limitadas": false
-    },
-    {
-      "id": "6546f63dfb610976",
-      "currency": "CAD",
-      "title": "NHPI m/m",
-      "event_at": "2026-12-22T13:30:00.000Z",
-      "impact": "Low",
-      "actual": null,
-      "forecast": "-0.1%",
-      "previous": "-0.2%",
-      "hours_from_now": -24,
-      "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
       "retirar_limitadas": false
@@ -1040,7 +972,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -13.6,
+      "hours_from_now": -13.7,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1086,9 +1018,9 @@
       "forecast": "0.2%",
       "previous": "-0.3%",
       "hours_from_now": 0,
-      "window_status": "TIER1",
+      "window_status": "✓ POST-EVENTO",
       "lock_class": "TIER1_DATO",
-      "lock_level": "TIER1",
+      "lock_level": "NINGUNO",
       "retirar_limitadas": false
     },
     {
@@ -1101,9 +1033,9 @@
       "forecast": "0.2%",
       "previous": "0.3%",
       "hours_from_now": 0,
-      "window_status": "TIER1",
+      "window_status": "✓ POST-EVENTO",
       "lock_class": "TIER1_DATO",
-      "lock_level": "TIER1",
+      "lock_level": "NINGUNO",
       "retirar_limitadas": false
     },
     {
@@ -1116,9 +1048,9 @@
       "forecast": "4.3%",
       "previous": "4.3%",
       "hours_from_now": 0,
-      "window_status": "TIER1",
+      "window_status": "✓ POST-EVENTO",
       "lock_class": "TIER1_DATO",
-      "lock_level": "TIER1",
+      "lock_level": "NINGUNO",
       "retirar_limitadas": false
     },
     {
@@ -1131,7 +1063,7 @@
       "forecast": "1.9%",
       "previous": "1.9%",
       "hours_from_now": 0,
-      "window_status": null,
+      "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
       "retirar_limitadas": false
@@ -1146,7 +1078,7 @@
       "forecast": "0.4%",
       "previous": "0.5%",
       "hours_from_now": 0,
-      "window_status": null,
+      "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
       "retirar_limitadas": false
@@ -1161,7 +1093,7 @@
       "forecast": "-0.7%",
       "previous": "0.2%",
       "hours_from_now": 0,
-      "window_status": null,
+      "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
       "retirar_limitadas": false
@@ -1176,7 +1108,7 @@
       "forecast": "0.3%",
       "previous": "0.7%",
       "hours_from_now": 0,
-      "window_status": null,
+      "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
       "retirar_limitadas": false
@@ -1191,7 +1123,7 @@
       "forecast": "0.3%",
       "previous": "0.3%",
       "hours_from_now": 0,
-      "window_status": null,
+      "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
       "retirar_limitadas": false
@@ -1265,7 +1197,7 @@
       "actual": null,
       "forecast": "4.0%",
       "previous": "4.2%",
-      "hours_from_now": 10.4,
+      "hours_from_now": 10.3,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1295,7 +1227,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 17.6,
+      "hours_from_now": 17.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1430,7 +1362,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 41.6,
+      "hours_from_now": 41.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1445,7 +1377,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 41.6,
+      "hours_from_now": 41.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -22543,10 +22475,10 @@
       "z": null
     },
     {
-      "id": "14dc66521a0de9a4382451878ecf762b1ea440d3a4528d6350f0c1e4ebcb80f9",
-      "sha256": "14dc66521a0de9a4382451878ecf762b1ea440d3a4528d6350f0c1e4ebcb80f9",
-      "title": "Consumer price inflation consumption segment indices and price quotes - Office for National Statistics",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVWpGd0tnNjA2Q2l4NXZJeG9LaXF4b2wyb2dhWTNGdVFhMmZ1X3BqWV9Scm9fWnVTYk9NRDJQRWNGUHE2UDFyVGI3YTdLQkJ4RVdDcC1RdDFIZE9kZFpBSzlWQ09lUkhrdEd4aDFuMTBWTGhfNUh2YjNMV1VzTl85cEhfV3R4V2syZmtXVWhTM2psZm1Md0VzazluSGxuY2RHazhkNUVRbHNoNGpLc0lsVXk5OTFiUmIxS3JuRzd3c3I1NTZ0dFNIeWF4Rmx0Vlo3VGc?oc=5",
+      "id": "59c18e8b740f133528d44eecd6cc742532080b5204b8e4e8394330f567a5af89",
+      "sha256": "59c18e8b740f133528d44eecd6cc742532080b5204b8e4e8394330f567a5af89",
+      "title": "Producer price inflation statistics - Office for National Statistics",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcmFVcXZnaF9makpKVlM3Z0Y2bmJWbkpsVWw0TGxZeWtOMU1qQzV5eGdQa2lGZjhzQlFBY2dkclZNVGk0blBnMjJvckZHTlVZaWg2OGJvZzhkMWdfN2RsWi1CdnFvdG9uRzVPWW94RE01RlhmTUp3SWhRbWdGSGVaZTJQdnd5SlZWTzNkYXBKdlF0bE52WmZNVHBpR083UQ?oc=5",
       "source": "HM Treasury / ONS",
       "source_id": "uk-ons-hmt",
       "source_type": "oficial",
@@ -22576,10 +22508,10 @@
       "z": null
     },
     {
-      "id": "59c18e8b740f133528d44eecd6cc742532080b5204b8e4e8394330f567a5af89",
-      "sha256": "59c18e8b740f133528d44eecd6cc742532080b5204b8e4e8394330f567a5af89",
-      "title": "Producer price inflation statistics - Office for National Statistics",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQcmFVcXZnaF9makpKVlM3Z0Y2bmJWbkpsVWw0TGxZeWtOMU1qQzV5eGdQa2lGZjhzQlFBY2dkclZNVGk0blBnMjJvckZHTlVZaWg2OGJvZzhkMWdfN2RsWi1CdnFvdG9uRzVPWW94RE01RlhmTUp3SWhRbWdGSGVaZTJQdnd5SlZWTzNkYXBKdlF0bE52WmZNVHBpR083UQ?oc=5",
+      "id": "14dc66521a0de9a4382451878ecf762b1ea440d3a4528d6350f0c1e4ebcb80f9",
+      "sha256": "14dc66521a0de9a4382451878ecf762b1ea440d3a4528d6350f0c1e4ebcb80f9",
+      "title": "Consumer price inflation consumption segment indices and price quotes - Office for National Statistics",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQVWpGd0tnNjA2Q2l4NXZJeG9LaXF4b2wyb2dhWTNGdVFhMmZ1X3BqWV9Scm9fWnVTYk9NRDJQRWNGUHE2UDFyVGI3YTdLQkJ4RVdDcC1RdDFIZE9kZFpBSzlWQ09lUkhrdEd4aDFuMTBWTGhfNUh2YjNMV1VzTl85cEhfV3R4V2syZmtXVWhTM2psZm1Md0VzazluSGxuY2RHazhkNUVRbHNoNGpLc0lsVXk5OTFiUmIxS3JuRzd3c3I1NTZ0dFNIeWF4Rmx0Vlo3VGc?oc=5",
       "source": "HM Treasury / ONS",
       "source_id": "uk-ons-hmt",
       "source_type": "oficial",
@@ -26358,36 +26290,6 @@
       "z": null
     },
     {
-      "id": "ad63b17eebc305eddca89632454e123559cc4a0fd3d70dd13260070fdef84896",
-      "sha256": "ad63b17eebc305eddca89632454e123559cc4a0fd3d70dd13260070fdef84896",
-      "title": "Employer-reported workplace injuries and illnesses in New Jersey — 2025 - Bureau of Labor Statistics (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORWRSbVZRS3BuNC1DTEZfdEh0eUdnMkgxOEx0blQtZDFFcDROdkVvS3lQdElEQ3VXSlIzZlJfQ0UtMlVSX3pHX2dkUGhHb2NkcUlfMGdhd2hIZmZLaVNKZkh5LW9WNG9VMnBxZFFqRk93MDhEWWhLQVpmY29yOFQyQWRaT2JjTE9BNWJ5OVF2Ty1iUkJRUV9sX251ZjNydw?oc=5",
-      "source": "BLS / BEA",
-      "source_id": "us-bls-bea",
-      "source_type": "oficial",
-      "published_at": "2026-12-11T08:00:00.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "6797b9ed75757cd1bc90208be9cb2d3b286e1423c5bb2ddd491062c6702b9abb",
       "sha256": "6797b9ed75757cd1bc90208be9cb2d3b286e1423c5bb2ddd491062c6702b9abb",
       "title": "Employment Cost Index Technical Note - Bureau of Labor Statistics (.gov)",
@@ -26483,10 +26385,10 @@
       "z": null
     },
     {
-      "id": "c2b21f956cf4cc38f3f40a50e416a76c4f61f0be986bcef17ecd67139786e0b5",
-      "sha256": "c2b21f956cf4cc38f3f40a50e416a76c4f61f0be986bcef17ecd67139786e0b5",
-      "title": "UK trade: October 2026 - Office for National Statistics",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbV9CSkJkaUpfYnczdTVpa09hZkk5U0FmQ0xvQlllZ3lpQW05aXJ5VTBSb0dMVVc1dmpHWDFHaVVSbVIzOXBhazJGRFhKZC15YjhKRHlfdk1Wdm9meHgxcU8xcHNxdFNaTkRBNWd1WkR0TERnS09mdGpwcWRuMW00X2xoLVd5cGI1c3RVbEFpQjhDZWx4TWh5VXRVZw?oc=5",
+      "id": "78118e3e60559174caa3650ea978b9e15e9420064f869122492dba87d7805f37",
+      "sha256": "78118e3e60559174caa3650ea978b9e15e9420064f869122492dba87d7805f37",
+      "title": "Index of Production, UK: October 2026 - Office for National Statistics",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ3R5bTM2NzczR0hxZW0wNTB6dW5BOEJ5OEhqZjlBcWs4TUtZdGUxclhBZGFMSmxxdXloSkdodnNpYWg5d3RZNlRMcmlyU3NlUzl0bk9GbkZnVFpnRXhOdHo2cWt5RHpQYjNJaDcwNk12enRhY0duSEVYblFGRWRoNXpXNGZuZWl6RHhzUU9aTk9YXzNfQ0xLM01oV05pZEJlUEZLbWJ0TllmR0E?oc=5",
       "source": "HM Treasury / ONS",
       "source_id": "uk-ons-hmt",
       "source_type": "oficial",
@@ -26515,10 +26417,10 @@
       "z": null
     },
     {
-      "id": "78118e3e60559174caa3650ea978b9e15e9420064f869122492dba87d7805f37",
-      "sha256": "78118e3e60559174caa3650ea978b9e15e9420064f869122492dba87d7805f37",
-      "title": "Index of Production, UK: October 2026 - Office for National Statistics",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPQ3R5bTM2NzczR0hxZW0wNTB6dW5BOEJ5OEhqZjlBcWs4TUtZdGUxclhBZGFMSmxxdXloSkdodnNpYWg5d3RZNlRMcmlyU3NlUzl0bk9GbkZnVFpnRXhOdHo2cWt5RHpQYjNJaDcwNk12enRhY0duSEVYblFGRWRoNXpXNGZuZWl6RHhzUU9aTk9YXzNfQ0xLM01oV05pZEJlUEZLbWJ0TllmR0E?oc=5",
+      "id": "c2b21f956cf4cc38f3f40a50e416a76c4f61f0be986bcef17ecd67139786e0b5",
+      "sha256": "c2b21f956cf4cc38f3f40a50e416a76c4f61f0be986bcef17ecd67139786e0b5",
+      "title": "UK trade: October 2026 - Office for National Statistics",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPbV9CSkJkaUpfYnczdTVpa09hZkk5U0FmQ0xvQlllZ3lpQW05aXJ5VTBSb0dMVVc1dmpHWDFHaVVSbVIzOXBhazJGRFhKZC15YjhKRHlfdk1Wdm9meHgxcU8xcHNxdFNaTkRBNWd1WkR0TERnS09mdGpwcWRuMW00X2xoLVd5cGI1c3RVbEFpQjhDZWx4TWh5VXRVZw?oc=5",
       "source": "HM Treasury / ONS",
       "source_id": "uk-ons-hmt",
       "source_type": "oficial",
@@ -26762,6 +26664,36 @@
       "legacy_category": "otro",
       "ficha_v6": "A12 / B10 / C3",
       "mmt_lens": "FLUJO_FISCAL_NFA",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "ad63b17eebc305eddca89632454e123559cc4a0fd3d70dd13260070fdef84896",
+      "sha256": "ad63b17eebc305eddca89632454e123559cc4a0fd3d70dd13260070fdef84896",
+      "title": "Employer-reported workplace injuries and illnesses in New Jersey — 2025 - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxORWRSbVZRS3BuNC1DTEZfdEh0eUdnMkgxOEx0blQtZDFFcDROdkVvS3lQdElEQ3VXSlIzZlJfQ0UtMlVSX3pHX2dkUGhHb2NkcUlfMGdhd2hIZmZLaVNKZkh5LW9WNG9VMnBxZFFqRk93MDhEWWhLQVpmY29yOFQyQWRaT2JjTE9BNWJ5OVF2Ty1iUkJRUV9sX251ZjNydw?oc=5",
+      "source": "BLS / BEA",
+      "source_id": "us-bls-bea",
+      "source_type": "oficial",
+      "published_at": "2026-12-11T08:00:00.000Z",
+      "currencies": [
+        "USD"
+      ],
+      "divisas": [
+        "USD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 2,
       "actual": null,
