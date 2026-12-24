@@ -3,7 +3,7 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-24T22:57:56.617Z",
+  "generated_at": "2026-12-24T23:03:03.721Z",
   "health": {
     "sources_active": 34,
     "sources_live": 34,
@@ -16,11 +16,11 @@
   },
   "coverage": {
     "USD": {
-      "count_72h": 146,
+      "count_72h": 147,
       "count_official_45d": 768,
-      "last_item_at": "2026-12-24T18:10:44.000Z",
-      "hours_since_last": 4.8,
-      "hours_since_last_business": 4.8,
+      "last_item_at": "2026-12-24T22:09:34.000Z",
+      "hours_since_last": 0.9,
+      "hours_since_last_business": 0.9,
       "silence": false
     },
     "EUR": {
@@ -43,8 +43,8 @@
       "count_72h": 51,
       "count_official_45d": 218,
       "last_item_at": "2026-12-24T21:35:46.000Z",
-      "hours_since_last": 1.4,
-      "hours_since_last_business": 1.4,
+      "hours_since_last": 1.5,
+      "hours_since_last_business": 1.5,
       "silence": false
     },
     "CHF": {
@@ -59,32 +59,32 @@
       "count_72h": 10,
       "count_official_45d": 10,
       "last_item_at": "2026-12-24T22:17:25.000Z",
-      "hours_since_last": 0.7,
-      "hours_since_last_business": 0.7,
+      "hours_since_last": 0.8,
+      "hours_since_last_business": 0.8,
       "silence": false
     },
     "AUD": {
       "count_72h": 115,
       "count_official_45d": 182,
       "last_item_at": "2026-12-24T08:05:12.000Z",
-      "hours_since_last": 14.9,
-      "hours_since_last_business": 14.9,
+      "hours_since_last": 15,
+      "hours_since_last_business": 15,
       "silence": true
     },
     "NZD": {
       "count_72h": 69,
       "count_official_45d": 94,
       "last_item_at": "2026-12-24T22:17:25.000Z",
-      "hours_since_last": 0.7,
-      "hours_since_last_business": 0.7,
+      "hours_since_last": 0.8,
+      "hours_since_last_business": 0.8,
       "silence": false
     },
     "XAU": {
       "count_72h": 16,
       "count_official_45d": 6,
       "last_item_at": "2026-12-24T06:55:38.000Z",
-      "hours_since_last": 16,
-      "hours_since_last_business": 16
+      "hours_since_last": 16.1,
+      "hours_since_last_business": 16.1
     }
   },
   "risk_map": [
@@ -948,7 +948,7 @@
       "actual": null,
       "forecast": "4.0%",
       "previous": "4.2%",
-      "hours_from_now": -23.1,
+      "hours_from_now": -23.2,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -963,7 +963,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -19.2,
+      "hours_from_now": -19.3,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -978,7 +978,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -15.9,
+      "hours_from_now": -16,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1083,7 +1083,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 8.1,
+      "hours_from_now": 8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1098,7 +1098,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 8.1,
+      "hours_from_now": 8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1113,7 +1113,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 8.1,
+      "hours_from_now": 8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1499,14 +1499,14 @@
   "execution_windows": {
     "tz": "Africa/Malabo",
     "analysis": {
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "eom": false,
-      "qend_window": true,
-      "yend_window": true,
-      "gotobi": false,
+      "qend_window": false,
+      "yend_window": false,
+      "gotobi": true,
       "fix_tokyo": {
         "wat": "01:55",
-        "gotobi": false
+        "gotobi": true
       },
       "fix_london": {
         "wat": "17:00"
@@ -1549,27 +1549,27 @@
         "currencies": {
           "EUR": {
             "exp1": "2027-01-08",
-            "dte1": 15
+            "dte1": 14
           },
           "JPY": {
             "exp1": "2027-01-08",
-            "dte1": 15
+            "dte1": 14
           },
           "GBP": {
             "exp1": "2027-01-08",
-            "dte1": 15
+            "dte1": 14
           },
           "AUD": {
             "exp1": "2027-01-08",
-            "dte1": 15
+            "dte1": 14
           },
           "CAD": {
             "exp1": "2027-01-08",
-            "dte1": 15
+            "dte1": 14
           },
           "CHF": {
             "exp1": "2027-01-08",
-            "dte1": 15
+            "dte1": 14
           },
           "NZD": {
             "exp1": null,
@@ -1814,6 +1814,36 @@
       "legacy_category": "otro",
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "7723da9e37b7cf26094cbf3c5418208e2af57ad5ccbed25e6d084b3084d424ba",
+      "sha256": "7723da9e37b7cf26094cbf3c5418208e2af57ad5ccbed25e6d084b3084d424ba",
+      "title": "Trump set to impose export controls on AI chips to China",
+      "url": "https://www.ft.com/content/a1c420b6-a0a0-48f5-8b28-5b22ade35aa2?syn-25a6b1a6=1",
+      "source": "FT",
+      "source_id": "ft-economy",
+      "source_type": "agencia",
+      "published_at": "2026-12-24T22:09:34.000Z",
+      "currencies": [
+        "USD"
+      ],
+      "divisas": [
+        "USD"
+      ],
+      "category": "Commodities_ToT",
+      "categories": [
+        "Commodities_ToT"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "EA-1",
+      "mmt_lens": "COST_PUSH_STAG_TRAP",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 1,
       "actual": null,
@@ -11469,36 +11499,6 @@
       "z": null
     },
     {
-      "id": "0f7a7c49f33143efed061f4659661e4126cf5c82686b9535a8ca7f437a675601",
-      "sha256": "0f7a7c49f33143efed061f4659661e4126cf5c82686b9535a8ca7f437a675601",
-      "title": "Reserve warns of a ‘challenging’ 2027 as households face rate pain - The Age",
-      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaS1YRU9WenlWMmdhenNwZlNOTHk0c056blVOeVYzVmNRMmNweEdGYWRNdm9CSkhSOEJlcmxWczV4Rnpic0VlYjQ1d0VLQ2xWb0J2ZlBqRzFPaGNkU3dqOElQOW9mUFFBV2hOTkVWdGdaZzBDZC1pZzZFM2U2VDRUTHBLc2pnM01FeC1IUjQ1ekZlTTh1ZFM1RWVSSzdVMG00OVRRS3VGazBlcHo3amc5UDlmV1Vfa09oTENMV08wanBtVUJhZFM4?oc=5",
-      "source": "Prensa AU",
-      "source_id": "au-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-22T06:45:00.000Z",
-      "currencies": [
-        "AUD"
-      ],
-      "divisas": [
-        "AUD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "effe72befec9674a7b8183969a569335005c599bf24c2d8f87e82ca41194f892",
       "sha256": "effe72befec9674a7b8183969a569335005c599bf24c2d8f87e82ca41194f892",
       "title": "Reserve warns of a ‘challenging’ 2027 as households face rate pain - SMH.com.au",
@@ -11533,6 +11533,36 @@
       "sha256": "c2c181930d50b9c516f27fe14bf160e8376b87e629a5a87340f4c63e75ff28ab",
       "title": "Reserve warns of a ‘challenging’ 2027 as households face rate pain - Brisbane Times",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObkJzMThYcGNpWkI0a19pRnFxR2ZHRHNudTgxdjctSnNoX3BfaGMxbUJ6OTNjeXVJcXIxc3BITmZiSzBCcEVVVFpIWHhoaFhVRXdJQlpmeF9DcnRpRWt3cXdHd2lNekpiR3l1YnJxb3hLUFE5MGZkTnJOemFPMkVpYmNLZmVxRFMtWlFBeU9uNWRETHBLQ0VBRU83ODVvMnByQUFjVnRoQ0pCWEx4OFhpQUZ2c2JYQTlYTVhvQU1CUzdVQUViMHdRMVpPaTc4WEZu?oc=5",
+      "source": "Prensa AU",
+      "source_id": "au-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-22T06:45:00.000Z",
+      "currencies": [
+        "AUD"
+      ],
+      "divisas": [
+        "AUD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "0f7a7c49f33143efed061f4659661e4126cf5c82686b9535a8ca7f437a675601",
+      "sha256": "0f7a7c49f33143efed061f4659661e4126cf5c82686b9535a8ca7f437a675601",
+      "title": "Reserve warns of a ‘challenging’ 2027 as households face rate pain - The Age",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNaS1YRU9WenlWMmdhenNwZlNOTHk0c056blVOeVYzVmNRMmNweEdGYWRNdm9CSkhSOEJlcmxWczV4Rnpic0VlYjQ1d0VLQ2xWb0J2ZlBqRzFPaGNkU3dqOElQOW9mUFFBV2hOTkVWdGdaZzBDZC1pZzZFM2U2VDRUTHBLc2pnM01FeC1IUjQ1ekZlTTh1ZFM1RWVSSzdVMG00OVRRS3VGazBlcHo3amc5UDlmV1Vfa09oTENMV08wanBtVUJhZFM4?oc=5",
       "source": "Prensa AU",
       "source_id": "au-press",
       "source_type": "agencia",
@@ -12632,10 +12662,10 @@
       "z": null
     },
     {
-      "id": "029ffbcd6b002d03cf8acde79b059a81c3f19c39f4774b56afba9d726032ad69",
-      "sha256": "029ffbcd6b002d03cf8acde79b059a81c3f19c39f4774b56afba9d726032ad69",
-      "title": "Australia's central bank says policy needs to stay restrictive for a time - Kansas City Star",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMGFZMmtkUXVZRlFlZjVhUlpfNGZaTGdBdWFGY0xSUzlUbVlCTk9FdkhlQ0ZrQTBzY0V1Q1lucUdMWGZpZEREbm5JcDBURW5tbVpSZVFTcHl2SjdYd19DU1V6TTdMcjFoVHFSRHVlV3Y0bXdmNFhWSnFOdDlpREtoSQ?oc=5",
+      "id": "24c56e1f1d351d54d2e300503d0404d504f60faf03cabfe0d5c85e0bb005270a",
+      "sha256": "24c56e1f1d351d54d2e300503d0404d504f60faf03cabfe0d5c85e0bb005270a",
+      "title": "Australia's central bank says policy needs to stay restrictive for a time - Bellingham Herald",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdHhaWVRRLWlTeTh1NVp3eXh4aG1BRjJPVGlUdFpEY1BpRUM0VTVnenlRRTZiRmdaNDIxenFaT0ZObTZtRkV6SXk4b2RJQUVVQkV1eE1IbXVrb2tScHdNeXE5UGFRTFVyY2VRbmxBanB1cC12SVA4d1NGYzhvWnpBV2oyUGI4b05n?oc=5",
       "source": "Prensa AU",
       "source_id": "au-press",
       "source_type": "agencia",
@@ -12662,10 +12692,10 @@
       "z": null
     },
     {
-      "id": "24c56e1f1d351d54d2e300503d0404d504f60faf03cabfe0d5c85e0bb005270a",
-      "sha256": "24c56e1f1d351d54d2e300503d0404d504f60faf03cabfe0d5c85e0bb005270a",
-      "title": "Australia's central bank says policy needs to stay restrictive for a time - Bellingham Herald",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOdHhaWVRRLWlTeTh1NVp3eXh4aG1BRjJPVGlUdFpEY1BpRUM0VTVnenlRRTZiRmdaNDIxenFaT0ZObTZtRkV6SXk4b2RJQUVVQkV1eE1IbXVrb2tScHdNeXE5UGFRTFVyY2VRbmxBanB1cC12SVA4d1NGYzhvWnpBV2oyUGI4b05n?oc=5",
+      "id": "029ffbcd6b002d03cf8acde79b059a81c3f19c39f4774b56afba9d726032ad69",
+      "sha256": "029ffbcd6b002d03cf8acde79b059a81c3f19c39f4774b56afba9d726032ad69",
+      "title": "Australia's central bank says policy needs to stay restrictive for a time - Kansas City Star",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQMGFZMmtkUXVZRlFlZjVhUlpfNGZaTGdBdWFGY0xSUzlUbVlCTk9FdkhlQ0ZrQTBzY0V1Q1lucUdMWGZpZEREbm5JcDBURW5tbVpSZVFTcHl2SjdYd19DU1V6TTdMcjFoVHFSRHVlV3Y0bXdmNFhWSnFOdDlpREtoSQ?oc=5",
       "source": "Prensa AU",
       "source_id": "au-press",
       "source_type": "agencia",
@@ -17805,6 +17835,36 @@
       "z": null
     },
     {
+      "id": "fb705c91a1c3488e604cb96522dd4806fcb19243a272fc987f99744043890201",
+      "sha256": "fb705c91a1c3488e604cb96522dd4806fcb19243a272fc987f99744043890201",
+      "title": "Monetary policy in the age of AI and supply shocks",
+      "url": "https://www.bis.org/speeches/20261218-monetary-policy-age-ai-and-supply-shocks",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-18T00:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "dae891d596c52d885b0a4a1ea7fb0ffa7a28046de8ac34184184d166c5ae2818",
       "sha256": "dae891d596c52d885b0a4a1ea7fb0ffa7a28046de8ac34184184d166c5ae2818",
       "title": "The trading room at the Bank of France is 100 years old – “100 years at the heart of the markets, building trust”",
@@ -17854,36 +17914,6 @@
       "mmt_lens": "REPRICING_MONETARIO",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "fb705c91a1c3488e604cb96522dd4806fcb19243a272fc987f99744043890201",
-      "sha256": "fb705c91a1c3488e604cb96522dd4806fcb19243a272fc987f99744043890201",
-      "title": "Monetary policy in the age of AI and supply shocks",
-      "url": "https://www.bis.org/speeches/20261218-monetary-policy-age-ai-and-supply-shocks",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-18T00:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 3,
       "actual": null,
       "forecast": null,
       "previous": null,
@@ -19751,88 +19781,6 @@
       "z": null
     },
     {
-      "id": "eead94c5af49b742eeac07750ab4d5249b76c2ce4e637947d33dcf44157d0a2b",
-      "sha256": "eead94c5af49b742eeac07750ab4d5249b76c2ce4e637947d33dcf44157d0a2b",
-      "title": "Undiscovered country",
-      "url": "https://www.bis.org/speeches/20261217-undiscovered-country",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-17T00:00:00.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "c4b445df61e259d63798664cb3cfb148d53d3eda561100b21a4b79bf6aa2cf9e",
-      "sha256": "c4b445df61e259d63798664cb3cfb148d53d3eda561100b21a4b79bf6aa2cf9e",
-      "title": "Welcoming remarks - Establishment Ceremony of the International Chamber of Commerce",
-      "url": "https://www.bis.org/speeches/20261217-welcoming-remarks-establishment-ceremony-international-chamber-commerce",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-17T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "e8d37e5dfafa6e64fa19d231328e14d7361fe9de6a700734612cd36b0e80485f",
-      "sha256": "e8d37e5dfafa6e64fa19d231328e14d7361fe9de6a700734612cd36b0e80485f",
-      "title": "Address - 12th meeting of the National Payment System Committee",
-      "url": "https://www.bis.org/speeches/20261217-address-12th-meeting-national-payment-system-committee",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-17T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "b477d4b80be19ac6ef5d522db4f57145babeb0333ea9c9a3d20944b37d036ad4",
       "sha256": "b477d4b80be19ac6ef5d522db4f57145babeb0333ea9c9a3d20944b37d036ad4",
       "title": "Introductory remarks - Financial Stability Board outreach event on the Consultation Report for Regulatory and Supervisory Modernisation",
@@ -19943,6 +19891,88 @@
       "categories": [
         "BC",
         "Riesgo_Sistemico"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "eead94c5af49b742eeac07750ab4d5249b76c2ce4e637947d33dcf44157d0a2b",
+      "sha256": "eead94c5af49b742eeac07750ab4d5249b76c2ce4e637947d33dcf44157d0a2b",
+      "title": "Undiscovered country",
+      "url": "https://www.bis.org/speeches/20261217-undiscovered-country",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-17T00:00:00.000Z",
+      "currencies": [
+        "USD"
+      ],
+      "divisas": [
+        "USD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "c4b445df61e259d63798664cb3cfb148d53d3eda561100b21a4b79bf6aa2cf9e",
+      "sha256": "c4b445df61e259d63798664cb3cfb148d53d3eda561100b21a4b79bf6aa2cf9e",
+      "title": "Welcoming remarks - Establishment Ceremony of the International Chamber of Commerce",
+      "url": "https://www.bis.org/speeches/20261217-welcoming-remarks-establishment-ceremony-international-chamber-commerce",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-17T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "e8d37e5dfafa6e64fa19d231328e14d7361fe9de6a700734612cd36b0e80485f",
+      "sha256": "e8d37e5dfafa6e64fa19d231328e14d7361fe9de6a700734612cd36b0e80485f",
+      "title": "Address - 12th meeting of the National Payment System Committee",
+      "url": "https://www.bis.org/speeches/20261217-address-12th-meeting-national-payment-system-committee",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-17T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC"
       ],
       "legacy_category": "otro",
       "ficha_v6": null,
@@ -22184,6 +22214,36 @@
       "z": null
     },
     {
+      "id": "0c0b4bc5fbf651c91747eaab820976b898b2a524a175bb3a3ea495b8be691029",
+      "sha256": "0c0b4bc5fbf651c91747eaab820976b898b2a524a175bb3a3ea495b8be691029",
+      "title": "Supervision and regulation",
+      "url": "https://www.bis.org/speeches/20261216-supervision-and-regulation",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-16T00:00:00.000Z",
+      "currencies": [
+        "USD"
+      ],
+      "divisas": [
+        "USD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "dato_macro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "2f725eb3b31b5a9115f676238266e408409ab2f51a6c4b33917665ff8a16cae4",
       "sha256": "2f725eb3b31b5a9115f676238266e408409ab2f51a6c4b33917665ff8a16cae4",
       "title": "Strengthening investor confidence - foreign exchange reform and Papua New Guinea’s Response to FATF grey-listing",
@@ -22256,36 +22316,6 @@
         "BC"
       ],
       "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "0c0b4bc5fbf651c91747eaab820976b898b2a524a175bb3a3ea495b8be691029",
-      "sha256": "0c0b4bc5fbf651c91747eaab820976b898b2a524a175bb3a3ea495b8be691029",
-      "title": "Supervision and regulation",
-      "url": "https://www.bis.org/speeches/20261216-supervision-and-regulation",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-16T00:00:00.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "dato_macro",
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
@@ -23404,6 +23434,171 @@
       "z": null
     },
     {
+      "id": "fbdd7f9157fb48689f7bda0387587a86345fa16010c221a66138aef65d1a782b",
+      "sha256": "fbdd7f9157fb48689f7bda0387587a86345fa16010c221a66138aef65d1a782b",
+      "title": "Continuous improvement in financial stability analysis",
+      "url": "https://www.bis.org/speeches/20261215-continuous-improvement-financial-stability-analysis",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Riesgo_Sistemico"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "fd49b64555898370a07899c50706aba10220cea762133a89270fc07be1876914",
+      "sha256": "fd49b64555898370a07899c50706aba10220cea762133a89270fc07be1876914",
+      "title": "From knowledge to innovation - the role of finance",
+      "url": "https://www.bis.org/speeches/20261215-knowledge-innovation-role-finance",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "404c9bb8ba81efa6c7e7d03a48fb4bca927bb769a8b49a1929ef844037e0c7a7",
+      "sha256": "404c9bb8ba81efa6c7e7d03a48fb4bca927bb769a8b49a1929ef844037e0c7a7",
+      "title": "Bank resilience in the age of AI and emerging risks to cryptography",
+      "url": "https://www.bis.org/speeches/20261215-bank-resilience-age-ai-and-emerging-risks-cryptography",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "e24ca348008ce69c5ff6a0cfa6bd34018409b4c090b9ef2dc91ca0c674e7eaf5",
+      "sha256": "e24ca348008ce69c5ff6a0cfa6bd34018409b4c090b9ef2dc91ca0c674e7eaf5",
+      "title": "Modernising UK financial markets - from experimentation to adoption",
+      "url": "https://www.bis.org/speeches/20261215-modernising-uk-financial-markets-experimentation-adoption",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "currencies": [
+        "GBP"
+      ],
+      "divisas": [
+        "GBP"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "a6c944858af268b8b7a2e28dfc10a83d33b2f8f9876f8c0f3a6f6d411cd7a487",
+      "sha256": "a6c944858af268b8b7a2e28dfc10a83d33b2f8f9876f8c0f3a6f6d411cd7a487",
+      "title": "Address - AfricaNenda Foundation SIIPS 2026 Report launch",
+      "url": "https://www.bis.org/speeches/20261215-address-africanenda-foundation-siips-2026-report-launch",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "d9f493af2aae1be3c0d1e481e2fe72bb827e32496dea2197e6e2b95f1d8463e6",
+      "sha256": "d9f493af2aae1be3c0d1e481e2fe72bb827e32496dea2197e6e2b95f1d8463e6",
+      "title": "A supervisory perspective on innovation, resilience and public trust",
+      "url": "https://www.bis.org/speeches/20261215-supervisory-perspective-innovation-resilience-and-public-trust",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "d35e4918144b5ff1f685c88d7e9ef38b2eb536e5ffe8327dcb4495018016e630",
       "sha256": "d35e4918144b5ff1f685c88d7e9ef38b2eb536e5ffe8327dcb4495018016e630",
       "title": "Banking sector resilience and risks to financial stability",
@@ -23618,171 +23813,6 @@
       "mmt_lens": "REPRICING_MONETARIO",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "fbdd7f9157fb48689f7bda0387587a86345fa16010c221a66138aef65d1a782b",
-      "sha256": "fbdd7f9157fb48689f7bda0387587a86345fa16010c221a66138aef65d1a782b",
-      "title": "Continuous improvement in financial stability analysis",
-      "url": "https://www.bis.org/speeches/20261215-continuous-improvement-financial-stability-analysis",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-15T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC",
-        "Riesgo_Sistemico"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "fd49b64555898370a07899c50706aba10220cea762133a89270fc07be1876914",
-      "sha256": "fd49b64555898370a07899c50706aba10220cea762133a89270fc07be1876914",
-      "title": "From knowledge to innovation - the role of finance",
-      "url": "https://www.bis.org/speeches/20261215-knowledge-innovation-role-finance",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-15T00:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "404c9bb8ba81efa6c7e7d03a48fb4bca927bb769a8b49a1929ef844037e0c7a7",
-      "sha256": "404c9bb8ba81efa6c7e7d03a48fb4bca927bb769a8b49a1929ef844037e0c7a7",
-      "title": "Bank resilience in the age of AI and emerging risks to cryptography",
-      "url": "https://www.bis.org/speeches/20261215-bank-resilience-age-ai-and-emerging-risks-cryptography",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-15T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "e24ca348008ce69c5ff6a0cfa6bd34018409b4c090b9ef2dc91ca0c674e7eaf5",
-      "sha256": "e24ca348008ce69c5ff6a0cfa6bd34018409b4c090b9ef2dc91ca0c674e7eaf5",
-      "title": "Modernising UK financial markets - from experimentation to adoption",
-      "url": "https://www.bis.org/speeches/20261215-modernising-uk-financial-markets-experimentation-adoption",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-15T00:00:00.000Z",
-      "currencies": [
-        "GBP"
-      ],
-      "divisas": [
-        "GBP"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "a6c944858af268b8b7a2e28dfc10a83d33b2f8f9876f8c0f3a6f6d411cd7a487",
-      "sha256": "a6c944858af268b8b7a2e28dfc10a83d33b2f8f9876f8c0f3a6f6d411cd7a487",
-      "title": "Address - AfricaNenda Foundation SIIPS 2026 Report launch",
-      "url": "https://www.bis.org/speeches/20261215-address-africanenda-foundation-siips-2026-report-launch",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-15T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "d9f493af2aae1be3c0d1e481e2fe72bb827e32496dea2197e6e2b95f1d8463e6",
-      "sha256": "d9f493af2aae1be3c0d1e481e2fe72bb827e32496dea2197e6e2b95f1d8463e6",
-      "title": "A supervisory perspective on innovation, resilience and public trust",
-      "url": "https://www.bis.org/speeches/20261215-supervisory-perspective-innovation-resilience-and-public-trust",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-15T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
       "actual": null,
       "forecast": null,
       "previous": null,
@@ -25649,6 +25679,38 @@
       "z": null
     },
     {
+      "id": "ed555f1ff1610cc016e29e1ff10a2e6b9f7d1406380b644693db7cad699991e9",
+      "sha256": "ed555f1ff1610cc016e29e1ff10a2e6b9f7d1406380b644693db7cad699991e9",
+      "title": "Updated underutilisation (u-series) framework - Australian Bureau of Statistics",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTHZacmVNbzMzUTN3UTFMMWl2RjNPNnNDMGFLcmlaYS1sdHVLbmlRVy1BNkRvNmRnR3RHWVdvLWZhcXlTVms2WGhnUVFEVnB5c1ZLMUtIamU0XzlBcmRjTG03NVVmRm5VLWRQQ3JId213Z0hIbGwzTGNSOXYwaDlSTw?oc=5",
+      "source": "ABS / Australian Treasury",
+      "source_id": "au-abs-treasury",
+      "source_type": "oficial",
+      "published_at": "2026-12-11T08:00:00.000Z",
+      "currencies": [
+        "AUD",
+        "USD"
+      ],
+      "divisas": [
+        "AUD",
+        "USD"
+      ],
+      "category": "Fiscal",
+      "categories": [
+        "Fiscal"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "746dc91abe0bc33c95d15098e21e1945da5a7268950ab55fbd7229be8f575ca6",
       "sha256": "746dc91abe0bc33c95d15098e21e1945da5a7268950ab55fbd7229be8f575ca6",
       "title": "2026–27 Mid‑Year Economic and Fiscal Outlook - Treasury.gov.au",
@@ -25681,10 +25743,42 @@
       "z": null
     },
     {
-      "id": "ed555f1ff1610cc016e29e1ff10a2e6b9f7d1406380b644693db7cad699991e9",
-      "sha256": "ed555f1ff1610cc016e29e1ff10a2e6b9f7d1406380b644693db7cad699991e9",
-      "title": "Updated underutilisation (u-series) framework - Australian Bureau of Statistics",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOTHZacmVNbzMzUTN3UTFMMWl2RjNPNnNDMGFLcmlaYS1sdHVLbmlRVy1BNkRvNmRnR3RHWVdvLWZhcXlTVms2WGhnUVFEVnB5c1ZLMUtIamU0XzlBcmRjTG03NVVmRm5VLWRQQ3JId213Z0hIbGwzTGNSOXYwaDlSTw?oc=5",
+      "id": "efab1de99ee534b148dd084b3f8a7f89a2e06781ed0ce3d273785b6d84238fa5",
+      "sha256": "efab1de99ee534b148dd084b3f8a7f89a2e06781ed0ce3d273785b6d84238fa5",
+      "title": "Estimates of Industry Level KLEMS Multifactor Productivity, 2024-25 financial year - Australian Bureau of Statistics",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMEp4SzlOQmg0REVLTVdpWDJnVHFMRW0waWJLSTlScmVpR3RIVE14NFNKU1VhRmJ1Vm5TSGFROEhNT1ppVlI1RWJJUFdwR1NyaHNTQTBlaUpQQUxnRXRnQV9kVEs2NlhlS1plaGpHRDNoZWFqM1J5MWFid3ZNWXRnMGVqb3NFU0FDY0FfSWpRQV9lMk1xZzVfNVBzVlVrU2Z4UnoyTzRWbWh2R0N6bGhNajJGREtPM1FmSGpFcHFDN01jVXNtcGFSUVU0Yw?oc=5",
+      "source": "ABS / Australian Treasury",
+      "source_id": "au-abs-treasury",
+      "source_type": "oficial",
+      "published_at": "2026-12-11T08:00:00.000Z",
+      "currencies": [
+        "AUD",
+        "USD"
+      ],
+      "divisas": [
+        "AUD",
+        "USD"
+      ],
+      "category": "Fiscal",
+      "categories": [
+        "Fiscal"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "3cac8ee74fde0550c4e64420079060f9cf99cff43f3ec17e6b20cb2cff145663",
+      "sha256": "3cac8ee74fde0550c4e64420079060f9cf99cff43f3ec17e6b20cb2cff145663",
+      "title": "An experimental indicator of complex and ongoing abuse in partner relationships - Australian Bureau of Statistics",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOS1N5MGtxbGpoVGRpNmtZbTdSV0hwS3l5V1ZfUFhlbjRTYkJLOHdpakRQb2RRcG9vMm1QYmxXeVlRVmNPYnpiTGlnU291ZExSa2NUVlRpc0c2V25NdXNGdlZnWnYyaGEwRGZKTDU2V090cy1iQXJjVzVFUDItcXVZVzVLcTRCb0tlZXJtZmpoX191NUhESVlBSEVnNm5keW1kdlUxTw?oc=5",
       "source": "ABS / Australian Treasury",
       "source_id": "au-abs-treasury",
       "source_type": "oficial",
@@ -25800,70 +25894,6 @@
       "legacy_category": "otro",
       "ficha_v6": "A12 / B10 / C3",
       "mmt_lens": "FLUJO_FISCAL_NFA",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "efab1de99ee534b148dd084b3f8a7f89a2e06781ed0ce3d273785b6d84238fa5",
-      "sha256": "efab1de99ee534b148dd084b3f8a7f89a2e06781ed0ce3d273785b6d84238fa5",
-      "title": "Estimates of Industry Level KLEMS Multifactor Productivity, 2024-25 financial year - Australian Bureau of Statistics",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMEp4SzlOQmg0REVLTVdpWDJnVHFMRW0waWJLSTlScmVpR3RIVE14NFNKU1VhRmJ1Vm5TSGFROEhNT1ppVlI1RWJJUFdwR1NyaHNTQTBlaUpQQUxnRXRnQV9kVEs2NlhlS1plaGpHRDNoZWFqM1J5MWFid3ZNWXRnMGVqb3NFU0FDY0FfSWpRQV9lMk1xZzVfNVBzVlVrU2Z4UnoyTzRWbWh2R0N6bGhNajJGREtPM1FmSGpFcHFDN01jVXNtcGFSUVU0Yw?oc=5",
-      "source": "ABS / Australian Treasury",
-      "source_id": "au-abs-treasury",
-      "source_type": "oficial",
-      "published_at": "2026-12-11T08:00:00.000Z",
-      "currencies": [
-        "AUD",
-        "USD"
-      ],
-      "divisas": [
-        "AUD",
-        "USD"
-      ],
-      "category": "Fiscal",
-      "categories": [
-        "Fiscal"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "3cac8ee74fde0550c4e64420079060f9cf99cff43f3ec17e6b20cb2cff145663",
-      "sha256": "3cac8ee74fde0550c4e64420079060f9cf99cff43f3ec17e6b20cb2cff145663",
-      "title": "An experimental indicator of complex and ongoing abuse in partner relationships - Australian Bureau of Statistics",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOS1N5MGtxbGpoVGRpNmtZbTdSV0hwS3l5V1ZfUFhlbjRTYkJLOHdpakRQb2RRcG9vMm1QYmxXeVlRVmNPYnpiTGlnU291ZExSa2NUVlRpc0c2V25NdXNGdlZnWnYyaGEwRGZKTDU2V090cy1iQXJjVzVFUDItcXVZVzVLcTRCb0tlZXJtZmpoX191NUhESVlBSEVnNm5keW1kdlUxTw?oc=5",
-      "source": "ABS / Australian Treasury",
-      "source_id": "au-abs-treasury",
-      "source_type": "oficial",
-      "published_at": "2026-12-11T08:00:00.000Z",
-      "currencies": [
-        "AUD",
-        "USD"
-      ],
-      "divisas": [
-        "AUD",
-        "USD"
-      ],
-      "category": "Fiscal",
-      "categories": [
-        "Fiscal"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 2,
       "actual": null,
@@ -26432,6 +26462,36 @@
       "z": null
     },
     {
+      "id": "d6edf6b61a8065ea230f6746e0c3ce013c81cb5053261867afe2d5c07f0330fc",
+      "sha256": "d6edf6b61a8065ea230f6746e0c3ce013c81cb5053261867afe2d5c07f0330fc",
+      "title": "Closing remarks - “The quantum transition”",
+      "url": "https://www.bis.org/speeches/20261211-closing-remarks-quantum-transition",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-11T00:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "c883966835674077d2936d9d8dfe3daf9679827c7fb66f074ac2dd0d82c88b4b",
       "sha256": "c883966835674077d2936d9d8dfe3daf9679827c7fb66f074ac2dd0d82c88b4b",
       "title": "Innovation in payments and finance",
@@ -26509,36 +26569,6 @@
       "legacy_category": "otro",
       "ficha_v6": "A1 / B2",
       "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "d6edf6b61a8065ea230f6746e0c3ce013c81cb5053261867afe2d5c07f0330fc",
-      "sha256": "d6edf6b61a8065ea230f6746e0c3ce013c81cb5053261867afe2d5c07f0330fc",
-      "title": "Closing remarks - “The quantum transition”",
-      "url": "https://www.bis.org/speeches/20261211-closing-remarks-quantum-transition",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-11T00:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "USUARIO_MONEDA",
       "impact": 2,
       "actual": null,
@@ -28700,6 +28730,146 @@
       "z": null
     },
     {
+      "id": "5f4b539583aa76d6df79069b4565331257d99bbea4c6ed39e3536f86d5d03d16",
+      "sha256": "5f4b539583aa76d6df79069b4565331257d99bbea4c6ed39e3536f86d5d03d16",
+      "title": "The euro yield curve - 2026 versus 2019",
+      "url": "https://www.bis.org/speeches/20261210-euro-yield-curve-2026-versus-2019",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "cb9f854d4785eee9bf3c58d4f7bdb9ea57b55d4d99e395ccea6c421a68a669af",
+      "sha256": "cb9f854d4785eee9bf3c58d4f7bdb9ea57b55d4d99e395ccea6c421a68a669af",
+      "title": "Effective macroprudential policy in an uncertain world",
+      "url": "https://www.bis.org/speeches/20261210-effective-macroprudential-policy-uncertain-world",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Riesgo_Sistemico"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "5e05072bad3c5218c33e90a5caee88a0b16f488c3a73f7dbd72d1ef261544d23",
+      "sha256": "5e05072bad3c5218c33e90a5caee88a0b16f488c3a73f7dbd72d1ef261544d23",
+      "title": "Presentation of the Financial Stability Report Second Half 2026",
+      "url": "https://www.bis.org/speeches/20261210-presentation-financial-stability-report-second-half-2026",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Riesgo_Sistemico"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "fc9d4c05b7ee93794e96f8758c775f007fef71181b72e0a2558ce88a9cf4b19a",
+      "sha256": "fc9d4c05b7ee93794e96f8758c775f007fef71181b72e0a2558ce88a9cf4b19a",
+      "title": "Advancing intelligent economies through AI, digital transformation, and sustainable innovation",
+      "url": "https://www.bis.org/speeches/20261210-advancing-intelligent-economies-through-ai-digital-transformation-and-sustainable-innovation",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "97bef75751f0156dc1308a9d97cf44f3a7ac5700a2384bc573a1a9be0a336e65",
+      "sha256": "97bef75751f0156dc1308a9d97cf44f3a7ac5700a2384bc573a1a9be0a336e65",
+      "title": "Paving the way for Sri Lanka’s knowledge economy",
+      "url": "https://www.bis.org/speeches/20261210-paving-way-sri-lankas-knowledge-economy",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "f7ce2c8abafdc682be4489bb5b4344ed3ef28f19091f620758751aa08385b525",
       "sha256": "f7ce2c8abafdc682be4489bb5b4344ed3ef28f19091f620758751aa08385b525",
       "title": "Opening remarks - Inaugural Macro-Finance Conference",
@@ -28946,146 +29116,6 @@
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "5f4b539583aa76d6df79069b4565331257d99bbea4c6ed39e3536f86d5d03d16",
-      "sha256": "5f4b539583aa76d6df79069b4565331257d99bbea4c6ed39e3536f86d5d03d16",
-      "title": "The euro yield curve - 2026 versus 2019",
-      "url": "https://www.bis.org/speeches/20261210-euro-yield-curve-2026-versus-2019",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-10T00:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "cb9f854d4785eee9bf3c58d4f7bdb9ea57b55d4d99e395ccea6c421a68a669af",
-      "sha256": "cb9f854d4785eee9bf3c58d4f7bdb9ea57b55d4d99e395ccea6c421a68a669af",
-      "title": "Effective macroprudential policy in an uncertain world",
-      "url": "https://www.bis.org/speeches/20261210-effective-macroprudential-policy-uncertain-world",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-10T00:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC",
-        "Riesgo_Sistemico"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "5e05072bad3c5218c33e90a5caee88a0b16f488c3a73f7dbd72d1ef261544d23",
-      "sha256": "5e05072bad3c5218c33e90a5caee88a0b16f488c3a73f7dbd72d1ef261544d23",
-      "title": "Presentation of the Financial Stability Report Second Half 2026",
-      "url": "https://www.bis.org/speeches/20261210-presentation-financial-stability-report-second-half-2026",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-10T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC",
-        "Riesgo_Sistemico"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "fc9d4c05b7ee93794e96f8758c775f007fef71181b72e0a2558ce88a9cf4b19a",
-      "sha256": "fc9d4c05b7ee93794e96f8758c775f007fef71181b72e0a2558ce88a9cf4b19a",
-      "title": "Advancing intelligent economies through AI, digital transformation, and sustainable innovation",
-      "url": "https://www.bis.org/speeches/20261210-advancing-intelligent-economies-through-ai-digital-transformation-and-sustainable-innovation",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-10T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "97bef75751f0156dc1308a9d97cf44f3a7ac5700a2384bc573a1a9be0a336e65",
-      "sha256": "97bef75751f0156dc1308a9d97cf44f3a7ac5700a2384bc573a1a9be0a336e65",
-      "title": "Paving the way for Sri Lanka’s knowledge economy",
-      "url": "https://www.bis.org/speeches/20261210-paving-way-sri-lankas-knowledge-economy",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-10T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 2,
       "actual": null,
       "forecast": null,
@@ -31704,32 +31734,6 @@
       "z": null
     },
     {
-      "id": "e16441f02d677e778d2a5017067e92f487f24685d0b1a3fdfd074e582d297091",
-      "sha256": "e16441f02d677e778d2a5017067e92f487f24685d0b1a3fdfd074e582d297091",
-      "title": "MSMEs as catalysts for building a resilient and inclusive economy",
-      "url": "https://www.bis.org/speeches/20261208-msmes-catalysts-building-resilient-and-inclusive-economy",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-08T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "98db9ff444916ffed2c0c7397c44e33f6cd97f3edb6fbf275684bcd5e61c92fd",
       "sha256": "98db9ff444916ffed2c0c7397c44e33f6cd97f3edb6fbf275684bcd5e61c92fd",
       "title": "Sparks catching and damp squibs - where could we be really wrong?",
@@ -31804,6 +31808,32 @@
       "legacy_category": "otro",
       "ficha_v6": "A1 / B2",
       "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "e16441f02d677e778d2a5017067e92f487f24685d0b1a3fdfd074e582d297091",
+      "sha256": "e16441f02d677e778d2a5017067e92f487f24685d0b1a3fdfd074e582d297091",
+      "title": "MSMEs as catalysts for building a resilient and inclusive economy",
+      "url": "https://www.bis.org/speeches/20261208-msmes-catalysts-building-resilient-and-inclusive-economy",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-08T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 2,
       "actual": null,
