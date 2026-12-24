@@ -1,17 +1,25 @@
 {
   "schema": "radar-status/v1",
-  "last_check_at": "2026-12-24T17:09:09.647Z",
-  "feed_generated_at": "2026-12-24T17:09:09.589Z",
+  "last_check_at": "2026-12-24T17:14:16.598Z",
+  "feed_generated_at": "2026-12-24T17:14:16.550Z",
   "wrote_full_feed": true,
-  "new_items": 3,
+  "new_items": 1,
   "sources": {
-    "ok": 34,
+    "ok": 33,
     "cached": 0,
-    "empty": 0,
+    "empty": 1,
     "error": 0,
     "total": 34
   },
-  "failing_sources": [],
+  "failing_sources": [
+    {
+      "id": "boj",
+      "status": "empty_feed",
+      "last_error": "HTTP 200 con 0 titulares extraídos",
+      "last_success_at": "2026-12-24T17:09:06.473Z",
+      "consecutive_failures": 1
+    }
+  ],
   "calendar_events": 47,
   "cadence": "Hourly GitHub Actions trigger + self-clocked loop: every 5 min, every 60 s within 15 min of a High-impact event"
 }
