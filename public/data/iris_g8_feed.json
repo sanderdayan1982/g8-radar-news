@@ -3,16 +3,16 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-24T16:06:56.159Z",
+  "generated_at": "2026-12-24T16:12:02.784Z",
   "health": {
-    "sources_active": 34,
-    "sources_live": 34,
+    "sources_active": 33,
+    "sources_live": 33,
     "sources_cached": 0,
     "sources_total": 34,
     "sources_empty": 0,
-    "sources_error": 0,
+    "sources_error": 1,
     "agenda_events_count": 47,
-    "status": "CLEAN"
+    "status": "DEGRADED"
   },
   "coverage": {
     "USD": {
@@ -27,64 +27,64 @@
       "count_72h": 26,
       "count_official_45d": 347,
       "last_item_at": "2026-12-24T10:10:40.000Z",
-      "hours_since_last": 5.9,
-      "hours_since_last_business": 5.9,
+      "hours_since_last": 6,
+      "hours_since_last_business": 6,
       "silence": false
     },
     "GBP": {
       "count_72h": 26,
       "count_official_45d": 294,
       "last_item_at": "2026-12-24T05:00:27.000Z",
-      "hours_since_last": 11.1,
-      "hours_since_last_business": 11.1,
+      "hours_since_last": 11.2,
+      "hours_since_last_business": 11.2,
       "silence": false
     },
     "JPY": {
       "count_72h": 50,
       "count_official_45d": 218,
       "last_item_at": "2026-12-24T08:00:00.000Z",
-      "hours_since_last": 8.1,
-      "hours_since_last_business": 8.1,
+      "hours_since_last": 8.2,
+      "hours_since_last_business": 8.2,
       "silence": false
     },
     "CHF": {
       "count_72h": 42,
       "count_official_45d": 36,
       "last_item_at": "2026-12-24T13:18:15.000Z",
-      "hours_since_last": 2.8,
-      "hours_since_last_business": 2.8,
+      "hours_since_last": 2.9,
+      "hours_since_last_business": 2.9,
       "silence": false
     },
     "CAD": {
       "count_72h": 9,
       "count_official_45d": 10,
       "last_item_at": "2026-12-24T07:25:38.000Z",
-      "hours_since_last": 8.7,
-      "hours_since_last_business": 8.7,
+      "hours_since_last": 8.8,
+      "hours_since_last_business": 8.8,
       "silence": false
     },
     "AUD": {
       "count_72h": 133,
       "count_official_45d": 182,
       "last_item_at": "2026-12-24T08:05:12.000Z",
-      "hours_since_last": 8,
-      "hours_since_last_business": 8,
+      "hours_since_last": 8.1,
+      "hours_since_last_business": 8.1,
       "silence": false
     },
     "NZD": {
       "count_72h": 80,
       "count_official_45d": 94,
       "last_item_at": "2026-12-24T08:42:38.000Z",
-      "hours_since_last": 7.4,
-      "hours_since_last_business": 7.4,
+      "hours_since_last": 7.5,
+      "hours_since_last_business": 7.5,
       "silence": false
     },
     "XAU": {
       "count_72h": 17,
       "count_official_45d": 6,
       "last_item_at": "2026-12-24T06:55:38.000Z",
-      "hours_since_last": 9.2,
-      "hours_since_last_business": 9.2
+      "hours_since_last": 9.3,
+      "hours_since_last_business": 9.3
     }
   },
   "risk_map": [
@@ -109,17 +109,17 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Israel x Iran ceasefire continues through December 31?",
-          "d24h_pp": 1
+          "d24h_pp": 0.5
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "US announces end of Iranian blockade by December 31, 2026?",
-          "d24h_pp": -0.45
+          "d24h_pp": -0.4
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?",
-          "d24h_pp": -0.05
+          "d24h_pp": 0.2
         },
         {
           "theme": "WASHINGTON",
@@ -191,17 +191,17 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Israel x Iran ceasefire continues through December 31?",
-          "d24h_pp": 1
+          "d24h_pp": 0.5
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "US announces end of Iranian blockade by December 31, 2026?",
-          "d24h_pp": -0.45
+          "d24h_pp": -0.4
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?",
-          "d24h_pp": -0.05
+          "d24h_pp": 0.2
         },
         {
           "theme": "RUSIA_UCRANIA",
@@ -221,12 +221,12 @@
         {
           "theme": "RUSIA_UCRANIA",
           "question": "Will Russia test a nuclear weapon by December 31 2026?",
-          "d24h_pp": 0
+          "d24h_pp": 0.2
         },
         {
           "theme": "RUSIA_UCRANIA",
           "question": "Russia x Ukraine ceasefire by December 31, 2026?",
-          "d24h_pp": -0.2
+          "d24h_pp": -0.35
         }
       ],
       "ea4_24h": false,
@@ -258,12 +258,12 @@
         {
           "theme": "RUSIA_UCRANIA",
           "question": "Will Russia test a nuclear weapon by December 31 2026?",
-          "d24h_pp": 0
+          "d24h_pp": 0.2
         },
         {
           "theme": "RUSIA_UCRANIA",
           "question": "Russia x Ukraine ceasefire by December 31, 2026?",
-          "d24h_pp": -0.2
+          "d24h_pp": -0.35
         }
       ],
       "ea4_24h": false,
@@ -290,17 +290,17 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Israel x Iran ceasefire continues through December 31?",
-          "d24h_pp": 1
+          "d24h_pp": 0.5
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "US announces end of Iranian blockade by December 31, 2026?",
-          "d24h_pp": -0.45
+          "d24h_pp": -0.4
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?",
-          "d24h_pp": -0.05
+          "d24h_pp": 0.2
         },
         {
           "theme": "CHINA_TAIWAN",
@@ -352,17 +352,17 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Israel x Iran ceasefire continues through December 31?",
-          "d24h_pp": 1
+          "d24h_pp": 0.5
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "US announces end of Iranian blockade by December 31, 2026?",
-          "d24h_pp": -0.45
+          "d24h_pp": -0.4
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?",
-          "d24h_pp": -0.05
+          "d24h_pp": 0.2
         },
         {
           "theme": "RUSIA_UCRANIA",
@@ -382,12 +382,12 @@
         {
           "theme": "RUSIA_UCRANIA",
           "question": "Will Russia test a nuclear weapon by December 31 2026?",
-          "d24h_pp": 0
+          "d24h_pp": 0.2
         },
         {
           "theme": "RUSIA_UCRANIA",
           "question": "Russia x Ukraine ceasefire by December 31, 2026?",
-          "d24h_pp": -0.2
+          "d24h_pp": -0.35
         }
       ],
       "ea4_24h": false,
@@ -414,17 +414,17 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Israel x Iran ceasefire continues through December 31?",
-          "d24h_pp": 1
+          "d24h_pp": 0.5
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "US announces end of Iranian blockade by December 31, 2026?",
-          "d24h_pp": -0.45
+          "d24h_pp": -0.4
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?",
-          "d24h_pp": -0.05
+          "d24h_pp": 0.2
         }
       ],
       "ea4_24h": false,
@@ -524,17 +524,17 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Israel x Iran ceasefire continues through December 31?",
-          "d24h_pp": 1
+          "d24h_pp": 0.5
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "US announces end of Iranian blockade by December 31, 2026?",
-          "d24h_pp": -0.45
+          "d24h_pp": -0.4
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?",
-          "d24h_pp": -0.05
+          "d24h_pp": 0.2
         },
         {
           "theme": "RUSIA_UCRANIA",
@@ -554,12 +554,12 @@
         {
           "theme": "RUSIA_UCRANIA",
           "question": "Will Russia test a nuclear weapon by December 31 2026?",
-          "d24h_pp": 0
+          "d24h_pp": 0.2
         },
         {
           "theme": "RUSIA_UCRANIA",
           "question": "Russia x Ukraine ceasefire by December 31, 2026?",
-          "d24h_pp": -0.2
+          "d24h_pp": -0.35
         },
         {
           "theme": "WASHINGTON",
@@ -888,7 +888,7 @@
       "actual": "0.3%",
       "forecast": "-0.4%",
       "previous": "1.8%",
-      "hours_from_now": -33.1,
+      "hours_from_now": -33.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -903,7 +903,7 @@
       "actual": "0.2%",
       "forecast": "0.2%",
       "previous": "-0.3%",
-      "hours_from_now": -26.6,
+      "hours_from_now": -26.7,
       "window_status": null,
       "lock_class": "TIER1_DATO",
       "lock_level": "NINGUNO",
@@ -918,7 +918,7 @@
       "actual": "0.6%",
       "forecast": "-0.7%",
       "previous": "0.2%",
-      "hours_from_now": -26.6,
+      "hours_from_now": -26.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -933,7 +933,7 @@
       "actual": "562K",
       "forecast": "655K",
       "previous": "701K",
-      "hours_from_now": -25.1,
+      "hours_from_now": -25.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -948,7 +948,7 @@
       "actual": null,
       "forecast": "-100B",
       "previous": "-55B",
-      "hours_from_now": -23.1,
+      "hours_from_now": -23.2,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -963,7 +963,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -21.6,
+      "hours_from_now": -21.7,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -978,7 +978,7 @@
       "actual": null,
       "forecast": "4.0%",
       "previous": "4.2%",
-      "hours_from_now": -16.3,
+      "hours_from_now": -16.4,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -993,7 +993,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -12.4,
+      "hours_from_now": -12.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1008,7 +1008,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -9.1,
+      "hours_from_now": -9.2,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1023,7 +1023,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 3.9,
+      "hours_from_now": 3.8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1038,7 +1038,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 4.9,
+      "hours_from_now": 4.8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1053,7 +1053,7 @@
       "actual": null,
       "forecast": "3.2%",
       "previous": "2.9%",
-      "hours_from_now": 7.4,
+      "hours_from_now": 7.3,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1068,7 +1068,7 @@
       "actual": null,
       "forecast": "2.4%",
       "previous": "2.4%",
-      "hours_from_now": 7.4,
+      "hours_from_now": 7.3,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1083,7 +1083,7 @@
       "actual": null,
       "forecast": "0.5%",
       "previous": "-10.0%",
-      "hours_from_now": 12.9,
+      "hours_from_now": 12.8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1098,7 +1098,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 14.9,
+      "hours_from_now": 14.8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1113,7 +1113,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 14.9,
+      "hours_from_now": 14.8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1128,7 +1128,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 14.9,
+      "hours_from_now": 14.8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1158,7 +1158,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 15.9,
+      "hours_from_now": 15.8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1173,7 +1173,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 20.9,
+      "hours_from_now": 20.8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1188,7 +1188,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 20.9,
+      "hours_from_now": 20.8,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1197,7 +1197,7 @@
   ],
   "polymarket_geo": {
     "status": "OK",
-    "updated_at": "2026-12-24T15:40:01.568Z",
+    "updated_at": "2026-12-24T16:11:58.917Z",
     "markets": [
       {
         "theme": "IRAN_ORIENTE_MEDIO",
@@ -1205,8 +1205,8 @@
         "question": "Will the U.S. invade Iran before 2027?",
         "prob": 0.55,
         "d24h_pp": -0.3,
-        "volume": 85041539.13,
-        "liquidity": 760914.73,
+        "volume": 85042539.13,
+        "liquidity": 662256.03,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/will-the-us-invade-iran-before-2027",
         "currencies": [
@@ -1225,7 +1225,7 @@
         "prob": 0.3,
         "d24h_pp": -0.1,
         "volume": 78189683.64,
-        "liquidity": 141386.41,
+        "liquidity": 143299.15,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/kharg-island-no-longer-under-iranian-control-by-march-31",
         "currencies": [
@@ -1241,10 +1241,10 @@
         "theme": "IRAN_ORIENTE_MEDIO",
         "event_title": "Israel x Iran ceasefire continues through...?",
         "question": "Israel x Iran ceasefire continues through December 31?",
-        "prob": 95.5,
-        "d24h_pp": 1,
-        "volume": 70688330.95,
-        "liquidity": 180271.46,
+        "prob": 95,
+        "d24h_pp": 0.5,
+        "volume": 70691310.61,
+        "liquidity": 172070.5,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
         "currencies": [
@@ -1260,10 +1260,10 @@
         "theme": "IRAN_ORIENTE_MEDIO",
         "event_title": "US announces end of Iranian blockade by...?",
         "question": "US announces end of Iranian blockade by December 31, 2026?",
-        "prob": 1.25,
-        "d24h_pp": -0.45,
-        "volume": 58680807.6,
-        "liquidity": 693738.56,
+        "prob": 1.3,
+        "d24h_pp": -0.4,
+        "volume": 58687167.63,
+        "liquidity": 677958.48,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
         "currencies": [
@@ -1279,10 +1279,10 @@
         "theme": "IRAN_ORIENTE_MEDIO",
         "event_title": "Iran leader end of 2026?",
         "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?",
-        "prob": 98.85,
-        "d24h_pp": -0.05,
-        "volume": 42185832.58,
-        "liquidity": 1925807.57,
+        "prob": 99.1,
+        "d24h_pp": 0.2,
+        "volume": 42188105.35,
+        "liquidity": 1955696.81,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/iran-leader-end-of-2026",
         "currencies": [
@@ -1300,8 +1300,8 @@
         "question": "Putin out as President of Russia by December 31, 2026?",
         "prob": 0.35,
         "d24h_pp": -0.1,
-        "volume": 35359215.84,
-        "liquidity": 679780.58,
+        "volume": 35361445.84,
+        "liquidity": 665023.57,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/putin-out-before-2027",
         "currencies": [
@@ -1318,7 +1318,7 @@
         "prob": 2.5,
         "d24h_pp": -0.8,
         "volume": 14402875.27,
-        "liquidity": 67856.4,
+        "liquidity": 65971,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/nato-x-russia-military-clash-in-2025",
         "currencies": [
@@ -1335,7 +1335,7 @@
         "prob": 0.25,
         "d24h_pp": 0,
         "volume": 6418090.28,
-        "liquidity": 82688.44,
+        "liquidity": 82687.73,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/will-us-withdraw-from-nato-before-2027",
         "currencies": [
@@ -1349,10 +1349,10 @@
         "theme": "RUSIA_UCRANIA",
         "event_title": "Russia nuclear test by...?",
         "question": "Will Russia test a nuclear weapon by December 31 2026?",
-        "prob": 0.35,
-        "d24h_pp": 0,
+        "prob": 0.55,
+        "d24h_pp": 0.2,
         "volume": 6277201.56,
-        "liquidity": 54039.31,
+        "liquidity": 53288.92,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/russia-nuclear-test-by",
         "currencies": [
@@ -1366,10 +1366,10 @@
         "theme": "RUSIA_UCRANIA",
         "event_title": "Russia x Ukraine Ceasefire by...?",
         "question": "Russia x Ukraine ceasefire by December 31, 2026?",
-        "prob": 2.75,
-        "d24h_pp": -0.2,
-        "volume": 6214344.91,
-        "liquidity": 465895.88,
+        "prob": 2.6,
+        "d24h_pp": -0.35,
+        "volume": 6214718.39,
+        "liquidity": 492368.88,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by",
         "currencies": [
@@ -1386,7 +1386,7 @@
         "prob": 0.25,
         "d24h_pp": 0.1,
         "volume": 1726093.78,
-        "liquidity": 400079.41,
+        "liquidity": 398468.63,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/will-trump-be-impeached-by-december-31-2026",
         "currencies": [
@@ -1401,7 +1401,7 @@
         "prob": 0.15,
         "d24h_pp": 0,
         "volume": 1601260.72,
-        "liquidity": 205442.89,
+        "liquidity": 205427.25,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/government-shutdown-by",
         "currencies": [
@@ -1415,8 +1415,8 @@
         "question": "Pete Hegseth impeached by December 31, 2026?",
         "prob": 0.25,
         "d24h_pp": 0,
-        "volume": 1052159.94,
-        "liquidity": 175636.37,
+        "volume": 1052164.94,
+        "liquidity": 173694.88,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/pete-hegseth-impeached-by-june-30",
         "currencies": [
@@ -1430,8 +1430,8 @@
         "question": "Trump impeached and removed before 2028?",
         "prob": 20.75,
         "d24h_pp": 0.1,
-        "volume": 319164.78,
-        "liquidity": 465263.43,
+        "volume": 319174.78,
+        "liquidity": 465393.92,
         "end_date": "2028-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/trump-impeached-and-removed-before-2028",
         "currencies": [
@@ -1445,8 +1445,8 @@
         "question": "Will China invade Taiwan by end of 2026?",
         "prob": 0.25,
         "d24h_pp": 0,
-        "volume": 49839097.9,
-        "liquidity": 404608.63,
+        "volume": 49839102.9,
+        "liquidity": 424630.99,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/will-china-invade-taiwan-before-2027",
         "currencies": [
@@ -1462,8 +1462,8 @@
         "question": "Xi Jinping out before 2027?",
         "prob": 0.25,
         "d24h_pp": 0.1,
-        "volume": 19405247.42,
-        "liquidity": 559009.65,
+        "volume": 19405252.42,
+        "liquidity": 560533.53,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/xi-jinping-out-before-2027",
         "currencies": [
@@ -1480,7 +1480,7 @@
         "prob": 6.5,
         "d24h_pp": -1,
         "volume": 4476311.31,
-        "liquidity": 385246.08,
+        "liquidity": 383712.23,
         "end_date": "2028-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/will-china-invade-taiwan-by-december-31-2027",
         "currencies": [
@@ -1497,7 +1497,7 @@
         "prob": 0.55,
         "d24h_pp": -0.1,
         "volume": 3634838.76,
-        "liquidity": 74192.94,
+        "liquidity": 74195.14,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/china-x-taiwan-military-clash-before-2027",
         "currencies": [
@@ -1514,7 +1514,7 @@
         "prob": 86.65,
         "d24h_pp": 0.5,
         "volume": 3012635.65,
-        "liquidity": 1511943.01,
+        "liquidity": 1488537.96,
         "end_date": "2028-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/next-general-secretary-of-the-chinese-communist-party",
         "currencies": [
