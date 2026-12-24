@@ -1,17 +1,25 @@
 {
   "schema": "radar-status/v1",
-  "last_check_at": "2026-12-24T15:56:42.202Z",
-  "feed_generated_at": "2026-12-24T15:56:42.141Z",
+  "last_check_at": "2026-12-24T16:01:49.191Z",
+  "feed_generated_at": "2026-12-24T16:01:49.131Z",
   "wrote_full_feed": true,
-  "new_items": 1,
+  "new_items": 0,
   "sources": {
-    "ok": 34,
+    "ok": 33,
     "cached": 0,
-    "empty": 0,
+    "empty": 1,
     "error": 0,
     "total": 34
   },
-  "failing_sources": [],
+  "failing_sources": [
+    {
+      "id": "nz-treasury",
+      "status": "empty_feed",
+      "last_error": "HTTP null con 0 titulares extraídos: HTTP 429",
+      "last_success_at": "2026-12-24T15:56:38.615Z",
+      "consecutive_failures": 1
+    }
+  ],
   "calendar_events": 47,
   "cadence": "Hourly GitHub Actions trigger + self-clocked loop: every 5 min, every 60 s within 15 min of a High-impact event"
 }
