@@ -2,7 +2,7 @@ import { isPromotional } from './sourceHealth.js';
 import { splitNoise, isNoiseItem } from './noiseFilter.js';
 import { createHash } from 'node:crypto';
 import { assignsUsd, SOURCES, UA, ENGINE_NAME } from './config.js';
-import { enrichRaw, parseRss, parseTelegram, parseHtmlList, stripRnzSuffix, categorize, impactOf } from './enrich.js';
+import { enrichRaw, parseRss, parseTelegram, parseHtmlList, stripRnzSuffix, categorize, impactOf, repairStatsNzPublishedAt, FUTURE_PUBLISH_TOLERANCE_MS } from './enrich.js';
 import { classifyItemMmtV4 } from './classifyCurrencies.js';
 import { buildAgendaWindow } from './lockSeverity.js';
 import { OP_VERSION, SHADOW_VERSION } from './shadowCalibration.js';
@@ -395,8 +395,9 @@ export function deduplicateAndFilterWindow(items, existingItems = [], nowMs = Da
     const category = categorize(text);
     const rescored = { ...incoming, title, category };
     rescored.impact = impactOf(rescored);
-    const item = classifyIrisItem(rescored);
+    const item = repairStatsNzPublishedAt(classifyIrisItem(rescored), nowMs);
     const pubMs = Date.parse(item.published_at || '');
+    if (Number.isFinite(pubMs) && pubMs > nowMs + FUTURE_PUBLISH_TOLERANCE_MS) continue;
     const isOfficial = item.source_type === 'oficial';
     const minAllowedMs = isOfficial ? officialCutoffMs : windowCutoffMs;
     if (Number.isFinite(pubMs) && pubMs < minAllowedMs) continue;
@@ -532,6 +533,7 @@ export function buildCoverage(items, nowMs = Date.now()) {
       if (!currencies.includes(currency)) continue;
       const ms = itemTime(item);
       if (!Number.isFinite(ms)) continue;
+      if (ms > nowMs + FUTURE_PUBLISH_TOLERANCE_MS) continue;
       if (ms >= cutoff72) count72 += 1;
       if (item.source_type === 'oficial' && ms >= cutoff45) countOfficial += 1;
       if (!Number.isFinite(lastMs) || ms > lastMs) {
