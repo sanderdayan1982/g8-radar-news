@@ -3,32 +3,32 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-25T19:57:51.602Z",
+  "generated_at": "2026-12-25T20:02:57.873Z",
   "health": {
-    "sources_active": 34,
-    "sources_live": 34,
+    "sources_active": 33,
+    "sources_live": 33,
     "sources_cached": 0,
     "sources_total": 34,
     "sources_empty": 0,
-    "sources_error": 0,
+    "sources_error": 1,
     "agenda_events_count": 47,
-    "status": "CLEAN"
+    "status": "DEGRADED"
   },
   "coverage": {
     "USD": {
-      "count_72h": 102,
+      "count_72h": 104,
       "count_official_45d": 745,
       "last_item_at": "2026-12-25T18:18:55.000Z",
-      "hours_since_last": 1.6,
-      "hours_since_last_business": 1.6,
+      "hours_since_last": 1.7,
+      "hours_since_last_business": 1.7,
       "silence": false
     },
     "EUR": {
       "count_72h": 12,
       "count_official_45d": 348,
       "last_item_at": "2026-12-25T09:49:34.000Z",
-      "hours_since_last": 10.1,
-      "hours_since_last_business": 10.1,
+      "hours_since_last": 10.2,
+      "hours_since_last_business": 10.2,
       "silence": false
     },
     "GBP": {
@@ -64,7 +64,7 @@
       "silence": true
     },
     "AUD": {
-      "count_72h": 49,
+      "count_72h": 50,
       "count_official_45d": 179,
       "last_item_at": "2026-12-25T00:30:46.000Z",
       "hours_since_last": 19.5,
@@ -75,8 +75,8 @@
       "count_72h": 44,
       "count_official_45d": 94,
       "last_item_at": "2026-12-25T15:33:41.000Z",
-      "hours_since_last": 4.4,
-      "hours_since_last_business": 4.4,
+      "hours_since_last": 4.5,
+      "hours_since_last_business": 4.5,
       "silence": false
     },
     "XAU": {
@@ -880,21 +880,6 @@
   ],
   "agenda_window": [
     {
-      "id": "57cfd60c5b3e07ed",
-      "currency": "NZD",
-      "title": "Bank Holiday",
-      "event_at": "2026-12-24T20:00:00.000Z",
-      "impact": "Holiday",
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "hours_from_now": -24,
-      "window_status": "✓ POST-EVENTO",
-      "lock_class": null,
-      "lock_level": "NINGUNO",
-      "retirar_limitadas": false
-    },
-    {
       "id": "22e0c5c81087dd2c",
       "currency": "AUD",
       "title": "Bank Holiday",
@@ -978,7 +963,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -12.9,
+      "hours_from_now": -13,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -993,7 +978,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -12.9,
+      "hours_from_now": -13,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1008,7 +993,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -12.9,
+      "hours_from_now": -13,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -6752,6 +6737,38 @@
       "z": null
     },
     {
+      "id": "72f2c7fd6c393d98a7b88f012ca45fdb515cbabe913ca87ce5096491612670cd",
+      "sha256": "72f2c7fd6c393d98a7b88f012ca45fdb515cbabe913ca87ce5096491612670cd",
+      "title": "Australian Dollar pauses after gains as focus shifts to US PCE Inflation - www.tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQSVV3ZHlrZGh3VlJvUVhsMUw1d0VVUEZqTGZrekNkWkVnWXAtNEJ4eHI2MGN2YXZwcFlnamVKdTV4OGRmY1M0c25XR1czeG9jRUw5aDNkMG9qenFrcG9oOVNkVG1saEdGQ2FLQmhkUHZabkFFOWVsYXMyOGxhMzRKTXpjQ1BrU2hZUnh2Tl9LUTRLaS01ZkFlVmx3UkdaeU13ZXdlWm81WUtaQlRTRnR3aDluWkxuQm84cVV4bVhIZFNPRFBUMEttSzJpRnF2SVhWQ3h6SnloakRQMnFBRXc?oc=5",
+      "source": "Prensa AU",
+      "source_id": "au-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-23T11:45:00.000Z",
+      "currencies": [
+        "USD",
+        "AUD"
+      ],
+      "divisas": [
+        "USD",
+        "AUD"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "dato_macro",
+      "ficha_v6": "C2",
+      "mmt_lens": "INFLATION_PRINT",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "8bc1341b0940fd86f031ba431cd6dd52c0548dffa3b17a50e0d121b0122029d1",
       "sha256": "8bc1341b0940fd86f031ba431cd6dd52c0548dffa3b17a50e0d121b0122029d1",
       "title": "USD/CHF Price Forecast: US Dollar remains on the defensive while below 0.8670 - FXStreet",
@@ -8655,6 +8672,38 @@
       "z": null
     },
     {
+      "id": "263b7de2804efed96724b3b12425f729e135e656e50e179b4ac25cde3308ccfd",
+      "sha256": "263b7de2804efed96724b3b12425f729e135e656e50e179b4ac25cde3308ccfd",
+      "title": "Australian Dollar holds steady above 0.6500 as traders await US PCE inflation release - FXStreet",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPMUtrclUxOHNvTGFCVHdfbERlb2NFYllBbzNwaDd5M0NVbVdtSWViNTBmc0J4WVc0NkxhWnNlTE81RVhGSlcweGNJQUk1Zk9QYXVNUTB0X0NhbGFqMHUwRDZyamhwRWk0SS1FNXBEanV1U0ppV3BaUmtKX1pibk90WkFTQnQ3X05Qa3N3cDRzQmtZcHh4MTNmVmdIWThYOHhHNmFIRDZpa1JCZGhHaUxBenJ2dGd6MzRkazB2eDhydXYtN2FIa0E?oc=5",
+      "source": "Prensa AU",
+      "source_id": "au-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-23T02:36:44.000Z",
+      "currencies": [
+        "USD",
+        "AUD"
+      ],
+      "divisas": [
+        "USD",
+        "AUD"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "dato_macro",
+      "ficha_v6": "C2",
+      "mmt_lens": "INFLATION_PRINT",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "53bc3c9959e901b8002799a7724560ed05771ca31f0337bd5a9308f5bde66f46",
       "sha256": "53bc3c9959e901b8002799a7724560ed05771ca31f0337bd5a9308f5bde66f46",
       "title": "Relief could be on the way for millions of mortgage holders in 2027 - Domain",
@@ -10019,36 +10068,6 @@
       "mmt_lens": "REPRICING_MONETARIO",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "4af4e3838a9f12b85ece7b120530344b27f1ced9857a576a1026481684446462",
-      "sha256": "4af4e3838a9f12b85ece7b120530344b27f1ced9857a576a1026481684446462",
-      "title": "2026 in mortgages part III: Lending slump deepens as investors pull back hard - mpamag.com",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZFk3UlVmN2dNOC1KMHR4cTZUdkhlcHZwdFUzRmVsX3VqLUI2OTNjTGl6M3N6MVUtTVkyX2owbk9EY1FoWTVrRkxHc3VvQkV6UC05RV9BSzhiOHkxd3VNVS0tTmlFUDExTUFGQ0lYbkF1VWtnMmRTNXdGalAtZHQ2M3FhNFo0Mk44N2tzQWFmcnkzTVRESk9iOVAzOG9NZWFiUUpXN2tzWjdJTGJFVGdxbGtKWTB3R1pCOWtCckZVMA?oc=5",
-      "source": "Prensa AU",
-      "source_id": "au-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-22T20:00:00.000Z",
-      "currencies": [
-        "AUD"
-      ],
-      "divisas": [
-        "AUD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
       "actual": null,
       "forecast": null,
       "previous": null,
@@ -15030,10 +15049,10 @@
       "z": null
     },
     {
-      "id": "73c4fe5b22c7c20a8adfd6ce6d277ee2ec531721d75b8c9c1c594b9b234bea0f",
-      "sha256": "73c4fe5b22c7c20a8adfd6ce6d277ee2ec531721d75b8c9c1c594b9b234bea0f",
+      "id": "b1f1002f6307d0bd5540e042346f8eb57a8c42fd7d83b30784d6464917e00e3b",
+      "sha256": "b1f1002f6307d0bd5540e042346f8eb57a8c42fd7d83b30784d6464917e00e3b",
       "title": "Harmonised index of consumer prices (HICP) - ECOICOP ver.2 - indices and rates of change, monthly data - ec.europa.eu",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZVR1SnFKVHlCZ1Y3NTBKaTZBTl9xT1JZOVJHWk0xZ3J6enpWb29WZGNvV19TS0NyNERKRjVkSVZSUHhPRlhPNE1CZl9GdDNCN0ZoYzVLY1BLOHlmVFJTdXlZY1RfdnpxTGZzejgyODMydFNiUkY5UVJkV25OQUxtMXRCa1RxTEZR?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNRW9tMnZJbGYtakdvWFdSQXJwazhraDU5RWJlUTdfX3lLMXItLTVEMHkzQmFDU042UjdaOExIaWdGQmlJQXJPUExYN2hWOWdMTzR5ZTlNOW9CS0J4Sll5eHJ1Mm9aRVM1a0hhcDlKOE1DczFrSHUwZmk1RlFWbHMtR1VvQmFzZGlzNGFJWUxwUmZLa29rQnc?oc=5",
       "source": "Eurostat",
       "source_id": "eurostat",
       "source_type": "oficial",
@@ -17435,40 +17454,10 @@
       "z": null
     },
     {
-      "id": "dec0dd944ff6a60a860028d59e685cb172d9789b683e22a238e475a67f26b5a6",
-      "sha256": "dec0dd944ff6a60a860028d59e685cb172d9789b683e22a238e475a67f26b5a6",
-      "title": "Monitoring framework - Circular economy - ec.europa.eu",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16VDhIMms0UUFMZnUtckQ5SE1uSHZOaHk2enNUa1FMZWZjdjVpeEpSWEN4Tk4yZmpqMElIc3VpT1huMDBGc1FoYTdHQjRQVExGM2twbW5ua0haNHM1cHRYV2N1UXBtRHZLNVRBV1pHTEFCd1hxZ0dEVlh0QQ?oc=5",
-      "source": "Eurostat",
-      "source_id": "eurostat",
-      "source_type": "oficial",
-      "published_at": "2026-12-16T08:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "97b4d9912687c3a8b5b0dc8234dcc20195c2f6fe83f33fdb18b939b9ef733072",
-      "sha256": "97b4d9912687c3a8b5b0dc8234dcc20195c2f6fe83f33fdb18b939b9ef733072",
-      "title": "Tool - Query Builder - ec.europa.eu",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAyRnpDWHQtR3hTVmVaamdvUlFzdTNpSzVIUzhKS0RqTE9Sd203YktGbFpmWThMYWk4NlFweGpHTlFZdUY3QkpBRzUwMm1KUnZ4NV9laE15dzQyaTJoQ3JDRVRB?oc=5",
+      "id": "fadd410a91d6ae7009ef496b0111c21cf5a0870c321ff92f9dd3babe62199922",
+      "sha256": "fadd410a91d6ae7009ef496b0111c21cf5a0870c321ff92f9dd3babe62199922",
+      "title": "Welcome - User guides - Eurostat - ec.europa.eu",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42dUllcE1LUWJSZkRiUXVQUXE2YkRuZGNXTWNOSEh3d3RvV1lRMFFTRXROVWFFUjByVmhsWWc5eXRCMndNemZ4V25qQkpTNGUwUkx6OGhadHE?oc=5",
       "source": "Eurostat",
       "source_id": "eurostat",
       "source_type": "oficial",
@@ -17851,10 +17840,40 @@
       "z": null
     },
     {
-      "id": "fadd410a91d6ae7009ef496b0111c21cf5a0870c321ff92f9dd3babe62199922",
-      "sha256": "fadd410a91d6ae7009ef496b0111c21cf5a0870c321ff92f9dd3babe62199922",
-      "title": "Welcome - User guides - Eurostat - ec.europa.eu",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42dUllcE1LUWJSZkRiUXVQUXE2YkRuZGNXTWNOSEh3d3RvV1lRMFFTRXROVWFFUjByVmhsWWc5eXRCMndNemZ4V25qQkpTNGUwUkx6OGhadHE?oc=5",
+      "id": "dec0dd944ff6a60a860028d59e685cb172d9789b683e22a238e475a67f26b5a6",
+      "sha256": "dec0dd944ff6a60a860028d59e685cb172d9789b683e22a238e475a67f26b5a6",
+      "title": "Monitoring framework - Circular economy - ec.europa.eu",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE16VDhIMms0UUFMZnUtckQ5SE1uSHZOaHk2enNUa1FMZWZjdjVpeEpSWEN4Tk4yZmpqMElIc3VpT1huMDBGc1FoYTdHQjRQVExGM2twbW5ua0haNHM1cHRYV2N1UXBtRHZLNVRBV1pHTEFCd1hxZ0dEVlh0QQ?oc=5",
+      "source": "Eurostat",
+      "source_id": "eurostat",
+      "source_type": "oficial",
+      "published_at": "2026-12-16T08:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "97b4d9912687c3a8b5b0dc8234dcc20195c2f6fe83f33fdb18b939b9ef733072",
+      "sha256": "97b4d9912687c3a8b5b0dc8234dcc20195c2f6fe83f33fdb18b939b9ef733072",
+      "title": "Tool - Query Builder - ec.europa.eu",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFAyRnpDWHQtR3hTVmVaamdvUlFzdTNpSzVIUzhKS0RqTE9Sd203YktGbFpmWThMYWk4NlFweGpHTlFZdUY3QkpBRzUwMm1KUnZ4NV9laE15dzQyaTJoQ3JDRVRB?oc=5",
       "source": "Eurostat",
       "source_id": "eurostat",
       "source_type": "oficial",
@@ -18920,6 +18939,36 @@
       "z": null
     },
     {
+      "id": "6fd48176adb83f96f31d82ca956bb2a50213b9b075e98f2ce8e3ac089ad72f7a",
+      "sha256": "6fd48176adb83f96f31d82ca956bb2a50213b9b075e98f2ce8e3ac089ad72f7a",
+      "title": "[spr_exp_pens] Expenditure on pensions by type of pension and means-testing - ec.europa.eu",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUHhHa0lKa21uSWFZU2U5N1E4MUhsUGUyb01MOVRHeGhET0w4UGRlcHp5VnBqel9VUXMzZG9UcXNfbkVsRlNwcE9tM2xYaW95UE1SVmhuSEZHb2hwREI1OUpDUkY3dXZQVTh6S1k3eWdYd1E5dzJEYWh0dW43R3ZZRUlHUF9pM05WakRZTFFmTU90eFByOWpjU3VBMUlZZnc?oc=5",
+      "source": "Eurostat",
+      "source_id": "eurostat",
+      "source_type": "oficial",
+      "published_at": "2026-12-15T08:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "979f6002ae357a2d6a8552eb8bfd7863f0937c0a9cb1440733238c6b0accb873",
       "sha256": "979f6002ae357a2d6a8552eb8bfd7863f0937c0a9cb1440733238c6b0accb873",
       "title": "[spr_exp_func] Expenditure on social benefits by function - ec.europa.eu",
@@ -19103,36 +19152,6 @@
       "ficha_v6": "A12 / B10 / C3",
       "mmt_lens": "FLUJO_FISCAL_NFA",
       "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "6fd48176adb83f96f31d82ca956bb2a50213b9b075e98f2ce8e3ac089ad72f7a",
-      "sha256": "6fd48176adb83f96f31d82ca956bb2a50213b9b075e98f2ce8e3ac089ad72f7a",
-      "title": "[spr_exp_pens] Expenditure on pensions by type of pension and means-testing - ec.europa.eu",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQUHhHa0lKa21uSWFZU2U5N1E4MUhsUGUyb01MOVRHeGhET0w4UGRlcHp5VnBqel9VUXMzZG9UcXNfbkVsRlNwcE9tM2xYaW95UE1SVmhuSEZHb2hwREI1OUpDUkY3dXZQVTh6S1k3eWdYd1E5dzJEYWh0dW43R3ZZRUlHUF9pM05WakRZTFFmTU90eFByOWpjU3VBMUlZZnc?oc=5",
-      "source": "Eurostat",
-      "source_id": "eurostat",
-      "source_type": "oficial",
-      "published_at": "2026-12-15T08:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "USUARIO_MONEDA",
       "impact": 2,
       "actual": null,
       "forecast": null,
