@@ -29,7 +29,7 @@ async function fetchCalendarRemote() {
       title: r.title,
       currency: currency || 'USD',
       event_at: eventAt,
-      impact: r.impact || 'Low',
+      impact: resolveCalendarImpact(r.title, currency || 'USD', r.impact || 'Low'),
       forecast: r.forecast || null,
       previous: r.previous || null,
       actual: r.actual || null,
@@ -70,7 +70,10 @@ const calState = { loaded: false, last: null, lastOk: 0, backoff: 0, nextTry: 0 
 function loadCalCache() {
   try {
     const j = JSON.parse(readFileSync(CAL_CACHE, 'utf8'));
-    if (j && Array.isArray(j.events) && j.week_start) return j;
+    if (j && Array.isArray(j.events) && j.week_start) {
+      applyCalendarImpactOverrides(j.events);
+      return j;
+    }
   } catch { /* sin copia */ }
   return null;
 }
@@ -92,11 +95,15 @@ export async function fetchCalendar() {
   }
   const cacheUsable = () => calState.last && calState.last.week_start === weekStart();
   if (now < calState.nextTry || (cacheUsable() && now - calState.lastOk < CAL_MIN_INTERVAL_MS)) {
-    if (cacheUsable()) return calState.last;
+    if (cacheUsable()) {
+      applyCalendarImpactOverrides(calState.last.events);
+      return calState.last;
+    }
     throw new Error(`ForexFactory en espera tras error (reintento ${new Date(calState.nextTry).toISOString()})`);
   }
   try {
     const r = await fetchCalendarRemote();
+    applyCalendarImpactOverrides(r.events);
     calState.last = r;
     calState.lastOk = now;
     calState.backoff = 0;
@@ -106,7 +113,10 @@ export async function fetchCalendar() {
   } catch (err) {
     calState.backoff = calState.backoff ? Math.min(calState.backoff * 2, CAL_BACKOFF_MAX_MS) : CAL_BACKOFF_START_MS;
     calState.nextTry = now + calState.backoff;
-    if (cacheUsable()) return calState.last;
+    if (cacheUsable()) {
+      applyCalendarImpactOverrides(calState.last.events);
+      return calState.last;
+    }
     throw err;
   }
 }
@@ -297,6 +307,44 @@ export function duePrealerts(events, now = Date.now()) {
 
 export function turboEvent(events, now = Date.now()) {
   return events.find((e) => e.impact === 'High' && Math.abs(Date.parse(e.event_at) - now) <= 5 * 60_000) || null;
+}
+
+const G8_CALENDAR = new Set(['USD', 'EUR', 'GBP', 'JPY', 'CHF', 'CAD', 'AUD', 'NZD']);
+
+/**
+ * ForexFactory marca en Medium/Low varios datos G8 de primer nivel
+ * (CB Consumer Confidence, ADP mensual, GDP Final UK, paro JPY, claims).
+ * El override solo sube esos prints; no toca series semanales ni secundarias.
+ */
+export function resolveCalendarImpact(title, currency, feedImpact) {
+  const impact = feedImpact || 'Low';
+  if (impact === 'Holiday') return 'Holiday';
+  if (!G8_CALENDAR.has(currency)) return impact;
+  const t = String(title || '').toLowerCase();
+
+  if (/\badp weekly\b/.test(t)) return impact;
+  if (/\bgdp price\b/.test(t)) return impact;
+  if (/\bcontinuing (?:jobless )?claims\b/.test(t)) return impact;
+
+  if (currency === 'USD' && /\bcb consumer confidence\b/.test(t)) return 'High';
+  if (/\b(?:michigan consumer sentiment|uom consumer sentiment|univ(?:ersity)? of michigan)\b/.test(t)) return 'High';
+  if (/\badp(?:\s+non[- ]?farm(?:\s+employment change)?|\s+employment change)?\b/.test(t) && !/\bweekly\b/.test(t)) return 'High';
+  if (/\b(?:non[- ]?farm(?:\s+employment change)?|nonfarm(?:\s+payrolls?)?|\bnfp\b|payrolls)\b/.test(t)) return 'High';
+  if (/\bemployment change\b/.test(t) && !/\bweekly\b/.test(t)) return 'High';
+  if (/\bunemployment rate\b/.test(t)) return 'High';
+  if (/\b(?:unemployment claims|initial jobless claims|jobless claims|initial claims)\b/.test(t)) return 'High';
+  if (/\bgdp\b/.test(t) && !/\bprice\b/.test(t)) return 'High';
+
+  return impact;
+}
+
+function applyCalendarImpactOverrides(events) {
+  if (!Array.isArray(events)) return events;
+  for (const event of events) {
+    if (!event) continue;
+    event.impact = resolveCalendarImpact(event.title, event.currency, event.impact);
+  }
+  return events;
 }
 
 export { parseNumber, weekStart };
