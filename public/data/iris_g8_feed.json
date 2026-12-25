@@ -3,72 +3,72 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-25T15:02:25.535Z",
+  "generated_at": "2026-12-25T15:07:35.228Z",
   "health": {
-    "sources_active": 34,
-    "sources_live": 34,
+    "sources_active": 33,
+    "sources_live": 33,
     "sources_cached": 0,
     "sources_total": 34,
-    "sources_empty": 0,
+    "sources_empty": 1,
     "sources_error": 0,
     "agenda_events_count": 47,
-    "status": "CLEAN"
+    "status": "DEGRADED"
   },
   "coverage": {
     "USD": {
       "count_72h": 115,
       "count_official_45d": 744,
       "last_item_at": "2026-12-25T14:00:08.000Z",
-      "hours_since_last": 1,
-      "hours_since_last_business": 1,
+      "hours_since_last": 1.1,
+      "hours_since_last_business": 1.1,
       "silence": false
     },
     "EUR": {
       "count_72h": 15,
       "count_official_45d": 348,
       "last_item_at": "2026-12-25T09:49:34.000Z",
-      "hours_since_last": 5.2,
-      "hours_since_last_business": 5.2,
+      "hours_since_last": 5.3,
+      "hours_since_last_business": 5.3,
       "silence": false
     },
     "GBP": {
       "count_72h": 10,
       "count_official_45d": 292,
       "last_item_at": "2026-12-24T05:00:27.000Z",
-      "hours_since_last": 34,
-      "hours_since_last_business": 34,
+      "hours_since_last": 34.1,
+      "hours_since_last_business": 34.1,
       "silence": true
     },
     "JPY": {
       "count_72h": 40,
       "count_official_45d": 215,
       "last_item_at": "2026-12-25T08:00:00.000Z",
-      "hours_since_last": 7,
-      "hours_since_last_business": 7,
+      "hours_since_last": 7.1,
+      "hours_since_last_business": 7.1,
       "silence": false
     },
     "CHF": {
       "count_72h": 38,
       "count_official_45d": 37,
       "last_item_at": "2026-12-25T05:00:18.000Z",
-      "hours_since_last": 10,
-      "hours_since_last_business": 10,
+      "hours_since_last": 10.1,
+      "hours_since_last_business": 10.1,
       "silence": false
     },
     "CAD": {
       "count_72h": 8,
       "count_official_45d": 9,
       "last_item_at": "2026-12-25T05:00:18.000Z",
-      "hours_since_last": 10,
-      "hours_since_last_business": 10,
+      "hours_since_last": 10.1,
+      "hours_since_last_business": 10.1,
       "silence": false
     },
     "AUD": {
-      "count_72h": 54,
+      "count_72h": 53,
       "count_official_45d": 179,
       "last_item_at": "2026-12-25T13:54:45.000Z",
-      "hours_since_last": 1.1,
-      "hours_since_last_business": 1.1,
+      "hours_since_last": 1.2,
+      "hours_since_last_business": 1.2,
       "silence": false
     },
     "NZD": {
@@ -83,8 +83,8 @@
       "count_72h": 9,
       "count_official_45d": 6,
       "last_item_at": "2026-12-25T14:00:08.000Z",
-      "hours_since_last": 1,
-      "hours_since_last_business": 1
+      "hours_since_last": 1.1,
+      "hours_since_last_business": 1.1
     }
   },
   "risk_map": [
@@ -109,7 +109,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Israel x Iran ceasefire continues through December 31?",
-          "d24h_pp": 0
+          "d24h_pp": -1
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -139,7 +139,7 @@
         {
           "theme": "WASHINGTON",
           "question": "Trump impeached and removed before 2028?",
-          "d24h_pp": -0.1
+          "d24h_pp": -0.3
         },
         {
           "theme": "CHINA_TAIWAN",
@@ -159,7 +159,7 @@
         {
           "theme": "CHINA_TAIWAN",
           "question": "China x Taiwan military clash before 2027?",
-          "d24h_pp": 0.05
+          "d24h_pp": 0.1
         },
         {
           "theme": "CHINA_TAIWAN",
@@ -191,7 +191,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Israel x Iran ceasefire continues through December 31?",
-          "d24h_pp": 0
+          "d24h_pp": -1
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -211,7 +211,7 @@
         {
           "theme": "RUSIA_UCRANIA",
           "question": "NATO x Russia military clash by December 31, 2026?",
-          "d24h_pp": 2.6
+          "d24h_pp": 1.75
         },
         {
           "theme": "RUSIA_UCRANIA",
@@ -248,7 +248,7 @@
         {
           "theme": "RUSIA_UCRANIA",
           "question": "NATO x Russia military clash by December 31, 2026?",
-          "d24h_pp": 2.6
+          "d24h_pp": 1.75
         },
         {
           "theme": "RUSIA_UCRANIA",
@@ -290,7 +290,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Israel x Iran ceasefire continues through December 31?",
-          "d24h_pp": 0
+          "d24h_pp": -1
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -320,7 +320,7 @@
         {
           "theme": "CHINA_TAIWAN",
           "question": "China x Taiwan military clash before 2027?",
-          "d24h_pp": 0.05
+          "d24h_pp": 0.1
         },
         {
           "theme": "CHINA_TAIWAN",
@@ -352,7 +352,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Israel x Iran ceasefire continues through December 31?",
-          "d24h_pp": 0
+          "d24h_pp": -1
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -372,7 +372,7 @@
         {
           "theme": "RUSIA_UCRANIA",
           "question": "NATO x Russia military clash by December 31, 2026?",
-          "d24h_pp": 2.6
+          "d24h_pp": 1.75
         },
         {
           "theme": "RUSIA_UCRANIA",
@@ -414,7 +414,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Israel x Iran ceasefire continues through December 31?",
-          "d24h_pp": 0
+          "d24h_pp": -1
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -456,7 +456,7 @@
         {
           "theme": "CHINA_TAIWAN",
           "question": "China x Taiwan military clash before 2027?",
-          "d24h_pp": 0.05
+          "d24h_pp": 0.1
         },
         {
           "theme": "CHINA_TAIWAN",
@@ -493,7 +493,7 @@
         {
           "theme": "CHINA_TAIWAN",
           "question": "China x Taiwan military clash before 2027?",
-          "d24h_pp": 0.05
+          "d24h_pp": 0.1
         },
         {
           "theme": "CHINA_TAIWAN",
@@ -524,7 +524,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Israel x Iran ceasefire continues through December 31?",
-          "d24h_pp": 0
+          "d24h_pp": -1
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -544,7 +544,7 @@
         {
           "theme": "RUSIA_UCRANIA",
           "question": "NATO x Russia military clash by December 31, 2026?",
-          "d24h_pp": 2.6
+          "d24h_pp": 1.75
         },
         {
           "theme": "RUSIA_UCRANIA",
@@ -579,7 +579,7 @@
         {
           "theme": "WASHINGTON",
           "question": "Trump impeached and removed before 2028?",
-          "d24h_pp": -0.1
+          "d24h_pp": -0.3
         }
       ],
       "ea4_24h": false,
@@ -888,7 +888,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -19,
+      "hours_from_now": -19.1,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -903,7 +903,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -18,
+      "hours_from_now": -18.1,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -918,7 +918,7 @@
       "actual": null,
       "forecast": "3.2%",
       "previous": "2.9%",
-      "hours_from_now": -15.5,
+      "hours_from_now": -15.6,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -933,7 +933,7 @@
       "actual": null,
       "forecast": "2.4%",
       "previous": "2.4%",
-      "hours_from_now": -15.5,
+      "hours_from_now": -15.6,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -948,7 +948,7 @@
       "actual": null,
       "forecast": "0.5%",
       "previous": "-10.0%",
-      "hours_from_now": -10,
+      "hours_from_now": -10.1,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -963,7 +963,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -8,
+      "hours_from_now": -8.1,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -978,7 +978,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -8,
+      "hours_from_now": -8.1,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -993,7 +993,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -8,
+      "hours_from_now": -8.1,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1008,7 +1008,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -8,
+      "hours_from_now": -8.1,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1023,7 +1023,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -7,
+      "hours_from_now": -7.1,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1038,7 +1038,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -2,
+      "hours_from_now": -2.1,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1053,7 +1053,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -2,
+      "hours_from_now": -2.1,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1062,7 +1062,7 @@
   ],
   "polymarket_geo": {
     "status": "OK",
-    "updated_at": "2026-12-25T14:35:53.761Z",
+    "updated_at": "2026-12-25T15:07:28.382Z",
     "markets": [
       {
         "theme": "IRAN_ORIENTE_MEDIO",
@@ -1070,8 +1070,8 @@
         "question": "Will the U.S. invade Iran before 2027?",
         "prob": 0.5,
         "d24h_pp": -0.05,
-        "volume": 85265517.68,
-        "liquidity": 493095.01,
+        "volume": 85266602.09,
+        "liquidity": 594514.09,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/will-the-us-invade-iran-before-2027",
         "currencies": [
@@ -1090,7 +1090,7 @@
         "prob": 0.3,
         "d24h_pp": 0,
         "volume": 78189967.91,
-        "liquidity": 224672.25,
+        "liquidity": 224675.26,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/kharg-island-no-longer-under-iranian-control-by-march-31",
         "currencies": [
@@ -1106,10 +1106,10 @@
         "theme": "IRAN_ORIENTE_MEDIO",
         "event_title": "Israel x Iran ceasefire continues through...?",
         "question": "Israel x Iran ceasefire continues through December 31?",
-        "prob": 95.5,
-        "d24h_pp": 0,
-        "volume": 70829959.83,
-        "liquidity": 149228.49,
+        "prob": 94.5,
+        "d24h_pp": -1,
+        "volume": 70833065.96,
+        "liquidity": 156474.21,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/israel-x-iran-ceasefire-continues-throughptptpt-20260716224448963",
         "currencies": [
@@ -1127,8 +1127,8 @@
         "question": "US announces end of Iranian blockade by December 31, 2026?",
         "prob": 0.8,
         "d24h_pp": -0.8,
-        "volume": 58784862.78,
-        "liquidity": 654551,
+        "volume": 58785209.78,
+        "liquidity": 646664.76,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/us-announces-end-of-iranian-blockade-byptptpt-20260713152715080",
         "currencies": [
@@ -1147,7 +1147,7 @@
         "prob": 99.05,
         "d24h_pp": 0.2,
         "volume": 42234499.76,
-        "liquidity": 1985334.96,
+        "liquidity": 1985687.17,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/iran-leader-end-of-2026",
         "currencies": [
@@ -1166,7 +1166,7 @@
         "prob": 0.35,
         "d24h_pp": 0,
         "volume": 35430589.3,
-        "liquidity": 738452.87,
+        "liquidity": 716181.13,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/putin-out-before-2027",
         "currencies": [
@@ -1180,10 +1180,10 @@
         "theme": "RUSIA_UCRANIA",
         "event_title": "NATO x Russia military clash by...?",
         "question": "NATO x Russia military clash by December 31, 2026?",
-        "prob": 5.15,
-        "d24h_pp": 2.6,
-        "volume": 14450475.9,
-        "liquidity": 81057.59,
+        "prob": 4.3,
+        "d24h_pp": 1.75,
+        "volume": 14451525.79,
+        "liquidity": 82746.3,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/nato-x-russia-military-clash-in-2025",
         "currencies": [
@@ -1199,8 +1199,8 @@
         "question": "Will US withdraw from NATO before 2027?",
         "prob": 0.25,
         "d24h_pp": 0,
-        "volume": 6418090.28,
-        "liquidity": 83294.75,
+        "volume": 6419089.28,
+        "liquidity": 84255,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/will-us-withdraw-from-nato-before-2027",
         "currencies": [
@@ -1216,8 +1216,8 @@
         "question": "Russia x Ukraine ceasefire by December 31, 2026?",
         "prob": 2.95,
         "d24h_pp": 0,
-        "volume": 6302297.62,
-        "liquidity": 434981.91,
+        "volume": 6302537.88,
+        "liquidity": 448078.23,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/russia-x-ukraine-ceasefire-by",
         "currencies": [
@@ -1234,7 +1234,7 @@
         "prob": 0.5,
         "d24h_pp": 0.15,
         "volume": 6277320.08,
-        "liquidity": 54686.01,
+        "liquidity": 53286.23,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/russia-nuclear-test-by",
         "currencies": [
@@ -1251,7 +1251,7 @@
         "prob": 0.15,
         "d24h_pp": -0.1,
         "volume": 1744270.12,
-        "liquidity": 459959.48,
+        "liquidity": 475735.04,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/will-trump-be-impeached-by-december-31-2026",
         "currencies": [
@@ -1265,8 +1265,8 @@
         "question": "Government shutdown by December 31?",
         "prob": 0.15,
         "d24h_pp": 0,
-        "volume": 1602213.07,
-        "liquidity": 205501.76,
+        "volume": 1602217.35,
+        "liquidity": 204523.83,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/government-shutdown-by",
         "currencies": [
@@ -1281,7 +1281,7 @@
         "prob": 0.25,
         "d24h_pp": 0,
         "volume": 1052233.24,
-        "liquidity": 180136.6,
+        "liquidity": 177693.75,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/pete-hegseth-impeached-by-june-30",
         "currencies": [
@@ -1293,10 +1293,10 @@
         "theme": "WASHINGTON",
         "event_title": "Trump impeached and removed by...?",
         "question": "Trump impeached and removed before 2028?",
-        "prob": 20.65,
-        "d24h_pp": -0.1,
-        "volume": 321152.82,
-        "liquidity": 422607.73,
+        "prob": 20.45,
+        "d24h_pp": -0.3,
+        "volume": 321578.95,
+        "liquidity": 415464.21,
         "end_date": "2028-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/trump-impeached-and-removed-before-2028",
         "currencies": [
@@ -1311,7 +1311,7 @@
         "prob": 0.25,
         "d24h_pp": 0,
         "volume": 49865279.92,
-        "liquidity": 358914.15,
+        "liquidity": 358440.68,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/will-china-invade-taiwan-before-2027",
         "currencies": [
@@ -1327,8 +1327,8 @@
         "question": "Xi Jinping out before 2027?",
         "prob": 0.15,
         "d24h_pp": -0.1,
-        "volume": 19427219.44,
-        "liquidity": 508760.24,
+        "volume": 19427240.35,
+        "liquidity": 508735.56,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/xi-jinping-out-before-2027",
         "currencies": [
@@ -1345,7 +1345,7 @@
         "prob": 6.5,
         "d24h_pp": 0,
         "volume": 4485669.63,
-        "liquidity": 388053.54,
+        "liquidity": 389376.95,
         "end_date": "2028-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/will-china-invade-taiwan-by-december-31-2027",
         "currencies": [
@@ -1359,10 +1359,10 @@
         "theme": "CHINA_TAIWAN",
         "event_title": "China x Taiwan military clash before 2027?",
         "question": "China x Taiwan military clash before 2027?",
-        "prob": 0.6,
-        "d24h_pp": 0.05,
+        "prob": 0.65,
+        "d24h_pp": 0.1,
         "volume": 3635095.18,
-        "liquidity": 74019.75,
+        "liquidity": 74029.69,
         "end_date": "2027-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/china-x-taiwan-military-clash-before-2027",
         "currencies": [
@@ -1379,7 +1379,7 @@
         "prob": 87.45,
         "d24h_pp": 0.8,
         "volume": 3043989.18,
-        "liquidity": 1533115.73,
+        "liquidity": 1523080.05,
         "end_date": "2028-01-01T04:59:00Z",
         "url": "https://polymarket.com/event/next-general-secretary-of-the-chinese-communist-party",
         "currencies": [
@@ -1810,6 +1810,36 @@
       "z": null
     },
     {
+      "id": "7be659bd343c528ecbaf087b7bae8156b26b537101f083e5694f76962fbb3d78",
+      "sha256": "7be659bd343c528ecbaf087b7bae8156b26b537101f083e5694f76962fbb3d78",
+      "title": "Tax Reform",
+      "url": "https://www.mof.go.jp/english/policy/tax_policy/tax_reform/index.html",
+      "source": "Japan MoF",
+      "source_id": "jp-mof",
+      "source_type": "oficial",
+      "published_at": "2026-12-25T07:00:00.000Z",
+      "currencies": [
+        "JPY"
+      ],
+      "divisas": [
+        "JPY"
+      ],
+      "category": "Fiscal",
+      "categories": [
+        "Fiscal"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "382b60ef65884cb8d0b6290d2fca5958bf728dd085d29744cba99dd6290a5c2f",
       "sha256": "382b60ef65884cb8d0b6290d2fca5958bf728dd085d29744cba99dd6290a5c2f",
       "title": "Liquidity Indicators in the JGB Markets (November)",
@@ -1829,36 +1859,6 @@
         "BC",
         "Fiscal",
         "Riesgo_Sistemico"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "7be659bd343c528ecbaf087b7bae8156b26b537101f083e5694f76962fbb3d78",
-      "sha256": "7be659bd343c528ecbaf087b7bae8156b26b537101f083e5694f76962fbb3d78",
-      "title": "Tax Reform",
-      "url": "https://www.mof.go.jp/english/policy/tax_policy/tax_reform/index.html",
-      "source": "Japan MoF",
-      "source_id": "jp-mof",
-      "source_type": "oficial",
-      "published_at": "2026-12-25T07:00:00.000Z",
-      "currencies": [
-        "JPY"
-      ],
-      "divisas": [
-        "JPY"
-      ],
-      "category": "Fiscal",
-      "categories": [
-        "Fiscal"
       ],
       "legacy_category": "otro",
       "ficha_v6": null,
@@ -5211,12 +5211,12 @@
       "z": null
     },
     {
-      "id": "fd7ce069c899ea74d485f9a71fc3003337a3e0b68b8f00045ff012c84835d543",
-      "sha256": "fd7ce069c899ea74d485f9a71fc3003337a3e0b68b8f00045ff012c84835d543",
-      "title": "Services Producer Price Index (Nov.)",
-      "url": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
-      "source": "BoJ",
-      "source_id": "boj",
+      "id": "03abe55920a98781055a855ff64243a6e913f32d4586a7dff9e439b8894766f3",
+      "sha256": "03abe55920a98781055a855ff64243a6e913f32d4586a7dff9e439b8894766f3",
+      "title": "International Transactions in Securities (Weekly; based on reports from designated major investors)",
+      "url": "https://www.mof.go.jp/english/policy/international_policy/reference/itn_transactions_in_securities/week.pdf",
+      "source": "Japan MoF",
+      "source_id": "jp-mof",
       "source_type": "oficial",
       "published_at": "2026-12-23T23:50:00.000Z",
       "currencies": [
@@ -5241,12 +5241,12 @@
       "z": null
     },
     {
-      "id": "03abe55920a98781055a855ff64243a6e913f32d4586a7dff9e439b8894766f3",
-      "sha256": "03abe55920a98781055a855ff64243a6e913f32d4586a7dff9e439b8894766f3",
-      "title": "International Transactions in Securities (Weekly; based on reports from designated major investors)",
-      "url": "https://www.mof.go.jp/english/policy/international_policy/reference/itn_transactions_in_securities/week.pdf",
-      "source": "Japan MoF",
-      "source_id": "jp-mof",
+      "id": "fd7ce069c899ea74d485f9a71fc3003337a3e0b68b8f00045ff012c84835d543",
+      "sha256": "fd7ce069c899ea74d485f9a71fc3003337a3e0b68b8f00045ff012c84835d543",
+      "title": "Services Producer Price Index (Nov.)",
+      "url": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
+      "source": "BoJ",
+      "source_id": "boj",
       "source_type": "oficial",
       "published_at": "2026-12-23T23:50:00.000Z",
       "currencies": [
@@ -10893,36 +10893,6 @@
       "z": null
     },
     {
-      "id": "913869630ead6fe1f7b5eafcd623766623ffbe0c29204fed05a3dce9796e018f",
-      "sha256": "913869630ead6fe1f7b5eafcd623766623ffbe0c29204fed05a3dce9796e018f",
-      "title": "ASX 200 Extends Winning Streak as RBA Keeps Rate Options Open for 2027 - Kalkine",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOODI5R1ZCX2dRODJoS0tYXzM4bGJtbTBlN293SE5HSmRZUUhHcHpOSDZSeHlBNXJzeGx1NloweW00VXJRQmRpMHQ2T3lqMGZfdG1PWTdmY01sMHN2d1BHeS1weWM4NlVZTVZrRnpYTFpTYWMyZHJqMHRYUkpWTEhDWHN2VHRGWG4yVWNpcGxHeGRzMkxTMUh3LW91Y3JGWHlTbGpVcEpMb1RPTF9xLWc?oc=5",
-      "source": "Prensa AU",
-      "source_id": "au-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-22T15:03:46.000Z",
-      "currencies": [
-        "AUD"
-      ],
-      "divisas": [
-        "AUD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "6768f79580f7807b5d6b958d26e197e4345f05cbfca734055f35344884b9d61a",
       "sha256": "6768f79580f7807b5d6b958d26e197e4345f05cbfca734055f35344884b9d61a",
       "title": "Denmark - European Research Area Platform",
@@ -11503,36 +11473,6 @@
       "z": null
     },
     {
-      "id": "072d30c43ef761e42736cc561bd8fa5e87df8461da84cc352596eebb8a2a7c8f",
-      "sha256": "072d30c43ef761e42736cc561bd8fa5e87df8461da84cc352596eebb8a2a7c8f",
-      "title": "Japanese Government Bonds Held by the Bank of Japan",
-      "url": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
-      "source": "BoJ",
-      "source_id": "boj",
-      "source_type": "oficial",
-      "published_at": "2026-12-22T08:00:00.000Z",
-      "currencies": [
-        "JPY"
-      ],
-      "divisas": [
-        "JPY"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "9eac102ec2c9888014226990a70c68b07729fb4279404e938d2914cf8d95ad83",
       "sha256": "9eac102ec2c9888014226990a70c68b07729fb4279404e938d2914cf8d95ad83",
       "title": "2026-12-22 - Swiss balance of payments and international investment position",
@@ -11710,6 +11650,36 @@
       "legacy_category": "mercado",
       "ficha_v6": "A12 / B10 / C3",
       "mmt_lens": "FLUJO_FISCAL_NFA",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "072d30c43ef761e42736cc561bd8fa5e87df8461da84cc352596eebb8a2a7c8f",
+      "sha256": "072d30c43ef761e42736cc561bd8fa5e87df8461da84cc352596eebb8a2a7c8f",
+      "title": "Japanese Government Bonds Held by the Bank of Japan",
+      "url": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+      "source": "BoJ",
+      "source_id": "boj",
+      "source_type": "oficial",
+      "published_at": "2026-12-22T08:00:00.000Z",
+      "currencies": [
+        "JPY"
+      ],
+      "divisas": [
+        "JPY"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 2,
       "actual": null,
@@ -12634,38 +12604,6 @@
       "z": null
     },
     {
-      "id": "3db227f44b03b1af9afd9e9c18429c26a0dcd9e596511fdf8238d8fff4363628",
-      "sha256": "3db227f44b03b1af9afd9e9c18429c26a0dcd9e596511fdf8238d8fff4363628",
-      "title": "Monthly calendar - Australian Bureau of Statistics",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNTlBJZU1pdGZySFZZMTA4ZXU1SVFPdVpiSGFVQzRzdk8ya3pTZ0xCZVRScWVJZFE0ZFNaTWNua2RKdmpPbmg4Zk1CYVFVd1oySFk4eWctN2VtWDdFRlBuQXBmUzBBUXU2cWtqWTJVVGdLT203Z2lEZXprZjJQcFJzQg?oc=5",
-      "source": "ABS / Australian Treasury",
-      "source_id": "au-abs-treasury",
-      "source_type": "oficial",
-      "published_at": "2026-12-20T14:44:35.000Z",
-      "currencies": [
-        "AUD",
-        "USD"
-      ],
-      "divisas": [
-        "AUD",
-        "USD"
-      ],
-      "category": "Fiscal",
-      "categories": [
-        "Fiscal"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "22f5adfec2d88dac046e2bcc44f2fb90cde06008136143b8b8197fb1c6760b9d",
       "sha256": "22f5adfec2d88dac046e2bcc44f2fb90cde06008136143b8b8197fb1c6760b9d",
       "title": "Schedule of Selected Releases for July 2027 - Bureau of Labor Statistics (.gov)",
@@ -12764,6 +12702,38 @@
       "source_id": "au-abs-treasury",
       "source_type": "oficial",
       "published_at": "2026-12-19T14:02:27.000Z",
+      "currencies": [
+        "AUD",
+        "USD"
+      ],
+      "divisas": [
+        "AUD",
+        "USD"
+      ],
+      "category": "Fiscal",
+      "categories": [
+        "Fiscal"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "7715e57dbe1312c6533fb95f530b8ae7d119066ed53507897f938789da92c5b5",
+      "sha256": "7715e57dbe1312c6533fb95f530b8ae7d119066ed53507897f938789da92c5b5",
+      "title": "Monthly calendar - Australian Bureau of Statistics",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNZ1BvUWVKUFhXLVJHRVJxc3RicVVkMWhuVkQ2MkVjYkdvajVJQlhNc0poMkNxOU5KOUNyT09YUmdYaEFWb3RtNXRLZ3p2WlV4N2FBOEZ4UGVra2lOZWwwSEFDT2RlbFJoc3VkdXJLcEI0WWxWLXV0WTFaWGZzQncwcGV1ZXh0RkZqZ29R?oc=5",
+      "source": "ABS / Australian Treasury",
+      "source_id": "au-abs-treasury",
+      "source_type": "oficial",
+      "published_at": "2026-12-19T13:23:16.000Z",
       "currencies": [
         "AUD",
         "USD"
@@ -16677,12 +16647,12 @@
       "z": null
     },
     {
-      "id": "8d8eb655cd07df504cff42bb02bc75e1cefafe03823cb768cf42ffc6d153217b",
-      "sha256": "8d8eb655cd07df504cff42bb02bc75e1cefafe03823cb768cf42ffc6d153217b",
-      "title": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
-      "url": "http://www.boj.or.jp/en/statistics/sj/sj.htm",
-      "source": "BoJ",
-      "source_id": "boj",
+      "id": "d5e77c128f625f64e97f15029119e5398d32d6ece29850c98add90bd1d8d6ce0",
+      "sha256": "d5e77c128f625f64e97f15029119e5398d32d6ece29850c98add90bd1d8d6ce0",
+      "title": "Balance of Offshore Accounts",
+      "url": "https://www.mof.go.jp/english/policy/international_policy/reference/offshore/offshore.pdf",
+      "source": "Japan MoF",
+      "source_id": "jp-mof",
       "source_type": "oficial",
       "published_at": "2026-12-16T23:50:00.000Z",
       "currencies": [
@@ -16707,12 +16677,12 @@
       "z": null
     },
     {
-      "id": "d5e77c128f625f64e97f15029119e5398d32d6ece29850c98add90bd1d8d6ce0",
-      "sha256": "d5e77c128f625f64e97f15029119e5398d32d6ece29850c98add90bd1d8d6ce0",
-      "title": "Balance of Offshore Accounts",
-      "url": "https://www.mof.go.jp/english/policy/international_policy/reference/offshore/offshore.pdf",
-      "source": "Japan MoF",
-      "source_id": "jp-mof",
+      "id": "8d8eb655cd07df504cff42bb02bc75e1cefafe03823cb768cf42ffc6d153217b",
+      "sha256": "8d8eb655cd07df504cff42bb02bc75e1cefafe03823cb768cf42ffc6d153217b",
+      "title": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
+      "url": "http://www.boj.or.jp/en/statistics/sj/sj.htm",
+      "source": "BoJ",
+      "source_id": "boj",
       "source_type": "oficial",
       "published_at": "2026-12-16T23:50:00.000Z",
       "currencies": [
@@ -17758,36 +17728,6 @@
       "z": null
     },
     {
-      "id": "6a1547bb9e1dd06e380e96142ad4b5256a2b0c5c775e97a360d1403855c95386",
-      "sha256": "6a1547bb9e1dd06e380e96142ad4b5256a2b0c5c775e97a360d1403855c95386",
-      "title": "BOJ Current Account Balances by Sector (Nov.)",
-      "url": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
-      "source": "BoJ",
-      "source_id": "boj",
-      "source_type": "oficial",
-      "published_at": "2026-12-16T08:00:00.000Z",
-      "currencies": [
-        "JPY"
-      ],
-      "divisas": [
-        "JPY"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "EA-1",
-      "mmt_lens": "TOT_COMMODITIES_EA1",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "ce6c6f2ec3f0f8d40a245ca47eef10b54668503c16125b47c8401cef13fce074",
       "sha256": "ce6c6f2ec3f0f8d40a245ca47eef10b54668503c16125b47c8401cef13fce074",
       "title": "Employer Costs for Employee Compensation Summary - 2026 Q03 Results - Bureau of Labor Statistics (.gov)",
@@ -17912,36 +17852,6 @@
       "sha256": "63092929a3ac3eded72d5d75914658535f2eadcee0c464e0c76a66209fa27d2e",
       "title": "Information on data - ec.europa.eu",
       "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE00SWxmYTdLRVBrOGc3R0c2ZWhmc1FoMFhWTElaVHdBMEdlQXBSWnM3UjZiRW5Hckl5WGdIVTBRUG94YzFMMjk3UzVNenRkNFpDbTBiUDlRRlcxMzBXMXp6LWo2aXFrWUE5eTlteGJlOUg4MXJaN0c4?oc=5",
-      "source": "Eurostat",
-      "source_id": "eurostat",
-      "source_type": "oficial",
-      "published_at": "2026-12-16T08:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "b8391f5aeab7bb338ee9136789b63a96800f4064a76d8675d95f81eb4e717165",
-      "sha256": "b8391f5aeab7bb338ee9136789b63a96800f4064a76d8675d95f81eb4e717165",
-      "title": "Information on data - Quality of life - ec.europa.eu",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5EMFRkYWNhN01CVmNWQVlTUmQ3MDVXRGRvWkI4dHhBTXFZRENVRTNZWlBDZW11T0NWTk4zejVRd2I1V2ZtUUY2OG1tbG5DMkZxdmFFVkFrSl96UGNydFVQYVhLQ1VhZFZDOTdJMTNpSDRlbVJw?oc=5",
       "source": "Eurostat",
       "source_id": "eurostat",
       "source_type": "oficial",
@@ -18406,6 +18316,66 @@
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "6a1547bb9e1dd06e380e96142ad4b5256a2b0c5c775e97a360d1403855c95386",
+      "sha256": "6a1547bb9e1dd06e380e96142ad4b5256a2b0c5c775e97a360d1403855c95386",
+      "title": "BOJ Current Account Balances by Sector (Nov.)",
+      "url": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+      "source": "BoJ",
+      "source_id": "boj",
+      "source_type": "oficial",
+      "published_at": "2026-12-16T08:00:00.000Z",
+      "currencies": [
+        "JPY"
+      ],
+      "divisas": [
+        "JPY"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "EA-1",
+      "mmt_lens": "TOT_COMMODITIES_EA1",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "b8391f5aeab7bb338ee9136789b63a96800f4064a76d8675d95f81eb4e717165",
+      "sha256": "b8391f5aeab7bb338ee9136789b63a96800f4064a76d8675d95f81eb4e717165",
+      "title": "Information on data - Quality of life - ec.europa.eu",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5EMFRkYWNhN01CVmNWQVlTUmQ3MDVXRGRvWkI4dHhBTXFZRENVRTNZWlBDZW11T0NWTk4zejVRd2I1V2ZtUUY2OG1tbG5DMkZxdmFFVkFrSl96UGNydFVQYVhLQ1VhZFZDOTdJMTNpSDRlbVJw?oc=5",
+      "source": "Eurostat",
+      "source_id": "eurostat",
+      "source_type": "oficial",
+      "published_at": "2026-12-16T08:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "USUARIO_MONEDA",
       "impact": 2,
       "actual": null,
       "forecast": null,
@@ -25763,36 +25733,6 @@
       "z": null
     },
     {
-      "id": "8d381a2563fe67f628cadbc557a802b8e1e8abe9558a3d0b6b930c8f8df51132",
-      "sha256": "8d381a2563fe67f628cadbc557a802b8e1e8abe9558a3d0b6b930c8f8df51132",
-      "title": "Corporate Goods Price Index (Nov.)",
-      "url": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
-      "source": "BoJ",
-      "source_id": "boj",
-      "source_type": "oficial",
-      "published_at": "2026-12-09T23:50:00.000Z",
-      "currencies": [
-        "JPY"
-      ],
-      "divisas": [
-        "JPY"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "3ae964a60dc448d9652d7bf97e87b89be463a2cc3675617c7f46869c4ddb11a3",
       "sha256": "3ae964a60dc448d9652d7bf97e87b89be463a2cc3675617c7f46869c4ddb11a3",
       "title": "Business Outlook Survey(October-December 2026)",
@@ -25812,6 +25752,36 @@
         "BC"
       ],
       "legacy_category": "analisis",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "8d381a2563fe67f628cadbc557a802b8e1e8abe9558a3d0b6b930c8f8df51132",
+      "sha256": "8d381a2563fe67f628cadbc557a802b8e1e8abe9558a3d0b6b930c8f8df51132",
+      "title": "Corporate Goods Price Index (Nov.)",
+      "url": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
+      "source": "BoJ",
+      "source_id": "boj",
+      "source_type": "oficial",
+      "published_at": "2026-12-09T23:50:00.000Z",
+      "currencies": [
+        "JPY"
+      ],
+      "divisas": [
+        "JPY"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
@@ -28560,36 +28530,6 @@
       "z": null
     },
     {
-      "id": "245f4ea13f02be00c79e3ab5976c8f87e9d74c12ecb3fba3c0e836f8fe024624",
-      "sha256": "245f4ea13f02be00c79e3ab5976c8f87e9d74c12ecb3fba3c0e836f8fe024624",
-      "title": "Principal Figures of Financial Institutions (Nov.)",
-      "url": "http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
-      "source": "BoJ",
-      "source_id": "boj",
-      "source_type": "oficial",
-      "published_at": "2026-12-07T23:50:00.000Z",
-      "currencies": [
-        "JPY"
-      ],
-      "divisas": [
-        "JPY"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "c2b133f1d11d53c01a963b33a9b339cc41bf728a61a49fce7fec6ab9a3cc8a58",
       "sha256": "c2b133f1d11d53c01a963b33a9b339cc41bf728a61a49fce7fec6ab9a3cc8a58",
       "title": "Trade Statistics (First 20 Days of November 2026 [Provisional])",
@@ -28656,6 +28596,36 @@
       "url": "https://www.mof.go.jp/english/policy/international_policy/reference/itn_transactions_in_securities/monthEng.pdf",
       "source": "Japan MoF",
       "source_id": "jp-mof",
+      "source_type": "oficial",
+      "published_at": "2026-12-07T23:50:00.000Z",
+      "currencies": [
+        "JPY"
+      ],
+      "divisas": [
+        "JPY"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "245f4ea13f02be00c79e3ab5976c8f87e9d74c12ecb3fba3c0e836f8fe024624",
+      "sha256": "245f4ea13f02be00c79e3ab5976c8f87e9d74c12ecb3fba3c0e836f8fe024624",
+      "title": "Principal Figures of Financial Institutions (Nov.)",
+      "url": "http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
+      "source": "BoJ",
+      "source_id": "boj",
       "source_type": "oficial",
       "published_at": "2026-12-07T23:50:00.000Z",
       "currencies": [
@@ -29353,6 +29323,36 @@
       "z": null
     },
     {
+      "id": "3479b08fd9baabb3d5601e154a02a34d20b59c218b74aa983fcb0619d4814be5",
+      "sha256": "3479b08fd9baabb3d5601e154a02a34d20b59c218b74aa983fcb0619d4814be5",
+      "title": "International Reserves/Foreign Currency Liquidity (as of the end of November 2026)",
+      "url": "https://www.mof.go.jp/english/policy/international_policy/reference/official_reserve_assets/e0811.html",
+      "source": "Japan MoF",
+      "source_id": "jp-mof",
+      "source_type": "oficial",
+      "published_at": "2026-12-06T23:50:00.000Z",
+      "currencies": [
+        "JPY"
+      ],
+      "divisas": [
+        "JPY"
+      ],
+      "category": "Riesgo_Sistemico",
+      "categories": [
+        "Riesgo_Sistemico"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "7be648170d2fcdc38b21c91c6f5f77cd5231115791c5930f3a71cba8ee7d71b5",
       "sha256": "7be648170d2fcdc38b21c91c6f5f77cd5231115791c5930f3a71cba8ee7d71b5",
       "title": "Monetary Base and the Bank of Japan's Transactions (Nov.)",
@@ -29430,36 +29430,6 @@
       "category": "BC",
       "categories": [
         "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "3479b08fd9baabb3d5601e154a02a34d20b59c218b74aa983fcb0619d4814be5",
-      "sha256": "3479b08fd9baabb3d5601e154a02a34d20b59c218b74aa983fcb0619d4814be5",
-      "title": "International Reserves/Foreign Currency Liquidity (as of the end of November 2026)",
-      "url": "https://www.mof.go.jp/english/policy/international_policy/reference/official_reserve_assets/e0811.html",
-      "source": "Japan MoF",
-      "source_id": "jp-mof",
-      "source_type": "oficial",
-      "published_at": "2026-12-06T23:50:00.000Z",
-      "currencies": [
-        "JPY"
-      ],
-      "divisas": [
-        "JPY"
-      ],
-      "category": "Riesgo_Sistemico",
-      "categories": [
-        "Riesgo_Sistemico"
       ],
       "legacy_category": "otro",
       "ficha_v6": null,
@@ -33150,36 +33120,6 @@
       "z": null
     },
     {
-      "id": "f3395f201193386be686f048317b60918b6085b16ad1b42ba1926d3c3ea45688",
-      "sha256": "f3395f201193386be686f048317b60918b6085b16ad1b42ba1926d3c3ea45688",
-      "title": "Collateral Accepted by the Bank of Japan (End of Nov.)",
-      "url": "http://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx",
-      "source": "BoJ",
-      "source_id": "boj",
-      "source_type": "oficial",
-      "published_at": "2026-12-02T08:00:00.000Z",
-      "currencies": [
-        "JPY"
-      ],
-      "divisas": [
-        "JPY"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "a3fa647b49eae051058d32fdaee6a0aff082519f760144ac5b19673868670017",
       "sha256": "a3fa647b49eae051058d32fdaee6a0aff082519f760144ac5b19673868670017",
       "title": "Key Points of the 101st Meeting of JGB Investors",
@@ -33197,6 +33137,36 @@
       "category": "Fiscal",
       "categories": [
         "Fiscal"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "f3395f201193386be686f048317b60918b6085b16ad1b42ba1926d3c3ea45688",
+      "sha256": "f3395f201193386be686f048317b60918b6085b16ad1b42ba1926d3c3ea45688",
+      "title": "Collateral Accepted by the Bank of Japan (End of Nov.)",
+      "url": "http://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx",
+      "source": "BoJ",
+      "source_id": "boj",
+      "source_type": "oficial",
+      "published_at": "2026-12-02T08:00:00.000Z",
+      "currencies": [
+        "JPY"
+      ],
+      "divisas": [
+        "JPY"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
       ],
       "legacy_category": "otro",
       "ficha_v6": null,
@@ -35127,36 +35097,6 @@
       "z": null
     },
     {
-      "id": "40ce3de78f22ad1c5edf5b3ca7f3bb5e8d2cbd8bf5576d328d7f9cd5ab499cd8",
-      "sha256": "40ce3de78f22ad1c5edf5b3ca7f3bb5e8d2cbd8bf5576d328d7f9cd5ab499cd8",
-      "title": "Renewal of Bilateral Swap Arrangement between Japan and Korea",
-      "url": "http://www.boj.or.jp/en/intl_finance/cooperate/coop261201a.pdf",
-      "source": "BoJ",
-      "source_id": "boj",
-      "source_type": "oficial",
-      "published_at": "2026-12-01T05:00:00.000Z",
-      "currencies": [
-        "JPY"
-      ],
-      "divisas": [
-        "JPY"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "c11f525015fa9a229c04b4b320163e81062fc2152f0870795c303179c34acf26",
       "sha256": "c11f525015fa9a229c04b4b320163e81062fc2152f0870795c303179c34acf26",
       "title": "Sources of Changes in Current Account Balances and Market Operations (Nov.)",
@@ -36515,6 +36455,36 @@
       "category": "Fiscal",
       "categories": [
         "Fiscal"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "e2bd34ca1e40136ed245559af53d1dc40815b25a906d828032721231bdce8a56",
+      "sha256": "e2bd34ca1e40136ed245559af53d1dc40815b25a906d828032721231bdce8a56",
+      "title": "Renewal of Bilateral Swap Arrangement between Japan and Korea",
+      "url": "https://www.mof.go.jp/english/policy/international_policy/financial_cooperation_in_asia/bsa/20261127203257.html",
+      "source": "Japan MoF",
+      "source_id": "jp-mof",
+      "source_type": "oficial",
+      "published_at": "2026-11-27T12:00:00.000Z",
+      "currencies": [
+        "JPY"
+      ],
+      "divisas": [
+        "JPY"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
       ],
       "legacy_category": "otro",
       "ficha_v6": null,
