@@ -1,17 +1,32 @@
 {
   "schema": "radar-status/v1",
-  "last_check_at": "2026-12-25T19:26:14.560Z",
-  "feed_generated_at": "2026-12-25T19:26:14.505Z",
+  "last_check_at": "2026-12-25T19:31:21.517Z",
+  "feed_generated_at": "2026-12-25T19:31:21.472Z",
   "wrote_full_feed": true,
   "new_items": 0,
   "sources": {
-    "ok": 34,
+    "ok": 32,
     "cached": 0,
     "empty": 0,
-    "error": 0,
+    "error": 2,
     "total": 34
   },
-  "failing_sources": [],
+  "failing_sources": [
+    {
+      "id": "eurostat",
+      "status": "error",
+      "last_error": "HTTP 429",
+      "last_success_at": "2026-12-25T19:26:08.521Z",
+      "consecutive_failures": 1
+    },
+    {
+      "id": "nz-press",
+      "status": "error",
+      "last_error": "HTTP 429",
+      "last_success_at": "2026-12-25T19:26:08.521Z",
+      "consecutive_failures": 1
+    }
+  ],
   "calendar_events": 47,
   "cadence": "Hourly GitHub Actions trigger + self-clocked loop: every 5 min, every 60 s within 15 min of a High-impact event"
 }
