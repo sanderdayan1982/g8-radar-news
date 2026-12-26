@@ -1,13 +1,13 @@
 {
   "schema": "radar-status/v1",
-  "last_check_at": "2026-12-26T02:49:27.618Z",
-  "feed_generated_at": "2026-12-26T02:49:27.564Z",
+  "last_check_at": "2026-12-26T02:54:46.735Z",
+  "feed_generated_at": "2026-12-26T02:54:46.680Z",
   "wrote_full_feed": true,
   "new_items": 0,
   "sources": {
-    "ok": 25,
+    "ok": 24,
     "cached": 0,
-    "empty": 1,
+    "empty": 2,
     "error": 8,
     "total": 34
   },
@@ -15,65 +15,72 @@
     {
       "id": "nz-treasury",
       "status": "empty_feed",
-      "last_error": "HTTP null con 0 titulares extraídos: HTTP 503",
+      "last_error": "HTTP null con 0 titulares extraídos: The operation was aborted due to timeout",
       "last_success_at": "2026-12-26T02:22:49.996Z",
-      "consecutive_failures": 5
+      "consecutive_failures": 6
     },
     {
       "id": "us-treasury",
       "status": "error",
       "last_error": "HTTP 503",
       "last_success_at": "2026-12-26T02:22:49.996Z",
-      "consecutive_failures": 5
+      "consecutive_failures": 6
     },
     {
       "id": "us-bls-bea",
       "status": "error",
       "last_error": "HTTP 503",
       "last_success_at": "2026-12-26T02:22:49.996Z",
-      "consecutive_failures": 5
+      "consecutive_failures": 6
     },
     {
       "id": "eurostat",
       "status": "error",
       "last_error": "HTTP 503",
       "last_success_at": "2026-12-26T02:22:49.996Z",
-      "consecutive_failures": 5
+      "consecutive_failures": 6
     },
     {
       "id": "uk-ons-hmt",
       "status": "error",
-      "last_error": "The operation was aborted due to timeout",
+      "last_error": "HTTP 503",
       "last_success_at": "2026-12-26T02:22:49.996Z",
-      "consecutive_failures": 5
+      "consecutive_failures": 6
     },
     {
       "id": "au-abs-treasury",
       "status": "error",
       "last_error": "HTTP 503",
       "last_success_at": "2026-12-26T02:22:49.996Z",
-      "consecutive_failures": 5
+      "consecutive_failures": 6
     },
     {
       "id": "nz-press",
       "status": "error",
       "last_error": "The operation was aborted due to timeout",
       "last_success_at": "2026-12-26T02:22:49.996Z",
-      "consecutive_failures": 5
+      "consecutive_failures": 6
     },
     {
       "id": "ch-press",
       "status": "error",
       "last_error": "The operation was aborted due to timeout",
       "last_success_at": "2026-12-26T02:22:49.996Z",
-      "consecutive_failures": 5
+      "consecutive_failures": 6
     },
     {
       "id": "au-press",
       "status": "error",
       "last_error": "HTTP 503",
       "last_success_at": "2026-12-26T02:22:49.996Z",
-      "consecutive_failures": 5
+      "consecutive_failures": 6
+    },
+    {
+      "id": "rnz-business",
+      "status": "empty_feed",
+      "last_error": "HTTP 200 con 0 titulares extraídos: HTTP 503",
+      "last_success_at": "2026-12-26T02:49:11.345Z",
+      "consecutive_failures": 1
     }
   ],
   "calendar_events": 47,
