@@ -3,16 +3,16 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-26T03:05:24.322Z",
+  "generated_at": "2026-12-26T03:06:26.845Z",
   "health": {
-    "sources_active": 25,
-    "sources_live": 25,
+    "sources_active": 32,
+    "sources_live": 32,
     "sources_cached": 0,
     "sources_total": 34,
-    "sources_empty": 1,
-    "sources_error": 8,
+    "sources_empty": 0,
+    "sources_error": 2,
     "agenda_events_count": 47,
-    "status": "CRITICAL"
+    "status": "DEGRADED"
   },
   "coverage": {
     "USD": {
@@ -40,7 +40,7 @@
       "silence": true
     },
     "JPY": {
-      "count_72h": 30,
+      "count_72h": 32,
       "count_official_45d": 210,
       "last_item_at": "2026-12-25T08:00:00.000Z",
       "hours_since_last": 19.1,
@@ -64,10 +64,10 @@
       "silence": true
     },
     "AUD": {
-      "count_72h": 40,
+      "count_72h": 43,
       "count_official_45d": 179,
       "last_item_at": "2026-12-25T15:14:59.000Z",
-      "hours_since_last": 11.8,
+      "hours_since_last": 11.9,
       "hours_since_last_business": 8.8,
       "silence": false
     },
@@ -75,7 +75,7 @@
       "count_72h": 34,
       "count_official_45d": 94,
       "last_item_at": "2026-12-25T21:44:29.000Z",
-      "hours_since_last": 5.3,
+      "hours_since_last": 5.4,
       "hours_since_last_business": 2.3,
       "silence": false
     },
@@ -948,7 +948,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -20,
+      "hours_from_now": -20.1,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -3673,6 +3673,36 @@
       "mmt_lens": "FLUJO_FISCAL_NFA",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "9ace9b78667b5a92f8b17800d4e3e1af5e95b2d13571d5dc2e5261be09ffcf9e",
+      "sha256": "9ace9b78667b5a92f8b17800d4e3e1af5e95b2d13571d5dc2e5261be09ffcf9e",
+      "title": "Employment report weighs on AUDUSD - Forex.com",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRkxMSkY5eU52TVQwMzJjZ3M1aUlYbVdJNXFQSUt5U0F3VVZCbDBnSlN1THJPYU8yYTQ3ZkhUOHQzeHBqZndUSVR3d0FBNFF0bHpWWjhWQldVZGl5VDRvUDhvblJfNGROR3JJUm5Ia2JwVHVKV2psajA0Qmx6REU5ajVWY0E1TkJR?oc=5",
+      "source": "Prensa AU",
+      "source_id": "au-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-24T07:57:43.000Z",
+      "currencies": [
+        "AUD"
+      ],
+      "divisas": [
+        "AUD"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "dato_macro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
       "actual": null,
       "forecast": null,
       "previous": null,
@@ -7607,36 +7637,6 @@
       "z": null
     },
     {
-      "id": "2b546cf19c860423ced07fcbe038798b23ee4394fafeacb37f2a02e66e9471f8",
-      "sha256": "2b546cf19c860423ced07fcbe038798b23ee4394fafeacb37f2a02e66e9471f8",
-      "title": "Why RBA could still hike rates in 2027 - The Nightly",
-      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcVRUWVBxM1lIbXNPVTRxS1hzbEF2cWZ4VUo1T3gxMzRBNW45X3FpMUdNZ3Q3QU5MRWFUcEtpTGo2Y3JWYkt2YzdKYjhqTGdNTGtxdmZpOG9fMS1sZWZVN0w5OVpZV3ZUWHVSMUg4TFQyX0w5Umhncm5DckVMTFN3NkhTQ2xqVndFM0tJVkRaT3JpMmpnUG9vU1c4Y0ljWWN5M2EzNUJNbGstdlFaR1RMUlFXeGl5UVRjR1VzSnl4TmpRQy1uRHNObVNhU0ZGQmRISmpEVHA0blpVZlc3NEFyLTBmbnpZUQ?oc=5",
-      "source": "Prensa AU",
-      "source_id": "au-press",
-      "source_type": "agencia",
-      "published_at": "2026-12-23T08:00:00.000Z",
-      "currencies": [
-        "AUD"
-      ],
-      "divisas": [
-        "AUD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO_A1",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "9a354fe5705b676ae5de3dec957d6cbb4d823a50082060443781c3a9bd6ff2af",
       "sha256": "9a354fe5705b676ae5de3dec957d6cbb4d823a50082060443781c3a9bd6ff2af",
       "title": "Swiss Franc Futures [USD] SWI Jan '27 Futures Price History - Barchart.com",
@@ -7662,6 +7662,36 @@
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "2b546cf19c860423ced07fcbe038798b23ee4394fafeacb37f2a02e66e9471f8",
+      "sha256": "2b546cf19c860423ced07fcbe038798b23ee4394fafeacb37f2a02e66e9471f8",
+      "title": "Why RBA could still hike rates in 2027 - The Nightly",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPcVRUWVBxM1lIbXNPVTRxS1hzbEF2cWZ4VUo1T3gxMzRBNW45X3FpMUdNZ3Q3QU5MRWFUcEtpTGo2Y3JWYkt2YzdKYjhqTGdNTGtxdmZpOG9fMS1sZWZVN0w5OVpZV3ZUWHVSMUg4TFQyX0w5Umhncm5DckVMTFN3NkhTQ2xqVndFM0tJVkRaT3JpMmpnUG9vU1c4Y0ljWWN5M2EzNUJNbGstdlFaR1RMUlFXeGl5UVRjR1VzSnl4TmpRQy1uRHNObVNhU0ZGQmRISmpEVHA0blpVZlc3NEFyLTBmbnpZUQ?oc=5",
+      "source": "Prensa AU",
+      "source_id": "au-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-23T08:00:00.000Z",
+      "currencies": [
+        "AUD"
+      ],
+      "divisas": [
+        "AUD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO_A1",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
       "actual": null,
       "forecast": null,
       "previous": null,
@@ -8026,6 +8056,70 @@
       "legacy_category": "otro",
       "ficha_v6": "A1 / B2",
       "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "f3ca0cc1aa07bcfde41df0a31684af2b98489f43fb29efc1054b867299060678",
+      "sha256": "f3ca0cc1aa07bcfde41df0a31684af2b98489f43fb29efc1054b867299060678",
+      "title": "Below 105.00: AUD/JPY weakens as price forecast remains bearish below 100-day SMA - www.tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOY3hMQjhXZ3pleGp4cUZpYS1naUdkNTRudUswRjdhbk5wTnFHN0RDaUN0ZDVUY3IzaHdlQUNxV2dzbm5yUjcya2h0NUM1c3VTMTdoejVjOTdnZFhNaUw1aDlkaWdiRkoydXViY3FodHB3R1g1LVJUaFV6UUNoNm5YTEFSQkpMckl5XzRkLWkwTEtneEZDYmlweU1jS2pTSi1wWlVROHF0OG1nSlhXcDlXVUVoY1BndTQ3aU0wXzd1NGQ3eVE0ZWRJZ1V3SUw5aU5YWWtZdGV3c0JrY1E1SjFtUEFjeHVpNUFQ?oc=5",
+      "source": "Prensa AU",
+      "source_id": "au-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-23T06:03:47.000Z",
+      "currencies": [
+        "JPY",
+        "AUD"
+      ],
+      "divisas": [
+        "JPY",
+        "AUD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "662494cb3ac5848def42c1bd7e74e6eef64c09af35118adbbab6d7c19b1291ae",
+      "sha256": "662494cb3ac5848def42c1bd7e74e6eef64c09af35118adbbab6d7c19b1291ae",
+      "title": "AUD/JPY Price Forecast: Slips Below 105.00 as Bearish Bias Holds Below 100-day SMA - www.tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxON2JSTWJsd1luMjV0Rk11VEgyY2dBQ1E3YXNaSXhfQngyaWJ1bkJIUHkwX0p1TEh3blBDTThRWTFNT01yZzNHOFNnazdtM3VHMzNBTktOb2NXcUk4d05oMmhBc0lGUE05cW0yYXg1cGpsdFFRMGd2RkN5U1ZIUkhJekx4YkZFd1BjQlhfV3dxcWo4T2JlZUFBUFVmVDVfZlRRdGViMUJEeGVtZlBtWjNTRHlUby1xOGhMMTVodkllSzBFNDFPMmtnMjZoT2tvSHJPTzRhTWdMa3dkNDVnSU1admUtMkNuVTZMdHdv?oc=5",
+      "source": "Prensa AU",
+      "source_id": "au-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-23T06:03:45.000Z",
+      "currencies": [
+        "JPY",
+        "AUD"
+      ],
+      "divisas": [
+        "JPY",
+        "AUD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 1,
       "actual": null,
@@ -9676,67 +9770,6 @@
       "z": null
     },
     {
-      "id": "7f2a4605bce68b6b463d2f88c41ee0763193dc65096f73f126018c2df60d56bd",
-      "sha256": "7f2a4605bce68b6b463d2f88c41ee0763193dc65096f73f126018c2df60d56bd",
-      "title": "JGB Monthly Newsletter (December 2026)",
-      "url": "https://www.mof.go.jp/english/policy/jgbs/publication/newsletter/jgb2026_12e.pdf",
-      "source": "Japan MoF",
-      "source_id": "jp-mof",
-      "source_type": "oficial",
-      "published_at": "2026-12-22T08:00:00.000Z",
-      "currencies": [
-        "JPY"
-      ],
-      "divisas": [
-        "JPY"
-      ],
-      "category": "Fiscal",
-      "categories": [
-        "Fiscal"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "470fa27e3a97060a9144215eda968fd5ef6c5c8474b465be1e0155800e24c4bd",
-      "sha256": "470fa27e3a97060a9144215eda968fd5ef6c5c8474b465be1e0155800e24c4bd",
-      "title": "Issues Re-opened through Liquidity Enhancement Auction on December 22, 2026",
-      "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261222a.htm",
-      "source": "Japan MoF",
-      "source_id": "jp-mof",
-      "source_type": "oficial",
-      "published_at": "2026-12-22T08:00:00.000Z",
-      "currencies": [
-        "JPY"
-      ],
-      "divisas": [
-        "JPY"
-      ],
-      "category": "Fiscal",
-      "categories": [
-        "Fiscal",
-        "Riesgo_Sistemico"
-      ],
-      "legacy_category": "mercado",
-      "ficha_v6": "A12 / B10 / C3",
-      "mmt_lens": "FLUJO_FISCAL_NFA",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "58aeb13ce86dffce96bfbf5eb6330b56604c8032b373287d51d593dd536d9c2b",
       "sha256": "58aeb13ce86dffce96bfbf5eb6330b56604c8032b373287d51d593dd536d9c2b",
       "title": "Household and establishment survey response rates - Bureau of Labor Statistics (.gov)",
@@ -9853,6 +9886,67 @@
       "legacy_category": "otro",
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "7f2a4605bce68b6b463d2f88c41ee0763193dc65096f73f126018c2df60d56bd",
+      "sha256": "7f2a4605bce68b6b463d2f88c41ee0763193dc65096f73f126018c2df60d56bd",
+      "title": "JGB Monthly Newsletter (December 2026)",
+      "url": "https://www.mof.go.jp/english/policy/jgbs/publication/newsletter/jgb2026_12e.pdf",
+      "source": "Japan MoF",
+      "source_id": "jp-mof",
+      "source_type": "oficial",
+      "published_at": "2026-12-22T08:00:00.000Z",
+      "currencies": [
+        "JPY"
+      ],
+      "divisas": [
+        "JPY"
+      ],
+      "category": "Fiscal",
+      "categories": [
+        "Fiscal"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "470fa27e3a97060a9144215eda968fd5ef6c5c8474b465be1e0155800e24c4bd",
+      "sha256": "470fa27e3a97060a9144215eda968fd5ef6c5c8474b465be1e0155800e24c4bd",
+      "title": "Issues Re-opened through Liquidity Enhancement Auction on December 22, 2026",
+      "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261222a.htm",
+      "source": "Japan MoF",
+      "source_id": "jp-mof",
+      "source_type": "oficial",
+      "published_at": "2026-12-22T08:00:00.000Z",
+      "currencies": [
+        "JPY"
+      ],
+      "divisas": [
+        "JPY"
+      ],
+      "category": "Fiscal",
+      "categories": [
+        "Fiscal",
+        "Riesgo_Sistemico"
+      ],
+      "legacy_category": "mercado",
+      "ficha_v6": "A12 / B10 / C3",
+      "mmt_lens": "FLUJO_FISCAL_NFA",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 2,
       "actual": null,
@@ -12979,36 +13073,6 @@
       "z": null
     },
     {
-      "id": "c7981db67a46483306e86e1c4123b04750a5757196232cd7849afcf153b5bb7b",
-      "sha256": "c7981db67a46483306e86e1c4123b04750a5757196232cd7849afcf153b5bb7b",
-      "title": "Inflation in the euro area Statistics Explained - ec.europa.eu",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNS1pmTF9HcThTT2dHSW9BdE8taU5uaVlxM1ZNMHpiZUczcTRjN21xOWJSR3dYTzJtd2J4OTIwY2JGblZqT05VVVFmYnNJUWhqQVBKTC03dzhDbVRVdVVpUnZhd01zeUtDaHcyRDlJTk9sUFdSeVVYRG1SdzlzcXI0cnRjSkRJeGJkQ0NGcFhicHJmeDdjdlE?oc=5",
-      "source": "Eurostat",
-      "source_id": "eurostat",
-      "source_type": "oficial",
-      "published_at": "2026-12-17T16:42:46.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "Inflacion_Empleo",
-      "categories": [
-        "Inflacion_Empleo"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "C2",
-      "mmt_lens": "INFLATION_PRINT",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "6c49199b75b3c1466a9bf3b6e5632c8d9f1c1ae284fa117f9353ab51d54ecd83",
       "sha256": "6c49199b75b3c1466a9bf3b6e5632c8d9f1c1ae284fa117f9353ab51d54ecd83",
       "title": "Consumer prices up 3.7 percent over the year ended November 2026 - Bureau of Labor Statistics (.gov)",
@@ -13851,6 +13915,36 @@
       "legacy_category": "otro",
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "0bd895dc5cd1b115ca52df3527af62f8951a0f28c172a737419fa74c996434c7",
+      "sha256": "0bd895dc5cd1b115ca52df3527af62f8951a0f28c172a737419fa74c996434c7",
+      "title": "Inflation in the euro area Statistics Explained - ec.europa.eu",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQeE9sVEZlSnZTUUNyQWR5Q2d6ZWoxaU1ZakRLY21KanFzRzV2NEoxLXNNRVFDNFVvaGVLX3FDQzFMWWxxb1UweGpnZHU4eWVKSFhKQV9qcGttUEhKWVBuN2VkeWJ4Q2pMOTFHX1lubXRoeHFIcHJHZkJRbFhudlB5RDU1UjNEanFmNXk5a0RqaWlhVlpfUkE?oc=5",
+      "source": "Eurostat",
+      "source_id": "eurostat",
+      "source_type": "oficial",
+      "published_at": "2026-12-17T08:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "C2",
+      "mmt_lens": "INFLATION_PRINT",
       "sovereignty_mmt": "USUARIO_MONEDA",
       "impact": 2,
       "actual": null,
@@ -16235,6 +16329,36 @@
       "z": null
     },
     {
+      "id": "ff52a01b3db64525843263bc3bb451573f4d581525f37f06584b4f60feb40c38",
+      "sha256": "ff52a01b3db64525843263bc3bb451573f4d581525f37f06584b4f60feb40c38",
+      "title": "Gross domestic product (GDP) - ec.europa.eu",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNGZ3N2w0UmoxQUJKOUZkZUcxbDBsT1FHaHhpVDNaYjZ4UW8zX2pfWTVJdld5TkRTak5EOHJyOUtNSXJEVzl1dXR4ZmxTU21ybFJuRk42bjNDWS1nOF9zZXFGOVVZeHNZbmdHTS1EczN1X21aMmVPU0lQNEJKN2QwLW93TTd5c0NEcXJyNk1LaGJVWUlScUlHSU4zTHZ1M2tXRE1VNVYxNGJxOFpQQVlZWVJrTnI?oc=5",
+      "source": "Eurostat",
+      "source_id": "eurostat",
+      "source_type": "oficial",
+      "published_at": "2026-12-16T08:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "dato_macro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "63092929a3ac3eded72d5d75914658535f2eadcee0c464e0c76a66209fa27d2e",
       "sha256": "63092929a3ac3eded72d5d75914658535f2eadcee0c464e0c76a66209fa27d2e",
       "title": "Information on data - ec.europa.eu",
@@ -16703,36 +16827,6 @@
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "ff52a01b3db64525843263bc3bb451573f4d581525f37f06584b4f60feb40c38",
-      "sha256": "ff52a01b3db64525843263bc3bb451573f4d581525f37f06584b4f60feb40c38",
-      "title": "Gross domestic product (GDP) - ec.europa.eu",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNNGZ3N2w0UmoxQUJKOUZkZUcxbDBsT1FHaHhpVDNaYjZ4UW8zX2pfWTVJdld5TkRTak5EOHJyOUtNSXJEVzl1dXR4ZmxTU21ybFJuRk42bjNDWS1nOF9zZXFGOVVZeHNZbmdHTS1EczN1X21aMmVPU0lQNEJKN2QwLW93TTd5c0NEcXJyNk1LaGJVWUlScUlHSU4zTHZ1M2tXRE1VNVYxNGJxOFpQQVlZWVJrTnI?oc=5",
-      "source": "Eurostat",
-      "source_id": "eurostat",
-      "source_type": "oficial",
-      "published_at": "2026-12-16T08:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "Inflacion_Empleo",
-      "categories": [
-        "Inflacion_Empleo"
-      ],
-      "legacy_category": "dato_macro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "USUARIO_MONEDA",
       "impact": 2,
       "actual": null,
       "forecast": null,
@@ -17810,37 +17904,6 @@
       "z": null
     },
     {
-      "id": "ddf91618096eb67015975bdd0d9f7ac6f6f2c96d3e3e4b84ed305042147c570d",
-      "sha256": "ddf91618096eb67015975bdd0d9f7ac6f6f2c96d3e3e4b84ed305042147c570d",
-      "title": "Issues Re-opened through Liquidity Enhancement Auction on December 15, 2026",
-      "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261215a.htm",
-      "source": "Japan MoF",
-      "source_id": "jp-mof",
-      "source_type": "oficial",
-      "published_at": "2026-12-15T08:00:00.000Z",
-      "currencies": [
-        "JPY"
-      ],
-      "divisas": [
-        "JPY"
-      ],
-      "category": "Fiscal",
-      "categories": [
-        "Fiscal",
-        "Riesgo_Sistemico"
-      ],
-      "legacy_category": "mercado",
-      "ficha_v6": "A12 / B10 / C3",
-      "mmt_lens": "FLUJO_FISCAL_NFA",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "cdcae72a654cd7f798b6950ce72593809fb291450f8cecb575431253595df79d",
       "sha256": "cdcae72a654cd7f798b6950ce72593809fb291450f8cecb575431253595df79d",
       "title": "Producer Price Indexes - November 2026 - Bureau of Labor Statistics (.gov)",
@@ -18082,6 +18145,37 @@
       "legacy_category": "otro",
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "ddf91618096eb67015975bdd0d9f7ac6f6f2c96d3e3e4b84ed305042147c570d",
+      "sha256": "ddf91618096eb67015975bdd0d9f7ac6f6f2c96d3e3e4b84ed305042147c570d",
+      "title": "Issues Re-opened through Liquidity Enhancement Auction on December 15, 2026",
+      "url": "https://www.mof.go.jp/english/policy/jgbs/auction/calendar/eresul/eresul20261215a.htm",
+      "source": "Japan MoF",
+      "source_id": "jp-mof",
+      "source_type": "oficial",
+      "published_at": "2026-12-15T08:00:00.000Z",
+      "currencies": [
+        "JPY"
+      ],
+      "divisas": [
+        "JPY"
+      ],
+      "category": "Fiscal",
+      "categories": [
+        "Fiscal",
+        "Riesgo_Sistemico"
+      ],
+      "legacy_category": "mercado",
+      "ficha_v6": "A12 / B10 / C3",
+      "mmt_lens": "FLUJO_FISCAL_NFA",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 2,
       "actual": null,
