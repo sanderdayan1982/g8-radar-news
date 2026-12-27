@@ -770,7 +770,7 @@ export async function collectRadarAndIrisData({
   });
   linkNewsToCalendar(allWindowItems, calendarEvents, { capturedAt: new Date(nowMs).toISOString() });
   // Las cifras de la agenda se completan y se confirman en la serie del organismo (lote 2). Si falla, el ciclo sigue.
-  const officialFigures = updater ? await fillOfficialFigures(calendarEvents).catch((err) => ({ error: String(err?.message || err) })) : null;
+  const officialFigures = updater ? await fillOfficialFigures(calendarEvents, { history: ledgerAsEvents(figuresLedger) }).catch((err) => ({ error: String(err?.message || err) })) : null;
 
   // Un titular con sello futuro, o con la cifra de un dato cuya hora no ha llegado, no sale por ningún
   // sitio: ni texto, ni enlace, ni alerta, ni memoria pública. Se vuelve a leer en el ciclo siguiente.

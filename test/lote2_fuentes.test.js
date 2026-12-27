@@ -1,4 +1,4 @@
-// Lote 2 v7.0 «Fuentes por divisa» (27-dic-2026). Orden del dueño: «AHORA LOTE 2».
+// Lote 2 v7.1 «Fuentes por divisa» (27-dic-2026). Orden del dueño: «AHORA LOTE 2».
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { SOURCES } from '../src/config.js';
@@ -8,7 +8,10 @@ import { classifyIrisItem, comparableTitle, deduplicateAndFilterWindow, document
 import { enrichRaw, parseRss } from '../src/enrich.js';
 import { splitNoise } from '../src/noiseFilter.js';
 import { interventionOf } from '../src/intervention.js';
-import { updateLedger } from '../src/agenda.js';
+import { ledgerAsEvents, updateLedger } from '../src/agenda.js';
+import { carryActuals } from '../src/calendar.js';
+import { linkReleases } from '../src/releaseMatch.js';
+import { irisHealth, labelLiveAgainstActions, publishSignature } from '../src/sourceHealth.js';
 import { figureProof } from '../public/app.js';
 import { CHANNEL_NOTE, sourceName } from '../public/labels.js';
 
@@ -142,19 +145,108 @@ test('las fuentes nuevas no se piden desde la página y el actualizador respeta 
   assert.equal((await pullOrReuse(source, { updater: true, previous: [prev], nowMs })).health, prev);
 });
 
-test('el registro anota el previo de la publicación siguiente sin cambiar la cifra', () => {
-  const now = '2026-12-20T00:00:00.000Z';
-  const e = cpi({ actual: '0.3%', actual_evidence: { rule: 'RM-1', value: '0.3%', published_at: at, captured_at: at } });
-  const next = cpi({ id: 'y', event_at: '2027-01-19T13:30:00.000Z', previous: '0.4%' });
-  const { figures } = updateLedger(null, [e, next], now);
-  assert.equal(figures.length, 1);
-  assert.equal(figures[0].actual, '0.3%');
-  assert.deepEqual(figures[0].next_release, { event_at: next.event_at, previous: '0.4%', same: false });
-});
-
 test('la página enseña en inglés el nombre y la nota de cada fuente', () => {
   for (const s of SOURCES) {
     assert.doesNotMatch(sourceName(s.name).replace(/^(?:Brújula de Mercados|Negocios TV)$/, ''), /[áéíóúñ]|Negocios|Discursos|Comunicados|Prensa|Francia|Reino/, s.id);
     if (s.channel_note) assert.ok(CHANNEL_NOTE[s.id], s.id);
   }
+});
+
+// ---- Auditoría de Astra de la v7.0 (27-dic-2026)
+test('R70-01: sin una lectura propia, en la misma dirección, no hay copia', async () => {
+  const now = Date.parse('2026-12-27T13:00:00Z');
+  const beat = { last_check_at: '2026-12-27T12:59:00Z', failing_sources: [] };
+  const down = SOURCES.map((s) => ({ id: s.id, url: s.url, status: 'error', last_error: 'HTTP 404' }));
+  const row = (s) => ({ id: s.id, url: s.url, status: 'ok', last_success_at: '2026-12-27T12:59:00Z' });
+  const old = SOURCES.slice(0, 34).map(row);
+  const before = labelLiveAgainstActions(down, old, now, beat);
+  assert.equal(before.filter((s) => s.status === 'cached').length, 34);
+  assert.equal(irisHealth(before).status, 'CRITICAL'); // 34/54, por debajo del 80 % de siempre
+  assert.equal(irisHealth(labelLiveAgainstActions(down, SOURCES.map(row), now, beat)).status, 'CLEAN');
+  assert.equal(labelLiveAgainstActions(down, [], now, beat).filter((s) => s.status === 'cached').length, 0);
+  assert.equal(labelLiveAgainstActions(down, SOURCES.map(row), now, null).filter((s) => s.status === 'cached').length, 0);
+  const moved = old.map((s, i) => (i ? s : { ...s, url: 'https://news.google.com/rss/search?q=x' }));
+  assert.equal(labelLiveAgainstActions(down, moved, now, beat)[0].status, 'error');
+  assert.notEqual(publishSignature({ sources: old }), publishSignature({ sources: moved }));
+});
+
+test('R70-02: un sello anterior a la cita no rellena ni corrige, ni por un segundo', async () => {
+  for (const [s, ok] of [[-301, false], [-300, false], [-1, false], [0, true], [1, true]]) {
+    const released = new Date(Date.parse(at) + s * 1000).toISOString();
+    const empty = cpi();
+    const full = cpi({ actual: '0.1%', actual_evidence: { rule: 'RM-1', value: '0.1%', source: 'InvestingLive', published_at: at } });
+    await fillOfficialFigures([empty], { now: clock, clock, readers: readers(doc(good, released)) });
+    await fillOfficialFigures([full], { now: clock, clock, readers: readers(doc(good, released)) });
+    assert.equal(empty.actual, ok ? '0.3%' : null, `${s} s`);
+    assert.equal(full.actual, ok ? '0.3%' : '0.1%', `${s} s`);
+    if (ok) assert.deepEqual([empty.actual_evidence.published_at, empty.actual_evidence.issuer_released, empty.actual_evidence.event_at, empty.actual_evidence.captured_at], [released, released, at, new Date(clock).toISOString()]);
+  }
+});
+
+test('R70-02: la ONS da solo el día y así se enseña', async () => {
+  const e = { id: 'g', currency: 'GBP', title: 'CPI y/y', event_at: '2026-12-16T07:00:00.000Z', previous: '3.0%', forecast: '3.0%', actual: null };
+  const [s] = seriesFor(e);
+  const d = { points: { '2026-10': 3, '2026-11': 3.2 }, released: '2026-12-16T00:00:00.000Z', day: true, source: 'ONS', source_id: 'ons-series', url: 'https://www.ons.gov.uk/x' };
+  const now = Date.parse(e.event_at) + 60_000;
+  await fillOfficialFigures([e], { now, clock: now, readers: { ons: async () => ({ [s.id]: d }) } });
+  assert.equal(e.actual, '3.2%');
+  assert.equal(e.actual_evidence.published_basis, 'scheduled');
+  assert.match(figureProof(e), /released on 2026-12-16 \(the issuer gives only the day\)/);
+});
+
+test('R70-03: los salarios sin primas no vuelven por el registro, la agenda anterior ni sin red', () => {
+  const rows = [['2026-11-17', '3.5%', 'UK AVERAGE EARNINGS (EX-BONUS) ACTUAL 3.5% (FORECAST 3.6%, PREVIOUS 3.7%) $MACRO', '3.6%'],
+    ['2026-12-15', '3.4%', 'UK AVERAGE EARNINGS (EX-BONUS) ACTUAL 3.4% (FORECAST 3.4%, PREVIOUS 3.5%) $MACRO', '3.3%']];
+  for (const [day, value, headline, issuer] of rows) {
+    const event_at = `${day}T07:00:00.000Z`;
+    const evidence = { rule: 'RM-1', value, headline, published_at: `${day}T07:00:20.000Z`, captured_at: `${day}T07:05:00.000Z` };
+    const base = { id: day, currency: 'GBP', title: 'Average Earnings Index 3m/y', event_at };
+    const led = { figures: [{ ...base, actual: value, evidence }] };
+    const fresh = { ...base, actual: null };
+    carryActuals([fresh], ledgerAsEvents(led));
+    carryActuals([fresh], [{ ...base, actual: value, actual_evidence: evidence }]);
+    assert.equal(fresh.actual, null);
+    const kept = { ...base, actual: value, actual_evidence: evidence }; // agenda anterior reutilizada entera
+    linkReleases([], [kept], { capturedAt: '2026-12-27T13:00:00Z' });
+    assert.equal(kept.actual, null);
+    const out = updateLedger(led, [], '2026-12-27T13:00:00Z');
+    assert.equal(out.figures.length, 0);
+    assert.deepEqual([out.withdrawn[0].actual, out.withdrawn[0].evidence, out.withdrawn[0].issuer_first_value], [value, evidence, issuer]);
+    assert.deepEqual(updateLedger(out, [], '2026-12-27T14:00:00Z').withdrawn, out.withdrawn);
+  }
+});
+
+test('un periodo que ya salió no rellena una segunda cita', async () => {
+  const mk = (day) => ({ id: `c${day}`, currency: 'USD', title: 'Unemployment Claims', event_at: `2026-12-${day}T13:30:00.000Z`, previous: '181K', forecast: '190K', actual: null });
+  const s = seriesFor(mk(23))[0];
+  const opts = (day, history = []) => ({ now: Date.parse(mk(day).event_at) + 60_000, clock: Date.parse(mk(day).event_at) + 60_000, history, readers: { fred: async () => ({ [s.id]: { points: { '2026-12-12': 181000, '2026-12-19': 181000 }, source: 'FRED' } }) } });
+  const first = mk(23);
+  await fillOfficialFigures([first], opts(23));
+  assert.equal(first.actual, '181K');
+  const second = mk(24);
+  const r = await fillOfficialFigures([second], opts(24, [first]));
+  assert.equal(second.actual, null);
+  assert.match(r.notes.join(' '), /ya salió el 2026-12-23/);
+  const next = mk(31);
+  await fillOfficialFigures([next], opts(31, [first]));
+  assert.equal(next.actual, null); // la semana del 26 aún no está en la serie
+});
+
+test('el previo de FRED se enseña como exacto o como distinto, nunca como coincidente si no lo es', () => {
+  const v = { rule: 'RM-1', proof: 'serie', source: 'FRED', headline_previous: '0.3%', calendar_previous: '0.2%' };
+  assert.match(figureProof({ actual_evidence: { ...v, proof_exact: false } }), /it now shows 0\.3% as the previous value, the agenda shows 0\.2%/);
+  assert.match(figureProof({ actual_evidence: { ...v, proof_exact: true } }), /previous value matches/);
+});
+
+test('depósitos del SNB: hora de Zúrich en verano y «on the week» solo si son siete días', () => {
+  const csv = (a, b, h) => `"PublishingDate";"${h}"\n"${a}";"TG";"100"\n"${a}";"GI";"90"\n"${a}";"UEB";"10"\n"${b}";"TG";"200"\n"${b}";"GI";"180"\n"${b}";"UEB";"20"`;
+  const [summer] = parseSnbDeposits(csv('2026-07-03', '2026-07-10', '2026-07-13 10:00'));
+  assert.equal(summer.published_at, '2026-07-13T08:00:00.000Z');
+  assert.match(summer.title, /on the week/);
+  assert.match(parseSnbDeposits(csv('2026-06-26', '2026-07-10', '2026-07-13 10:00'))[0].title, /since 2026-06-26/);
+});
+
+test('las fuentes nuevas se leen cada 15 minutos o más', () => {
+  const added = ['snb-all', 'snb-deposits', 'ch-cpi', 'nzz', 'srf', 'nz-herald', 'businessdesk', 'statcan', 'finance-canada', 'cbc', 'census', 'bea', 'fed-speeches', 'hm-treasury', 'boe-speeches', 'bbc', 'ecb-stats', 'insee', 'abc-au', 'smh'];
+  for (const id of added) assert.ok(SOURCES.find((s) => s.id === id).pollMs >= 900_000, id);
 });

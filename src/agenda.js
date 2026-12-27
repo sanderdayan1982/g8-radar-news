@@ -8,6 +8,7 @@
  * NO_COVERAGE  no hay agenda, la semana siguiente todavía no está publicada, o la lista llegó cortada
  */
 import { capturedEarly } from './releaseMatch.js';
+import { disprovenEvidence } from './disprovenHeadlines.js';
 import { CB_SOURCE, officialScheduleThrough } from './cbMeetings.js';
 
 export const AGENDA_HORIZON_H = 48;
@@ -93,21 +94,21 @@ const FIGURE_TTL_MS = 45 * 24 * H;
 
 /** Registro de cifras: guarda cada una con su prueba aunque el titular caduque. */
 export function updateLedger(previous, events, now = new Date().toISOString()) {
+  // Una prueba retirada (R70-03) no se borra: pasa a `withdrawn` entera, con el motivo y el documento del organismo.
+  const withdrawn = new Map((previous?.withdrawn || []).filter((f) => Date.parse(now) - Date.parse(f.event_at) <= FIGURE_TTL_MS).map((f) => [f.id, f]));
   const rows = new Map((previous?.figures || []).filter((f) => Date.parse(now) - Date.parse(f.event_at) <= FIGURE_TTL_MS).map((f) => [f.id, f]));
   for (const e of events || []) {
     if (e?.actual == null || !e.actual_evidence || Date.parse(e.event_at) > Date.parse(now) || capturedEarly(e.actual_evidence, e.event_at)) continue;
     rows.set(e.id, { id: e.id, currency: e.currency, title: e.title, event_at: e.event_at, actual: e.actual, forecast: e.forecast ?? null, previous: e.previous ?? null, evidence: e.actual_evidence });
   }
-  // Contraste posterior (lote 2): el «previo» de la publicación siguiente de la misma cita. Si difiere,
-  // casi siempre es una revisión del organismo; sirve para vigilar, no cambia la cifra.
-  for (const e of events || []) {
-    if (e?.previous == null) continue;
-    const before = [...rows.values()].filter((f) => f.currency === e.currency && f.title === e.title && Date.parse(e.event_at) - Date.parse(f.event_at) > 2 * 24 * H)
-      .sort((a, b) => Date.parse(b.event_at) - Date.parse(a.event_at))[0];
-    if (before) rows.set(before.id, { ...before, next_release: { event_at: e.event_at, previous: e.previous, same: String(e.previous) === String(before.actual) } });
+  for (const [id, f] of rows) {
+    const why = disprovenEvidence(f.evidence);
+    if (!why) continue;
+    rows.delete(id);
+    withdrawn.set(id, { ...f, withdrawn_at: now, reason: why.reason, issuer_first_value: why.issuer_first_value ?? null, issuer_url: why.url });
   }
   const figures = [...rows.values()].sort((a, b) => Date.parse(b.event_at) - Date.parse(a.event_at) || a.id.localeCompare(b.id));
-  return { schema: 'radar-figures-ledger/v1', keep_days: 45, figures };
+  return { schema: 'radar-figures-ledger/v1', keep_days: 45, figures, ...(withdrawn.size ? { withdrawn: [...withdrawn.values()] } : {}) };
 }
 
 /** El registro, con la forma de eventos de agenda, para que carryActuals recupere las cifras probadas. */

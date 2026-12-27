@@ -413,7 +413,8 @@ export function judgeOfficial(series, doc, event, clock) {
   if (isPrimary(series)) {
     if (!Number.isFinite(rel)) return no('sin hora de publicación');
     // La ONS da solo el día, a medianoche de Londres: en verano son las 23:00 UTC del día anterior.
-    const need = r.day ? Date.parse(`${event.event_at.slice(0, 10)}T00:00:00Z`) - H : at - 5 * MIN;
+    // Los demás sellan el minuto exacto (41 de 41 lecturas del historial): ni un segundo de margen (R70-02).
+    const need = r.day ? Date.parse(`${event.event_at.slice(0, 10)}T00:00:00Z`) - H : at;
     if (rel < need) return no('la serie todavía no se ha actualizado');
     if (rel > clock) return no('antes de la hora según el reloj');
   }
@@ -428,7 +429,7 @@ export function judgeOfficial(series, doc, event, clock) {
   if (!isPrimary(series) && !previousExact && !near) return no('el dato anterior no cuadra con la agenda');
   const ref = Math.max(...samples.map((x) => Math.abs(x.n)));
   if (ref > 0 && Math.abs(value.n) > (calP.unit === '%' ? Math.max(ref * 6, 8) : ref * 20)) return no('tamaño imposible');
-  return { ok: true, value: `${value.text}${value.unit}`, previous: previous ? `${previous.text}${previous.unit}` : null, previousExact, period: r.period, published: new Date(isPrimary(series) ? Math.max(at, rel) : clock).toISOString(), released: r.released || null };
+  return { ok: true, value: `${value.text}${value.unit}`, previous: previous ? `${previous.text}${previous.unit}` : null, previousExact, period: r.period, published: new Date(!isPrimary(series) ? clock : r.day ? Math.max(at, rel) : rel).toISOString(), released: r.released || null, basis: !isPrimary(series) ? 'observed' : r.day ? 'scheduled' : 'issuer' };
 }
 
 /** Citas a las que toca mirar en este ciclo. */
@@ -448,7 +449,7 @@ export function officialDue(events, now = Date.now()) {
  * Un valor distinto al de la agencia solo lo corrige el organismo, y solo si su dato anterior es
  * idéntico al previo de la agenda; si no lo es, se anota el desacuerdo y no se toca nada.
  */
-export async function fillOfficialFigures(events, { now = Date.now(), readers = READERS, clock = null } = {}) {
+export async function fillOfficialFigures(events, { now = Date.now(), readers = READERS, clock = null, history = [] } = {}) {
   const due = officialDue(events, now);
   const report = { checked: due.length, filled: 0, confirmed: 0, corrected: 0, notes: [] };
   if (!due.length) return report;
@@ -460,9 +461,15 @@ export async function fillOfficialFigures(events, { now = Date.now(), readers = 
   }));
   const read = clock ?? Date.now();
   const capturedAt = new Date(read).toISOString();
+  // La agenda a veces repite la cita con otra fecha: un periodo que ya salió no rellena una segunda casilla.
+  const known = [...events, ...history];
+  const already = (e, s) => known.find((x) => x !== e && x.id !== e.id && x.actual != null && x.currency === e.currency && x.title === e.title
+    && Date.parse(x.event_at) < Date.parse(e.event_at) && expectedPeriod(x, s) === expectedPeriod(e, s));
   for (const e of due) {
     for (const s of seriesFor(e)) {
       if (e.actual != null && !isPrimary(s)) continue;
+      const before = e.actual == null && already(e, s);
+      if (before) { report.notes.push(`${e.currency} ${e.title}: ${expectedPeriod(e, s)} ya salió el ${before.event_at.slice(0, 10)}`); break; }
       const doc = docs[s.via]?.[s.id];
       if (!doc) continue;
       const v = judgeOfficial(s, doc, e, read);
@@ -471,7 +478,7 @@ export async function fillOfficialFigures(events, { now = Date.now(), readers = 
         rule: RELEASE_RULE, value: v.value, proof: isPrimary(s) ? 'documento' : 'serie',
         source: doc.source, source_id: doc.source_id, official: isPrimary(s), origin: isPrimary(s) ? 'primary' : 'secondary',
         url: doc.url, headline: `${doc.title || e.title}, ${v.period}`, headline_forecast: null, headline_previous: v.previous,
-        proof_exact: v.previousExact, issuer_released: v.released,
+        proof_exact: v.previousExact, period: v.period, issuer_released: v.released, published_basis: v.basis,
         published_at: v.published, captured_at: capturedAt,
         event_at: e.event_at, calendar_forecast: e.forecast ?? null, calendar_previous: e.previous ?? null,
       };

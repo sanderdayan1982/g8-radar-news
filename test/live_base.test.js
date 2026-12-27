@@ -37,8 +37,10 @@ function actionsFull(now, { generatedAt, ageMs = 60_000, status = 'ok', override
     last_sync: { finished_at: generatedAt },
     sources: SOURCES.map((s) => {
       const overridden = overrideId && s.id === overrideId;
+      // LOTE2 v7.1 (R70-01, auditoría de Astra, 27-dic-2026): la copia se acredita por fuente y dirección; las filas reales ya traen `url`.
       return {
         id: s.id,
+        url: s.url,
         status: overridden && overrideStatus ? overrideStatus : status,
         last_success_at: new Date(now - (overridden && overrideAgeMs != null ? overrideAgeMs : ageMs)).toISOString(),
         stored_count: 2,

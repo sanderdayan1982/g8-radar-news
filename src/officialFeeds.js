@@ -2,7 +2,7 @@
  * Lectores de las fuentes del lote 2 que no son un RSS corriente (27-dic-2026).
  * Cada uno devuelve titulares { title, url, body, published_at } sacados del propio organismo.
  */
-import { decodeEntities, parseRss } from './enrich.js';
+import { decodeEntities, parseNaiveInTimeZone, parseRss } from './enrich.js';
 import { parseBfs, parseCensus } from './officialFigures.js';
 
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
@@ -42,12 +42,14 @@ export function parseSnbDeposits(csv) {
   if (!last || !prev || !at) return [];
   const bn = (v) => v / 1000;
   const [, month, day] = last.split('-');
+  const weekly = Date.parse(last) - Date.parse(prev) === 7 * 86_400_000;
+  const published = parseNaiveInTimeZone(`${at[1]}T${at[2]}`, 'Europe/Zurich');
+  if (!Number.isFinite(published)) return [];
   return [{
-    title: `SNB sight deposits, week ending ${Number(day)} ${MONTHS[Number(month) - 1]} ${last.slice(0, 4)}: CHF ${bn(rows[last].TG).toFixed(1)}bn (${signed(bn(rows[last].TG - rows[prev].TG))}bn on the week)`,
+    title: `SNB sight deposits, week ending ${Number(day)} ${MONTHS[Number(month) - 1]} ${last.slice(0, 4)}: CHF ${bn(rows[last].TG).toFixed(1)}bn (${signed(bn(rows[last].TG - rows[prev].TG))}bn ${weekly ? 'on the week' : `since ${prev}`})`,
     url: `https://data.snb.ch/en/topics/snb/cube/snbgwdchfsgw?week=${last}`,
     body: `Domestic banks CHF ${bn(rows[last].GI).toFixed(1)}bn, other CHF ${bn(rows[last].UEB).toFixed(1)}bn. Weekly data: not evidence of intervention on its own.`,
-    // Hora de Zúrich sin huso en el fichero: se toma como UTC+1, a lo sumo una hora de diferencia en verano.
-    published_at: iso(`${at[1]}T${at[2]}:00+01:00`),
+    published_at: new Date(published).toISOString(),
   }];
 }
 
@@ -62,6 +64,9 @@ export function parseSnbAll(xml) {
   return out;
 }
 
+/** Qué mide el porcentaje cuando el nombre del informe no lo dice. */
+const CENSUS_MEASURE = { business_sales: 'inventories', wholesale: 'inventories', durable_goods: 'new orders', mfg_orders: 'new orders', housing_starts: 'housing starts' };
+
 /** Sala de indicadores del Census: un titular por indicador, con su mes y su variación. */
 export function parseCensusNews(xml) {
   const out = [];
@@ -70,7 +75,8 @@ export function parseCensusNews(xml) {
     // Formación de empresas no es un dato macro. En comercio exterior la variación es la del déficit: se omite.
     if (!period || !Number.isFinite(value) || !r.released || /formation|vacancies/i.test(r.title)) continue;
     const rate = r.by.annual_rate[period];
-    const figure = /trade/.test(id) ? '' : `: ${signed(value)}% m/m${rate ? `, annual rate ${rate.toLocaleString('en-US')}` : ''}`;
+    const what = CENSUS_MEASURE[id] ? `${CENSUS_MEASURE[id]} ` : '';
+    const figure = /trade/.test(id) ? '' : `: ${what}${signed(value)}% m/m${rate ? `, annual rate ${rate.toLocaleString('en-US')}` : ''}`;
     out.push({ title: `US ${r.title.replace(/^U\.S\. /, '')}, ${monthName(period)}${figure}`, url: r.url, body: '', published_at: r.released });
   }
   return out;

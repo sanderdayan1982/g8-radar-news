@@ -6,7 +6,7 @@
  * previsión o el dato previo del propio titular. Si algo no cuadra o falta, la cifra queda vacía.
  * Reglas completas: docs/LOTE1_REGLAS.md
  */
-import { isDisproven } from './disprovenHeadlines.js';
+import { disprovenEvidence, isDisproven } from './disprovenHeadlines.js';
 import { EARLY_FIGURE_MS, looksLikeResult } from './imminentResult.js';
 import { isSeriesIssuer } from './officialIssuers.js';
 
@@ -425,7 +425,7 @@ export function capturedEarly(proof, eventAt) {
 export function linkReleases(news, events, { capturedAt = new Date().toISOString() } = {}) {
   const rejected = [];
   const clock = Date.parse(capturedAt);
-  for (const e of events) if (e.actual != null && (e.actual_evidence?.rule !== RELEASE_RULE || Date.parse(e.event_at) > clock || capturedEarly(e.actual_evidence, e.event_at))) { e.actual = null; e.news_item_id = null; e.actual_evidence = null; }
+  for (const e of events) if (e.actual != null && (e.actual_evidence?.rule !== RELEASE_RULE || disprovenEvidence(e.actual_evidence) || Date.parse(e.event_at) > clock || capturedEarly(e.actual_evidence, e.event_at))) { e.actual = null; e.news_item_id = null; e.actual_evidence = null; }
   const list = news.filter((n) => !isDisproven(n)).sort((a, b) => Date.parse(a.published_at) - Date.parse(b.published_at));
   // Una hora orientativa (el Banco de Japón no fija la suya) no es hora oficial: no retiene nada.
   const imminent = events.filter((e) => { if (e.time_tentative) return false; const left = Date.parse(e.event_at) - clock; return left > 0 && left <= EARLY_FIGURE_MS; });

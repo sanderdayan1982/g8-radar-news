@@ -34,8 +34,10 @@ function actionsFull(now, { generatedAt, ageMs, status = 'ok', overrideId = null
     schema: 'radar-news-full/v1',
     generated_at: generatedAt,
     last_sync: { finished_at: generatedAt },
+    // LOTE2 v7.1 (R70-01, auditoría de Astra, 27-dic-2026): la copia se acredita por fuente y dirección; las filas reales ya traen `url`.
     sources: SOURCES.map((s) => ({
       id: s.id,
+      url: s.url,
       status: overrideId && s.id === overrideId && overrideStatus ? overrideStatus : status,
       last_success_at: new Date(now - ageMs).toISOString(),
       stored_count: 2,

@@ -1,4 +1,4 @@
-# Radar News · Lote 2 «Fuentes por divisa» · reglas v7.0 (27-dic-2026)
+# Radar News · Lote 2 «Fuentes por divisa» · reglas v7.1 (27-dic-2026)
 
 Origen: plan conjunto de las auditorías de Claude y Astra del 27-dic-2026 y orden del dueño «AHORA LOTE 2». VOTE 0. Los umbrales del mapa de riesgo siguen congelados desde el 10-nov-2026. Las reglas del lote 1 siguen vigentes salvo lo que se dice aquí.
 
@@ -15,9 +15,10 @@ Se exige todo esto:
 
 1. **Serie exacta**: cada cita de la agenda está atada a mano a una serie. Una cita sin serie no se lee.
 2. **Periodo exacto**: el mes, trimestre o semana que toca. Si la serie todavía acaba en el anterior, no entra nada.
-3. **Hora**: el organismo dice cuándo publicó, y es a la hora de la cita o después. La ONS da solo el día. FRED no da hora: por eso se le exige además que su dato anterior sea el previo de la agenda, o difiera en una décima como mucho (12 % en importes): son revisiones normales.
-4. **Tamaño posible**: seis veces la mayor de previsión y previo en porcentajes (mínimo 8), veinte veces en importes.
-5. **Unidad y decimales** de la propia agenda.
+3. **Hora**: el organismo dice cuándo publicó, y es a la hora de la cita o después, sin margen. Un sello un segundo anterior no rellena ni corrige. La ONS da solo el día, y así se enseña. FRED no da hora: por eso se le exige además que su dato anterior sea el previo de la agenda, o difiera en una décima como mucho (12 % en importes): son revisiones normales.
+4. **Un periodo, una casilla**: si la agenda repite una cita con otra fecha, el periodo que ya salió no rellena la segunda.
+5. **Tamaño posible**: seis veces la mayor de previsión y previo en porcentajes (mínimo 8), veinte veces en importes.
+6. **Unidad y decimales** de la propia agenda.
 
 **Corregir.** El organismo solo sustituye una cifra ya puesta si su dato anterior es idéntico al previo de la agenda. Si no lo es, se anota el desacuerdo y no se toca. FRED nunca corrige y nunca se usa para un PIB preliminar o final.
 
@@ -25,13 +26,17 @@ Se exige todo esto:
 
 **Qué queda guardado.** Fuente usada, dirección, primaria o secundaria, periodo, hora del organismo, hora de lectura. En pantalla se ve al pasar el ratón por la cifra.
 
-**Contraste posterior.** El registro anota en `next_release` el previo que trae la publicación siguiente y si coincide. Una diferencia suele ser una revisión del organismo: sirve para vigilar y no cambia la cifra.
+**Horas guardadas por separado**: la programada (`event_at`), la del organismo (`issuer_released`), la de lectura (`captured_at`) y de dónde sale la hora visible (`published_basis`: `issuer`, `scheduled` u `observed`). El previo se enseña como exacto o como distinto; nunca se llama coincidente a uno que solo se parece.
+
+**Pruebas retiradas.** Una cifra guardada cuya prueba se desmiente no vuelve por el registro, ni por la agenda anterior, ni sin red. Su fila original pasa entera a `withdrawn`, con el motivo, el documento y la primera cifra del organismo. Hoy son dos: los salarios británicos sin primas del 17-nov (3,5 %; el total fue 3,6 %) y del 15-dic (3,4 %; el total fue 3,3 %). No entran en la agenda ni en IRIS.
 
 **Ganancias del Reino Unido.** «Ex-bonus» o «regular pay» no es el total que sigue la agenda. Ya no rellena esa cita.
 
 ## 2. Fuentes
 
 De 34 a 54. Las nuevas se leen cada 15 minutos o más y solo desde el actualizador (`updaterOnly`): la función de la página no las pide y enseña su última lectura, así que no gasta más.
+
+**Copia de una fuente (R70-01).** La página solo dice que tiene copia si el archivo publicado trae una fila de esa misma fuente, en la misma dirección y con una lectura buena, y además el actualizador ha latido en los últimos 15 minutos y no la da por caída. El latido general no acredita a una fuente que falta. Al estrenar la versión, hasta el primer ciclo del actualizador, las fuentes sin copia salen como error y la salud baja. Es lo correcto.
 
 **Google News.** Su `robots.txt` no permite a los programas leer estas búsquedas. Estado de las ocho:
 
@@ -73,4 +78,4 @@ ForexFactory manda también festivos de países de fuera del G8. Se asignaban a 
 - **Encuestas privadas** (ISM, S&P, ZEW, Ifo): solo por titulares.
 - **Rechazan programas y no se leen**: Banco de Canadá (discursos), Guardian, Financial Post, prensa del Gobierno suizo.
 - **Primera lectura semanal de la agenda**: no hay lectura anterior con que comparar. Una cita que falte desde el principio no se detecta, salvo las decisiones de tipos, que salen de los calendarios oficiales.
-- **Periodo de prueba**: en las 476 citas con cifra del 12-nov al 26-dic, las cifras puestas pasarían de 255 a 305, con 39 confirmadas, 11 desacuerdos anotados y ninguna corregida. Es un repaso hecho hoy, con series que ya llevan revisiones: el valor del primer día pudo ser otro. Ninguna serie se ha visto todavía en directo a la hora de salida.
+- **Repaso de seis semanas (12-nov a 26-dic)**: 476 filas, 20 de ellas repetidas. Quedan 456 citas: 253 ya tenían cifra (55,5 %) y se añadirían 37, hasta 290 (63,6 %). De esas 37, 30 llevan el sello del organismo del mismo día y 7 vienen de FRED, sin hora. Otras 12 solo aparecen con la serie leída después y no se cuentan. Es un ensayo, no una medida de rapidez ni de acierto: ninguna serie se ha visto todavía en directo a la hora de salida.
