@@ -21,6 +21,11 @@ if ! git cat-file -e "${commit}^{commit}" 2>/dev/null; then
 fi
 
 if git diff --quiet "$cached" "$commit" -- . ':(exclude)public/data' ':(exclude)public/data/**'; then
+  # The last build may be the deploy preview of this same change: also look at what the commit itself brings.
+  if git cat-file -e "${commit}^1^{commit}" 2>/dev/null \
+    && ! git diff --quiet "${commit}^1" "$commit" -- . ':(exclude)public/data' ':(exclude)public/data/**'; then
+    exit 1
+  fi
   exit 0
 fi
 

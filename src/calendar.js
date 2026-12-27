@@ -4,6 +4,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { CURRENCIES, UA, WINDOWS } from './config.js';
 import { parseNumber } from './enrich.js';
+import { linkReleases, RELEASE_RULE, capturedEarly } from './releaseMatch.js';
 
 const FF = 'https://nfs.faireconomy.media/ff_calendar_thisweek.json';
 
@@ -32,7 +33,7 @@ async function fetchCalendarRemote() {
       impact: r.impact || 'Low',
       forecast: r.forecast || null,
       previous: r.previous || null,
-      actual: r.actual || null,
+      actual: null,
       news_item_id: null,
       prealerted: 0,
     });
@@ -42,10 +43,10 @@ async function fetchCalendarRemote() {
   const kept = [];
   for (const e of events) {
     const prev = kept.find((p) => p.title === e.title && p.currency === e.currency && Math.abs(Date.parse(p.event_at) - Date.parse(e.event_at)) <= 90 * 60_000);
-    if (prev) { if (!prev.actual && e.actual) prev.actual = e.actual; continue; }
+    if (prev) continue;
     kept.push(e);
   }
-  return { events: kept, week_start: weekStart(), source: FF };
+  return { events: kept, week_start: weekStart(), source: FF, fetched_at: new Date().toISOString() };
 }
 
 // --- Limite de frecuencia del feed faireconomy (evita HTTP 429) ---
@@ -92,7 +93,7 @@ export async function fetchCalendar() {
   }
   const cacheUsable = () => calState.last && calState.last.week_start === weekStart();
   if (now < calState.nextTry || (cacheUsable() && now - calState.lastOk < CAL_MIN_INTERVAL_MS)) {
-    if (cacheUsable()) return calState.last;
+    if (cacheUsable()) return { ...calState.last, failed: now < calState.nextTry };
     throw new Error(`ForexFactory en espera tras error (reintento ${new Date(calState.nextTry).toISOString()})`);
   }
   try {
@@ -106,12 +107,10 @@ export async function fetchCalendar() {
   } catch (err) {
     calState.backoff = calState.backoff ? Math.min(calState.backoff * 2, CAL_BACKOFF_MAX_MS) : CAL_BACKOFF_START_MS;
     calState.nextTry = now + calState.backoff;
-    if (cacheUsable()) return calState.last;
+    if (cacheUsable()) return { ...calState.last, failed: true };
     throw err;
   }
 }
-
-const MATCH_MS = 18 * 3600_000;
 
 export function eventFamily(title) {
   const t = String(title || '').toLowerCase();
@@ -164,128 +163,28 @@ export function eventPlace(title) {
   return null;
 }
 
-function kindsCompatible(a, b) {
-  if (!a || !b) return false;
-  if (a === b) return true;
-  if (a === 'pmi' && b.startsWith('pmi')) return true;
-  if (b === 'pmi' && a.startsWith('pmi')) return true;
-  return false;
+/** Cruce titular-agenda: reglas en releaseMatch.js. */
+export function linkNewsToCalendar(news, events, options) {
+  return linkReleases(news, events, options);
 }
 
-function wordOverlap(a, b) {
-  const na = norm(a); const nb = norm(b);
-  if (!na || !nb) return false;
-  if (na.includes(nb) || nb.includes(na)) return true;
-  const wa = new Set(na.split(' ').filter((w) => w.length > 3));
-  const wb = nb.split(' ').filter((w) => w.length > 3);
-  return wb.filter((w) => wa.has(w)).length >= 2;
-}
+const DAY_MS = 86_400_000;
 
-function matchQuality(news, event) {
-  const PLACE_CUR = { us: 'USD', de: 'EUR', fr: 'EUR', ez: 'EUR', gb: 'GBP', jp: 'JPY', au: 'AUD', nz: 'NZD', ca: 'CAD' };
-  const newsCurs = news.currencies?.length ? news.currencies : (PLACE_CUR[eventPlace(news.title)] ? [PLACE_CUR[eventPlace(news.title)]] : []);
-  if (!newsCurs.includes(event.currency)) return -Infinity;
-  // a headline about a change figure (MoM, YoY...) must not fill an event that is not a change figure
-  const CHG = /\b(?:change|mom|qoq|yoy|m\/m|q\/q|y\/y)\b/i;
-  if (CHG.test(news.title || '') && !CHG.test(event.title || '')) return -Infinity;
-  // H1: a headline about one period (m/m, y/y, q/q) or a core/trimmed-mean measure must not fill an event of another kind
-  const PERIOD = (s) => { const t = String(s || '').toLowerCase(); if (/\b(?:mom|m\/m)\b/.test(t)) return 'm'; if (/\b(?:yoy|y\/y)\b/.test(t)) return 'y'; if (/\b(?:qoq|q\/q)\b/.test(t)) return 'q'; return null; };
-  const perN = PERIOD(news.title); const perE = PERIOD(event.title);
-  if (perN && perE && perN !== perE) return -Infinity;
-  const CORE = /\b(?:trimmed|underlying|median|core)\b/i;
-  if (CORE.test(news.title || '') !== CORE.test(event.title || '')) return -Infinity;
-  const ISM = /\bism\b/i;
-  if (ISM.test(news.title || '') !== ISM.test(event.title || '')) return -Infinity;
-  const dt = Math.abs(Date.parse(event.event_at) - Date.parse(news.published_at));
-  if (!Number.isFinite(dt) || dt > MATCH_MS) return -Infinity;
-  const kn = eventFamily(news.title);
-  const ke = eventFamily(event.title);
-  const pn = eventPlace(news.title);
-  const pe = eventPlace(event.title);
-  if (pn && pe && pn !== pe) return -Infinity;
-  // ENZO 2026-11-04: en EUR el evento sin pais es la zona euro; un titular de pais (it/es/de/fr) no puede llenarlo ni viceversa
-  if (event.currency === 'EUR' && (pn || 'ez') !== (pe || 'ez')) return -Infinity;
-  if (kn && ke && !kindsCompatible(kn, ke)) return -Infinity;
-  if (kn && ke && kindsCompatible(kn, ke)) {
-    let q = 1 - dt / MATCH_MS;
-    if (kn === ke) q += 2;
-    else q += 0.6;
-    if (pn && pe && pn === pe) q += 2;
-    return q;
+/**
+ * Conserva las cifras ya probadas cuando se vuelve a leer la agenda. Si el evento cambió de hora se
+ * reconoce por título y divisa, y la cifra solo sigue si salió después de la hora nueva.
+ */
+export function carryActuals(events, previous) {
+  const proven = (previous || []).filter((e) => e?.actual != null && e.actual_evidence?.rule === RELEASE_RULE);
+  for (const e of events) {
+    if (e.actual != null && e.actual_evidence?.rule === RELEASE_RULE) continue; // una cifra sin prueba no tapa a la probada
+    const p = proven.find((x) => x.id === e.id)
+      || proven.find((x) => x.title === e.title && x.currency === e.currency && Math.abs(Date.parse(x.event_at) - Date.parse(e.event_at)) <= DAY_MS);
+    if (!p || !(Date.parse(p.actual_evidence.published_at) >= Date.parse(e.event_at)) || capturedEarly(p.actual_evidence, e.event_at)) continue;
+    e.actual = p.actual;
+    e.news_item_id = p.news_item_id || null;
+    e.actual_evidence = p.actual_evidence;
   }
-  if (wordOverlap(news.title, event.title)) return 0.5 + (1 - dt / MATCH_MS);
-  return -Infinity;
-}
-
-function actualFromTitle(title) {
-  const m = /\bActual\s*:?\s*\(?\s*(-?\d[\d.,]*\s*[%KMB]?)\s*\)?/i.exec(String(title || ''));
-  if (m) return m[1].replace(/\s+/g, '');
-  // ENZO 2026-11-04: formato InvestingLive "<dato> 7.523m vs 7.100m estimate|expected"
-  const v = /(-?\d[\d.,]*\s*[%kmb]?)\s+vs\.?\s+-?\d[\d.,]*\s*[%kmb]?\s+(?:estimate|expected|exp|consensus)/i.exec(String(title || ''));
-  return v ? v[1].replace(/\s+/g, '').toUpperCase() : null;
-}
-
-
-// ENZO 2026-11-04 (orden CIRO #6): normaliza `actual` de forma general, sin parches por evento.
-// 1) UNIDAD: si el actual llega sin unidad (p.ej. "86") y forecast/previous del calendario la traen ("67K"), hereda esa unidad.
-// 2) SIGNO: los titulares (InvestingLive) omiten el signo de los déficits ("105.0b vs 108.0b expected"). Solo si el forecast
-//    del titular es positivo y su magnitud coincide (±3%) con un forecast del calendario NEGATIVO, el actual se marca negativo.
-//    Sin esa evidencia el signo no se toca.
-const NUM_RE = /^\s*(-?)(\d[\d.,]*)\s*([%KMBT]?)\s*$/i;
-function splitNum(v) {
-  const m = NUM_RE.exec(String(v ?? ''));
-  if (!m) return null;
-  const n = Number(m[2].replace(/,/g, ''));
-  return Number.isFinite(n) ? { neg: m[1] === '-', mag: n, unit: m[3].toUpperCase() } : null;
-}
-export function normalizeActual(actual, event, newsForecast = null) {
-  const a = splitNum(actual);
-  if (!a) return actual;
-  const f = splitNum(event?.forecast);
-  const p = splitNum(event?.previous);
-  let unit = a.unit;
-  if (!unit) unit = (f && f.unit) || (p && p.unit) || '';
-  let neg = a.neg;
-  if (!neg && f && f.neg) {
-    const nf = Number(newsForecast);
-    if (Number.isFinite(nf) && nf > 0 && f.mag > 0 && Math.abs(nf - f.mag) / f.mag <= 0.03) neg = true;
-  }
-  const raw = String(actual).replace(/\s+/g, '');
-  const body = /^-?(\d[\d.,]*)/.exec(raw)[1];
-  return `${neg ? '-' : ''}${body}${unit}`;
-}
-
-export function linkNewsToCalendar(news, events) {
-  const bestQForEvent = new Map();
-  for (const n of news) {
-    const nAct = n.actual || actualFromTitle(n.title);
-    if (!nAct && !n.forecast) continue;
-    let best = null;
-    let bestQ = 0.2;
-    for (const e of events) {
-      const q = matchQuality(n, e);
-      if (q > bestQ) {
-        bestQ = q;
-        best = e;
-      }
-    }
-    if (!best) continue;
-    n.calendar_title = best.title;
-    if (best.impact === 'High') n.impact = Math.max(n.impact || 1, 4);
-    const prevQ = bestQForEvent.get(best.id) || 0;
-    if (bestQ >= prevQ) {
-      bestQForEvent.set(best.id, bestQ);
-      best.news_item_id = n.id || best.news_item_id;
-      if (nAct) best.actual = normalizeActual(nAct, best, n.forecast);
-    } else if (nAct && !best.actual) {
-      best.actual = normalizeActual(nAct, best, n.forecast);
-    }
-  }
-  for (const e of events) if (e.actual != null) e.actual = normalizeActual(e.actual, e);
-}
-
-function norm(s) {
-  return String(s || '').toLowerCase().replace(/[^a-z0-9% ]/g, ' ').replace(/\s+/g, ' ').trim();
 }
 
 export function duePrealerts(events, now = Date.now()) {

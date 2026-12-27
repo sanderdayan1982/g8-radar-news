@@ -1,3 +1,4 @@
+// Lote 1 (27-dic-2026): página en inglés; aquí solo cambia el texto esperado.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -28,15 +29,15 @@ test('t387u: fetchDashboardState no usa la copia estática empaquetada', () => {
 
 test('t387u: si la fuente no responde, el aviso lleva la hora del último dato en WAT', () => {
   const msg = formatFuenteNoResponde('2026-11-25T21:28:00.971Z');
-  assert.match(msg, /Fuente no responde/);
-  assert.match(msg, /Último dato/);
+  assert.match(msg, /source does not answer/);
+  assert.match(msg, /Last data/);
   assert.match(msg, /WAT/);
   assert.match(msg, /22:28/);
   const empty = formatFuenteNoResponde(null);
-  assert.match(empty, /Fuente no responde/);
-  assert.match(empty, /No hay un dato previo en esta sesión/);
+  assert.match(empty, /source does not answer/);
+  assert.match(empty, /no earlier data in this session/);
   const bad = formatFuenteNoResponde('no-es-una-fecha');
-  assert.match(bad, /No hay un dato previo en esta sesión/);
+  assert.match(bad, /no earlier data in this session/);
 });
 
 test('t387u: la banda de error usa formatFuenteNoResponde y no presenta el estático como actual', () => {

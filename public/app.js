@@ -1,19 +1,21 @@
 import { inverseChange, connectionState, nextCalendarEvent, safeUrl, sourceFetchedLive, sourceActive, sourcesSummary } from './domain.js';
 import { classifyEventLock, lockSeverityIndex } from './lockSeverity.js';
 import { buildExecutionWindows, executionWindowHeader } from './executionWindows.js';
+import { AGENDA_STATE, CATEGORY, CHANNEL_NOTE, INTERVENTION, LENS, LOCK_LEVEL, PULL_LIMITS, RISK_LEVEL, THEME, label, reasonText as translateReason, sourceName } from './labels.js';
 const CURRENCIES = ['USD', 'EUR', 'GBP', 'JPY', 'CHF', 'CAD', 'AUD', 'NZD'];
-const CATEGORY_LABEL = { dato_macro: 'Dato', banco_central: 'Banco central', geopolitica: 'Geopolítica', mercado: 'Mercado', analisis: 'Análisis', otro: 'General' };
-const LEVEL_LABEL = { critico: 'Crítico', alto: 'Alto', medio: 'Medio' };
-const TYPE_LABEL = { breaking: 'Breaking', dato_macro: 'Dato macro', cambio_regimen: 'Cambio de régimen', cambio_ranking: 'Cambio de ranking', calendario: 'Agenda', titular: 'Titular' };
-const SOURCE_TYPE = { breaking: 'Breaking', oficial: 'Oficial', agencia: 'Agencia' };
+const CATEGORY_LABEL = { dato_macro: 'Data', banco_central: 'Central bank', geopolitica: 'Geopolitics', mercado: 'Market', analisis: 'Analysis', otro: 'General' };
+const LEVEL_LABEL = { critico: 'Critical', alto: 'High', medio: 'Medium' };
+const TYPE_LABEL = { breaking: 'Breaking', dato_macro: 'Macro data', cambio_regimen: 'Regime change', cambio_ranking: 'Ranking change', calendario: 'Agenda', titular: 'Headline' };
+const SOURCE_TYPE = { breaking: 'Breaking', oficial: 'Official', agencia: 'Agency' };
 const SESSIONS = [
-  { city: 'Sídney', tz: 'Australia/Sydney', open: 7, close: 16 },
-  { city: 'Tokio', tz: 'Asia/Tokyo', open: 9, close: 18 },
-  { city: 'Londres', tz: 'Europe/London', open: 8, close: 17 },
-  { city: 'Nueva York', tz: 'America/New_York', open: 8, close: 17 },
+  { city: 'Sydney', tz: 'Australia/Sydney', open: 7, close: 16 },
+  { city: 'Tokyo', tz: 'Asia/Tokyo', open: 9, close: 18 },
+  { city: 'London', tz: 'Europe/London', open: 8, close: 17 },
+  { city: 'New York', tz: 'America/New_York', open: 8, close: 17 },
 ];
 const INVERTED = /unemployment|jobless|claims/i;
-const ENGINE_NAME = 'Agente MMT';
+// El identificador del motor en los datos sigue siendo «Agente MMT»; en pantalla va en inglés.
+const ENGINE_NAME = 'MMT Agent';
 
 export function hasComparableScore(row) {
   return !!row && !row.noEvidence && typeof row.score === 'number' && Number.isFinite(row.score);
@@ -37,27 +39,28 @@ const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '
 
 function riskTone(level) {
   const tone = String(level || '').toLowerCase();
-  return tone === 'alto' || tone === 'medio' || tone === 'bajo' ? tone : 'bajo';
+  if (tone === 'alto' || tone === 'medio' || tone === 'bajo') return tone;
+  return 'sin-confirmar';
 }
 
 export function riskMapBoardHtml(rows = [], open = new Set()) {
   return (rows || []).map((r) => {
     const ccy = esc(r.currency);
-    const level = esc(r.risk_level || '');
+    const level = esc(label(RISK_LEVEL, r.risk_level));
     const tone = riskTone(r.risk_level);
-    const reasons = (Array.isArray(r.reasons) ? r.reasons : []).map((x) => esc(x)).filter(Boolean);
+    const reasons = (Array.isArray(r.reasons) ? r.reasons : []).map((x) => esc(translateReason(x))).filter(Boolean);
     const reasonText = reasons.join(' · ');
     const lock = r.lock_level && r.lock_level !== 'NINGUNO'
-      ? `<span class="${lockPillClass(r.lock_level)}">${esc(r.lock_level)}${r.retirar_limitadas ? ' · retirar limitadas' : ''}</span>`
+      ? `<span class="${lockPillClass(r.lock_level)}">${esc(label(LOCK_LEVEL, r.lock_level))}${r.retirar_limitadas ? ` · ${PULL_LIMITS}` : ''}</span>`
       : '';
-    const silence = r.silence === true ? '<span>silencio</span>' : '';
+    const silence = r.silence === true ? '<span>no headlines</span>' : '';
     const expanded = open.has(r.currency);
     return `<li class="ccy-row risk-${tone}${expanded ? ' open' : ''}" data-ccy="${ccy}">
       <button class="ccy-line risk-line" type="button" aria-expanded="${expanded}" aria-label="${ccy}: ${level}">
         <span class="code">${ccy}</span>
         <span class="risk-level ${tone}">${level}</span>
       </button>
-      <div class="ccy-meta">${lock}${silence}</div>
+      <div class="ccy-meta">${lock}${silence}${INTERVENTION[r.ea4_kind] ? `<span>${INTERVENTION[r.ea4_kind]}</span>` : ''}</div>
       <p class="driver" title="${reasonText}">${reasonText}</p>
       <div class="ccy-detail"><p>${reasonText}</p></div>
     </li>`;
@@ -67,15 +70,15 @@ export function riskMapBoardHtml(rows = [], open = new Set()) {
 export function pairRiskHtml(pairs = []) {
   return (pairs || []).map((p) => {
     const tone = riskTone(p.risk_level);
-    const lock = p.lock_level && p.lock_level !== 'NINGUNO' ? ` · ${esc(p.lock_level)}` : '';
-    return `<div class="pair risk-${tone}"><b>${esc(p.pair)}</b><span class="risk-level ${tone}">${esc(p.risk_level || '')}${lock}</span></div>`;
+    const lock = p.lock_level && p.lock_level !== 'NINGUNO' ? ` · ${esc(label(LOCK_LEVEL, p.lock_level))}` : '';
+    return `<div class="pair risk-${tone}"><b>${esc(p.pair)}</b><span class="risk-level ${tone}">${esc(label(RISK_LEVEL, p.risk_level))}${lock}</span></div>`;
   }).join('');
 }
 
 export function polymarketGeoHtml(block) {
   const markets = Array.isArray(block?.markets) ? block.markets : [];
   if (!markets.length) {
-    const note = block?.status === 'STALE' ? 'Sin lectura reciente.' : 'Sin mercados en la ventana.';
+    const note = block?.status === 'STALE' ? 'No recent reading.' : 'No markets in the window.';
     return `<p class="state-msg">${note}</p>`;
   }
   return markets.map((m) => {
@@ -84,7 +87,7 @@ export function polymarketGeoHtml(block) {
       ? 'Δ24h —'
       : `Δ24h ${Number(m.d24h_pp) > 0 ? '+' : ''}${m.d24h_pp} pp`;
     const title = m.question || m.event_title || '';
-    return `<article class="geo-row"><div class="geo-q">${esc(title)}</div><div class="geo-meta"><span>${esc(m.theme || '')}</span><span>${esc(prob)}</span><span>${esc(delta)}</span></div></article>`;
+    return `<article class="geo-row"><div class="geo-q">${esc(title)}</div><div class="geo-meta"><span>${esc(label(THEME, m.theme))}</span><span>${esc(prob)}</span><span>${esc(delta)}</span></div></article>`;
   }).join('');
 }
 
@@ -117,8 +120,8 @@ const IS_IOS = IS_BROWSER && (/iPhone|iPad|iPod/.test(navigator.userAgent) || (n
 const IS_STANDALONE = IS_BROWSER && (window.matchMedia('(display-mode: standalone)').matches || navigator.standalone === true);
 const phone = IS_BROWSER ? window.matchMedia('(max-width: 760px)') : { matches: false, addEventListener: () => {} };
 
-const fmtTime = (iso) => (iso ? new Date(iso).toLocaleTimeString('es-ES', { hour: '2-digit', minute: '2-digit' }) : '—');
-const fmtDay = (iso) => { const t = new Date(iso).toLocaleDateString('es-ES', { weekday: 'long', day: 'numeric', month: 'long' }); return t[0].toUpperCase() + t.slice(1); };
+const fmtTime = (iso) => (iso ? new Date(iso).toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' }) : '—');
+const fmtDay = (iso) => { const t = new Date(iso).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' }); return t[0].toUpperCase() + t.slice(1); };
 const isToday = (iso) => new Date(iso).toDateString() === new Date().toDateString();
 const dayKey = (iso) => new Date(iso).toDateString();
 
@@ -126,10 +129,10 @@ function relTime(iso) {
   if (!iso) return '—';
   const s = Math.round((Date.now() - Date.parse(iso)) / 1000);
   if (!Number.isFinite(s)) return '—';
-  if (s < 60) return 'ahora';
-  if (s < 3600) return `hace ${Math.floor(s / 60)} min`;
-  if (s < 86400) return `hace ${Math.floor(s / 3600)} h`;
-  return `hace ${Math.floor(s / 86400)} d`;
+  if (s < 60) return 'now';
+  if (s < 3600) return `${Math.floor(s / 60)} min ago`;
+  if (s < 86400) return `${Math.floor(s / 3600)} h ago`;
+  return `${Math.floor(s / 86400)} d ago`;
 }
 
 function countdown(ms) {
@@ -149,7 +152,7 @@ async function api(path, opts = {}) {
   const timer=setTimeout(() => controller.abort(),timeoutMs);
   try {
     const res=await fetch(path,{...init,signal:controller.signal,headers:{'Content-Type':'application/json',...init.headers}});
-    if (res.status===401) { location.assign('/login'); throw new Error('Sesión caducada'); }
+    if (res.status===401) { location.assign('/login'); throw new Error('Session expired'); }
     if (!res.ok) throw new Error((await res.json().catch(() => ({}))).error || `HTTP ${res.status}`);
     return await res.json();
   } finally {clearTimeout(timer);}
@@ -163,7 +166,7 @@ function renderExecutionWindow() {
   try {
     el.textContent = executionWindowHeader(buildExecutionWindows(new Date()));
   } catch {
-    el.textContent = '⏱ calendario no disponible';
+    el.textContent = '⏱ calendar not available';
   }
 }
 
@@ -175,7 +178,7 @@ function renderSessions() {
       .formatToParts(now).map((p) => [p.type, p.value]));
     const h = Number(parts.hour) % 24;
     const open = !['Sat', 'Sun'].includes(parts.weekday) && h >= s.open && h < s.close;
-    return `<div class="session ${open ? 'open' : ''}" title="${s.city}: sesión ${open ? 'abierta' : 'cerrada'}"><span class="d"></span>${s.city}<span class="clock">${parts.hour}:${parts.minute}</span></div>`;
+    return `<div class="session ${open ? 'open' : ''}" title="${s.city}: session ${open ? 'open' : 'closed'}"><span class="d"></span>${s.city}<span class="clock">${parts.hour}:${parts.minute}</span></div>`;
   }).join('');
   renderLive();
   renderNextEvent();
@@ -188,15 +191,15 @@ function renderLive() {
   el.className='live ' + state.kind;
   $('#live-text').textContent=state.label;
   const last=ui.data?.last_sync?.finished_at;
-  const detail=last ? `Última sincronización: ${fmtTime(last)} · ${relTime(last)}` : 'Esperando primera sincronización';
+  const detail=last ? `Last sync: ${fmtTime(last)} · ${relTime(last)}` : 'Waiting for the first sync';
   el.title=state.label+' · '+detail;
-  el.setAttribute('aria-label',el.title+'. Ver fuentes');
+  el.setAttribute('aria-label',el.title+'. See sources');
   const summary=$('#desk-status');
   if (summary) {
     const d=ui.data;
     const zone=Intl.DateTimeFormat().resolvedOptions().timeZone;
     const ss=sourcesSummary(d?.sources || []);
-    summary.textContent=d ? `${ss.active}/${ss.total} fuentes activas${ss.cached ? ` (${ss.cached} en caché)` : ''} · ${d.news?.length || 0} noticias recientes · ${detail} · ${zone}` : `Conectando con la mesa · ${zone}`;
+    summary.textContent=d ? `${ss.active}/${ss.total} sources active${ss.cached ? ` (${ss.cached} cached)` : ''} · ${d.news?.length || 0} recent headlines · ${detail} · ${zone}` : `Connecting to the desk · ${zone}`;
   }
 }
 
@@ -224,8 +227,22 @@ function liveCoverage() {
   const sources = ui.data?.sources || [];
   const total = sources.length;
   const matched = sources.filter((s) => isSourceActiveWithinWindow(s)).length;
-  const silent = sources.filter((s) => sourceActive(s) && !isSourceActiveWithinWindow(s)).map((s) => s.name || s.id);
+  const silent = sources.filter((s) => sourceActive(s) && !isSourceActiveWithinWindow(s)).map((s) => sourceName(s.name) || s.id);
   return { total, matched, silent, degraded: total > 0 && matched / total < 0.8 };
+}
+
+/** Aviso de agenda: una agenda sin confirmar no puede pasar por «sin eventos». */
+export function agendaWarning(cal) {
+  if (!cal?.state) return '';
+  if (cal.confirmed) {
+    const lost = cal.unverified_currencies || [];
+    return lost.length ? `An event of ${lost.join(', ')} disappeared from the last agenda without explanation. It is kept as NOT VERIFIED until it is confirmed.` : '';
+  }
+  if (cal.partial) return 'The last agenda arrived incomplete. Known events are kept as NOT VERIFIED; currencies without a known event show NOT CONFIRMED, not LOW.';
+  const until = cal.covered_until ? ` The last agenda covers until ${fmtDay(cal.covered_until)} ${fmtTime(cal.covered_until)}.` : '';
+  return cal.state === 'NO_COVERAGE'
+    ? `Next 48 h not covered by the agenda.${until} Currencies without a known event show NOT CONFIRMED, not LOW.`
+    : `The agenda is out of date (last read ${cal.fetched_at ? relTime(cal.fetched_at) : 'unknown'}).${until} Currencies without a known event show NOT CONFIRMED, not LOW.`;
 }
 
 function renderStatus() {
@@ -234,19 +251,23 @@ function renderStatus() {
   const last = d.last_sync?.finished_at;
   const stale = last && Date.now() - Date.parse(last) > 15 * 60_000 && !d.syncing;
   const cov = liveCoverage();
-  band.classList.toggle('warn', !d.error && !stale && cov.degraded);
+  const agendaProblem = agendaWarning(d.calendar_sync);
+  band.classList.toggle('warn', !d.error && !stale && (cov.degraded || !!agendaProblem));
   if (ui.connectionError) {
     band.hidden=false;
     band.textContent=formatFuenteNoResponde(lastDataIso(d));
   } else if (d.error) {
     band.hidden = false;
-    band.textContent = `Error de sincronización: ${d.error}`;
+    band.textContent = `Sync error: ${d.error}`;
   } else if (stale) {
     band.hidden = false;
-    band.textContent = `Sin sincronizar desde ${fmtTime(last)}. El servidor reintenta automáticamente.`;
+    band.textContent = `Not synced since ${fmtTime(last)}. The server retries on its own.`;
+  } else if (agendaProblem) {
+    band.hidden = false;
+    band.textContent = agendaProblem;
   } else if (cov.degraded) {
     band.hidden = false;
-    band.textContent = `Datos degradados: solo ${cov.matched}/${cov.total} fuentes con titulares recientes${cov.silent.length ? ` · sin publicar: ${cov.silent.slice(0, 4).join(', ')}${cov.silent.length > 4 ? '…' : ''}` : ''}. Que una fuente responda no garantiza noticias nuevas.`;
+    band.textContent = `Degraded data: only ${cov.matched}/${cov.total} sources with recent headlines${cov.silent.length ? ` · not publishing: ${cov.silent.slice(0, 4).join(', ')}${cov.silent.length > 4 ? '…' : ''}` : ''}. A source that answers does not guarantee new headlines.`;
   } else {
     band.hidden = true;
     band.textContent = '';
@@ -266,7 +287,7 @@ function macroHtml(n) {
     cls = (INVERTED.test(n.title) ? !up : up) ? 'up' : 'down';
   }
   const zHtml = typeof n.absZ === 'number' && n.absZ >= 0.3
-    ? ` <span class="z-badge ${n.z > 0 ? 'pos' : n.z < 0 ? 'neg' : ''}" title="Sorpresa estadística estandarizada (Z-Score)">${n.z > 0 ? '+' : ''}${n.z.toFixed(1)}σ</span>`
+    ? ` <span class="z-badge ${n.z > 0 ? 'pos' : n.z < 0 ? 'neg' : ''}" title="Standardised surprise (z-score)">${n.z > 0 ? '+' : ''}${n.z.toFixed(1)}σ</span>`
     : '';
   return `<span class="macro">Act <b class="${cls}">${esc(n.actual)}</b>${n.forecast ? ` · Est <b>${esc(n.forecast)}</b>` : ''}${n.previous ? ` · Prev <b>${esc(n.previous)}</b>` : ''}${zHtml}</span>`;
 }
@@ -274,7 +295,7 @@ function macroHtml(n) {
 function renderCcyFilter() {
   const sel = $('#ccy-filter');
   if (!sel.options.length) {
-    sel.innerHTML = '<option value="">Todas las divisas (G8 + XAU)</option>' + [...CURRENCIES, 'XAU'].map((c) => `<option value="${c}">${c}</option>`).join('');
+    sel.innerHTML = '<option value="">All currencies (G8 + XAU)</option>' + [...CURRENCIES, 'XAU'].map((c) => `<option value="${c}">${c}</option>`).join('');
   }
   sel.value = ui.ccy || '';
 }
@@ -290,11 +311,11 @@ function renderTape() {
 
   const el = $('#tape');
   if (!d.news?.length) {
-    el.innerHTML = '<div class="state-msg"><strong>Aún no hay titulares</strong>Se cargan en la primera sincronización.<button class="btn primary" data-action="refresh">Actualizar ahora</button></div>';
+    el.innerHTML = '<div class="state-msg"><strong>No headlines yet</strong>They load with the first sync.<button class="btn primary" data-action="refresh">Refresh now</button></div>';
     return;
   }
   if (!items.length) {
-    el.innerHTML = '<div class="state-msg">No hay titulares con este filtro.</div>';
+    el.innerHTML = '<div class="state-msg">No headlines with this filter.</div>';
     return;
   }
   const firstLoad = ui.knownNews.size === 0;
@@ -307,7 +328,7 @@ function renderTape() {
         id: n.id,
         news_item_id: n.id,
         level: n.impact >= 5 ? 'critico' : 'alto',
-        title: `${n.currencies?.length ? `[${n.currencies.join('/')}] ` : ''}${n.source}`,
+        title: `${n.currencies?.length ? `[${n.currencies.join('/')}] ` : ''}${sourceName(n.source)}`,
         body: n.title,
       };
       toast(alertObj);
@@ -319,7 +340,7 @@ function renderTape() {
     let sep = '';
     const k = dayKey(n.published_at);
     if (k !== lastDay) {
-      if (lastDay || !isToday(n.published_at)) sep = `<div class="day-sep">${isToday(n.published_at) ? 'Hoy' : fmtDay(n.published_at)}</div>`;
+      if (lastDay || !isToday(n.published_at)) sep = `<div class="day-sep">${isToday(n.published_at) ? 'Today' : fmtDay(n.published_at)}</div>`;
       lastDay = k;
     }
     const cls = [n.impact >= 5 ? 'critical' : n.impact >= 4 ? 'hot' : '', !firstLoad && !ui.knownNews.has(n.id) ? 'fresh' : ''].join(' ');
@@ -332,16 +353,17 @@ function renderTape() {
         ? `◆ ${esc(n.calendar_title)} · Agenda Est ${esc(calEv.forecast)}`
         : `◆ ${esc(n.calendar_title)}`;
       const calTip = (diffEst || diffPrev)
-        ? `Discrepancia de consenso entre fuentes: Titular (${n.source}) reporta Est ${n.forecast || '—'} / Prev ${n.previous || '—'}, mientras Agenda (ForexFactory) registra Est ${calEv?.forecast || '—'} / Prev ${calEv?.previous || '—'}.`
-        : `Enlazado con la agenda (${n.calendar_title})${calEv?.forecast ? ` · Consenso Agenda: Est ${calEv.forecast} / Prev ${calEv.previous || '—'}` : ''}`;
+        ? `Sources differ on the consensus: the headline (${n.source}) says Est ${n.forecast || '—'} / Prev ${n.previous || '—'}; the agenda (ForexFactory) says Est ${calEv?.forecast || '—'} / Prev ${calEv?.previous || '—'}.`
+        : `Linked to the agenda (${n.calendar_title})${calEv?.forecast ? ` · Agenda consensus: Est ${calEv.forecast} / Prev ${calEv.previous || '—'}` : ''}`;
       calChip = `<span class="cal-link" title="${esc(calTip)}">${calLabel}</span>`;
     }
     const meta = [
-      n.impact >= 4 ? `<span class="tag-hot">${n.impact >= 5 ? 'Crítico' : 'Breaking'}</span>` : '',
-      `<span>${esc(n.source)}</span>`,
-      n.iris_category ? `<span class="ccy" title="Categoría determinista IRIS">${esc(n.iris_category)}</span>` : `<span>${CATEGORY_LABEL[n.category] || n.category}</span>`,
-      n.ficha_v6 ? `<span class="ficha-pill-sm" title="Ficha Matriz Macro v6.0 · Lente MMT: ${esc(n.mmt_lens || 'MMT')}">Ficha ${esc(n.ficha_v6)}</span>` : '',
-      n.mmt_lens && n.mmt_lens !== 'NEUTRAL_OBSERVACION' ? `<span class="mmt-lens-sm" title="Clasificación Curso Maestro MMT">${esc(n.mmt_lens)}</span>` : '',
+      n.impact >= 4 ? `<span class="tag-hot">${n.impact >= 5 ? 'Critical' : 'Breaking'}</span>` : '',
+      `<span>${esc(sourceName(n.source))}</span>`,
+      n.iris_category ? `<span class="ccy" title="IRIS rule-based category">${esc(label(CATEGORY, n.iris_category))}</span>` : `<span>${CATEGORY_LABEL[n.category] || n.category}</span>`,
+      n.ficha_v6 ? `<span class="ficha-pill-sm" title="Macro matrix card v6.0 · MMT lens: ${esc(label(LENS, n.mmt_lens || 'MMT'))}">Card ${esc(n.ficha_v6)}</span>` : '',
+      n.mmt_lens && n.mmt_lens !== 'NEUTRAL_OBSERVACION' ? `<span class="mmt-lens-sm" title="MMT lens: topic of the headline, not a direction">${esc(label(LENS, n.mmt_lens))}</span>` : '',
+      INTERVENTION[n.intervention_kind] ? `<span class="tag-hot">${INTERVENTION[n.intervention_kind]}${n.intervention_actions?.length ? ` · ${esc(n.intervention_actions.filter((a) => a.kind === n.intervention_kind).map((a) => a.currency).join(' · '))}` : ''}</span>` : '',
       n.currencies?.length ? `<span class="ccy">${n.currencies.join(' · ')}</span>` : '',
       macroHtml(n),
       calChip,
@@ -349,7 +371,7 @@ function renderTape() {
     const capAt = n.captured_at || n.created_at;
     const dateDrift = capAt && Math.abs(Date.parse(n.published_at) - Date.parse(capAt)) > 2 * 3600_000;
     const timeTip = dateDrift
-      ? `Publicado ${new Date(n.published_at).toISOString()} · Capturado ${capAt}`
+      ? `Published ${new Date(n.published_at).toISOString()} · Captured ${capAt}`
       : '';
     return `${sep}<div class="row ${cls}" id="news-${Number(n.id)}">
       <div class="time" title="${esc(timeTip)}">${fmtTime(n.published_at)}</div>
@@ -388,27 +410,27 @@ export function computeLiveCalendarBadge(currency, row, calEvents = [], nowMs = 
   const pills = [];
   const paint = (info, extra = '') => {
     const hTxt = formatLockHours(info.hours_until);
-    return `<span class="${lockPillClass(info.lock_level)}" title="${esc(info.lock_class)}: ${esc(info.e.title)} en ${hTxt}">${esc(info.lock_level)} · ${esc(String(info.e.title).slice(0, 22))} (${hTxt})${extra}</span>`;
+    return `<span class="${lockPillClass(info.lock_level)}" title="${esc(info.lock_class)}: ${esc(info.e.title)} in ${hTxt}">${esc(label(LOCK_LEVEL, info.lock_level))} · ${esc(String(info.e.title).slice(0, 22))} (${hTxt})${extra}</span>`;
   };
 
   if (top) {
-    pills.push(paint(top, top.retirar_limitadas ? ' · retirar limitadas' : ''));
+    pills.push(paint(top, top.retirar_limitadas ? ` · ${PULL_LIMITS}` : ''));
     const other = active.find((x) => x.retirar_limitadas && x !== top);
-    if (other) pills.push(paint(other, ' · retirar limitadas'));
+    if (other) pills.push(paint(other, ` · ${PULL_LIMITS}`));
   } else if ((!calEvents || calEvents.length === 0) && row?.lock_level && row.lock_level !== 'NINGUNO') {
     const ev0 = row.lock_events?.[0];
     const title = ev0?.title ? ` · ${esc(String(ev0.title).slice(0, 22))}` : '';
     const when = ev0?.hours_until != null ? ` (${ev0.hours_until}h)` : '';
-    const flag = row.retirar_limitadas ? ' · retirar limitadas' : '';
-    pills.push(`<span class="${lockPillClass(row.lock_level)}" title="${esc(row.calendar_lock_detail || row.lock_class || '')}">${esc(row.lock_level)}${title}${when}${flag}</span>`);
+    const flag = row.retirar_limitadas ? ` · ${PULL_LIMITS}` : '';
+    pills.push(`<span class="${lockPillClass(row.lock_level)}" title="${esc(row.calendar_lock_detail || row.lock_class || '')}">${esc(label(LOCK_LEVEL, row.lock_level))}${title}${when}${flag}</span>`);
   }
 
   if (prev) {
     const ago = (nowMs - Date.parse(prev.e.event_at)) / 3_600_000;
-    const actVsEst = prev.e.actual ? `Act ${prev.e.actual}${prev.e.forecast ? ` vs ${prev.e.forecast}` : ''}` : 'Publicado';
-    pills.push(`<span class="cal-lock-pill post" title="Evento publicado hace ${ago.toFixed(1)}h: ${esc(prev.e.title)} (${esc(actVsEst)})">✓ POST-EVENTO · ${esc(String(prev.e.title).slice(0, 16))} (${esc(actVsEst)})</span>`);
+    const actVsEst = prev.e.actual ? `Act ${prev.e.actual}${prev.e.forecast ? ` vs ${prev.e.forecast}` : ''}` : 'TIME PASSED · NOT CONFIRMED';
+    pills.push(`<span class="cal-lock-pill post" title="Scheduled ${ago.toFixed(1)}h ago: ${esc(prev.e.title)} (${esc(actVsEst)})">${prev.e.actual ? '✓ ' : ''}POST-EVENT · ${esc(String(prev.e.title).slice(0, 16))} (${esc(actVsEst)})</span>`);
   } else if (row?.post_event_status) {
-    pills.push(`<span class="cal-lock-pill post" title="${esc(row.post_event_status)}">✓ POST-EVENTO</span>`);
+    pills.push(`<span class="cal-lock-pill post" title="${esc(row.post_event_status)}">POST-EVENT</span>`);
   }
   return pills.join('');
 }
@@ -431,11 +453,11 @@ function renderBoard() {
   if (pairPanel) pairPanel.hidden = !showPairs;
   if (!hasMap) {
     if (batch) batch.textContent = '';
-    if (board) board.innerHTML = '<li class="state-msg">mapa no disponible</li>';
-    if (pairs) pairs.innerHTML = '<div class="state-msg">mapa no disponible</div>';
+    if (board) board.innerHTML = '<li class="state-msg">map not available</li>';
+    if (pairs) pairs.innerHTML = '<div class="state-msg">map not available</div>';
   } else {
     const when = ui.data?.generated_at ? fmtTime(ui.data.generated_at) : '';
-    if (batch) batch.textContent = ['Mapa de riesgo de evento', when].filter(Boolean).join(' · ');
+    if (batch) batch.textContent = ['Event risk map', when].filter(Boolean).join(' · ');
     if (board) board.innerHTML = riskMapBoardHtml(ui.data.risk_map, ui.open);
     if (pairs) pairs.innerHTML = pairRiskHtml(ui.data.pair_risk);
   }
@@ -444,7 +466,8 @@ function renderBoard() {
 
 // ---------------------------------------------------------------- agenda
 
-const captureStart = () => Date.parse(ui.data?.coverage_start_at || ui.data?.now) || Date.now();
+// Solo si los datos dicen cuándo empezó la captura; si no, no se afirma que faltara Radar.
+const captureStart = () => Date.parse(ui.data?.coverage_start_at) || 0;
 
 function calFiltered() {
   const ev = ui.data.calendar || [];
@@ -453,12 +476,26 @@ function calFiltered() {
   return ev;
 }
 
+/** De dónde sale cada cifra: se ve al pasar el ratón. */
+export function figureProof(e) {
+  const v = e?.actual_evidence;
+  if (!v) return '';
+  const pair = (name, mine, agenda) => `${name}: headline ${mine ?? '—'}, agenda ${agenda ?? '—'}${v.proof_exact === false ? ' (close, not identical)' : ''}`;
+  const how = v.proof === 'documento' ? 'taken from the official release itself'
+    : v.proof === 'previo' ? pair('matched by the previous value', v.headline_previous, v.calendar_previous)
+    : v.proof === 'decisión' ? 'rate decision after the official time'
+      : pair('matched by the forecast', v.headline_forecast, v.calendar_forecast);
+  const fixed = v.corrected?.length ? ` · corrected from ${v.corrected.map((c) => `${c.value} (${c.source || 'source'})`).join(', ')}` : '';
+  const rebuilt = v.reconstructed_at ? ' · rebuilt later from the archive, not captured live' : '';
+  return `${v.official ? 'Official: ' : ''}${v.source || 'source'} · ${v.published_at || ''} · ${how}${fixed}${rebuilt} · \"${v.headline || ''}\"`;
+}
+
 function renderCalendar() {
   for (const b of $$('#cal-filter button')) {b.classList.toggle('active',b.dataset.impact===ui.calImpact);b.setAttribute('aria-pressed',String(b.dataset.impact===ui.calImpact));}
   const events = calFiltered();
   const el = $('#calendar');
   if (!ui.data.calendar?.length) {
-    el.innerHTML = '<div class="cal-empty">La agenda de la semana aún no está disponible.</div>';
+    el.innerHTML = '<div class="cal-empty">The agenda of this week is not available yet.</div>';
     renderNextEvent();
     return;
   }
@@ -478,34 +515,34 @@ function renderCalendar() {
     const past = evMs < now;
     if (!past && !scrollTo) scrollTo = e.id;
     let actCls = '';
-    if (e.actual && e.forecast) {
+    if (e.actual && past && e.forecast) {
       const a = num(e.actual); const f = num(e.forecast);
       if (a != null && f != null && a !== f) actCls = ((a > f) !== INVERTED.test(e.title)) ? 'up' : 'down';
     }
     const ageMs = now - evMs;
     const preCapture = evMs < captureStart();
-    const actHtml = e.actual
-      ? `<span>Act <b class="${actCls}">${esc(e.actual)}</b></span>`
+    const actHtml = e.actual && past // una cifra nunca se pinta antes de su hora
+      ? `<span title="${esc(figureProof(e))}">Act <b class="${actCls}">${esc(e.actual)}</b></span>`
       : (past && e.impact !== 'Holiday' && (e.forecast || e.previous))
         ? (ageMs < 2 * 3600_000
-          ? `<span>Act <b class="muted">Publicando…</b></span>`
+          ? `<span>Act <b class="muted">WAITING FOR THE FIGURE</b></span>`
           : preCapture
-            ? `<span>Act <b class="muted">No capturado (antes del inicio)</b></span>`
-            : `<span>Act <b class="muted">Sin dato en cinta</b></span>`)
+            ? `<span>Act <b class="muted">NOT CAPTURED (before Radar started)</b></span>`
+            : `<span>Act <b class="muted">TIME PASSED · NOT CONFIRMED</b></span>`)
         : '';
     const vals = [actHtml, e.forecast && `<span>Est <b>${esc(e.forecast)}</b></span>`, e.previous && `<span>Prev <b>${esc(e.previous)}</b></span>`].filter(Boolean).join('');
-    const impactLabel = { High: 'Alto', Medium: 'Medio', Low: 'Bajo', Holiday: 'Festivo' }[e.impact] || e.impact;
+    const impactLabel = { High: 'high', Medium: 'medium', Low: 'low', Holiday: 'holiday' }[e.impact] || e.impact;
     const lockInfo = classifyEventLock(e, now);
     const lockMark = lockInfo.active
-      ? `<span class="${lockPillClass(lockInfo.lock_level)}">${esc(lockInfo.lock_level)}${lockInfo.retirar_limitadas ? ' · retirar limitadas' : ''}</span> `
+      ? `<span class="${lockPillClass(lockInfo.lock_level)}">${esc(label(LOCK_LEVEL, lockInfo.lock_level))}${lockInfo.retirar_limitadas ? ` · ${PULL_LIMITS}` : ''}</span> `
       : '';
-    html += `<div class="ev ${e.impact} ${past ? 'past' : ''} ${nextHigh && e.id === nextHigh.id ? 'next' : ''}" data-ev="${esc(e.id)}" title="Impacto ${impactLabel}">
-      <span class="t">${e.impact === 'Holiday' ? 'Día' : fmtTime(e.event_at)}</span><span class="cur">${e.currency}</span>
-      <div><div class="title">${lockMark}${esc(e.title)}</div>${vals ? `<div class="vals">${vals}</div>` : ''}</div>
+    html += `<div class="ev ${e.impact} ${past ? 'past' : ''} ${nextHigh && e.id === nextHigh.id ? 'next' : ''}" data-ev="${esc(e.id)}" title="Impact: ${impactLabel}${e.source === 'official-cb-schedule' ? ' · date from the official calendar of the central bank' : ''}">
+      <span class="t">${e.impact === 'Holiday' ? 'Day' : fmtTime(e.event_at)}</span><span class="cur">${e.currency}</span>
+      <div><div class="title">${lockMark}${esc(e.title)}${e.unverified ? ' <span class="unverified" title="It was in the previous agenda and is missing from the last one, with no new time">NOT VERIFIED</span>' : ''}</div>${vals ? `<div class="vals">${vals}</div>` : ''}</div>
     </div>`;
   }
   const first = !el.dataset.rendered;
-  el.innerHTML = html || '<div class="cal-empty">Sin eventos para este filtro.</div>';
+  el.innerHTML = html || '<div class="cal-empty">No events for this filter.</div>';
   if (first && scrollTo) {
     el.dataset.rendered = '1';
     const target = el.querySelector(`[data-ev="${CSS.escape(scrollTo)}"]`);
@@ -522,11 +559,11 @@ function renderNextEvent() {
   const next = nextCalendarEvent(upcoming);
   box.hidden = !(d.calendar || []).length;
   if (!next) {
-    box.innerHTML = '<div class="lbl">Próximo dato</div><div class="ttl"><span>Sin más datos relevantes esta semana</span></div>';
+    box.innerHTML = `<div class="lbl">Next release</div><div class="ttl"><span>${d.calendar_sync?.state && !d.calendar_sync.confirmed ? 'NOT CONFIRMED: next week is not loaded yet' : 'No more high or medium releases in the loaded agenda'}</span></div>`;
     return;
   }
-  const when = isToday(next.event_at) ? `Hoy ${fmtTime(next.event_at)}` : `${new Date(next.event_at).toLocaleDateString('es-ES', { weekday: 'long' })} ${fmtTime(next.event_at)}`;
-  box.innerHTML = `<div class="lbl">Próximo dato · impacto ${next.impact === 'High' ? 'alto' : 'medio'}</div>
+  const when = isToday(next.event_at) ? `Today ${fmtTime(next.event_at)}` : `${new Date(next.event_at).toLocaleDateString('en-GB', { weekday: 'long' })} ${fmtTime(next.event_at)}`;
+  box.innerHTML = `<div class="lbl">Next release · ${next.impact === 'High' ? 'high' : 'medium'} impact</div>
     <div class="ttl"><span class="cur">${next.currency}</span><span>${esc(next.title)}</span></div>
     <div class="bottom"><span>${when}${next.forecast ? ` · Est ${esc(next.forecast)}` : ''}${next.previous ? ` · Prev ${esc(next.previous)}` : ''}</span><span class="cd">${countdown(Date.parse(next.event_at) - Date.now())}</span></div>`;
 }
@@ -582,14 +619,14 @@ function renderAlerts() {
   badge.textContent = d.unread > 99 ? '99+' : d.unread;
   $('#tab-badge').hidden = d.unread === 0;
   $('#tab-badge').textContent = badge.textContent;
-  document.title = d.unread ? `(${d.unread}) RadarNews` : 'RadarNews · Agente MMT';
+  document.title = d.unread ? `(${d.unread}) RadarNews` : 'RadarNews · MMT Agent';
   navigator.setAppBadge?.(d.unread || undefined)?.catch?.(() => {});
   $('#alerts-list').innerHTML = d.alerts?.length
     ? d.alerts.map((a) => `<li class="alert ${a.level} ${a.is_read ? '' : 'unread'}">
         <div class="meta"><span class="lvl ${a.level}">${LEVEL_LABEL[a.level] || a.level}</span><span>${TYPE_LABEL[a.alert_type] || a.alert_type}</span>${a.currency ? `<span>${a.currency}</span>` : ''}<span>${relTime(a.occurred_at)}</span></div>
         <div class="t">${esc(a.title)}</div>${a.body ? `<div class="b">${esc(a.body)}</div>` : ''}
       </li>`).join('')
-    : '<li class="alerts-empty">Sin alertas registradas todavía.</li>';
+    : '<li class="alerts-empty">No alerts yet.</li>';
   renderNotif();
 }
 
@@ -597,33 +634,33 @@ function renderNotif() {
   const st = notifState();
   const btn = $('#notif-btn');
   const text = {
-    unsupported: 'Este navegador no admite notificaciones Web Push. En Mac usa Safari (Añadir al Dock) o Chrome.',
-    'ios-browser': 'En iPhone/iPad debes abrir RadarNews desde el icono en la pantalla de inicio (modo PWA standalone) para recibir push con la app cerrada.',
-    push: 'Suscripción verificada. Envía una prueba para comprobar aviso y sonido con la app cerrada en este dispositivo.',
-    'sub-unregistered': 'El navegador tiene suscripción Push pero no figura registrada en el servidor. Pulsa Reactivar para sincronizarla.',
-    local: 'Permiso concedido solo en pestaña abierta (sin suscripción Push activa en segundo plano). Pulsa Activar para registrar Push.',
-    denied: 'Permiso bloqueado en el navegador/sistema. Actívalo en Ajustes del Sistema › Notificaciones.',
-    default: 'Notificaciones desactivadas en este dispositivo.',
+    unsupported: 'This browser does not support Web Push. On a Mac use Safari (Add to Dock) or Chrome.',
+    'ios-browser': 'On iPhone/iPad open RadarNews from its Home Screen icon to receive push with the app closed.',
+    push: 'Subscription verified. Send a test to check the notice and the sound with the app closed on this device.',
+    'sub-unregistered': 'The browser has a push subscription that the server does not know. Press Reactivate to sync it.',
+    local: 'Permission works only with the tab open (no background push subscription). Press Activate to register push.',
+    denied: 'Permission blocked in the browser or system. Turn it on in System Settings › Notifications.',
+    default: 'Notifications are off on this device.',
   }[st];
   $('#notif-state').textContent = text;
 
   const diagEl = $('#notif-diag');
   if (diagEl) {
-    const swStatus = ui.swReg?.active ? 'Activo' : ('serviceWorker' in navigator ? 'Pendiente' : 'No soportado');
-    const pmStatus = 'PushManager' in window ? (ui.browserSubEndpoint ? 'Suscrito' : 'Sin suscripción') : 'No soportado';
-    const srvStatus = ui.serverDeviceMatch ? `Registrado (${ui.serverDeviceMatch.label})` : 'No registrado';
-    const modeStatus = IS_STANDALONE ? 'PWA instalada (standalone)' : 'Pestaña de navegador';
-    diagEl.innerHTML = `Service Worker: <b>${swStatus}</b> · PushManager: <b>${pmStatus}</b> · Servidor: <b>${esc(srvStatus)}</b> · Modo: <b>${modeStatus}</b>`;
+    const swStatus = ui.swReg?.active ? 'Active' : ('serviceWorker' in navigator ? 'Pending' : 'Not supported');
+    const pmStatus = 'PushManager' in window ? (ui.browserSubEndpoint ? 'Subscribed' : 'No subscription') : 'Not supported';
+    const srvStatus = ui.serverDeviceMatch ? `Registered (${ui.serverDeviceMatch.label})` : 'Not registered';
+    const modeStatus = IS_STANDALONE ? 'Installed app (standalone)' : 'Browser tab';
+    diagEl.innerHTML = `Service Worker: <b>${swStatus}</b> · PushManager: <b>${pmStatus}</b> · Server: <b>${esc(srvStatus)}</b> · Mode: <b>${modeStatus}</b>`;
   }
 
   btn.disabled = ['unsupported', 'ios-browser', 'denied'].includes(st);
   $('#ios-install').hidden = st !== 'ios-browser';
-  btn.textContent = st === 'push' ? 'Revalidar suscripción' : st === 'sub-unregistered' ? 'Reactivar Push' : 'Activar Push';
+  btn.textContent = st === 'push' ? 'Revalidate subscription' : st === 'sub-unregistered' ? 'Reactivate push' : 'Activate push';
   btn.classList.toggle('on', st === 'push');
 
   const n = ui.data?.push_devices ?? 0;
   $('#notif-test').disabled = n === 0;
-  $('#notif-test').textContent = n ? `Enviar prueba inmediata (${n})` : 'Enviar prueba inmediata';
+  $('#notif-test').textContent = n ? `Send a test now (${n})` : 'Send a test now';
   const schedBtn = $('#notif-schedule-test');
   if (schedBtn) schedBtn.disabled = n === 0;
   $('#notif-hint').hidden = ['push', 'unsupported', 'denied', 'ios-browser'].includes(st);
@@ -631,7 +668,7 @@ function renderNotif() {
   const qSum = ui.data?.push_queue?.counts;
   const qEl = $('#push-queue-summary');
   if (qEl && qSum) {
-    qEl.innerHTML = `Cola Push SQLite: <b>${qSum.accepted_by_push_service || 0}</b> aceptadas por servicio push · <b>${qSum.displayed_on_device || 0}</b> mostradas en dispositivo (ACK SW) · <b>${qSum.pending + qSum.retrying}</b> pendientes/reintentando · <b>${qSum.failed || 0}</b> fallidas`;
+    qEl.innerHTML = `Push queue: <b>${qSum.accepted_by_push_service || 0}</b> accepted by the push service · <b>${qSum.displayed_on_device || 0}</b> shown on the device (SW ACK) · <b>${qSum.pending + qSum.retrying}</b> pending/retrying · <b>${qSum.failed || 0}</b> failed`;
   }
 }
 
@@ -708,7 +745,7 @@ function deviceLabel() {
   const custom=$('#device-label')?.value?.trim() || storageGet('rn-device-label');
   if (custom) return custom.slice(0,80);
   const ua = navigator.userAgent;
-  const kind = /iPhone|iPod/.test(ua) ? 'iPhone' : /iPad/.test(ua) || (IS_IOS && !/iPhone/.test(ua)) ? 'iPad' : /Macintosh/.test(ua) ? 'Mac' : /Android/.test(ua) ? 'Android' : 'Ordenador';
+  const kind = /iPhone|iPod/.test(ua) ? 'iPhone' : /iPad/.test(ua) || (IS_IOS && !/iPhone/.test(ua)) ? 'iPad' : /Macintosh/.test(ua) ? 'Mac' : /Android/.test(ua) ? 'Android' : 'Computer';
   const browser = IS_STANDALONE ? 'app' : /Edg\//.test(ua) ? 'Edge' : /Chrome\//.test(ua) ? 'Chrome' : /Firefox\//.test(ua) ? 'Firefox' : 'Safari';
   return `${kind} · ${browser}`;
 }
@@ -736,7 +773,7 @@ async function syncSubscription() {
     }
     await postSubscription(sub);
   } catch (err) {
-    console.warn('No se pudo renovar la suscripción push:', err);
+    console.warn('Could not renew the push subscription:', err);
   }
 }
 
@@ -757,23 +794,23 @@ async function renderDevicesList() {
     return;
   }
   const mine = localStorage.getItem('rn-device-id');
-  $('#device-count').textContent=`${devices.filter(d=>d.status!=='expired').length} suscripciones activas. Objetivo: 2 iPhone, Mac e iPad. Un navegador adicional cuenta como otra suscripción.`;
+  $('#device-count').textContent=`${devices.filter(d=>d.status!=='expired').length} active subscriptions. Target: 2 iPhones, Mac and iPad. An extra browser counts as another subscription.`;
   el.innerHTML = devices.length ? devices.map((d) => {
-    const label = d.label || 'Dispositivo';
+    const label = d.label || 'Device';
     const kind = label.split(' · ')[0];
     const parts = [];
     if (d.endpoint_host) parts.push(`Relay: ${esc(d.endpoint_host)}`);
-    if (d.last_accepted_at) parts.push(`Aceptada por push: ${relTime(d.last_accepted_at)}`);
-    if (d.last_displayed_at) parts.push(`Mostrada en dispositivo (SW): ${relTime(d.last_displayed_at)}`);
-    if (d.status==='expired') parts.push('Suscripción caducada: abre y reactiva Push en ese dispositivo.');
-    if (d.last_accepted_at && !d.last_displayed_at) parts.push('Sin confirmación del dispositivo. Comprueba conexión, permisos y modo Concentración.');
-    if (d.last_error) parts.push(`Último fallo (${relTime(d.last_error_at)}): ${esc(d.last_error)}`);
-    if (!parts.length) parts.push(`Suscrito ${relTime(d.created_at)}`);
+    if (d.last_accepted_at) parts.push(`Accepted by push: ${relTime(d.last_accepted_at)}`);
+    if (d.last_displayed_at) parts.push(`Shown on the device (SW): ${relTime(d.last_displayed_at)}`);
+    if (d.status==='expired') parts.push('Subscription expired: open the app and reactivate push on that device.');
+    if (d.last_accepted_at && !d.last_displayed_at) parts.push('No confirmation from the device. Check connection, permissions and Focus mode.');
+    if (d.last_error) parts.push(`Last failure (${relTime(d.last_error_at)}): ${esc(d.last_error)}`);
+    if (!parts.length) parts.push(`Subscribed ${relTime(d.created_at)}`);
     const statusCls = d.status==='expired' || d.last_error ? 'dev-sub err' : 'dev-sub';
     return `<li><span class="dev-icon">${DEVICE_ICON[kind] || DEVICE_ICON.Mac}</span>
-      <div class="dev-main"><div class="dev-name">${esc(label)}${d.id === mine ? '<small>este navegador</small>' : ''}</div><div class="${statusCls}">${parts.join(' · ')}</div></div>
-      <button class="link danger" data-remove-device="${esc(d.id)}">Quitar</button></li>`;
-  }).join('') : '<li class="empty">Ningún dispositivo suscrito todavía. Pulsa Activar Push en cada dispositivo.</li>';
+      <div class="dev-main"><div class="dev-name">${esc(label)}${d.id === mine ? '<small>this browser</small>' : ''}</div><div class="${statusCls}">${parts.join(' · ')}</div></div>
+      <button class="link danger" data-remove-device="${esc(d.id)}">Remove</button></li>`;
+  }).join('') : '<li class="empty">No device subscribed yet. Press Activate push on each device.</li>';
 }
 
 async function enableNotifications() {
@@ -786,10 +823,10 @@ async function enableNotifications() {
       const sub = (await ui.swReg.pushManager.getSubscription())
         || await ui.swReg.pushManager.subscribe({ userVisibleOnly: true, applicationServerKey: urlB64ToUint8Array(publicKey) });
       await postSubscription(sub);
-      toast({ level: 'alto', title: 'Suscripción Push verificada', body: 'Registro guardado. Envía una prueba para comprobar aviso y sonido.' });
+      toast({ level: 'alto', title: 'Push subscription verified', body: 'Saved. Send a test to check the notice and the sound.' });
     }
   } catch (err) {
-    console.warn('Push no disponible:', err);
+    console.warn('Push not available:', err);
     ui.pushOn = false;
     localStorage.removeItem('rn-push');
   }
@@ -801,13 +838,13 @@ async function enableNotifications() {
 
 async function testNotification() {
   const out = $('#test-result');
-  out.textContent = 'Ejecutando prueba de sonido y notificación…';
+  out.textContent = 'Testing sound and notification…';
   playAlertSound('critico');
   const sample = {
     id: Date.now(),
     level: 'critico',
-    title: 'Prueba RadarNews G8 · Alerta Sonora Activa',
-    body: 'Sonido WebAudio y notificación del navegador verificados en modo Serverless.',
+    title: 'RadarNews G8 test · sound alert on',
+    body: 'Sound and browser notification checked.',
   };
   toast(sample);
   try {
@@ -816,20 +853,20 @@ async function testNotification() {
       else new Notification(sample.title, { body: sample.body, icon: '/icon-512.png?v=2' });
     }
   } catch { /* ignore */ }
-  out.textContent = 'Sonido reproducido y notificación local disparada correctamente.';
+  out.textContent = 'Sound played and local notification sent.';
 }
 
 async function scheduleClosedAppTest() {
   const out = $('#test-result');
-  out.textContent = 'Programando prueba para dentro de 30 segundos…';
+  out.textContent = 'Scheduling a test in 30 seconds…';
   try {
     const r = await api('/api/push/schedule-test', {
       method: 'POST',
       body: JSON.stringify({ delaySeconds: 30 }),
     });
-    out.textContent = `Prueba programada (ID ${r.scheduleId.slice(0, 8)}): se enviará a las ${fmtTime(r.fireAt)}. Cierra ahora RadarNews o bloquea la pantalla para comprobar la recepción con la app cerrada.`;
+    out.textContent = `Test scheduled (ID ${r.scheduleId.slice(0, 8)}): it goes out at ${fmtTime(r.fireAt)}. Close RadarNews or lock the screen now to check delivery with the app closed.`;
   } catch (err) {
-    out.textContent = `Error al programar prueba: ${err.message}`;
+    out.textContent = `Could not schedule the test: ${err.message}`;
   }
 }
 
@@ -843,12 +880,12 @@ function renderHealth() {
   const errCount = rows.filter((r) => r.status === 'error').length;
   const cal = ui.data.calendar_sync;
   const cov = liveCoverage();
-  const covText = cov.total ? ` · ${cov.matched}/${cov.total} con titulares recientes` : '';
+  const covText = cov.total ? ` · ${cov.matched}/${cov.total} with recent headlines` : '';
   const el = $('#health');
-  el.className = `health ${errCount > 0 || emptyCount > 0 || !checked.length ? 'warn' : ''}`;
-  el.innerHTML = `<span class="d"></span>${checked.length ? `${ss.active}/${ss.total} fuentes activas${ss.cached ? ` (${ss.cached} en caché)` : ''} · ${emptyCount} vacías · ${errCount} errores` : 'Fuentes pendientes'} · Agenda ${cal ? `${cal.events} eventos` : 'no disponible'}${covText}`;
+  el.className = `health ${errCount > 0 || emptyCount > 0 || !checked.length || cal?.confirmed === false ? 'warn' : ''}`;
+  el.innerHTML = `<span class="d"></span>${checked.length ? `${ss.active}/${ss.total} sources active${ss.cached ? ` (${ss.cached} cached)` : ''} · ${emptyCount} empty · ${errCount} errors` : 'Sources pending'} · ${cal ? `${label(AGENDA_STATE, cal.state || (cal.ok ? 'UP_TO_DATE' : 'STALE'))} (${cal.events} events)` : 'Agenda not available'}${covText}`;
 
-  $('#engines-status').textContent = `Motor único: ${ENGINE_NAME} (${ui.data.engine_meta?.op_version || 'MMT/Mosler'})`;
+  $('#engines-status').textContent = `Single engine: ${ENGINE_NAME} (${ui.data.engine_meta?.op_version || 'MMT/Mosler'})`;
 
   const fmtDelay = (sec) => {
     if (sec == null || !Number.isFinite(sec)) return '—';
@@ -859,47 +896,47 @@ function renderHealth() {
   };
 
   $('#sources-body').innerHTML = rows.map((r) => {
-    const noteHtml = r.channel_note ? `<div class="muted small">${esc(r.channel_note)}</div>` : '';
-    const attemptStr = r.last_attempt_at ? `${fmtTime(r.last_attempt_at)} / ${r.last_success_at ? fmtTime(r.last_success_at) : '—'}` : 'Pendiente';
+    const noteHtml = r.channel_note ? `<div class="muted small">${esc(CHANNEL_NOTE[r.id] || r.channel_note)}</div>` : '';
+    const attemptStr = r.last_attempt_at ? `${fmtTime(r.last_attempt_at)} / ${r.last_success_at ? fmtTime(r.last_success_at) : '—'}` : 'Pending';
     const latestNewsStr = r.last_news_published_at
-      ? `${relTime(r.last_news_published_at)} (retraso ${fmtDelay(r.last_delay_sec)})`
-      : 'Sin titulares';
-    const freshness=r.freshness==='review' ? '<div class="muted small">Antigüedad elevada: revisar cobertura</div>' : '';
-    const countsStr = `+${r.last_new_count ?? 0} (total ${r.stored_count ?? 0}) / ${r.pending_count ?? 0} pend.`;
-    let statusHtml = '<span class="muted">Pendiente</span>';
+      ? `${relTime(r.last_news_published_at)} (delay ${fmtDelay(r.last_delay_sec)})`
+      : 'No headlines';
+    const freshness=r.freshness==='review' ? '<div class="muted small">Old content: check coverage</div>' : '';
+    const countsStr = `+${r.last_new_count ?? 0} (total ${r.stored_count ?? 0}) / ${r.pending_count ?? 0} pending`;
+    let statusHtml = '<span class="muted">Pending</span>';
     if (r.kind === 'live' && sourceFetchedLive(r)) {
-      statusHtml = '<span class="st">Conectada · ' + (r.stored_count ? 'titulares recibidos' : 'esperando titulares') + '</span>';
+      statusHtml = '<span class="st">Connected · ' + (r.stored_count ? 'headlines received' : 'waiting for headlines') + '</span>';
     } else if (r.status === 'ok' || r.status === 'live') {
       statusHtml = r.freshness === 'review'
-        ? `<span class="st err" title="La fuente responde pero su ultimo titular es antiguo">Responde, contenido antiguo (${Math.round((r.content_age_sec || 0) / 86400)} d)</span>`
-        : `<span class="st">Operativa (${r.last_fetched_count} extraídos)</span>`;
+        ? `<span class="st err" title="The source answers but its last headline is old">Answers, old content (${Math.round((r.content_age_sec || 0) / 86400)} d)</span>`
+        : `<span class="st">Working (${r.last_fetched_count} read)</span>`;
     } else if (r.status === 'cached') {
-      statusHtml = `<span class="st" title="${esc(r.cached_reason || '')}">Copia de la última sincronización (sin respuesta en esta consulta)</span>`;
+      statusHtml = `<span class="st" title="${esc(r.cached_reason || '')}">Copy of the last sync (no answer to this request)</span>`;
     } else if (r.status === 'empty_feed') {
-      statusHtml = `<span class="st err" title="${esc(r.last_error || '')}">Vacía (HTTP ${r.last_http_status || 200} · 0 titulares)</span>`;
+      statusHtml = `<span class="st err" title="${esc(r.last_error || '')}">Empty (HTTP ${r.last_http_status || 200} · 0 headlines)</span>`;
     } else if (r.status === 'error') {
-      statusHtml = `<span class="st err" title="${esc(r.last_error || '')}">Error: ${esc((r.last_error || 'Fallo').slice(0, 48))}</span>`;
+      statusHtml = `<span class="st err" title="${esc(r.last_error || '')}">Error: ${esc((r.last_error || 'Failure').slice(0, 48))}</span>`;
     }
     return `<tr>
-      <td><b>${esc(r.name)}</b> <span class="muted small">(${SOURCE_TYPE[r.type] || r.type} · ${esc(r.kind)})</span>${noteHtml}</td>
+      <td><b>${esc(sourceName(r.name))}</b> <span class="muted small">(${SOURCE_TYPE[r.type] || r.type} · ${esc(r.kind)})</span>${noteHtml}</td>
       <td>${attemptStr}</td>
       <td>${latestNewsStr}${freshness}</td>
       <td>${countsStr}</td>
       <td>${statusHtml}</td>
     </tr>`;
   }).join('') + `<tr>
-    <td><b>Agenda (ForexFactory)</b> <span class="muted small">(Calendario)</span></td>
-    <td>${ui.data.last_sync?.finished_at ? fmtTime(ui.data.last_sync.finished_at) : '—'}</td>
-    <td>${cal ? `${cal.events} eventos` : '—'}</td>
+    <td><b>Agenda (ForexFactory)</b> <span class="muted small">(Calendar)</span></td>
+    <td>${cal?.fetched_at ? fmtTime(cal.fetched_at) : '—'}</td>
+    <td>${cal ? `${cal.events} events` : '—'}</td>
     <td>—</td>
-    <td>${cal?.ok ? '<span class="st">Operativa</span>' : '<span class="st err">Error</span>'}</td>
+    <td>${`<span class="st${cal?.ok ? '' : ' err'}">${cal ? label(AGENDA_STATE, cal.state || (cal.ok ? 'UP_TO_DATE' : 'STALE')) : 'Not available'}</span>`}</td>
   </tr>`;
 }
 
 function awakeNote() {
   if (ui.data?.platform !== 'darwin') return '';
   return ui.data.keep_awake
-    ? '<div class="card awake"><div class="card-title">El Mac se mantiene despierto</div><div class="muted">Mientras RadarNews funciona, el Mac no entra en reposo.</div></div>'
+    ? '<div class="card awake"><div class="card-title">The Mac stays awake</div><div class="muted">While RadarNews runs, the Mac does not sleep.</div></div>'
     : '';
 }
 
@@ -917,20 +954,20 @@ async function renderDevices() {
     el.innerHTML = `<div class="card"><div class="qr-wrap">
         <div class="qr">${d.qr}</div>
         <div>
-          <div class="card-title">Acceso seguro activo</div>
+          <div class="card-title">Secure access on</div>
           <div class="url">${esc(d.url)}</div>
-          ${here ? '<p class="form-msg ok">Estás usando esta conexión ahora mismo.</p>' : ''}
+          ${here ? '<p class="form-msg ok">You are using this connection right now.</p>' : ''}
         </div>
       </div></div>
-      <h4>En el iPhone o el iPad</h4>
+      <h4>On the iPhone or iPad</h4>
       <ol>
-        <li>Abre <b>${esc(d.url)}</b> en <b>Safari</b>.</li>
-        <li>Pulsa <b>Compartir</b> y luego <b>Añadir a pantalla de inicio</b>.</li>
-        <li>Abre RadarNews desde el icono en la pantalla de inicio → <b>Ajustes › Notificaciones › Activar Push</b>.</li>
+        <li>Open <b>${esc(d.url)}</b> in <b>Safari</b>.</li>
+        <li>Press <b>Share</b> and then <b>Add to Home Screen</b>.</li>
+        <li>Open RadarNews from its Home Screen icon → <b>Settings › Notifications › Activate push</b>.</li>
       </ol>${awakeNote()}`;
     return;
   }
-  el.innerHTML = `<div class="card"><div class="card-row"><div><div class="card-title">Acceso desde iPhone y iPad</div><div class="muted">${esc(d.url)}</div></div></div></div>`;
+  el.innerHTML = `<div class="card"><div class="card-row"><div><div class="card-title">Access from iPhone and iPad</div><div class="muted">${esc(d.url)}</div></div></div></div>`;
 }
 
 function setView(view) {
@@ -993,7 +1030,7 @@ async function openSpec() {
     const res = await fetch('/api/spec');
     $('#spec-body').innerHTML = mdToHtml(await res.text());
   } catch {
-    $('#spec-body').textContent = 'No se pudo cargar la especificación.';
+    $('#spec-body').textContent = 'Could not load the specification.';
   }
 }
 
@@ -1014,13 +1051,13 @@ const GITHUB_RAW_FALLBACK = 'https://raw.githubusercontent.com/sanderdayan1982/g
 // t387u: nunca servir la copia estática empaquetada (/data/radar_news_full.json) como si fuera de hoy.
 export function formatFuenteNoResponde(lastIso) {
   if (!lastIso) {
-    return 'Fuente no responde. No hay un dato previo en esta sesión.';
+    return 'The source does not answer. There is no earlier data in this session.';
   }
   const dt = new Date(lastIso);
   if (Number.isNaN(dt.getTime())) {
-    return 'Fuente no responde. No hay un dato previo en esta sesión.';
+    return 'The source does not answer. There is no earlier data in this session.';
   }
-  const fmt = new Intl.DateTimeFormat('es-ES', {
+  const fmt = new Intl.DateTimeFormat('en-GB', {
     timeZone: 'Africa/Malabo',
     day: '2-digit',
     month: 'short',
@@ -1029,7 +1066,7 @@ export function formatFuenteNoResponde(lastIso) {
     minute: '2-digit',
     hour12: false,
   });
-  return `Fuente no responde. Último dato: ${fmt.format(dt)} WAT.`;
+  return `The source does not answer. Last data: ${fmt.format(dt)} WAT.`;
 }
 
 function lastDataIso(data) {
@@ -1041,7 +1078,7 @@ async function fetchDashboardState() {
     return await api('/api/radar-full');
   } catch {
     const r = await fetch(`${GITHUB_RAW_FALLBACK}?t=${Date.now()}`, { cache: 'no-store' });
-    if (!r.ok) throw new Error('Fuente no responde');
+    if (!r.ok) throw new Error('The source does not answer');
     return await r.json();
   }
 }
@@ -1052,7 +1089,7 @@ function load() {
   pendingLoad=(async () => {
     try {
       const data=await fetchDashboardState();
-      if (!data || !Array.isArray(data.news) || !Array.isArray(data.sources)) throw new Error('Respuesta de datos inválida');
+      if (!data || !Array.isArray(data.news) || !Array.isArray(data.sources)) throw new Error('Invalid data response');
       ui.data=data;
       ui.lastReceived=Date.now();
       ui.connectionError=null;
@@ -1064,7 +1101,7 @@ function load() {
       $('#error-band').hidden=false;
       $('#error-band').textContent=formatFuenteNoResponde(lastDataIso(ui.data));
       $('#refresh').disabled=false;
-      if (!ui.data) for (const id of ['board','calendar','tape']) $('#'+id).textContent='Fuente no responde. Datos no disponibles.';
+      if (!ui.data) for (const id of ['board','calendar','tape']) $('#'+id).textContent='The source does not answer. Data not available.';
       renderLive();
     }
   })().finally(()=>{pendingLoad=null;});
@@ -1087,7 +1124,7 @@ async function refresh() {
       return;
     }
   } catch (err) {
-    toast({ level: 'critico', title: 'Error al actualizar', body: err.message });
+    toast({ level: 'critico', title: 'Refresh error', body: err.message });
   }
   await load();
 }
@@ -1115,7 +1152,7 @@ function connectEvents() {
     }
     scheduleLoad();
   });
-  es.onerror = () => {ui.connectionError='Canal de eventos desconectado';renderLive();};
+  es.onerror = () => {ui.connectionError='Event channel disconnected';renderLive();};
   es.onopen = scheduleLoad;
 }
 
@@ -1189,10 +1226,10 @@ function bind() {
   $('#notif-btn').addEventListener('click', enableNotifications);
   $('#notif-test').addEventListener('click', testNotification);
   $('#notif-schedule-test')?.addEventListener('click', scheduleClosedAppTest);
-  $('#sound-test')?.addEventListener('click', () => { playAlertSound('critico'); toast({ level: 'critico', title: 'Sonido de Radar activo', body: 'Así sonarán las alertas de RadarNews.' }); });
+  $('#sound-test')?.addEventListener('click', () => { playAlertSound('critico'); toast({ level: 'critico', title: 'Radar sound on', body: 'This is how RadarNews alerts will sound.' }); });
   $('#device-list').addEventListener('click', async (e) => {
     const b = e.target.closest('[data-remove-device]');
-    if (!b || !confirm('¿Dejar de enviar alertas a este dispositivo?')) return;
+    if (!b || !confirm('Stop sending alerts to this device?')) return;
     await api('/api/push/devices/remove', { method: 'POST', body: JSON.stringify({ id: b.dataset.removeDevice }) });
     if (b.dataset.removeDevice === localStorage.getItem('rn-device-id')) {
       await (await ui.swReg?.pushManager.getSubscription())?.unsubscribe();
@@ -1224,7 +1261,7 @@ async function registerSw() {
   try {
     ui.swReg = await navigator.serviceWorker.register('/sw.js?v=3.0.0');
   } catch (err) {
-    console.warn('Service worker no registrado:', err);
+    console.warn('Service worker not registered:', err);
   }
 }
 

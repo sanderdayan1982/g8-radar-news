@@ -96,9 +96,9 @@ export function healthSummary(sources = []) {
 
 // Stable fingerprint of what consumers rely on besides headlines: calendar values and source states.
 export function publishSignature(full) {
-  const cal = (full?.calendar || []).map((e) => `${e.id}|${e.forecast ?? ''}|${e.actual ?? ''}|${e.previous ?? ''}`).sort().join(';');
+  const cal = (full?.calendar || []).map((e) => `${e.id}|${e.event_at ?? ''}|${e.impact ?? ''}|${e.forecast ?? ''}|${e.actual ?? ''}|${e.previous ?? ''}|${e.unverified ? 'u' : ''}`).sort().join(';');
   const src = (full?.sources || []).map((s) => `${s.id}:${s.status}`).sort().join(';');
-  return `${cal}#${src}`;
+  return `${cal}#${src}#${full?.calendar_sync?.state ?? ''}`;
 }
 
 const PROMO = /\b(sneak pea[kc]|launching soon|subscribe|subscription|discount|promo(?:tion)?|webinar|join us|sign up|giveaway|free trial)\b/i;
@@ -108,10 +108,13 @@ export function isPromotional(item) {
 
 // Health block of the IRIS contract (what ENZO audits). "cached" sources count as active.
 // Only errors and empty feeds degrade the status. The formula is the v5.0 contract.
-export function irisHealth(sources = [], agendaEvents = 0) {
+// Con `agenda` (lote 1), CLEAN exige además una agenda al día o una copia válida.
+export function irisHealth(sources = [], agendaEvents = 0, agenda = null) {
   const h = healthSummary(sources);
   const active = h.ok + h.cached;
-  const status = h.total === 0 ? 'UNKNOWN' : h.error + h.empty === 0 ? 'CLEAN' : active / h.total >= 0.8 ? 'DEGRADED' : 'CRITICAL';
+  const bySources = h.total === 0 ? 'UNKNOWN' : h.error + h.empty === 0 ? 'CLEAN' : active / h.total >= 0.8 ? 'DEGRADED' : 'CRITICAL';
+  const status = agenda && (agenda.confirmed !== true || agenda.unverified_currencies?.length) && bySources === 'CLEAN' ? 'DEGRADED' : bySources;
   return { sources_active: active, sources_live: h.ok, sources_cached: h.cached, sources_total: h.total,
-           sources_empty: h.empty, sources_error: h.error, agenda_events_count: agendaEvents, status };
+           sources_empty: h.empty, sources_error: h.error, agenda_events_count: agendaEvents, status,
+           ...(agenda ? { agenda_state: agenda.state, agenda_covered_until: agenda.covered_until } : {}) };
 }

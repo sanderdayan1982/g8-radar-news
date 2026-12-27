@@ -1,3 +1,4 @@
+// Lote 1 (27-dic-2026): página en inglés; aquí solo cambia el texto esperado.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -384,20 +385,20 @@ test('la UI distingue TOTAL, NO_AMPLIAR y AVISO y conserva POST-EVENTO', () => {
   ], NOW);
   assert.match(decision, /TOTAL/);
   assert.match(decision, /Federal Funds Rate/);
-  assert.match(decision, /retirar limitadas/);
+  assert.match(decision, /pull limit orders/);
   assert.doesNotMatch(decision, /Candado CIRO/);
   assert.doesNotMatch(decision, /⚑BC/);
 
   const speech = computeLiveCalendarBadge('EUR', {}, [
     event({ title: 'German Buba President Nagel Speaks', currency: 'EUR', impact: 'Medium', offsetMs: 9 * H }),
   ], NOW);
-  assert.match(speech, /NO_AMPLIAR/);
+  assert.match(speech, /DO NOT ADD/);
   assert.doesNotMatch(speech, /TOTAL/);
 
   const aviso = computeLiveCalendarBadge('USD', {}, [
     event({ title: 'ISM Services PMI', impact: 'High', offsetMs: 6 * H }),
   ], NOW);
-  assert.match(aviso, /AVISO/);
+  assert.match(aviso, /NOTICE/);
   assert.notEqual(decision, aviso);
 
   const post = computeLiveCalendarBadge('USD', {}, [
@@ -410,10 +411,10 @@ test('la UI distingue TOTAL, NO_AMPLIAR y AVISO y conserva POST-EVENTO', () => {
       previous: '2.6%',
     }),
   ], NOW);
-  assert.match(post, /POST-EVENTO/);
+  assert.match(post, /POST-EVENT/);
   assert.match(post, /Act 2\.4%/);
   assert.match(post, /2\.5%/);
-  assert.doesNotMatch(post, /TIER1/);
+  assert.doesNotMatch(post, /TIER 1/);
 });
 
 test('el texto generado del candado no usa lenguaje de ejecución', () => {

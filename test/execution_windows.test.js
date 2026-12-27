@@ -1,3 +1,4 @@
+// Lote 1 (27-dic-2026): página en inglés; aquí solo cambia el texto esperado.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -139,7 +140,7 @@ test('el 31-dic-2026 es fin de mes, de trimestre y de año, y gotobi', () => {
   assert.equal(block.analysis.fix_london.wat, '17:00');
   assert.equal(block.analysis.nyc_cut.wat, '16:00');
   assert.deepEqual(block.analysis.blocked_entry, []);
-  assert.equal(executionWindowHeader(block), '⏱ sin ventana');
+  assert.equal(executionWindowHeader(block), '⏱ no window');
   assert.equal(block.next_business_day.date, '2027-01-04');
 });
 
@@ -179,18 +180,18 @@ test('la cabecera nombra la ventana y el gotobi del día siguiente, sin direcci�
   assert.equal(quarter.analysis.gotobi, false);
   assert.equal(quarter.next_business_day.date, '2026-03-25');
   assert.equal(quarter.next_business_day.gotobi, true);
-  assert.equal(executionWindowHeader(quarter), '⏱ Fin de trimestre T-5 · gotobi mañana');
+  assert.equal(executionWindowHeader(quarter), '⏱ Quarter-end T-5 · gotobi tomorrow');
   const quiet = buildExecutionWindows('2026-11-11T12:00:00+01:00');
   assert.equal(quiet.analysis.eom, false);
   assert.equal(quiet.next_business_day.date, '2026-11-12');
-  assert.equal(executionWindowHeader(quiet), '⏱ sin ventana');
+  assert.equal(executionWindowHeader(quiet), '⏱ no window');
   const tomorrow = buildExecutionWindows('2026-11-12T12:00:00+01:00');
   assert.equal(tomorrow.analysis.gotobi, false);
   assert.equal(tomorrow.next_business_day.gotobi, true);
-  assert.equal(executionWindowHeader(tomorrow), '⏱ gotobi mañana');
+  assert.equal(executionWindowHeader(tomorrow), '⏱ gotobi tomorrow');
   const outside = buildExecutionWindows('2028-06-15T12:00:00+01:00');
   assert.equal(outside.status, 'UNAVAILABLE');
-  assert.equal(executionWindowHeader(outside), '⏱ calendario no disponible');
+  assert.equal(executionWindowHeader(outside), '⏱ calendar not available');
   assert.doesNotMatch(executionWindowHeader(quarter), FORBIDDEN);
   assert.doesNotMatch(executionWindowHeader(tomorrow), FORBIDDEN);
 });

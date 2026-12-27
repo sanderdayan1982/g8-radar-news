@@ -587,23 +587,23 @@ export function buildExecutionWindows(instant, fxvol) {
 }
 
 export function executionWindowHeader(block) {
-  if (!block || block.status === 'UNAVAILABLE' || !block.analysis) return '⏱ calendario no disponible';
+  if (!block || block.status === 'UNAVAILABLE' || !block.analysis) return '⏱ calendar not available';
   const day = block.analysis;
   const next = block.next_business_day;
   const flags = [day.eom, day.qend_window, day.yend_window, day.gotobi];
-  if (flags.includes('UNAVAILABLE')) return '⏱ calendario no disponible';
+  if (flags.includes('UNAVAILABLE')) return '⏱ calendar not available';
   const parts = [];
   if (day.qend_window) {
     const end = lastSessionOfMonth(yearOf(day.date), monthOf(day.date));
     const left = sessionsAfter(day.date, end);
-    const label = day.yend_window ? 'Fin de trimestre y de año' : 'Fin de trimestre';
+    const label = day.yend_window ? 'Quarter-end and year-end' : 'Quarter-end';
     parts.push(`${label} T-${left}`);
   } else if (day.eom) {
-    parts.push('fin de mes');
+    parts.push('month-end');
   }
   if (day.gotobi) parts.push('gotobi');
   else if (next && next.gotobi === true) {
-    parts.push(next.date === addDays(day.date, 1) ? 'gotobi mañana' : 'gotobi el siguiente hábil');
+    parts.push(next.date === addDays(day.date, 1) ? 'gotobi tomorrow' : 'gotobi next business day');
   }
-  return parts.length ? `⏱ ${parts.join(' · ')}` : '⏱ sin ventana';
+  return parts.length ? `⏱ ${parts.join(' · ')}` : '⏱ no window';
 }

@@ -262,7 +262,8 @@ export function prepareRelease(raw) {
     surprise,
     weight: cls.weight,
     include,
-    seriesKey: `${place}|${cls.category}|${variantOf(title)}`,
+    // Lote 1 (27-dic-2026): cada dato tiene su propia muestra. Antes «OTHER» mezclaba series sin relación.
+    seriesKey: `${place}|${variantOf(title)}|${title.toLowerCase().replace(/[^a-z0-9/&]+/g, ' ').trim()}`,
   };
 }
 
@@ -289,7 +290,11 @@ function zOf(surprise, sigma, title) {
   return z;
 }
 
-export function scoreReleases(releases) {
+/**
+ * `requireSample` (lote 1, 27-dic-2026): lo que se publica o se guarda no usa la sigma provisional.
+ * Sin 12 publicaciones propias de ese dato no hay cálculo.
+ */
+export function scoreReleases(releases, { requireSample = false } = {}) {
   const prepared = [];
   for (const raw of releases || []) {
     const row = prepareRelease(raw);
@@ -313,7 +318,7 @@ export function scoreReleases(releases) {
     const scored = sigmaOf(list.map((item) => item.surprise), row.forecast);
     row.sigma = scored.sigma;
     row.sigma_prov = scored.sigma_prov;
-    row.z = zOf(row.surprise, scored.sigma, row.title);
+    row.z = requireSample && scored.sigma_prov ? null : zOf(row.surprise, scored.sigma, row.title);
     list.push({ id: row.id, surprise: row.surprise });
     history.set(row.seriesKey, list);
   }
@@ -588,11 +593,12 @@ export function computeClose({
   priorRows = [],
   loopUpdatedAt,
   sourceUpdatedAt,
+  requireSample = false,
 } = {}) {
   const closeMs = typeof closeAt === 'number' ? closeAt : Date.parse(closeAt);
   const closeIso = new Date(closeMs).toISOString();
   const stale = isStaleClose(closeMs, loopUpdatedAt, sourceUpdatedAt);
-  const groups = groupScored(scoreReleases(releases), closeMs);
+  const groups = groupScored(scoreReleases(releases, { requireSample }), closeMs);
   const byCcy = {};
   for (const ccy of CURRENCIES) byCcy[ccy] = indexFor(groups, ccy, closeMs);
 
@@ -822,6 +828,7 @@ export async function runSurpCycle({
       priorRows: archive,
       loopUpdatedAt,
       sourceUpdatedAt,
+      requireSample: true,
     });
     const next = appendCloses(archive, computed.rows);
     appended.push(...next.slice(archive.length));
@@ -835,6 +842,7 @@ export async function runSurpCycle({
     priorRows: archive,
     loopUpdatedAt,
     sourceUpdatedAt,
+    requireSample: true,
   }).block;
   if (token && appended.length && !remote.error) {
     const nextText = appendCsvText(remote.text || '', appended);

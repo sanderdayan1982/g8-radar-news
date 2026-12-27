@@ -30,14 +30,14 @@ export function sourcesSummary(sources = []) {
   return { total, live, active, cached: active - live };
 }
 export function connectionState(data, error, lastReceived, now = Date.now()) {
-  if (error || (lastReceived && now-lastReceived > 90_000)) return {kind:'offline',label:'Sin conexión'};
-  if (!data) return {kind:'loading',label:'Conectando'};
-  if (data.error) return {kind:'error',label:'Error de fuentes'};
+  if (error || (lastReceived && now-lastReceived > 90_000)) return {kind:'offline',label:'No connection'};
+  if (!data) return {kind:'loading',label:'Connecting'};
+  if (data.error) return {kind:'error',label:'Source error'};
   const sync = Date.parse(data.last_sync?.finished_at);
-  if (!Number.isFinite(sync)) return {kind:'loading',label:'Primera sincronización'};
-  if (now-sync > 15*60_000) return {kind:'stale',label:'Datos desactualizados'};
-  if (data.sources?.some(s => !sourceActive(s) || (s.freshness === 'review' && !s.channel_note))) return {kind:'partial',label:'Cobertura parcial'};
-  return data.syncing ? {kind:'syncing',label:'Actualizando'} : {kind:'ready',label:'Actualizado'};
+  if (!Number.isFinite(sync)) return {kind:'loading',label:'First sync'};
+  if (now-sync > 15*60_000) return {kind:'stale',label:'Data out of date'};
+  if (data.sources?.some(s => !sourceActive(s) || (s.freshness === 'review' && !s.channel_note))) return {kind:'partial',label:'Partial coverage'};
+  return data.syncing ? {kind:'syncing',label:'Updating'} : {kind:'ready',label:'Up to date'};
 }
 export function nextCalendarEvent(events, now = Date.now()) {
   return events.filter(e => ['High','Medium'].includes(e.impact) && Date.parse(e.event_at)>now)

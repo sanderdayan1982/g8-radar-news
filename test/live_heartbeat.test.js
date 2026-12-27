@@ -43,7 +43,9 @@ function actionsFull(now, { generatedAt, ageMs, status = 'ok', overrideId = null
     })),
     news: [],
     items: [],
-    calendar: [],
+    // Lote 1 «Nada falso» (27-dic-2026): CLEAN exige agenda al día. Antes esta base iba sin agenda y daba CLEAN.
+    calendar: [{ id: 'live-hb-agenda', title: 'Import Prices m/m', currency: 'USD', event_at: '2026-11-13T13:30:00.000Z', impact: 'Low', forecast: null, previous: null, actual: null }],
+    calendar_sync: { fetched_at: generatedAt },
     market: null,
   };
 }
