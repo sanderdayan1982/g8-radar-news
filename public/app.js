@@ -461,7 +461,8 @@ function renderBoard() {
 
 // ---------------------------------------------------------------- agenda
 
-const captureStart = () => Date.parse(ui.data?.coverage_start_at || ui.data?.now) || Date.now();
+// Solo si los datos dicen cuándo empezó la captura; si no, no se afirma que faltara Radar.
+const captureStart = () => Date.parse(ui.data?.coverage_start_at) || 0;
 
 function calFiltered() {
   const ev = ui.data.calendar || [];
