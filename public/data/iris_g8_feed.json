@@ -3,7 +3,7 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-27T05:44:35.004Z",
+  "generated_at": "2026-12-27T05:45:39.211Z",
   "health": {
     "sources_active": 34,
     "sources_live": 34,
@@ -11,7 +11,7 @@
     "sources_total": 34,
     "sources_empty": 0,
     "sources_error": 0,
-    "agenda_events_count": 47,
+    "agenda_events_count": 35,
     "status": "CLEAN"
   },
   "coverage": {
@@ -19,7 +19,7 @@
       "count_72h": 27,
       "count_official_45d": 734,
       "last_item_at": "2026-12-26T05:00:19.000Z",
-      "hours_since_last": 24.7,
+      "hours_since_last": 24.8,
       "hours_since_last_business": 0,
       "silence": false
     },
@@ -35,7 +35,7 @@
       "count_72h": 1,
       "count_official_45d": 289,
       "last_item_at": "2026-12-26T05:00:20.000Z",
-      "hours_since_last": 24.7,
+      "hours_since_last": 24.8,
       "hours_since_last_business": 0,
       "silence": false
     },
@@ -43,7 +43,7 @@
       "count_72h": 15,
       "count_official_45d": 204,
       "last_item_at": "2026-12-25T08:00:00.000Z",
-      "hours_since_last": 45.7,
+      "hours_since_last": 45.8,
       "hours_since_last_business": 16,
       "silence": true
     },
@@ -59,7 +59,7 @@
       "count_72h": 3,
       "count_official_45d": 8,
       "last_item_at": "2026-12-25T05:00:18.000Z",
-      "hours_since_last": 48.7,
+      "hours_since_last": 48.8,
       "hours_since_last_business": 19,
       "silence": true
     },
@@ -83,7 +83,7 @@
       "count_72h": 2,
       "count_official_45d": 6,
       "last_item_at": "2026-12-25T14:00:08.000Z",
-      "hours_since_last": 39.7,
+      "hours_since_last": 39.8,
       "hours_since_last_business": 10
     }
   },
@@ -878,7 +878,143 @@
       "reasons": []
     }
   ],
-  "agenda_window": [],
+  "agenda_window": [
+    {
+      "id": "8f35dece563f3185",
+      "currency": "NZD",
+      "title": "Bank Holiday",
+      "event_at": "2026-12-27T20:00:00.000Z",
+      "impact": "Holiday",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "hours_from_now": 14.2,
+      "window_status": null,
+      "lock_class": null,
+      "lock_level": "NINGUNO",
+      "retirar_limitadas": false
+    },
+    {
+      "id": "9aaca4932a58c67e",
+      "currency": "AUD",
+      "title": "Bank Holiday",
+      "event_at": "2026-12-27T21:00:00.000Z",
+      "impact": "Holiday",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "hours_from_now": 15.2,
+      "window_status": null,
+      "lock_class": null,
+      "lock_level": "NINGUNO",
+      "retirar_limitadas": false
+    },
+    {
+      "id": "74fa2f3d4d34bff1",
+      "currency": "JPY",
+      "title": "BOJ Summary of Opinions",
+      "event_at": "2026-12-27T23:50:00.000Z",
+      "impact": "Low",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "hours_from_now": 18.1,
+      "window_status": null,
+      "lock_class": null,
+      "lock_level": "NINGUNO",
+      "retirar_limitadas": false
+    },
+    {
+      "id": "c774f163ba86d571",
+      "currency": "JPY",
+      "title": "Prelim Industrial Production m/m",
+      "event_at": "2026-12-27T23:50:00.000Z",
+      "impact": "Low",
+      "actual": null,
+      "forecast": "1.3%",
+      "previous": "-1.6%",
+      "hours_from_now": 18.1,
+      "window_status": null,
+      "lock_class": null,
+      "lock_level": "NINGUNO",
+      "retirar_limitadas": false
+    },
+    {
+      "id": "6ec08e742cddc90f",
+      "currency": "JPY",
+      "title": "Retail Sales y/y",
+      "event_at": "2026-12-27T23:50:00.000Z",
+      "impact": "Low",
+      "actual": null,
+      "forecast": "2.7%",
+      "previous": "3.6%",
+      "hours_from_now": 18.1,
+      "window_status": null,
+      "lock_class": null,
+      "lock_level": "NINGUNO",
+      "retirar_limitadas": false
+    },
+    {
+      "id": "f63c7a7ba6bf595d",
+      "currency": "GBP",
+      "title": "Bank Holiday",
+      "event_at": "2026-12-28T08:00:00.000Z",
+      "impact": "Holiday",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "hours_from_now": 26.2,
+      "window_status": null,
+      "lock_class": null,
+      "lock_level": "NINGUNO",
+      "retirar_limitadas": false
+    },
+    {
+      "id": "f9d162d35e017626",
+      "currency": "CAD",
+      "title": "Bank Holiday",
+      "event_at": "2026-12-28T13:00:00.000Z",
+      "impact": "Holiday",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "hours_from_now": 31.2,
+      "window_status": null,
+      "lock_class": null,
+      "lock_level": "NINGUNO",
+      "retirar_limitadas": false
+    },
+    {
+      "id": "64466cca820a4e50",
+      "currency": "USD",
+      "title": "Goods Trade Balance",
+      "event_at": "2026-12-28T13:30:00.000Z",
+      "impact": "Low",
+      "actual": null,
+      "forecast": "-145.7B",
+      "previous": "-149.5B",
+      "hours_from_now": 31.7,
+      "window_status": null,
+      "lock_class": null,
+      "lock_level": "NINGUNO",
+      "retirar_limitadas": false
+    },
+    {
+      "id": "fba718e13145f78f",
+      "currency": "USD",
+      "title": "Prelim Wholesale Inventories m/m",
+      "event_at": "2026-12-28T13:30:00.000Z",
+      "impact": "Low",
+      "actual": null,
+      "forecast": "0.5%",
+      "previous": "0.9%",
+      "hours_from_now": 31.7,
+      "window_status": null,
+      "lock_class": null,
+      "lock_level": "NINGUNO",
+      "retirar_limitadas": false
+    }
+  ],
   "polymarket_geo": {
     "status": "OK",
     "updated_at": "2026-12-27T05:44:30.168Z",
@@ -28279,6 +28415,36 @@
       "z": null
     },
     {
+      "id": "a3fa647b49eae051058d32fdaee6a0aff082519f760144ac5b19673868670017",
+      "sha256": "a3fa647b49eae051058d32fdaee6a0aff082519f760144ac5b19673868670017",
+      "title": "Key Points of the 101st Meeting of JGB Investors",
+      "url": "https://www.mof.go.jp/english/about_mof/councils/jgb_investor/investor-101st.html",
+      "source": "Japan MoF",
+      "source_id": "jp-mof",
+      "source_type": "oficial",
+      "published_at": "2026-12-02T08:00:00.000Z",
+      "currencies": [
+        "JPY"
+      ],
+      "divisas": [
+        "JPY"
+      ],
+      "category": "Fiscal",
+      "categories": [
+        "Fiscal"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "e88d801152a0d1885fe450864dbd467ce9796e3942142d33b6972a9ff6e7cf94",
       "sha256": "e88d801152a0d1885fe450864dbd467ce9796e3942142d33b6972a9ff6e7cf94",
       "title": "Euro-Commercial Paper - on issue (at month end) - New Zealand Debt Management",
@@ -28305,36 +28471,6 @@
       "ficha_v6": "A12 / B10 / C3",
       "mmt_lens": "FLUJO_FISCAL_NFA",
       "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "a3fa647b49eae051058d32fdaee6a0aff082519f760144ac5b19673868670017",
-      "sha256": "a3fa647b49eae051058d32fdaee6a0aff082519f760144ac5b19673868670017",
-      "title": "Key Points of the 101st Meeting of JGB Investors",
-      "url": "https://www.mof.go.jp/english/about_mof/councils/jgb_investor/investor-101st.html",
-      "source": "Japan MoF",
-      "source_id": "jp-mof",
-      "source_type": "oficial",
-      "published_at": "2026-12-02T08:00:00.000Z",
-      "currencies": [
-        "JPY"
-      ],
-      "divisas": [
-        "JPY"
-      ],
-      "category": "Fiscal",
-      "categories": [
-        "Fiscal"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 2,
       "actual": null,
       "forecast": null,
