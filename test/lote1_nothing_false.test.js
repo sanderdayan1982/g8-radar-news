@@ -45,7 +45,7 @@ test('una cifra buena no se sustituye por un titular posterior; solo el organism
   linkReleases([news('US retail sales m/m Actual 0.9% (Forecast 0.3%, Previous 0.6%)', '2026-12-16T15:31:00Z', ['USD'])], [e]);
   assert.equal(e.actual, '1.1%');
   assert.equal(e.actual_evidence.published_at, '2026-12-16T13:31:00Z');
-  linkReleases([news('US retail sales m/m Actual 1.0% (Forecast 0.3%, Previous 0.6%)', '2026-12-16T16:00:00Z', ['USD'], { source: 'BLS / BEA', source_id: 'us-bls-bea', source_type: 'oficial', url: 'https://www.bea.gov/news/2026/x' })], [e]);
+  linkReleases([news('US retail sales m/m Actual 1.0% (Forecast 0.3%, Previous 0.6%)', '2026-12-16T16:00:00Z', ['USD'], { source: 'US Census Bureau', source_id: 'us-census', source_type: 'oficial', url: 'https://www.census.gov/retail/sales.html' })], [e]);
   assert.equal(e.actual, '1.0%', 'el organismo oficial sí corrige (simulado)');
   assert.equal(e.actual_evidence.corrected[0].value, '1.1%');
 });

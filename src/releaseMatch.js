@@ -6,6 +6,8 @@
  * previsión o el dato previo del propio titular. Si algo no cuadra o falta, la cifra queda vacía.
  * Reglas completas: docs/LOTE1_REGLAS.md
  */
+import { isSeriesIssuer } from './officialIssuers.js';
+
 export const RELEASE_RULE = 'RM-1';
 export const MATCH_WINDOW_MS = 18 * 3600_000;
 /** Una decisión de tipos se lee en las horas siguientes; después abundan los resúmenes. */
@@ -50,6 +52,25 @@ export function periodOf(title) {
   if (/\bannuali[sz]ed\b/.test(t)) found.add('q');
   if (found.size > 1) return 'mixed';
   return [...found][0] || null;
+}
+
+/** Ajuste estacional que declara el texto: 'nsa', 'sa' o null si no lo dice. */
+function adjustmentOf(t) {
+  if (/\bn\.?s\.?a\b|\bunadjusted\b|\b(?:not|non)[- ]seasonally[- ]adjusted\b/.test(t)) return 'nsa';
+  if (/\bsa\b|\bseasonally[- ]adjusted\b/.test(t)) return 'sa';
+  return null;
+}
+
+/**
+ * Si uno de los dos no declara el ajuste, vale la costumbre de la serie: las tasas interanuales se
+ * publican sin ajustar y las mensuales, trimestrales y los niveles, ajustados. Los precios al
+ * consumo de fuera de EE. UU. se publican sin ajustar también en tasa mensual.
+ */
+const PRICES_NSA = new Set(['cpi', 'hicp', 'rpi']);
+function sameAdjustment(h, e) {
+  if (h.adjustment === e.adjustment) return true;
+  const usual = (e.period || h.period) === 'y' || (PRICES_NSA.has(e.indicator) && e.place !== 'us') ? 'nsa' : 'sa';
+  return (h.adjustment || usual) === (e.adjustment || usual);
 }
 
 function editionOf(t) {
@@ -155,7 +176,7 @@ export function releaseIdentity(label, fallbackCcy = null) {
   if (place === 'fr' && indicator === 'nfp') indicator = 'private_payrolls';
   // En EE. UU. el trimestral ya es anualizado; en los demás países es otro dato.
   const period = /\bannuali[sz]ed\b/.test(t) && place !== 'us' ? 'ann' : periodOf(t);
-  return { indicator, core, place, period, edition: editionOf(t), nsa: /\bnsa\b/.test(t) };
+  return { indicator, core, place, period, edition: editionOf(t), adjustment: adjustmentOf(t) };
 }
 
 const NUM = '[-+−–]?(?:\\d{1,3}(?:,\\d{3})+|\\d+)(?:\\.\\d+)?';
@@ -244,6 +265,16 @@ function same(a, b, unitHint) {
   return Math.abs(x - y) <= tol + 1e-9;
 }
 
+/** Igual a la precisión publicada: 2,083 y 2,08 son el mismo dato; 0,3 y 0,1 no. */
+function exact(a, b) {
+  if (!a || !b) return null;
+  if (a.unit && b.unit && a.unit !== b.unit && (!MULT[a.unit] || !MULT[b.unit])) return false;
+  const scale = (v, other) => (MULT[v.unit] || MULT[other.unit] || 1);
+  const step = (v, k) => k * 10 ** -((v.text.split('.')[1] || '').length);
+  const ka = scale(a, b); const kb = scale(b, a);
+  return Math.abs(a.n * ka - b.n * kb) <= Math.max(step(a, ka), step(b, kb)) / 2 * (1 + 1e-9) && Math.sign(a.n) * Math.sign(b.n) >= 0;
+}
+
 function flip(v) { return v ? { ...v, n: -v.n } : v; }
 
 /** Con el signo perdido, solo vale si el dato está claramente lejos de cero. */
@@ -279,6 +310,7 @@ export function judgeReading(reading, event) {
   const e = releaseIdentity(event.title, event.currency);
   if (!h.indicator || h.indicator !== e.indicator) return no('otro indicador');
   if (h.core !== e.core) return no('otra variante');
+  if (!sameAdjustment(h, e)) return no('otro ajuste estacional');
   if (!h.place || h.place !== e.place) return no('otro país o sin país');
   if (h.period === 'mixed' || (h.period && e.period && h.period !== e.period)) return no('otro periodo');
   if (h.period && !e.period) return no('otro periodo');
@@ -295,17 +327,22 @@ export function judgeReading(reading, event) {
     if (calF.n < 0) { actual = { ...flip(actual), text: `-${actual.text}` }; forecast = flip(forecast); previous = flip(previous); }
   }
   const byF = same(forecast, calF, unit);
-  const byP = same(previous, calP, unit);
+  // El previo solo prueba si es el mismo dato publicado; una cifra parecida no prueba nada.
+  const byP = exact(previous, calP);
   // Los sondeos difieren algo entre medios: con el mismo previo exacto se admite hasta medio punto.
   const samePrev = Boolean(previous && calP && previous.n === calP.n && Math.abs(calP.n) >= 1);
   const nearF = unit === '%' && forecast && calF && Math.abs(forecast.n - calF.n) <= 0.5;
   if (byF === false && !(samePrev && nearF)) return no('la previsión no coincide');
+  // En porcentajes, un sondeo que se aparta más de una décima necesita además el previo exacto.
+  if (unit === '%' && byF && byP !== true && Math.abs(forecast.n - calF.n) > 0.1 + 1e-9 && Math.abs(calF.n) < 10) return no('la previsión no coincide');
   // «Prelim» y «final» cambian de nombre según la fuente: solo se cruzan si cuadran previsión y previo.
   if (h.edition && e.edition && h.edition !== e.edition && !(byF && byP)) return no('otra edición');
   if (byF !== true && byP !== true) {
     if (byP === false) return no('el previo no coincide');
-    if (!(h.period && h.period === e.period) || calF) return no('sin prueba');
+    return no('sin prueba');
   }
+  // Un previo menor que 1 lo comparten muchas series: solo vale si el titular dice el mismo periodo.
+  if (byF !== true && Math.abs(calP.n) < 1 && !(e.period && h.period === e.period)) return no('previo demasiado común');
   // Sin periodo en el titular hace falta la previsión: el previo suelto no distingue mensual de anual.
   // Vale solo si el previo es idéntico y no es una cifra pequeña que comparten varias series.
   if (e.period && !h.period && byF !== true && !samePrev) return no('periodo sin confirmar');
@@ -316,7 +353,7 @@ export function judgeReading(reading, event) {
   if (unit === '%' && ref > 0 && Math.abs(scaled) > Math.max(ref * 6, 5)) return no('tamaño imposible');
   const value = formatIn(actual, unit);
   if (value == null) return no('otra unidad');
-  return { ok: true, reason: byF ? 'previsión' : byP ? 'previo' : 'identidad', value };
+  return { ok: true, reason: byF ? 'previsión' : 'previo', exact: byF ? exact(forecast, calF) === true : true, value };
 }
 
 export function judgeRateDecision(decision, event) {
@@ -349,29 +386,41 @@ export function linkDisagrees(reading, url) {
   return !/\d/.test(head) ? false : !(has(want) || has(digits));
 }
 
-const DIRECT_OFFICIAL = (n) => n?.source_type === 'oficial' && !/news\.google\.com/i.test(String(n.url || ''));
-
 function evidence(n, reading, event, verdict, capturedAt) {
   return {
     rule: RELEASE_RULE, value: verdict.value, proof: verdict.reason,
-    source: n.source || null, source_id: n.source_id || null, official: DIRECT_OFFICIAL(n), url: n.url || null, headline: n.title,
+    source: n.source || null, source_id: n.source_id || null, official: isSeriesIssuer(n, releaseIdentity(event.title, event.currency)), url: n.url || null, headline: n.title,
+    headline_forecast: reading?.forecast ? `${reading.forecast.text}${reading.forecast.unit}` : null,
+    headline_previous: reading?.previous ? `${reading.previous.text}${reading.previous.unit}` : null,
+    ...(verdict.exact === undefined ? {} : { proof_exact: verdict.exact }),
     published_at: n.published_at, captured_at: capturedAt,
     event_at: event.event_at, calendar_forecast: event.forecast ?? null, calendar_previous: event.previous ?? null,
   };
 }
 
+/** Una prueba leída antes de la hora oficial, o antes de que saliera su titular, no vale. */
+export function capturedEarly(proof, eventAt) {
+  const read = Date.parse(proof?.captured_at || '');
+  return Number.isFinite(read) && read < Math.max(Date.parse(eventAt), Date.parse(proof.published_at) || 0);
+}
+
 /**
  * Enlaza titulares con la agenda.
  * - El titular más antiguo que pasa la regla fija la cifra. Otro titular posterior no la cambia.
- * - Solo un organismo oficial leído de su propia web puede corregirla, y queda anotado.
+ * - Solo el organismo que publica la serie, con un documento de su web, puede corregirla. La prueba
+ *   sustituida se guarda entera, también si corrige más de una vez.
+ * - Nada se publica antes de tiempo: el reloj de la captura tiene que haber llegado a la hora oficial
+ *   y a la hora del titular. Mientras tanto el titular queda marcado con `figure_pending`.
  */
 export function linkReleases(news, events, { capturedAt = new Date().toISOString() } = {}) {
   const rejected = [];
-  for (const e of events) if (e.actual != null && e.actual_evidence?.rule !== RELEASE_RULE) { e.actual = null; e.news_item_id = null; e.actual_evidence = null; }
+  const clock = Date.parse(capturedAt);
+  for (const e of events) if (e.actual != null && (e.actual_evidence?.rule !== RELEASE_RULE || Date.parse(e.event_at) > clock || capturedEarly(e.actual_evidence, e.event_at))) { e.actual = null; e.news_item_id = null; e.actual_evidence = null; }
   const list = [...news].sort((a, b) => Date.parse(a.published_at) - Date.parse(b.published_at));
   for (const n of list) {
     const at = Date.parse(n.published_at);
     if (!Number.isFinite(at)) continue;
+    if (at > clock) n.figure_pending = true; else delete n.figure_pending;
     // Si el titular no trae cifra pero el cuerpo la etiqueta (ACTUAL…), se lee con el titular como nombre.
     const inBody = /\bactual\b/i.test(String(n.body || '')) && !readingsOf(n.title).length;
     const readings = readingsOf(inBody ? `${n.title} ${n.body}` : n.title).map((r) => ({ ...r, linkConflict: linkDisagrees(r, n.url) }));
@@ -386,7 +435,8 @@ export function linkReleases(news, events, { capturedAt = new Date().toISOString
         if (!Number.isFinite(wait) || wait > job.win || wait < -MATCH_WINDOW_MS) continue;
         const v = job.judge(e);
         if (!v.ok) { if (!/^otro indicador|^otro país/.test(v.reason)) rejected.push({ title: n.title, event: e.title, reason: v.reason }); continue; }
-        if (wait < 0) { rejected.push({ title: n.title, event: e.title, reason: 'antes de la hora oficial' }); continue; }
+        if (wait < 0) { if (clock < Date.parse(e.event_at)) n.figure_pending = true; rejected.push({ title: n.title, event: e.title, reason: 'antes de la hora oficial' }); continue; }
+        if (clock < Math.max(at, Date.parse(e.event_at))) { n.figure_pending = true; rejected.push({ title: n.title, event: e.title, reason: 'antes de la hora según el reloj' }); continue; }
         hits.push({ e, v });
       }
       if (hits.length > 1) { rejected.push({ title: n.title, event: hits.map((x) => x.e.title).join(' | '), reason: 'encaja en más de un evento' }); continue; }
@@ -397,8 +447,9 @@ export function linkReleases(news, events, { capturedAt = new Date().toISOString
       const now = evidence(n, job.r, e, v, capturedAt);
       const old = e.actual_evidence;
       if (e.actual == null) { e.actual = v.value; e.news_item_id = n.id || null; e.actual_evidence = now; }
-      else if (now.official && !old?.official && e.actual !== v.value) {
-        now.corrected = [...(old?.corrected || []), { value: old?.value ?? e.actual, source: old?.source ?? null, replaced_at: capturedAt }];
+      else if (now.official && e.actual !== v.value && !(old?.official && Date.parse(old.published_at) >= at)) {
+        const { corrected: earlier = [], ...replaced } = old || { value: e.actual };
+        now.corrected = [...earlier, { ...replaced, replaced_at: capturedAt }];
         e.actual = v.value; e.news_item_id = n.id || null; e.actual_evidence = now;
       }
     }

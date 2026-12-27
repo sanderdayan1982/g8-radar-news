@@ -7,7 +7,7 @@ import { classifyItemMmtV4 } from './classifyCurrencies.js';
 import { buildAgendaWindow } from './lockSeverity.js';
 import { OP_VERSION, SHADOW_VERSION } from './shadowCalibration.js';
 import { fetchCalendar, linkNewsToCalendar, carryActuals, turboEvent } from './calendar.js';
-import { agendaStatus, ledgerAsEvents } from './agenda.js';
+import { agendaStatus, ledgerAsEvents, keepUnexplained } from './agenda.js';
 import { interventionKind } from './intervention.js';
 import { withOfficialMeetings } from './cbMeetings.js';
 import { fetchMarket } from './market.js';
@@ -606,11 +606,12 @@ export function formatIrisFeedItem(n) {
     ...(n.intervention_kind ? { intervention_kind: n.intervention_kind } : {}),
     sovereignty_mmt: n.sovereignty_mmt || 'SOBERANO_EMISOR',
     impact: n.impact ?? 1,
-    actual: n.actual ?? null,
+    // Una cifra que todavía no es la hora de conocer no se publica (lote 1, prueba B1 de Astra).
+    actual: n.figure_pending ? null : n.actual ?? null,
     forecast: n.forecast ?? null,
     previous: n.previous ?? null,
     calendar_title: n.calendar_title ?? null,
-    z: n.z ?? null,
+    z: n.figure_pending ? null : n.z ?? null,
   };
 }
 
@@ -690,14 +691,18 @@ export async function collectRadarAndIrisData({
   if (fresh) carryActuals(calendarEvents, previousCalendar);
   // El registro de cifras es la memoria: una cifra probada no se pierde aunque caduque su titular.
   carryActuals(calendarEvents, ledgerAsEvents(figuresLedger));
-  calendarEvents = withOfficialMeetings(calendarEvents, nowMs);
+  const received = calendarEvents.filter((e) => !e.unverified);
+  const kept = fresh ? keepUnexplained(received, previousCalendar, nowMs) : { events: calendarEvents, missing: calendarEvents.filter((e) => e.unverified), massive: previousAgenda?.partial === true };
+  calendarEvents = withOfficialMeetings(kept.events, nowMs);
   const agenda = agendaStatus({
-    events: calendarEvents,
+    events: received,
+    missing: kept.missing,
+    massive: kept.massive,
     fetchedAt: fresh ? (calResult.fetched_at || null) : (previousAgenda?.fetched_at || null),
     failed: !fresh || calResult.failed === true,
     nowMs,
   });
-  linkNewsToCalendar(allWindowItems, calendarEvents);
+  linkNewsToCalendar(allWindowItems, calendarEvents, { capturedAt: new Date(nowMs).toISOString() });
 
   const finishedAt = new Date().toISOString();
 
@@ -706,7 +711,7 @@ export async function collectRadarAndIrisData({
     : (previousMarket || { updated_at: null, basketPct: {}, pairs: {} });
 
   const turbo = turboEvent(calendarEvents);
-  const tapeNews = tapeItems.map((n) => ({ ...n, mmt_lens: publicLens(n.mmt_lens) }));
+  const tapeNews = tapeItems.map((n) => ({ ...n, mmt_lens: publicLens(n.mmt_lens), ...(n.figure_pending ? { actual: null, z: null, absZ: null } : {}) }));
 
   // Alertas recientes derivadas de titulares de alto impacto o breaking en las últimas 24h
   const alerts = irisWindowItems
@@ -716,7 +721,7 @@ export async function collectRadarAndIrisData({
     .map((n, idx) => ({
       id: idx + 1,
       title: `${n.currencies?.length ? `[${n.currencies.join('/')}] ` : ''}${n.title}`.slice(0, 180),
-      body: `${n.source} · IRIS category: ${n.iris_category}${n.ficha_v6 ? ` · Card v6.0: ${n.ficha_v6}` : ` · ${publicLens(n.mmt_lens)}`}${n.actual ? ` · Act ${n.actual}` : ''}`,
+      body: `${n.source} · IRIS category: ${n.iris_category}${n.ficha_v6 ? ` · Card v6.0: ${n.ficha_v6}` : ` · ${publicLens(n.mmt_lens)}`}${n.actual && !n.figure_pending ? ` · Act ${n.actual}` : ''}`,
       level: n.impact >= 5 ? 'critico' : n.impact >= 4 ? 'alto' : 'medio',
       alert_type: n.category === 'dato_macro' ? 'dato_macro' : 'breaking',
       currency: (n.currencies || [])[0] || null,

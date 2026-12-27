@@ -233,7 +233,12 @@ function liveCoverage() {
 
 /** Aviso de agenda: una agenda sin confirmar no puede pasar por «sin eventos». */
 export function agendaWarning(cal) {
-  if (!cal?.state || cal.confirmed) return '';
+  if (!cal?.state) return '';
+  if (cal.confirmed) {
+    const lost = cal.unverified_currencies || [];
+    return lost.length ? `An event of ${lost.join(', ')} disappeared from the last agenda without explanation. It is kept as NOT VERIFIED until it is confirmed.` : '';
+  }
+  if (cal.partial) return 'The last agenda arrived incomplete. Known events are kept as NOT VERIFIED; currencies without a known event show NOT CONFIRMED, not LOW.';
   const until = cal.covered_until ? ` The last agenda covers until ${fmtDay(cal.covered_until)} ${fmtTime(cal.covered_until)}.` : '';
   return cal.state === 'NO_COVERAGE'
     ? `Next 48 h not covered by the agenda.${until} Currencies without a known event show NOT CONFIRMED, not LOW.`
@@ -475,9 +480,13 @@ function calFiltered() {
 export function figureProof(e) {
   const v = e?.actual_evidence;
   if (!v) return '';
-  const how = { 'previsión': 'its forecast matches the agenda', previo: 'its previous value matches the agenda', identidad: 'same indicator, country, period and unit', 'decisión': 'rate decision after the official time' }[v.proof] || v.proof;
-  const fixed = v.corrected?.length ? ` · corrected from ${v.corrected.map((c) => c.value).join(', ')}` : '';
-  return `${v.official ? 'Official: ' : ''}${v.source || 'source'} · ${v.published_at || ''} · ${how}${fixed} · "${v.headline || ''}"`;
+  const pair = (name, mine, agenda) => `${name}: headline ${mine ?? '—'}, agenda ${agenda ?? '—'}${v.proof_exact === false ? ' (close, not identical)' : ''}`;
+  const how = v.proof === 'previo' ? pair('matched by the previous value', v.headline_previous, v.calendar_previous)
+    : v.proof === 'decisión' ? 'rate decision after the official time'
+      : pair('matched by the forecast', v.headline_forecast, v.calendar_forecast);
+  const fixed = v.corrected?.length ? ` · corrected from ${v.corrected.map((c) => `${c.value} (${c.source || 'source'})`).join(', ')}` : '';
+  const rebuilt = v.reconstructed_at ? ' · rebuilt later from the archive, not captured live' : '';
+  return `${v.official ? 'Official: ' : ''}${v.source || 'source'} · ${v.published_at || ''} · ${how}${fixed}${rebuilt} · \"${v.headline || ''}\"`;
 }
 
 function renderCalendar() {
@@ -505,13 +514,13 @@ function renderCalendar() {
     const past = evMs < now;
     if (!past && !scrollTo) scrollTo = e.id;
     let actCls = '';
-    if (e.actual && e.forecast) {
+    if (e.actual && past && e.forecast) {
       const a = num(e.actual); const f = num(e.forecast);
       if (a != null && f != null && a !== f) actCls = ((a > f) !== INVERTED.test(e.title)) ? 'up' : 'down';
     }
     const ageMs = now - evMs;
     const preCapture = evMs < captureStart();
-    const actHtml = e.actual
+    const actHtml = e.actual && past // una cifra nunca se pinta antes de su hora
       ? `<span title="${esc(figureProof(e))}">Act <b class="${actCls}">${esc(e.actual)}</b></span>`
       : (past && e.impact !== 'Holiday' && (e.forecast || e.previous))
         ? (ageMs < 2 * 3600_000
@@ -528,7 +537,7 @@ function renderCalendar() {
       : '';
     html += `<div class="ev ${e.impact} ${past ? 'past' : ''} ${nextHigh && e.id === nextHigh.id ? 'next' : ''}" data-ev="${esc(e.id)}" title="Impact: ${impactLabel}${e.source === 'official-cb-schedule' ? ' · date from the official calendar of the central bank' : ''}">
       <span class="t">${e.impact === 'Holiday' ? 'Day' : fmtTime(e.event_at)}</span><span class="cur">${e.currency}</span>
-      <div><div class="title">${lockMark}${esc(e.title)}</div>${vals ? `<div class="vals">${vals}</div>` : ''}</div>
+      <div><div class="title">${lockMark}${esc(e.title)}${e.unverified ? ' <span class="unverified" title="It was in the previous agenda and is missing from the last one, with no new time">NOT VERIFIED</span>' : ''}</div>${vals ? `<div class="vals">${vals}</div>` : ''}</div>
     </div>`;
   }
   const first = !el.dataset.rendered;

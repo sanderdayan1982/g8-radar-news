@@ -4,7 +4,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { CURRENCIES, UA, WINDOWS } from './config.js';
 import { parseNumber } from './enrich.js';
-import { linkReleases, RELEASE_RULE } from './releaseMatch.js';
+import { linkReleases, RELEASE_RULE, capturedEarly } from './releaseMatch.js';
 
 const FF = 'https://nfs.faireconomy.media/ff_calendar_thisweek.json';
 
@@ -164,8 +164,8 @@ export function eventPlace(title) {
 }
 
 /** Cruce titular-agenda: reglas en releaseMatch.js. */
-export function linkNewsToCalendar(news, events) {
-  return linkReleases(news, events);
+export function linkNewsToCalendar(news, events, options) {
+  return linkReleases(news, events, options);
 }
 
 const DAY_MS = 86_400_000;
@@ -180,7 +180,7 @@ export function carryActuals(events, previous) {
     if (e.actual != null && e.actual_evidence?.rule === RELEASE_RULE) continue; // una cifra sin prueba no tapa a la probada
     const p = proven.find((x) => x.id === e.id)
       || proven.find((x) => x.title === e.title && x.currency === e.currency && Math.abs(Date.parse(x.event_at) - Date.parse(e.event_at)) <= DAY_MS);
-    if (!p || !(Date.parse(p.actual_evidence.published_at) >= Date.parse(e.event_at))) continue;
+    if (!p || !(Date.parse(p.actual_evidence.published_at) >= Date.parse(e.event_at)) || capturedEarly(p.actual_evidence, e.event_at)) continue;
     e.actual = p.actual;
     e.news_item_id = p.news_item_id || null;
     e.actual_evidence = p.actual_evidence;

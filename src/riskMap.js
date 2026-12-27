@@ -221,7 +221,7 @@ function currencyRow(currency, { coverage, calendarEvents, ea4Hit, polymarketGeo
     reasons.push(RISK_REASONS.silence);
   }
 
-  const agendaConfirmed = currency === 'XAU' || !agenda || agenda.confirmed === true;
+  const agendaConfirmed = currency === 'XAU' || !agenda || (agenda.confirmed === true && !(agenda.unverified_currencies || []).includes(currency));
   if (!agendaConfirmed) {
     level = raise(level, NOT_CONFIRMED);
     reasons.push(RISK_REASONS.agenda);
