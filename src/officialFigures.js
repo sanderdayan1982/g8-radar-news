@@ -401,6 +401,9 @@ export function inCalendarUnits(value, sample) {
   return parseValue(`${(shown === 0 ? 0 : shown).toFixed(digits)}${unit === 'T' ? 't' : unit}`);
 }
 
+/** Fecha civil de Londres (R71-02): en verano su medianoche son las 23:00 UTC del día anterior. */
+const londonDay = (t) => new Date(t).toLocaleDateString('en-CA', { timeZone: 'Europe/London' });
+
 export function judgeOfficial(series, doc, event, clock) {
   const no = (reason) => ({ ok: false, reason });
   const samples = [event.previous, event.forecast].map(parseValue).filter(Boolean);
@@ -413,9 +416,8 @@ export function judgeOfficial(series, doc, event, clock) {
   if (isPrimary(series)) {
     if (!Number.isFinite(rel)) return no('sin hora de publicación');
     // La ONS da solo el día, a medianoche de Londres: en verano son las 23:00 UTC del día anterior.
-    // Los demás sellan el minuto exacto (41 de 41 lecturas del historial): ni un segundo de margen (R70-02).
-    const need = r.day ? Date.parse(`${event.event_at.slice(0, 10)}T00:00:00Z`) - H : at;
-    if (rel < need) return no('la serie todavía no se ha actualizado');
+    // Los demás sellan el minuto exacto (las 35 lecturas del historial): ni un segundo de margen (R70-02).
+    if (r.day ? londonDay(rel) < londonDay(at) : rel < at) return no('la serie todavía no se ha actualizado');
     if (rel > clock) return no('antes de la hora según el reloj');
   }
   // Los decimales salen de la cita: el más fino de previo y previsión.
@@ -450,7 +452,8 @@ export function officialDue(events, now = Date.now()) {
  * idéntico al previo de la agenda; si no lo es, se anota el desacuerdo y no se toca nada.
  */
 export async function fillOfficialFigures(events, { now = Date.now(), readers = READERS, clock = null, history = [] } = {}) {
-  const due = officialDue(events, now);
+  // En orden de cita, venga como venga la lista: la primera que ya salió cierra el periodo (R71-03).
+  const due = [...officialDue(events, now)].sort((a, b) => Date.parse(a.event_at) - Date.parse(b.event_at));
   const report = { checked: due.length, filled: 0, confirmed: 0, corrected: 0, notes: [] };
   if (!due.length) return report;
   const wanted = {};
@@ -474,6 +477,10 @@ export async function fillOfficialFigures(events, { now = Date.now(), readers = 
       if (!doc) continue;
       const v = judgeOfficial(s, doc, e, read);
       if (!v.ok) { report.notes.push(`${e.currency} ${e.title}: ${v.reason}`); continue; }
+      // Si el organismo publicó cuando ya había pasado la hora de una cita posterior del mismo periodo, la cifra es de esa.
+      const moved = e.actual == null && isPrimary(s) && known.find((x) => x.id !== e.id && x.currency === e.currency && x.title === e.title
+        && Date.parse(x.event_at) > Date.parse(e.event_at) && Date.parse(x.event_at) <= Date.parse(v.published) && expectedPeriod(x, s) === expectedPeriod(e, s));
+      if (moved) { report.notes.push(`${e.currency} ${e.title}: la cita pasó al ${moved.event_at.slice(0, 16)}`); break; }
       const proof = {
         rule: RELEASE_RULE, value: v.value, proof: isPrimary(s) ? 'documento' : 'serie',
         source: doc.source, source_id: doc.source_id, official: isPrimary(s), origin: isPrimary(s) ? 'primary' : 'secondary',

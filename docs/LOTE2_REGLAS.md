@@ -1,4 +1,4 @@
-# Radar News · Lote 2 «Fuentes por divisa» · reglas v7.1 (27-dic-2026)
+# Radar News · Lote 2 «Fuentes por divisa» · reglas v7.2 (27-dic-2026)
 
 Origen: plan conjunto de las auditorías de Claude y Astra del 27-dic-2026 y orden del dueño «AHORA LOTE 2». VOTE 0. Los umbrales del mapa de riesgo siguen congelados desde el 10-nov-2026. Las reglas del lote 1 siguen vigentes salvo lo que se dice aquí.
 
@@ -16,7 +16,7 @@ Se exige todo esto:
 1. **Serie exacta**: cada cita de la agenda está atada a mano a una serie. Una cita sin serie no se lee.
 2. **Periodo exacto**: el mes, trimestre o semana que toca. Si la serie todavía acaba en el anterior, no entra nada.
 3. **Hora**: el organismo dice cuándo publicó, y es a la hora de la cita o después, sin margen. Un sello un segundo anterior no rellena ni corrige. La ONS da solo el día, y así se enseña. FRED no da hora: por eso se le exige además que su dato anterior sea el previo de la agenda, o difiera en una décima como mucho (12 % en importes): son revisiones normales.
-4. **Un periodo, una casilla**: si la agenda repite una cita con otra fecha, el periodo que ya salió no rellena la segunda.
+4. **Un periodo, una casilla**: si la agenda repite una cita con otra fecha, el periodo que ya salió no rellena la segunda. Las citas se miran siempre por orden de hora, venga como venga la lista. Si el organismo publicó cuando ya había pasado la hora de la cita aplazada, la cifra es de la aplazada.
 5. **Tamaño posible**: seis veces la mayor de previsión y previo en porcentajes (mínimo 8), veinte veces en importes.
 6. **Unidad y decimales** de la propia agenda.
 
@@ -27,6 +27,10 @@ Se exige todo esto:
 **Qué queda guardado.** Fuente usada, dirección, primaria o secundaria, periodo, hora del organismo, hora de lectura. En pantalla se ve al pasar el ratón por la cifra.
 
 **Horas guardadas por separado**: la programada (`event_at`), la del organismo (`issuer_released`), la de lectura (`captured_at`) y de dónde sale la hora visible (`published_basis`: `issuer`, `scheduled` u `observed`). El previo se enseña como exacto o como distinto; nunca se llama coincidente a uno que solo se parece.
+
+**Una cita que cambia de hora (R71-01).** El registro guarda una sola fila. Son la misma publicación si coinciden divisa, cita y cifra, están a un día como mucho y además coincide el previo o la prueba es posterior a las dos horas. Se queda la última hora anunciada que no pasa de la publicación, con la primera prueba y su captura; la otra hora queda en `rescheduled_from`. Dos decisiones seguidas traen previos distintos y no se juntan. Límite: un aplazamiento de más de un día solo se reconoce en las series oficiales, que llevan periodo; un titular no lo trae.
+
+**Días de Londres (R71-02).** La fecha de la ONS se compara y se enseña con el calendario de Londres, también en verano.
 
 **Pruebas retiradas.** Una cifra guardada cuya prueba se desmiente no vuelve por el registro, ni por la agenda anterior, ni sin red. Su fila original pasa entera a `withdrawn`, con el motivo, el documento y la primera cifra del organismo. Hoy son dos: los salarios británicos sin primas del 17-nov (3,5 %; el total fue 3,6 %) y del 15-dic (3,4 %; el total fue 3,3 %). No entran en la agenda ni en IRIS.
 

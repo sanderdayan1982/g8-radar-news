@@ -1,4 +1,4 @@
-// Lote 2 v7.1 «Fuentes por divisa» (27-dic-2026). Orden del dueño: «AHORA LOTE 2».
+// Lote 2 v7.2 «Fuentes por divisa» (27-dic-2026). Orden del dueño: «AHORA LOTE 2».
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { SOURCES } from '../src/config.js';
@@ -249,4 +249,76 @@ test('depósitos del SNB: hora de Zúrich en verano y «on the week» solo si so
 test('las fuentes nuevas se leen cada 15 minutos o más', () => {
   const added = ['snb-all', 'snb-deposits', 'ch-cpi', 'nzz', 'srf', 'nz-herald', 'businessdesk', 'statcan', 'finance-canada', 'cbc', 'census', 'bea', 'fed-speeches', 'hm-treasury', 'boe-speeches', 'bbc', 'ecb-stats', 'insee', 'abc-au', 'smh'];
   for (const id of added) assert.ok(SOURCES.find((s) => s.id === id).pollMs >= 900_000, id);
+});
+
+// Auditoría v7.1 de Astra (27-dic-2026): R71-01 a R71-03.
+const budget = (id, event_at, o = {}) => ({ id, currency: 'USD', title: 'Federal Budget Balance', event_at, forecast: '-190.0B', previous: '-284.4B', actual: null, ...o });
+
+test('R71-01: una cita que cambia de hora sigue siendo una sola cifra, con su captura y su historia', () => {
+  const evidence = { rule: 'RM-1', value: '-183.00B', headline: 'US Federal budget balance -183.00B', published_at: '2026-12-10T19:00:32.000Z', captured_at: '2026-12-10T19:02:00.000Z', event_at: '2026-12-10T18:58:00.000Z' };
+  const old = budget('a', '2026-12-10T18:58:00.000Z', { actual: '-183.00B', actual_evidence: evidence });
+  const now = '2026-12-10T19:05:00Z';
+  const one = updateLedger(null, [old], now);
+  const moved = budget('b', '2026-12-10T19:00:00.000Z');
+  carryActuals([moved], ledgerAsEvents(one));
+  assert.equal(moved.actual, '-183.00B');
+  const out = updateLedger(one, [moved], now);
+  assert.equal(out.figures.length, 1);
+  assert.deepEqual([out.figures[0].id, out.figures[0].evidence, out.figures[0].rescheduled_from], ['b', evidence, [{ id: 'a', event_at: '2026-12-10T18:58:00.000Z' }]]);
+  // Estable en los ciclos siguientes, en cualquier orden y aunque la agenda traiga las dos.
+  for (const list of [[], [moved], [old, moved], [moved, old]]) assert.deepEqual(updateLedger(out, list, now).figures, out.figures);
+  for (const list of [[old, moved], [moved, old]]) assert.deepEqual(updateLedger(null, list, now).figures, out.figures);
+  // La cifra sigue llegando a la agenda con cualquiera de las dos horas.
+  const back = budget('a', '2026-12-10T18:58:00.000Z');
+  carryActuals([back], ledgerAsEvents(out));
+  assert.equal(back.actual, '-183.00B');
+  // Un repaso posterior del organismo no pierde la historia.
+  const confirmed = { ...moved, actual_evidence: { ...evidence, issuer_last: { value: '-183.00B' } } };
+  const later = updateLedger(out, [confirmed], now).figures;
+  assert.deepEqual([later.length, later[0].evidence.issuer_last.value, later[0].rescheduled_from.length], [1, '-183.00B', 1]);
+});
+
+test('R71-01: dos decisiones seguidas o dos semanas no se juntan', () => {
+  const mk = (id, event_at, previous, actual) => ({ id, currency: 'USD', title: 'Federal Funds Rate', event_at, previous, forecast: null, actual, actual_evidence: { rule: 'RM-1', value: actual, headline: `Fed ${actual}`, published_at: event_at, event_at } });
+  const two = [mk('a', '2026-12-10T13:00:00.000Z', '4.00%', '3.50%'), mk('b', '2026-12-11T12:00:00.000Z', '3.50%', '3.00%')];
+  assert.equal(updateLedger(null, two, '2026-12-12T00:00:00Z').figures.length, 2);
+  const weeks = [mk('a', '2026-12-10T13:30:00.000Z', '181K', '181K'), mk('b', '2026-12-17T13:30:00.000Z', '181K', '181K')];
+  assert.equal(updateLedger(null, weeks, '2026-12-18T00:00:00Z').figures.length, 2);
+});
+
+test('R71-02: la ONS se enseña y se compara con la fecha de Londres, en julio y en invierno', () => {
+  const v = (issuer_released) => ({ actual_evidence: { proof: 'documento', origin: 'primary', published_basis: 'scheduled', issuer_released } });
+  assert.match(figureProof(v('2026-07-14T23:00:00.000Z')), /released on 2026-07-15/);
+  assert.match(figureProof(v('2026-12-15T00:00:00.000Z')), /released on 2026-12-15/);
+  const e = (event_at) => ({ id: 'g', currency: 'GBP', title: 'CPI y/y', event_at, previous: '3.0%', forecast: '3.0%', actual: null });
+  const s = seriesFor(e('2026-07-15T06:00:00.000Z'))[0];
+  const judge = (event_at, period, before, released) => judgeOfficial(s, { points: { [before]: 3, [period]: 3.1 }, released, day: true }, e(event_at), Date.parse(event_at) + 60_000);
+  assert.equal(judge('2026-07-15T06:00:00.000Z', '2026-06', '2026-05', '2026-07-14T23:00:00.000Z').ok, true);
+  assert.equal(judge('2026-07-15T06:00:00.000Z', '2026-06', '2026-05', '2026-07-13T23:00:00.000Z').ok, false);
+  assert.equal(judge('2026-12-16T07:00:00.000Z', '2026-11', '2026-10', '2026-12-16T00:00:00.000Z').ok, true);
+  assert.equal(judge('2026-12-16T07:00:00.000Z', '2026-11', '2026-10', '2026-12-15T00:00:00.000Z').ok, false);
+});
+
+test('R71-03: el orden de la lista no cambia el resultado', async () => {
+  const mk = (day) => ({ id: `c${day}`, currency: 'USD', title: 'Unemployment Claims', event_at: `2026-12-${day}T13:30:00.000Z`, previous: '181K', forecast: '190K', actual: null });
+  const clock24 = Date.parse('2026-12-24T13:30:00.000Z');
+  const src = { fred: async () => ({ [seriesFor(mk(23))[0].id]: { points: { '2026-12-12': 181000, '2026-12-19': 181000 }, source: 'FRED' } }) };
+  for (const days of [[23, 24], [24, 23]]) {
+    const list = days.map(mk);
+    const r = await fillOfficialFigures(list, { now: clock24, clock: clock24, readers: src });
+    assert.equal(r.filled, 1);
+    assert.deepEqual(list.map((x) => x.id), days.map((d) => `c${d}`)); // la lista del que llama no se reordena
+    assert.equal(list.find((x) => x.id === 'c23').actual, '181K');
+  }
+});
+
+test('R71-03: si el organismo publica después de la cita aplazada, la cifra es de la aplazada', async () => {
+  for (const flip of [false, true]) {
+    const list = [cpi({ id: 'vieja' }), cpi({ id: 'nueva', event_at: '2026-12-14T15:00:00.000Z' })];
+    if (flip) list.reverse();
+    const t = Date.parse('2026-12-14T15:04:00.000Z');
+    await fillOfficialFigures(list, { now: t, clock: t, readers: readers(doc(good, '2026-12-14T15:00:00.000Z')) });
+    assert.equal(list.find((x) => x.id === 'vieja').actual, null);
+    assert.equal(list.find((x) => x.id === 'nueva').actual, '0.3%');
+  }
 });

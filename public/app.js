@@ -482,7 +482,7 @@ export function figureProof(e) {
   if (!v) return '';
   const pair = (name, mine, agenda) => `${name}: headline ${mine ?? '—'}, agenda ${agenda ?? '—'}${v.proof_exact === false ? ' (close, not identical)' : ''}`;
   const before = v.headline_previous == null ? '' : v.proof_exact ? '; its previous value matches the agenda' : `; it now shows ${v.headline_previous} as the previous value, the agenda shows ${v.calendar_previous ?? '—'}`;
-  const day = v.published_basis === 'scheduled' ? `released on ${String(v.issuer_released || '').slice(0, 10)} (the issuer gives only the day)` : `released ${v.issuer_released}`;
+  const day = v.published_basis === 'scheduled' ? `released on ${v.issuer_released ? new Date(v.issuer_released).toLocaleDateString('en-CA', { timeZone: 'Europe/London' }) : 'an unknown day'} (the issuer gives only the day)` : `released ${v.issuer_released}`;
   const how = v.proof === 'serie' ? `read from the ${v.source || 'data'} series, a copy of the official data, first seen at the time shown${before}`
     : v.proof === 'documento' && v.origin === 'primary' ? `read from the issuer's own data, ${day}${before}`
     : v.proof === 'documento' ? 'taken from the official release itself'
