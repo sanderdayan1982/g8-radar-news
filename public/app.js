@@ -481,7 +481,8 @@ export function figureProof(e) {
   const v = e?.actual_evidence;
   if (!v) return '';
   const pair = (name, mine, agenda) => `${name}: headline ${mine ?? '—'}, agenda ${agenda ?? '—'}${v.proof_exact === false ? ' (close, not identical)' : ''}`;
-  const how = v.proof === 'previo' ? pair('matched by the previous value', v.headline_previous, v.calendar_previous)
+  const how = v.proof === 'documento' ? 'taken from the official release itself'
+    : v.proof === 'previo' ? pair('matched by the previous value', v.headline_previous, v.calendar_previous)
     : v.proof === 'decisión' ? 'rate decision after the official time'
       : pair('matched by the forecast', v.headline_forecast, v.calendar_forecast);
   const fixed = v.corrected?.length ? ` · corrected from ${v.corrected.map((c) => `${c.value} (${c.source || 'source'})`).join(', ')}` : '';

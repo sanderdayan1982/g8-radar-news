@@ -6,10 +6,13 @@
  * previsión o el dato previo del propio titular. Si algo no cuadra o falta, la cifra queda vacía.
  * Reglas completas: docs/LOTE1_REGLAS.md
  */
+import { isDisproven } from './disprovenHeadlines.js';
 import { isSeriesIssuer } from './officialIssuers.js';
 
 export const RELEASE_RULE = 'RM-1';
 export const MATCH_WINDOW_MS = 18 * 3600_000;
+/** Un titular con la cifra puede salir unos minutos antes que la hora oficial; más pronto es un avance. */
+const EARLY_FIGURE_MS = 15 * 60_000;
 /** Una decisión de tipos se lee en las horas siguientes; después abundan los resúmenes. */
 export const RATE_WINDOW_MS = 6 * 3600_000;
 
@@ -118,7 +121,9 @@ const INDICATORS = [
   ['trade', /\btrade balance\b/], ['budget_us', /\bfederal budget\b|\bbudget balance\b/], ['psnb', /\bpublic sector net borrowing\b|\bpsnb\b/],
   ['ip', /\bindustrial production\b/], ['mp', /\bmanufacturing production\b|\bmanufacturing output\b/],
   ['construction_output', /\bconstruction output\b/], ['capacity', /\bcapacity utili[sz]ation\b/],
-  ['ism_prices', /\bism\b.*\bprices\b/], ['ism_mfg', /\bism manufacturing (?:pmi|index)\b/], ['ism_svc', /\bism (?:services|non-manufacturing) (?:pmi|index)\b/],
+  // ISM y S&P miden lo mismo con encuestas distintas: el nombre ISM manda sobre «PMI».
+  ['ism_prices', /\bism\b.*\bprices?\b/], ['ism_part', /\bism\b.*\b(?:employment|new orders|inventories|production|deliveries|backlog)\b/],
+  ['ism_svc', /\bism\b.*\b(?:services?|non-manufacturing)\b/], ['ism_mfg', /\bism\b.*\bmanufacturing\b/],
   ['ivey', /\bivey\b/], ['chicago_pmi', /\bchicago pmi\b/],
   ['pmi_comp', /\bcomposite pmi\b/], ['pmi_svc', /\bservices? pmi\b/], ['pmi_cons', /\bconstruction pmi\b/],
   ['pmi_mfg', /\bmanufacturing pmi\b/],
@@ -270,29 +275,26 @@ function exact(a, b) {
   if (!a || !b) return null;
   if (a.unit && b.unit && a.unit !== b.unit && (!MULT[a.unit] || !MULT[b.unit])) return false;
   const scale = (v, other) => (MULT[v.unit] || MULT[other.unit] || 1);
-  const step = (v, k) => k * 10 ** -((v.text.split('.')[1] || '').length);
+  // «0%» o «55» son «0,0%» y «55,0»: las agencias quitan los ceros finales. Los importes sí se redondean.
+  const least = MULT[a.unit] || MULT[b.unit] ? 0 : 1;
+  const step = (v, k) => k * 10 ** -Math.max(least, (v.text.split('.')[1] || '').length);
   const ka = scale(a, b); const kb = scale(b, a);
   return Math.abs(a.n * ka - b.n * kb) <= Math.max(step(a, ka), step(b, kb)) / 2 * (1 + 1e-9) && Math.sign(a.n) * Math.sign(b.n) >= 0;
 }
 
-function flip(v) { return v ? { ...v, n: -v.n } : v; }
-
-/** Con el signo perdido, solo vale si el dato está claramente lejos de cero. */
-function farFromZero(f, p, unit) {
-  if (!f || !p || Math.sign(f.n) !== Math.sign(p.n)) return false;
-  const lo = Math.min(Math.abs(f.n), Math.abs(p.n));
-  if (unit === '%' && lo < 1) return false;
-  return lo > 0 && Math.abs(f.n - p.n) <= lo * 0.5;
-}
-
 /** Magnitudes que no pueden ser negativas: perder el signo no cambia nada. */
 const NEVER_NEGATIVE = new Set(['claims', 'claims_cont', 'jolts', 'unemployment', 'pmi_mfg', 'pmi_svc', 'pmi_comp', 'pmi_cons', 'ism_mfg', 'ism_svc', 'ism_prices',
-  'chicago_pmi', 'ivey', 'new_home', 'existing_home', 'starts', 'permits', 'mortgage_approvals', 'nahb', 'umich', 'cb_conf', 'ifo', 'kof', 'nfib', 'watchers', 'policy_rate']);
+  'chicago_pmi', 'ivey', 'new_home', 'existing_home', 'starts', 'permits', 'mortgage_approvals', 'nahb', 'umich', 'cb_conf', 'ifo', 'kof', 'nfib', 'watchers']);
+
+/** Un nivel nunca negativo sí puede tener una variación negativa: en porcentaje solo vale el paro. */
+function neverNegative(id, unit) {
+  return NEVER_NEGATIVE.has(id.indicator) && (unit !== '%' || id.indicator === 'unemployment') && !(id.period && id.indicator !== 'unemployment');
+}
 
 /** Un titular sin signos solo sirve para magnitudes que nunca son negativas. */
 export function signIsSafe(reading) {
   if (!reading.slug) return true;
-  return NEVER_NEGATIVE.has(releaseIdentity(reading.label).indicator) || /\bpmi\b/i.test(reading.label);
+  return neverNegative(releaseIdentity(reading.label), reading.actual?.unit) || /\bpmi\b/i.test(reading.label);
 }
 
 function formatIn(v, unit) {
@@ -317,14 +319,16 @@ export function judgeReading(reading, event) {
 
   const calF = parseValue(event.forecast); const calP = parseValue(event.previous);
   const unit = calF?.unit || calP?.unit || '';
-  let { actual, forecast, previous } = reading;
+  const { actual, forecast, previous } = reading;
   if (actual.unit && unit && actual.unit !== unit && !(MULT[actual.unit] && MULT[unit])) return no('otra unidad');
   if (actual.unit === '%' && !unit && (calF || calP)) return no('otra unidad');
 
   if (reading.linkConflict) return no('el título y su enlace dan cifras distintas');
-  if (reading.slug && !NEVER_NEGATIVE.has(e.indicator)) {
-    if (!farFromZero(calF, calP, unit)) return no('signo perdido');
-    if (calF.n < 0) { actual = { ...flip(actual), text: `-${actual.text}` }; forecast = flip(forecast); previous = flip(previous); }
+  if (reading.slug) {
+    // El consenso no prueba el signo ni el valor: sin el titular completo, esa serie queda vacía.
+    if (!neverNegative(e, unit)) return no('titular abreviado: signo sin probar');
+    // InvestingLive redacta el enlace antes del dato y repite la previsión (PIB de EE. UU., 25-nov-2026).
+    if (forecast && actual.n === forecast.n) return no('titular abreviado que repite la previsión');
   }
   const byF = same(forecast, calF, unit);
   // El previo solo prueba si es el mismo dato publicado; una cifra parecida no prueba nada.
@@ -416,7 +420,7 @@ export function linkReleases(news, events, { capturedAt = new Date().toISOString
   const rejected = [];
   const clock = Date.parse(capturedAt);
   for (const e of events) if (e.actual != null && (e.actual_evidence?.rule !== RELEASE_RULE || Date.parse(e.event_at) > clock || capturedEarly(e.actual_evidence, e.event_at))) { e.actual = null; e.news_item_id = null; e.actual_evidence = null; }
-  const list = [...news].sort((a, b) => Date.parse(a.published_at) - Date.parse(b.published_at));
+  const list = news.filter((n) => !isDisproven(n)).sort((a, b) => Date.parse(a.published_at) - Date.parse(b.published_at));
   for (const n of list) {
     const at = Date.parse(n.published_at);
     if (!Number.isFinite(at)) continue;
@@ -435,7 +439,7 @@ export function linkReleases(news, events, { capturedAt = new Date().toISOString
         if (!Number.isFinite(wait) || wait > job.win || wait < -MATCH_WINDOW_MS) continue;
         const v = job.judge(e);
         if (!v.ok) { if (!/^otro indicador|^otro país/.test(v.reason)) rejected.push({ title: n.title, event: e.title, reason: v.reason }); continue; }
-        if (wait < 0) { if (clock < Date.parse(e.event_at)) n.figure_pending = true; rejected.push({ title: n.title, event: e.title, reason: 'antes de la hora oficial' }); continue; }
+        if (wait < 0) { if (clock < Date.parse(e.event_at) && wait >= -EARLY_FIGURE_MS) n.figure_pending = true; rejected.push({ title: n.title, event: e.title, reason: 'antes de la hora oficial' }); continue; }
         if (clock < Math.max(at, Date.parse(e.event_at))) { n.figure_pending = true; rejected.push({ title: n.title, event: e.title, reason: 'antes de la hora según el reloj' }); continue; }
         hits.push({ e, v });
       }
@@ -447,7 +451,12 @@ export function linkReleases(news, events, { capturedAt = new Date().toISOString
       const now = evidence(n, job.r, e, v, capturedAt);
       const old = e.actual_evidence;
       if (e.actual == null) { e.actual = v.value; e.news_item_id = n.id || null; e.actual_evidence = now; }
-      else if (now.official && e.actual !== v.value && !(old?.official && Date.parse(old.published_at) >= at)) {
+      else if (now.official && !(Date.parse(old?.issuer_last?.published_at || (old?.official ? old.published_at : '')) >= at)) {
+        // La última palabra del emisor se anota aunque repita el valor; así un comunicado anterior que
+        // llegue tarde no la deshace.
+        const said = { published_at: n.published_at, captured_at: capturedAt, url: n.url || null, headline: n.title, value: v.value };
+        if (e.actual === v.value) { e.actual_evidence = { ...old, issuer_last: said }; continue; }
+        now.issuer_last = said;
         const { corrected: earlier = [], ...replaced } = old || { value: e.actual };
         now.corrected = [...earlier, { ...replaced, replaced_at: capturedAt }];
         e.actual = v.value; e.news_item_id = n.id || null; e.actual_evidence = now;

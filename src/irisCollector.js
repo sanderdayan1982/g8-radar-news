@@ -606,12 +606,11 @@ export function formatIrisFeedItem(n) {
     ...(n.intervention_kind ? { intervention_kind: n.intervention_kind } : {}),
     sovereignty_mmt: n.sovereignty_mmt || 'SOBERANO_EMISOR',
     impact: n.impact ?? 1,
-    // Una cifra que todavía no es la hora de conocer no se publica (lote 1, prueba B1 de Astra).
-    actual: n.figure_pending ? null : n.actual ?? null,
+    actual: n.actual ?? null,
     forecast: n.forecast ?? null,
     previous: n.previous ?? null,
     calendar_title: n.calendar_title ?? null,
-    z: n.figure_pending ? null : n.z ?? null,
+    z: n.z ?? null,
   };
 }
 
@@ -681,7 +680,7 @@ export async function collectRadarAndIrisData({
   const freshItems = pulledSources.flatMap((p) => p.items);
 
   const retained = retainHeadlines(freshItems, existingItems, nowMs);
-  const { allWindowItems, irisWindowItems, memoryItems, feedItems, tapeItems, coverage } = retained;
+  const { allWindowItems } = retained;
   const existingKeys = new Set((existingItems || []).map((x) => x.sha256 || x.id).filter(Boolean));
 
   let calendarEvents = Array.isArray(calResult?.events) && calResult.events.length
@@ -704,6 +703,16 @@ export async function collectRadarAndIrisData({
   });
   linkNewsToCalendar(allWindowItems, calendarEvents, { capturedAt: new Date(nowMs).toISOString() });
 
+  // Un titular con sello futuro, o con la cifra de un dato cuya hora no ha llegado, no sale por ningún
+  // sitio: ni texto, ni enlace, ni alerta, ni memoria pública. Se vuelve a leer en el ciclo siguiente.
+  const released = (list) => list.filter((n) => !n.figure_pending);
+  const readyItems = released(allWindowItems);
+  const irisWindowItems = released(retained.irisWindowItems);
+  const memoryItems = released(retained.memoryItems);
+  const feedItems = released(retained.feedItems);
+  const tapeItems = released(retained.tapeItems);
+  const coverage = buildCoverage(memoryItems, nowMs);
+
   const finishedAt = new Date().toISOString();
 
   const market = mktResult?.pairs && Object.keys(mktResult.pairs).length
@@ -711,7 +720,7 @@ export async function collectRadarAndIrisData({
     : (previousMarket || { updated_at: null, basketPct: {}, pairs: {} });
 
   const turbo = turboEvent(calendarEvents);
-  const tapeNews = tapeItems.map((n) => ({ ...n, mmt_lens: publicLens(n.mmt_lens), ...(n.figure_pending ? { actual: null, z: null, absZ: null } : {}) }));
+  const tapeNews = tapeItems.map((n) => ({ ...n, mmt_lens: publicLens(n.mmt_lens) }));
 
   // Alertas recientes derivadas de titulares de alto impacto o breaking en las últimas 24h
   const alerts = irisWindowItems
@@ -721,7 +730,7 @@ export async function collectRadarAndIrisData({
     .map((n, idx) => ({
       id: idx + 1,
       title: `${n.currencies?.length ? `[${n.currencies.join('/')}] ` : ''}${n.title}`.slice(0, 180),
-      body: `${n.source} · IRIS category: ${n.iris_category}${n.ficha_v6 ? ` · Card v6.0: ${n.ficha_v6}` : ` · ${publicLens(n.mmt_lens)}`}${n.actual && !n.figure_pending ? ` · Act ${n.actual}` : ''}`,
+      body: `${n.source} · IRIS category: ${n.iris_category}${n.ficha_v6 ? ` · Card v6.0: ${n.ficha_v6}` : ` · ${publicLens(n.mmt_lens)}`}${n.actual ? ` · Act ${n.actual}` : ''}`,
       level: n.impact >= 5 ? 'critico' : n.impact >= 4 ? 'alto' : 'medio',
       alert_type: n.category === 'dato_macro' ? 'dato_macro' : 'breaking',
       currency: (n.currencies || [])[0] || null,
@@ -738,7 +747,7 @@ export async function collectRadarAndIrisData({
   const riskMap = buildRiskMap({
     coverage,
     calendarEvents,
-    items: allWindowItems,
+    items: readyItems,
     polymarketGeo: polyResult.block,
     agenda,
     nowMs,
@@ -770,7 +779,7 @@ export async function collectRadarAndIrisData({
       started_at: startedAt,
       finished_at: finishedAt,
       pulled: freshItems.length,
-      inserted: allWindowItems.filter((n) => !existingKeys.has(n.sha256 || n.id)).length,
+      inserted: readyItems.filter((n) => !existingKeys.has(n.sha256 || n.id)).length,
       updated: 0,
       calendar_sync: { ...agenda, ok: agenda.confirmed },
     },
