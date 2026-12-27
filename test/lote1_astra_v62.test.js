@@ -57,7 +57,7 @@ test('R61-02: a −60 s no sale ni el texto; a la hora sale una vez, y sigue a +
   const claims = 'US Initial jobless claims 181K vs 190K estimate';
   const agenda = [{ id: 'c', currency: 'USD', title: 'Unemployment Claims', impact: 'High', event_at: T, forecast: '190K', previous: '181K', actual: null }];
   const realFetch = globalThis.fetch;
-  globalThis.fetch = async () => new Response('', { status: 404 });
+  globalThis.fetch = async (u) => (/raw\.githubusercontent\.com/.test(String(u?.url || u)) ? new Response('{}', { status: 200 }) : new Response('', { status: 404 }));
   try {
     const at = async (now, published_at) => {
       mock.timers.enable({ apis: ['Date'], now: Date.parse(now) });

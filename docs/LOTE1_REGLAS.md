@@ -1,4 +1,4 @@
-# Radar News · Lote 1 «Nada falso» · reglas v6.2 (27-dic-2026)
+# Radar News · Lote 1 «Nada falso» · reglas v6.3 (27-dic-2026)
 
 Origen: plan conjunto de las auditorías de Claude y Astra del 27-dic-2026. VOTE 0. Ningún umbral del mapa de riesgo cambia (siguen congelados desde el 10-nov-2026).
 
@@ -12,7 +12,7 @@ Un titular rellena el dato de la agenda solo si se cumple todo:
    - **Previo**: idéntico al de la agenda a la precisión publicada. No hay tolerancia; «0%» se lee como 0,0 %. Si es menor que 1, el titular debe decir además la misma frecuencia.
    - El nombre solo, sin previsión ni previo, no prueba nada.
 3. El titular sale a la hora oficial o después, como mucho 18 h después (6 h si es una decisión de tipos contada en prosa).
-4. **Reloj**: la hora de la captura ha llegado a la hora oficial y a la del titular. Hasta entonces el titular entero queda fuera de todo lo que se publica (cinta, alertas, feed, memoria, mapa de riesgo), también su texto y su enlace. Se vuelve a leer en el ciclo siguiente y sale una sola vez. Vale para cualquier titular con sello futuro y para el que trae la cifra hasta 15 minutos antes de la hora oficial. Una prueba guardada con captura adelantada se borra.
+4. **Reloj**: la hora de la captura ha llegado a la hora oficial y a la del titular. Hasta entonces el titular entero queda fuera de todo lo que se publica (cinta, alertas, feed, memoria, mapa de riesgo), también su texto y su enlace. Se vuelve a leer en el ciclo siguiente y sale una sola vez. Vale para cualquier titular con sello futuro y para el que parece el resultado de un dato que sale en los 15 minutos siguientes. Son dos preguntas distintas. «¿Parece el resultado?» la contesta `src/imminentResult.js` y es amplia: mismo país, misma serie y una cifra propia, un desenlace contado con palabras o una decisión de tipos ya tomada, aunque no traiga previsión o la previsión no cuadre. «¿Merece entrar en la agenda?» la contesta este apartado y sigue igual de exigente. Una previsión («expected 190K, prior 181K») y la noticia de otro dato salen con normalidad. Un titular sellado antes de la hora oficial se publica al llegar la hora, pero nunca rellena la cifra. Si la fuente lo borra mientras espera, no se publica: no se guarda copia, porque la memoria es pública. Una prueba guardada con captura adelantada se borra.
 5. El signo es fiable: el título completo manda. Si el título y su dirección web se contradicen, no entra. Excepción: InvestingLive escribe a veces el enlace antes del dato y repite en él la previsión como si fuera la cifra («0-6-vs-0-6»). Solo en ese caso manda el título. Un **titular abreviado** (sacado de la dirección web, sin signos) solo rellena niveles que nunca son negativos, como solicitudes de paro o PMI, y nunca si repite la previsión. Los tipos de interés no están en esa lista: el SNB los tuvo negativos.
 6. Encaja en un solo evento. ISM y S&P son encuestas distintas.
 7. No está en `src/disprovenHeadlines.js`: titulares cuya cifra desmiente el propio organismo, con su documento.
@@ -48,6 +48,8 @@ Solo cuenta comprar o vender divisa. La parte del titular que habla de interveni
 
 CONFIRMED exige tres cosas en la misma parte del titular: acción cambiaria hecha, la autoridad (o el país) como agente y actualidad. «No se ha confirmado» no es ni sí ni no: sin otra señal, no cuenta. Un banco o un fondo que compra yenes no es intervención. Lo contado por fuentes o analistas es SUSPECTED. Lo de la semana, el mes o el año pasado no cuenta. Planes, acuerdos y comentarios tampoco. `intervention_kind` y `ea4_kind`: CONFIRMED, SUSPECTED o VERBAL. La regla EA-4 (24 h, JPY y CHF) no cambia.
 
+**Hora de la acción.** Las 24 h de EA-4 cuentan desde la acción (`intervention_at`), no desde el titular que la cuenta. «Hace N horas» o «hace N días» da esa hora. «Ayer», «el lunes» o «22 Dec» dan el final de ese día en Tokio o en Zúrich, que es lo más tarde que pudo ser. Sin fecha, u «hoy», vale la hora del titular. Con más de 24 h el titular informa, sin aviso; con 23 h le queda una hora. Un periodo que puede pasar de 24 h («esta semana», «en los dos últimos días») no demuestra que sea de ahora y no avisa. Una advertencia verbal es de cuando se dice.
+
 ## 5. Alertas y etiquetas
 
 Las etiquetas con dirección se sustituyen en lo que se publica: SAFE_HAVEN_A6 y RISK_OFF → GEOPOLITICAL_RISK, entre otras. El clasificador interno no cambia.
@@ -65,7 +67,7 @@ En inglés. El contrato `iris-g8-feed/v3-risk` conserva sus valores; `public/lab
 - Solo texto esperado, por el inglés: `ui`, `t387u_live_fallback`, `noise_filter_t20dic`, `sources`, `locks`, `execution_windows`, `familias_01_a`.
 - `live_base` y `live_heartbeat`: la base simulada no llevaba agenda y daba CLEAN; ahora lleva una.
 - `integrity`: el titular «Pmi 47.3 vs 51.0 expected», sin país ni sector, ya no rellena el PMI británico. La prueba lo comprueba y usa un titular con identidad.
-- Nuevas: `lote1_astra_v62` (R61-01 a R61-03 y lo hallado al contrastar), `lote1_astra_v61` (los cinco puntos B1–B5 de Astra y sus casos vecinos), `lote1_nothing_false`, `stats_nz_timezone` (contenido del PR 35).
+- Nuevas: `lote1_astra_v63` (R62-01, R62-02, francos suizos y ciclos encadenados con memoria compartida), `lote1_astra_v62` (R61-01 a R61-03 y lo hallado al contrastar), `lote1_astra_v61` (los cinco puntos B1–B5 de Astra y sus casos vecinos), `lote1_nothing_false`, `stats_nz_timezone` (contenido del PR 35).
 
 ## 9. Cambios de la v6.0 a la v6.1
 
@@ -92,3 +94,18 @@ El registro pasa de 270 a 263 cifras: siete salen porque su prueba no era exacta
 | Contraste propio | un titular del ISM encajaba en el PMI de S&P | el nombre ISM manda |
 
 **Contraste del registro.** (a) Con las reglas de la v6.1, la misma cifra leída por separado en FinancialJuice y en InvestingLive: 36 coinciden en evento; las dos diferencias son el ISM citado y la balanza de Canadá del 8-dic (4,54B y 4,55B; se conserva la primera). (b) Cada cifra frente al «previo» de la publicación siguiente de su serie: 97 comprobables; las diferencias que quedan son redondeo y cambio de mes. (c) 24 cifras de EE. UU. frente a su serie en FRED: 20 iguales y 4 con revisión posterior de la serie (permisos, viviendas iniciadas, solicitudes de paro del 10-dic e ingresos personales); los permisos se confirmaron además en la nota del Census. No es una certificación de las 262.
+
+## 11. Cambios de la v6.2 a la v6.3
+
+| Punto | Qué fallaba | Cómo queda |
+|---|---|---|
+| R62-01 | el titular adelantado solo esperaba si su previsión cuadraba | espera si parece el resultado, con previsión o sin ella |
+| R62-02 | «hace dos días» abría 24 h nuevas de EA-4 | cuenta la hora de la acción |
+| Mejora CHF | «SNB sold Swiss francs» no contaba | cuenta; bancos privados y letras en francos, no |
+| Contraste propio | «Suspected yen intervention last month» salía SUSPECTED | la sospecha también tiene que ser de ahora |
+
+Historial: de 2.590 titulares publicados en los 15 minutos previos a algún dato de la agenda, habrían esperado 2, los dos con el resultado de ese dato. Ninguna de las 262 cifras cambia. Los umbrales congelados (24 h, 48 h) son los mismos.
+
+El feed gana un campo, `intervention_at`, solo en los titulares con `intervention_kind`. El contrato `iris-g8-feed/v3-risk` no cambia sus valores.
+
+**Límite.** Un titular con el resultado sellado más de 15 minutos antes de la hora oficial no se retiene. Tampoco rellena la cifra.

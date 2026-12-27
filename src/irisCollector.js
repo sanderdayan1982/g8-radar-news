@@ -8,7 +8,7 @@ import { buildAgendaWindow } from './lockSeverity.js';
 import { OP_VERSION, SHADOW_VERSION } from './shadowCalibration.js';
 import { fetchCalendar, linkNewsToCalendar, carryActuals, turboEvent } from './calendar.js';
 import { agendaStatus, ledgerAsEvents, keepUnexplained } from './agenda.js';
-import { interventionKind } from './intervention.js';
+import { interventionOf } from './intervention.js';
 import { withOfficialMeetings } from './cbMeetings.js';
 import { fetchMarket } from './market.js';
 import { isSnbBillsFallback, parseIssuedSnbBillsPdf } from './snbBills.js';
@@ -148,7 +148,7 @@ export function classifyIrisItem(rawItem) {
   }
 
   const matchedCategories = [];
-  const intervention = interventionKind(rawItem.title);
+  const { kind: intervention, at: interventionTime } = interventionOf(rawItem.title, rawItem.published_at);
   for (const rule of IRIS_CATEGORY_RULES) {
     if (rule.id === 'Intervencion_EA4' ? intervention : rule.regex.test(text)) {
       matchedCategories.push(rule.id);
@@ -181,6 +181,7 @@ export function classifyIrisItem(rawItem) {
     iris_categories: matchedCategories,
     category_iris: matchedCategories[0],
     intervention_kind: intervention,
+    intervention_at: interventionTime,
     categories_iris: matchedCategories,
   };
   const mmtMeta = classifyItemMmtV4(baseObj);
@@ -603,7 +604,7 @@ export function formatIrisFeedItem(n) {
     legacy_category: n.category,
     ficha_v6: n.ficha_v6 ?? null,
     mmt_lens: publicLens(n.mmt_lens),
-    ...(n.intervention_kind ? { intervention_kind: n.intervention_kind } : {}),
+    ...(n.intervention_kind ? { intervention_kind: n.intervention_kind, intervention_at: n.intervention_at ?? null } : {}),
     sovereignty_mmt: n.sovereignty_mmt || 'SOBERANO_EMISOR',
     impact: n.impact ?? 1,
     actual: n.actual ?? null,

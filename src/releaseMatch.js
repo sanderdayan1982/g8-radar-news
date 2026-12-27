@@ -7,12 +7,11 @@
  * Reglas completas: docs/LOTE1_REGLAS.md
  */
 import { isDisproven } from './disprovenHeadlines.js';
+import { EARLY_FIGURE_MS, looksLikeResult } from './imminentResult.js';
 import { isSeriesIssuer } from './officialIssuers.js';
 
 export const RELEASE_RULE = 'RM-1';
 export const MATCH_WINDOW_MS = 18 * 3600_000;
-/** Un titular con la cifra puede salir unos minutos antes que la hora oficial; más pronto es un avance. */
-const EARLY_FIGURE_MS = 15 * 60_000;
 /** Una decisión de tipos se lee en las horas siguientes; después abundan los resúmenes. */
 export const RATE_WINDOW_MS = 6 * 3600_000;
 
@@ -137,6 +136,10 @@ const INDICATORS = [
   ['consumer_conf', /\bconsumer confidence\b/], ['tankan', /\btankan\b/],
   ['crude', /\bcrude oil (?:inventories|stocks)\b/], ['natgas', /\bnatural gas storage\b/],
 ];
+
+export function indicatorPattern(id) {
+  return INDICATORS.find(([k]) => k === id)?.[1] || null;
+}
 
 const US_ONLY = new Set(['nfp', 'claims', 'claims_cont', 'jolts', 'adp', 'pce', 'nahb', 'new_home', 'existing_home',
   'pending_home', 'ism_mfg', 'ism_svc', 'ism_prices', 'umich', 'philly', 'empire', 'richmond', 'chicago_pmi', 'crude', 'natgas', 'cb_conf', 'hpi_cs', 'budget_us']);
@@ -421,10 +424,13 @@ export function linkReleases(news, events, { capturedAt = new Date().toISOString
   const clock = Date.parse(capturedAt);
   for (const e of events) if (e.actual != null && (e.actual_evidence?.rule !== RELEASE_RULE || Date.parse(e.event_at) > clock || capturedEarly(e.actual_evidence, e.event_at))) { e.actual = null; e.news_item_id = null; e.actual_evidence = null; }
   const list = news.filter((n) => !isDisproven(n)).sort((a, b) => Date.parse(a.published_at) - Date.parse(b.published_at));
+  const imminent = events.filter((e) => { const left = Date.parse(e.event_at) - clock; return left > 0 && left <= EARLY_FIGURE_MS; });
   for (const n of list) {
     const at = Date.parse(n.published_at);
     if (!Number.isFinite(at)) continue;
-    if (at > clock) n.figure_pending = true; else delete n.figure_pending;
+    // Primera pregunta: ¿parece el resultado de un dato que aún no ha salido? Entonces espera, con prueba o sin ella.
+    // La segunda, si la cifra merece entrar en la agenda, se contesta más abajo y es más exigente.
+    if (at > clock || imminent.some((e) => at >= Date.parse(e.event_at) - EARLY_FIGURE_MS && looksLikeResult(n, e))) n.figure_pending = true; else delete n.figure_pending;
     // Si el titular no trae cifra pero el cuerpo la etiqueta (ACTUAL…), se lee con el titular como nombre.
     const inBody = /\bactual\b/i.test(String(n.body || '')) && !readingsOf(n.title).length;
     const readings = readingsOf(inBody ? `${n.title} ${n.body}` : n.title).map((r) => ({ ...r, linkConflict: linkDisagrees(r, n.url) }));
@@ -439,7 +445,7 @@ export function linkReleases(news, events, { capturedAt = new Date().toISOString
         if (!Number.isFinite(wait) || wait > job.win || wait < -MATCH_WINDOW_MS) continue;
         const v = job.judge(e);
         if (!v.ok) { if (!/^otro indicador|^otro país/.test(v.reason)) rejected.push({ title: n.title, event: e.title, reason: v.reason }); continue; }
-        if (wait < 0) { if (clock < Date.parse(e.event_at) && wait >= -EARLY_FIGURE_MS) n.figure_pending = true; rejected.push({ title: n.title, event: e.title, reason: 'antes de la hora oficial' }); continue; }
+        if (wait < 0) { rejected.push({ title: n.title, event: e.title, reason: 'antes de la hora oficial' }); continue; }
         if (clock < Math.max(at, Date.parse(e.event_at))) { n.figure_pending = true; rejected.push({ title: n.title, event: e.title, reason: 'antes de la hora según el reloj' }); continue; }
         hits.push({ e, v });
       }

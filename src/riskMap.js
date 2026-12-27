@@ -123,10 +123,11 @@ function ea4Currencies(items, nowMs) {
   const hit = new Map();
   for (const item of items || []) {
     if (itemCategory(item) !== EA4_CATEGORY) continue;
-    const ms = Date.parse(item?.published_at || '');
-    if (!Number.isFinite(ms)) continue;
-    const age = nowMs - ms;
-    if (age < 0 || age > EA4_WINDOW_MS) continue;
+    const said = Date.parse(item?.published_at || '');
+    if (!Number.isFinite(said) || said > nowMs) continue;
+    // Las 24 h cuentan desde la acción, no desde el titular que la cuenta.
+    const done = Date.parse(item.intervention_at || '');
+    if (nowMs - (Number.isFinite(done) ? Math.min(done, said) : said) > EA4_WINDOW_MS) continue;
     for (const currency of item.currencies || item.divisas || []) {
       if (!EA4_CURRENCIES.has(currency)) continue;
       const kind = item.intervention_kind || null;
