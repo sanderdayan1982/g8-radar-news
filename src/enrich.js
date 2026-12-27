@@ -378,6 +378,122 @@ function skipHtmlTitle(title) {
     || /notice of vesting/i.test(title);
 }
 
+const STATS_NZ_TIME_ZONE = 'Pacific/Auckland';
+const EXPLICIT_ZONE_RE = /(?:Z|[+-]\d{2}(?::?\d{2})?)$/i;
+const NAIVE_LOCAL_RE = /^(\d{4})-(\d{2})-(\d{2})[T ](\d{2}):(\d{2})(?::(\d{2}))?/;
+/** Tolerancia de reloj: un titular no puede ir más de 15 min por delante de ahora. */
+export const FUTURE_PUBLISH_TOLERANCE_MS = 15 * 60_000;
+
+function zoneParts(ms, timeZone) {
+  const fmt = new Intl.DateTimeFormat('en-US', {
+    timeZone,
+    hourCycle: 'h23',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+    hour: '2-digit',
+    minute: '2-digit',
+    second: '2-digit',
+  });
+  const parts = {};
+  for (const part of fmt.formatToParts(new Date(ms))) {
+    if (part.type !== 'literal') parts[part.type] = part.value;
+  }
+  if (parts.hour === '24') parts.hour = '00';
+  return parts;
+}
+
+function zoneOffsetMs(ms, timeZone) {
+  const parts = zoneParts(ms, timeZone);
+  const asUtc = Date.UTC(
+    Number(parts.year),
+    Number(parts.month) - 1,
+    Number(parts.day),
+    Number(parts.hour),
+    Number(parts.minute),
+    Number(parts.second),
+  );
+  return asUtc - ms;
+}
+
+/** Interpreta una fecha-hora naive en `timeZone`, con DST dinámico vía Intl. */
+export function parseNaiveInTimeZone(raw, timeZone) {
+  const match = NAIVE_LOCAL_RE.exec(String(raw || '').trim());
+  if (!match) return NaN;
+  const utcGuess = Date.UTC(
+    Number(match[1]),
+    Number(match[2]) - 1,
+    Number(match[3]),
+    Number(match[4]),
+    Number(match[5]),
+    Number(match[6] || 0),
+  );
+  const offset1 = zoneOffsetMs(utcGuess, timeZone);
+  let utc = utcGuess - offset1;
+  const offset2 = zoneOffsetMs(utc, timeZone);
+  if (offset2 !== offset1) utc = utcGuess - offset2;
+  return utc;
+}
+
+function isStatsNzHost(value = '') {
+  try {
+    return new URL(value, 'https://www.stats.govt.nz').hostname.replace(/^www\./i, '') === 'stats.govt.nz';
+  } catch {
+    return /stats\.govt\.nz/i.test(String(value || ''));
+  }
+}
+
+function isStatsNzHtmlItem(item) {
+  if (!item) return false;
+  if (item.source_id === 'stats-nz' && (!item.url || isStatsNzHost(item.url))) return true;
+  return isStatsNzHost(item.url || '');
+}
+
+/**
+ * PageDate / IsPublished de Stats NZ llega sin zona (hora local Pacific/Auckland).
+ * Si el valor ya trae Z u offset, se respeta. El resto de listados HTML conserva
+ * el parseo previo.
+ */
+export function parseHtmlPublishedMs(rawDate, baseUrl) {
+  const raw = String(rawDate || '').trim().replace(' ', 'T');
+  if (!raw) return NaN;
+  if (EXPLICIT_ZONE_RE.test(raw)) return Date.parse(raw);
+  if (isStatsNzHost(baseUrl)) return parseNaiveInTimeZone(raw, STATS_NZ_TIME_ZONE);
+  return Date.parse(`${raw}Z`);
+}
+
+function clockOf(parts) {
+  return `${parts.hour}:${parts.minute}:${parts.second}`;
+}
+
+/**
+ * El parser antiguo sellaba la hora local de Stats NZ como UTC (`…T10:45:00.000Z`).
+ * Reinterpreta esos campos como Pacific/Auckland. Un sello ya convertido
+ * (`…T21:45:00.000Z` en NZDT / `…T22:45:00.000Z` en NZST) no se vuelve a mover.
+ */
+export function repairStatsNzPublishedAt(item, nowMs = Date.now()) {
+  if (!isStatsNzHtmlItem(item)) return item;
+  const storedMs = Date.parse(item.published_at || '');
+  if (!Number.isFinite(storedMs)) return item;
+
+  const utc = zoneParts(storedMs, 'UTC');
+  const auckland = zoneParts(storedMs, STATS_NZ_TIME_ZONE);
+  const utcClock = clockOf(utc);
+  const aucklandClock = clockOf(auckland);
+  const naive = `${utc.year}-${utc.month}-${utc.day}T${utcClock}`;
+  const repairedMs = parseNaiveInTimeZone(naive, STATS_NZ_TIME_ZONE);
+  if (!Number.isFinite(repairedMs) || repairedMs === storedMs) return item;
+
+  const future = Number.isFinite(nowMs) && storedMs > nowMs + FUTURE_PUBLISH_TOLERANCE_MS;
+  const utcHour = Number(utc.hour);
+  const aucklandHour = Number(auckland.hour);
+  // El sello naive guarda la hora diurna de NZ como UTC; Auckland cae entonces de noche.
+  const looksNaiveDaytime = utcHour < 18 && aucklandHour >= 18;
+  const looksLikeListingClock = utcClock === '10:45:00' && aucklandClock !== '10:45:00';
+  if (!future && !looksNaiveDaytime && !looksLikeListingClock) return item;
+  return { ...item, published_at: new Date(repairedMs).toISOString() };
+}
+
 export function parseHtmlList(html, baseUrl) {
   const items = [];
   const seen = new Set();
@@ -436,8 +552,8 @@ export function parseHtmlList(html, baseUrl) {
           try { url = new URL(href, baseUrl).href; } catch { continue; }
           seen.add(title);
           byTitle.set(title, url);
-          const rawDate = String(p.PageDate || p.IsPublished || '').trim().replace(' ', 'T');
-          const parsedMs = rawDate ? Date.parse(rawDate.endsWith('Z') ? rawDate : `${rawDate}Z`) : NaN;
+          const rawDate = String(p.PageDate || p.IsPublished || '').trim();
+          const parsedMs = rawDate ? parseHtmlPublishedMs(rawDate, baseUrl) : NaN;
           const published_at = Number.isFinite(parsedMs)
             ? new Date(parsedMs).toISOString()
             : preferPublishedAt(url, new Date(Date.now() - 6 * 3600_000).toISOString());
