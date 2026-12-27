@@ -148,7 +148,7 @@ export function classifyIrisItem(rawItem) {
   }
 
   const matchedCategories = [];
-  const { kind: intervention, at: interventionTime } = interventionOf(rawItem.title, rawItem.published_at);
+  const { kind: intervention, at: interventionTime, actions: interventionActions } = interventionOf(rawItem.title, rawItem.published_at);
   for (const rule of IRIS_CATEGORY_RULES) {
     if (rule.id === 'Intervencion_EA4' ? intervention : rule.regex.test(text)) {
       matchedCategories.push(rule.id);
@@ -182,6 +182,7 @@ export function classifyIrisItem(rawItem) {
     category_iris: matchedCategories[0],
     intervention_kind: intervention,
     intervention_at: interventionTime,
+    intervention_actions: interventionActions,
     categories_iris: matchedCategories,
   };
   const mmtMeta = classifyItemMmtV4(baseObj);
@@ -587,6 +588,11 @@ export function publicLens(lens) {
   return NEUTRAL_LENS[lens] || lens || 'CONTEXTO_GENERAL';
 }
 
+/** Una alerta de intervención lleva la divisa de quien actúa, no todas las que nombra el titular. */
+function alertCurrencies(n) {
+  return n.intervention_actions?.length ? n.intervention_actions.map((a) => a.currency) : (n.currencies || []);
+}
+
 export function formatIrisFeedItem(n) {
   return {
     id: n.sha256,
@@ -604,7 +610,7 @@ export function formatIrisFeedItem(n) {
     legacy_category: n.category,
     ficha_v6: n.ficha_v6 ?? null,
     mmt_lens: publicLens(n.mmt_lens),
-    ...(n.intervention_kind ? { intervention_kind: n.intervention_kind, intervention_at: n.intervention_at ?? null } : {}),
+    ...(n.intervention_kind ? { intervention_kind: n.intervention_kind, intervention_at: n.intervention_at ?? null, intervention_actions: n.intervention_actions || [] } : {}),
     sovereignty_mmt: n.sovereignty_mmt || 'SOBERANO_EMISOR',
     impact: n.impact ?? 1,
     actual: n.actual ?? null,
@@ -730,11 +736,11 @@ export async function collectRadarAndIrisData({
     .slice(0, 40)
     .map((n, idx) => ({
       id: idx + 1,
-      title: `${n.currencies?.length ? `[${n.currencies.join('/')}] ` : ''}${n.title}`.slice(0, 180),
+      title: `${alertCurrencies(n).length ? `[${alertCurrencies(n).join('/')}] ` : ''}${n.title}`.slice(0, 180),
       body: `${n.source} · IRIS category: ${n.iris_category}${n.ficha_v6 ? ` · Card v6.0: ${n.ficha_v6}` : ` · ${publicLens(n.mmt_lens)}`}${n.actual ? ` · Act ${n.actual}` : ''}`,
       level: n.impact >= 5 ? 'critico' : n.impact >= 4 ? 'alto' : 'medio',
       alert_type: n.category === 'dato_macro' ? 'dato_macro' : 'breaking',
-      currency: (n.currencies || [])[0] || null,
+      currency: alertCurrencies(n)[0] || null,
       news_item_id: n.id,
       is_read: true,
       occurred_at: n.published_at || finishedAt,

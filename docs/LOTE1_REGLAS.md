@@ -1,4 +1,4 @@
-# Radar News · Lote 1 «Nada falso» · reglas v6.3 (27-dic-2026)
+# Radar News · Lote 1 «Nada falso» · reglas v6.4 (27-dic-2026)
 
 Origen: plan conjunto de las auditorías de Claude y Astra del 27-dic-2026. VOTE 0. Ningún umbral del mapa de riesgo cambia (siguen congelados desde el 10-nov-2026).
 
@@ -12,7 +12,7 @@ Un titular rellena el dato de la agenda solo si se cumple todo:
    - **Previo**: idéntico al de la agenda a la precisión publicada. No hay tolerancia; «0%» se lee como 0,0 %. Si es menor que 1, el titular debe decir además la misma frecuencia.
    - El nombre solo, sin previsión ni previo, no prueba nada.
 3. El titular sale a la hora oficial o después, como mucho 18 h después (6 h si es una decisión de tipos contada en prosa).
-4. **Reloj**: la hora de la captura ha llegado a la hora oficial y a la del titular. Hasta entonces el titular entero queda fuera de todo lo que se publica (cinta, alertas, feed, memoria, mapa de riesgo), también su texto y su enlace. Se vuelve a leer en el ciclo siguiente y sale una sola vez. Vale para cualquier titular con sello futuro y para el que parece el resultado de un dato que sale en los 15 minutos siguientes. Son dos preguntas distintas. «¿Parece el resultado?» la contesta `src/imminentResult.js` y es amplia: mismo país, misma serie y una cifra propia, un desenlace contado con palabras o una decisión de tipos ya tomada, aunque no traiga previsión o la previsión no cuadre. «¿Merece entrar en la agenda?» la contesta este apartado y sigue igual de exigente. Una previsión («expected 190K, prior 181K») y la noticia de otro dato salen con normalidad. Un titular sellado antes de la hora oficial se publica al llegar la hora, pero nunca rellena la cifra. Si la fuente lo borra mientras espera, no se publica: no se guarda copia, porque la memoria es pública. Una prueba guardada con captura adelantada se borra.
+4. **Reloj**: la hora de la captura ha llegado a la hora oficial y a la del titular. Hasta entonces el titular entero queda fuera de todo lo que se publica (cinta, alertas, feed, memoria, mapa de riesgo), también su texto y su enlace. Se vuelve a leer en el ciclo siguiente y sale una sola vez. Vale para cualquier titular con sello futuro y para el que parece el resultado de un dato que sale en los 15 minutos siguientes. Son dos preguntas distintas. «¿Parece el resultado?» la contesta `src/imminentResult.js` y es amplia: mismo país, misma serie y una cifra propia, un desenlace contado con palabras o una decisión de tipos ya tomada, aunque no traiga previsión o la previsión no cuadre. «¿Merece entrar en la agenda?» la contesta este apartado y sigue igual de exigente. Vale también si la agenda no trae previsión ni previo, como la de respaldo de los bancos centrales, siempre que el dato sea una serie conocida; los discursos y las ruedas de prensa no lo son. La hora de respaldo del Banco de Japón es orientativa y no retiene nada, porque retrasaría una decisión real. Una previsión («expected 190K, prior 181K») y la noticia de otro dato salen con normalidad. Un titular sellado antes de la hora oficial se publica al llegar la hora, pero nunca rellena la cifra. Si la fuente lo borra mientras espera, no se publica: no se guarda copia, porque la memoria es pública. Una prueba guardada con captura adelantada se borra.
 5. El signo es fiable: el título completo manda. Si el título y su dirección web se contradicen, no entra. Excepción: InvestingLive escribe a veces el enlace antes del dato y repite en él la previsión como si fuera la cifra («0-6-vs-0-6»). Solo en ese caso manda el título. Un **titular abreviado** (sacado de la dirección web, sin signos) solo rellena niveles que nunca son negativos, como solicitudes de paro o PMI, y nunca si repite la previsión. Los tipos de interés no están en esa lista: el SNB los tuvo negativos.
 6. Encaja en un solo evento. ISM y S&P son encuestas distintas.
 7. No está en `src/disprovenHeadlines.js`: titulares cuya cifra desmiente el propio organismo, con su documento.
@@ -48,7 +48,9 @@ Solo cuenta comprar o vender divisa. La parte del titular que habla de interveni
 
 CONFIRMED exige tres cosas en la misma parte del titular: acción cambiaria hecha, la autoridad (o el país) como agente y actualidad. «No se ha confirmado» no es ni sí ni no: sin otra señal, no cuenta. Un banco o un fondo que compra yenes no es intervención. Lo contado por fuentes o analistas es SUSPECTED. Lo de la semana, el mes o el año pasado no cuenta. Planes, acuerdos y comentarios tampoco. `intervention_kind` y `ea4_kind`: CONFIRMED, SUSPECTED o VERBAL. La regla EA-4 (24 h, JPY y CHF) no cambia.
 
-**Hora de la acción.** Las 24 h de EA-4 cuentan desde la acción (`intervention_at`), no desde el titular que la cuenta. «Hace N horas» o «hace N días» da esa hora. «Ayer», «el lunes» o «22 Dec» dan el final de ese día en Tokio o en Zúrich, que es lo más tarde que pudo ser. Sin fecha, u «hoy», vale la hora del titular. Con más de 24 h el titular informa, sin aviso; con 23 h le queda una hora. Un periodo que puede pasar de 24 h («esta semana», «en los dos últimos días») no demuestra que sea de ahora y no avisa. Una advertencia verbal es de cuando se dice.
+**Hora de la acción.** Las 24 h de EA-4 cuentan desde la acción (`intervention_at`), no desde el titular que la cuenta. «Hace N horas» o «hace N días» da esa hora. «Ayer», «(on) Monday» o «22 Dec» dan el final de ese día en Tokio o en Zúrich, que es lo más tarde que pudo ser. Sin fecha, u «hoy», vale la hora del titular. Con más de 24 h el titular informa, sin aviso; con 23 h le queda una hora. Un periodo que puede pasar de 24 h («esta semana», «en los dos últimos días») no demuestra que sea de ahora y no avisa. Una advertencia verbal es de cuando se dice.
+
+**Quién actúa.** Cada titular guarda sus acciones por separado en `intervention_actions`: la divisa de la autoridad (Japón → JPY, Suiza → CHF), la clase y la hora. EA-4 y las alertas leen solo esas acciones. Nombrar el franco en una noticia sobre Japón no sube CHF; el titular conserva las dos etiquetas para buscarlo. Dos autoridades cuentan si el titular atribuye una acción a cada una. Si no se sabe quién actúa, el titular informa y no avisa. Una autoridad de otro país no cuenta. Una fila antigua sin este campo solo vale si nombra una sola de las dos divisas. La fecha se busca en la parte que cuenta la acción: «Japan intervened today, Monday figures revised» es de hoy.
 
 ## 5. Alertas y etiquetas
 
@@ -67,7 +69,7 @@ En inglés. El contrato `iris-g8-feed/v3-risk` conserva sus valores; `public/lab
 - Solo texto esperado, por el inglés: `ui`, `t387u_live_fallback`, `noise_filter_t20dic`, `sources`, `locks`, `execution_windows`, `familias_01_a`.
 - `live_base` y `live_heartbeat`: la base simulada no llevaba agenda y daba CLEAN; ahora lleva una.
 - `integrity`: el titular «Pmi 47.3 vs 51.0 expected», sin país ni sector, ya no rellena el PMI británico. La prueba lo comprueba y usa un titular con identidad.
-- Nuevas: `lote1_astra_v63` (R62-01, R62-02, francos suizos y ciclos encadenados con memoria compartida), `lote1_astra_v62` (R61-01 a R61-03 y lo hallado al contrastar), `lote1_astra_v61` (los cinco puntos B1–B5 de Astra y sus casos vecinos), `lote1_nothing_false`, `stats_nz_timezone` (contenido del PR 35).
+- Nuevas: `lote1_astra_v64` (R63-01 a R63-03 y sus casos vecinos), `lote1_astra_v63` (R62-01, R62-02, francos suizos y ciclos encadenados con memoria compartida), `lote1_astra_v62` (R61-01 a R61-03 y lo hallado al contrastar), `lote1_astra_v61` (los cinco puntos B1–B5 de Astra y sus casos vecinos), `lote1_nothing_false`, `stats_nz_timezone` (contenido del PR 35).
 
 ## 9. Cambios de la v6.0 a la v6.1
 
@@ -109,3 +111,17 @@ Historial: de 2.590 titulares publicados en los 15 minutos previos a algún dato
 El feed gana un campo, `intervention_at`, solo en los titulares con `intervention_kind`. El contrato `iris-g8-feed/v3-risk` no cambia sus valores.
 
 **Límite.** Un titular con el resultado sellado más de 15 minutos antes de la hora oficial no se retiene. Tampoco rellena la cifra.
+
+## 12. Cambios de la v6.3 a la v6.4
+
+| Punto | Qué fallaba | Cómo queda |
+|---|---|---|
+| R63-01 | una intervención subía todas las divisas nombradas | sube solo la de la autoridad que actúa, también desde la memoria |
+| R63-02 | «intervened Monday» contaba como de ahora | el día cuenta con preposición o sin ella |
+| R63-03 | con la agenda de respaldo salía la decisión antes de la hora | espera, en los siete bancos con hora fija |
+| Contraste propio | la alerta llevaba la primera divisa nombrada | lleva la de quien actúa |
+| Contraste propio | «Suspected SNB intervention», sin más, no contaba | cuenta si el titular habla del franco o del yen |
+
+Historial de 19.617 titulares: 31 nombran a la vez Japón o el yen y Suiza o el franco, y ninguno de ellos cuenta una intervención; ninguno une intervención y día de la semana. Los 13 avisos del historial son los mismos que en la v6.3, uno a uno, y ninguna de las 262 cifras cambia.
+
+**Límite.** Son reglas de texto. Una redacción que no conocen («Tokyo steps into the currency market») sale en la cinta sin aviso.

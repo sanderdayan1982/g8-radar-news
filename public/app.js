@@ -363,7 +363,7 @@ function renderTape() {
       n.iris_category ? `<span class="ccy" title="IRIS rule-based category">${esc(label(CATEGORY, n.iris_category))}</span>` : `<span>${CATEGORY_LABEL[n.category] || n.category}</span>`,
       n.ficha_v6 ? `<span class="ficha-pill-sm" title="Macro matrix card v6.0 · MMT lens: ${esc(label(LENS, n.mmt_lens || 'MMT'))}">Card ${esc(n.ficha_v6)}</span>` : '',
       n.mmt_lens && n.mmt_lens !== 'NEUTRAL_OBSERVACION' ? `<span class="mmt-lens-sm" title="MMT lens: topic of the headline, not a direction">${esc(label(LENS, n.mmt_lens))}</span>` : '',
-      INTERVENTION[n.intervention_kind] ? `<span class="tag-hot">${INTERVENTION[n.intervention_kind]}</span>` : '',
+      INTERVENTION[n.intervention_kind] ? `<span class="tag-hot">${INTERVENTION[n.intervention_kind]}${n.intervention_actions?.length ? ` · ${esc(n.intervention_actions.filter((a) => a.kind === n.intervention_kind).map((a) => a.currency).join(' · '))}` : ''}</span>` : '',
       n.currencies?.length ? `<span class="ccy">${n.currencies.join(' · ')}</span>` : '',
       macroHtml(n),
       calChip,

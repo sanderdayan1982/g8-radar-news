@@ -125,12 +125,15 @@ function ea4Currencies(items, nowMs) {
     if (itemCategory(item) !== EA4_CATEGORY) continue;
     const said = Date.parse(item?.published_at || '');
     if (!Number.isFinite(said) || said > nowMs) continue;
-    // Las 24 h cuentan desde la acción, no desde el titular que la cuenta.
-    const done = Date.parse(item.intervention_at || '');
-    if (nowMs - (Number.isFinite(done) ? Math.min(done, said) : said) > EA4_WINDOW_MS) continue;
-    for (const currency of item.currencies || item.divisas || []) {
+    // Cuenta quién actúa, no a quién se nombra. Una fila antigua sin ese dato solo vale si no hay duda.
+    const named = (item.currencies || item.divisas || []).filter((c) => EA4_CURRENCIES.has(c));
+    const actions = Array.isArray(item.intervention_actions) ? item.intervention_actions
+      : named.length === 1 ? [{ currency: named[0], kind: item.intervention_kind || null, at: item.intervention_at || null }] : [];
+    for (const { currency, kind, at } of actions) {
       if (!EA4_CURRENCIES.has(currency)) continue;
-      const kind = item.intervention_kind || null;
+      // Las 24 h cuentan desde la acción, no desde el titular que la cuenta.
+      const done = Date.parse(at || '');
+      if (nowMs - (Number.isFinite(done) ? Math.min(done, said) : said) > EA4_WINDOW_MS) continue;
       if (!hit.has(currency) || EA4_ORDER.indexOf(kind) > EA4_ORDER.indexOf(hit.get(currency))) hit.set(currency, kind);
     }
   }

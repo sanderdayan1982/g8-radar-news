@@ -424,7 +424,8 @@ export function linkReleases(news, events, { capturedAt = new Date().toISOString
   const clock = Date.parse(capturedAt);
   for (const e of events) if (e.actual != null && (e.actual_evidence?.rule !== RELEASE_RULE || Date.parse(e.event_at) > clock || capturedEarly(e.actual_evidence, e.event_at))) { e.actual = null; e.news_item_id = null; e.actual_evidence = null; }
   const list = news.filter((n) => !isDisproven(n)).sort((a, b) => Date.parse(a.published_at) - Date.parse(b.published_at));
-  const imminent = events.filter((e) => { const left = Date.parse(e.event_at) - clock; return left > 0 && left <= EARLY_FIGURE_MS; });
+  // Una hora orientativa (el Banco de Japón no fija la suya) no es hora oficial: no retiene nada.
+  const imminent = events.filter((e) => { if (e.time_tentative) return false; const left = Date.parse(e.event_at) - clock; return left > 0 && left <= EARLY_FIGURE_MS; });
   for (const n of list) {
     const at = Date.parse(n.published_at);
     if (!Number.isFinite(at)) continue;

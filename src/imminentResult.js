@@ -13,6 +13,7 @@ export const EARLY_FIGURE_MS = 15 * 60_000;
 
 /** Formas corrientes de nombrar el dato que no bastan para rellenar la agenda, pero sí para esperar. */
 const LOOSE = {
+  policy_rate: /\b(?:fed(?:eral)? funds|target range|bank rate|deposit (?:facility )?rate|(?:interest|policy|key) rate decision)\b/,
   nfp: /\bpayrolls?\b|\bjobs (?:report|growth|added|gains?)\b|\b(?:adds?|added|loses?|lost|sheds?)\b.{0,20}\bjobs\b/,
   adp: /\bprivate (?:payrolls?|sector jobs|employers)\b/,
   employment: /\bemployment\b|\bjobs\b/,
@@ -25,7 +26,7 @@ const LOOSE = {
 };
 const BANK = { us: /\b(?:fed|fomc|federal reserve)\b/, ez: /\b(?:ecb|european central bank)\b/, gb: /\b(?:boe|bank of england)\b/, jp: /\b(?:boj|bank of japan)\b/,
   ch: /\b(?:snb|swiss national bank)\b/, ca: /\b(?:boc|bank of canada)\b/, au: /\b(?:rba|reserve bank of australia)\b/, nz: /\b(?:rbnz|reserve bank of new zealand)\b/ };
-const DECISION = /\b(?:raise[sd]|hike[sd]|lift(?:s|ed)|increase[sd]|cuts?|lower(?:s|ed)|reduce[sd]|holds?|held|keeps?|kept|leaves?|left|maintain(?:s|ed)|unchanged|steady)\b.*\b(?:rates?|ocr|bps?|basis points?)\b|\b(?:rates?|ocr)\b.*\b(?:unchanged|on hold|steady|raised|cut|hiked|lowered|to \d)/;
+const DECISION = /\b(?:decid(?:es|ed)|vote[sd]?|agree[sd]) (?:\S+ )?to (?:raise|hike|lift|increase|cut|lower|reduce|hold|keep|leave|maintain)\b|\bstands? pat\b|\b\d+[- ]?(?:bps?|basis[- ]points?)(?: rate)? (?:cut|hike|rise|increase|reduction)\b|\b(?:raise[sd]|hike[sd]|lift(?:s|ed)|increase[sd]|cuts?|lower(?:s|ed)|reduce[sd]|holds?|held|keeps?|kept|leaves?|left|maintain(?:s|ed)|unchanged|steady|slash(?:es|ed)|trim(?:s|med)|deliver(?:s|ed)|pause[sd]|makes? no change)\b.*\b(?:rates?|ocr|bps?|basis points?)\b|\b(?:rates?|ocr)\b.*\b(?:unchanged|on hold|steady|raised|cut|hiked|lowered|to \d)/;
 const EXPECTATION = /\b(?:expect\w*|forecasts?|seen|poll|likely|could|may|might|would|should|will|preview|odds|bets?|if|when|why|how|what|to (?:hold|cut|raise|hike|keep|leave|lower|maintain))\b|\?/;
 
 /** Resultado contado con palabras, sin cifra. */
@@ -61,7 +62,7 @@ function names(text, event, id) {
   const t = text.toLowerCase();
   const places = placesOf(text);
   if (places.length && !places.includes(id.place)) return false;
-  if (id.indicator === 'policy_rate' && BANK[id.place]?.test(t) && DECISION.test(t)) return !EXPECTATION.test(t);
+  if (id.indicator === 'policy_rate' && BANK[id.place]?.test(t) && DECISION.test(t)) return !EXPECTATION.test(t.replace(/\b(?:decid(?:es|ed)|vote[sd]?|agree[sd]) (?:\S+ )?to \w+/g, ' ').replace(/,? (?:as|in line with) (?:widely )?(?:expected|expectations|forecasts?)|\b(?:vs|versus)\b.*$|\([^)]*\)/g, ' '));
   // Sin país ni previsión propia, «inflation» o «jobs» a secas no señalan a nadie.
   if (LOOSE[id.indicator]?.test(t) && places.length) return true;
   if (id.indicator?.startsWith('~')) return id.indicator.slice(1).split('_').every((w) => t.includes(w));
@@ -71,9 +72,11 @@ const releaseText = (s) => s.toLowerCase().replace(/\bnon[- ]?farm\b/g, 'nonfarm
 
 /** `event` es un dato cuya hora oficial no ha llegado. */
 export function looksLikeResult(item, event) {
-  if (event.forecast == null && event.previous == null) return false;
   const id = releaseIdentity(event.title, event.currency);
   if (!id.indicator || !id.place) return false;
+  // Sin previsión ni previo (la agenda de respaldo de los bancos centrales) basta con que sea una serie
+  // conocida. Los discursos y las ruedas de prensa no lo son, y sus titulares salen con normalidad.
+  if (event.forecast == null && event.previous == null && id.indicator.startsWith('~')) return false;
   const title = String(item.title || ''); const body = String(item.body || '');
   const parts = [title, ...body.split(/\n+|(?<=[.!?;])\s+/)];
   if (body && names(title, event, id)) parts.push(...parts.slice(1).map((p) => `${title.replace(FIGURE, ' ')} ${p}`));
