@@ -34,7 +34,7 @@ export const ISSUERS = Object.freeze({
     ['mof.go.jp', S('trade', 'current_account', 'capex')], ['customs.go.jp', S('trade')],
     ['mhlw.go.jp', S('cash_earnings')],
   ],
-  ch: [['snb.ch', S('policy_rate')], ['bfs.admin.ch', S('cpi', 'ppi', 'retail')], ['seco.admin.ch', S('gdp', 'unemployment', 'consumer_conf')]],
+  ch: [['snb.ch', S('policy_rate')], ['bfs.admin.ch', S('cpi', 'ppi', 'retail')], ['statistik.admin.ch', S('cpi', 'ppi', 'retail')], ['seco.admin.ch', S('gdp', 'unemployment', 'consumer_conf')]],
   ca: [
     ['statcan.gc.ca', S('cpi', 'gdp', 'unemployment', 'employment', 'retail', 'trade', 'current_account', 'ippi', 'rmpi', 'permits', 'nhpi', 'productivity')],
     ['bankofcanada.ca', S('policy_rate')],

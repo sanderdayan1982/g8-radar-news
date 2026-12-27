@@ -22,13 +22,14 @@ async function fetchCalendarRemote() {
   const events = [];
   for (const r of rows) {
     const currency = CURRENCIES.includes(r.country) ? r.country : null;
-    if (!currency && r.impact !== 'Holiday') continue;
+    // Un festivo de un país fuera del G8 (China, por ejemplo) no es un festivo del dólar.
+    if (!currency) continue;
     const eventAt = new Date(r.date).toISOString();
     const id = createHash('sha1').update(`${r.title}|${r.country}|${eventAt}`).digest('hex').slice(0, 16);
     events.push({
       id,
       title: r.title,
-      currency: currency || 'USD',
+      currency,
       event_at: eventAt,
       impact: r.impact || 'Low',
       forecast: r.forecast || null,

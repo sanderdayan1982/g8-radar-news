@@ -292,7 +292,8 @@ test('sustituye «NFA y comercio puntúan»: distribución fiscal y acuerdo EA-1
   });
   const trade = headline('Switzerland and Vietnam strengthen ties in trade, new agreement on digital trade', ['CHF'], { category: 'analisis' });
   expectFicha(nfa, 'CHF', { ficha: 'A12 / B10 / C3', lens: 'FLUJO_FISCAL_NFA', category: 'BC', impact: 4 });
-  expectFicha(trade, 'CHF', { ficha: 'EA-1', lens: 'TOT_COMMODITIES_EA1', category: 'BC', impact: 4 });
+  // LOTE2 (orden «AHORA LOTE 2», 27-dic-2026): la etiqueta BC es solo para bancos centrales.
+  expectFicha(trade, 'CHF', { ficha: 'EA-1', lens: 'TOT_COMMODITIES_EA1', category: 'Otros', impact: 4 });
   expectQuiet(quietMap([nfa, trade]).find((row) => row.currency === 'CHF'));
 });
 

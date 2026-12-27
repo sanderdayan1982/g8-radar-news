@@ -6,7 +6,7 @@
 
 Un terminal privado (estilo Bloomberg simplificado, pensado para una mesa macro) que:
 
-1. **Agrega** todos los titulares publicados por las 34 fuentes públicas (más FinancialJuice Elite v2.0, privada) seleccionadas (canales de breaking, feeds oficiales de bancos centrales y fuentes de análisis).
+1. **Agrega** todos los titulares publicados por las 54 fuentes públicas (más FinancialJuice Elite v2.0, privada) seleccionadas (canales de breaking, feeds oficiales de bancos centrales y fuentes de análisis).
 2. **Conserva en la cinta y notifica cada noticia nueva** sin descartes por impacto o divisa en la recepción; los filtros de relevancia macro/MMT se aplican únicamente a la capa de análisis.
 3. **Clasifica cada titular** (ficha v6.0, lente MMT, categoría IRIS, impacto) con el motor determinista **Agente MMT**, según noticias, no precios, bajo Soft Currency Economics (Mosler / MMT).
 4. **Publica un mapa de riesgo de evento** para USD, EUR, GBP, JPY, CHF, CAD, AUD, NZD y XAU. El mapa no ordena divisas y no asigna dirección.
@@ -115,6 +115,20 @@ Edición Google News: NZ `hl=en-NZ&gl=NZ&ceid=NZ:en`, AU `hl=en-AU&gl=AU&ceid=AU
 **swissinfo economía (omitida).** No responde HTTP 200 con un titular. El 10-nov-2026: `https://www.swissinfo.ch/eng/topic/economy/feed/`, `https://www.swissinfo.ch/eng/economy/rss` (redirige a `/eng/economy/feed/`), `https://www.swissinfo.ch/eng/feed/` y los feeds de tema en alemán, francés y español responden HTTP 410 con «No feed available». La ruta antigua `https://www.swissinfo.ch/service/eng/rssxml/economy/rss.xml` responde HTTP 400. `https://www.swissinfo.ch/eng/economy.rss` responde HTTP 404. La página `https://www.swissinfo.ch/eng/topic/economy/` (HTTP 200) no publica `application/rss+xml`. No se añade.
 
 Ninguna fuente de la lista del §3.7 entra en esta parte.
+
+### 3.5.2 Fuentes por divisa (lote 2, 27-dic-2026)
+
+Reglas completas en `docs/LOTE2_REGLAS.md`. La columna `updaterOnly` marca las que solo lee el actualizador; la página enseña su última lectura.
+
+| Divisa | Fuentes nuevas o cambiadas |
+|---|---|
+| USD | `us-treasury` (home.treasury.gov), `census`, `bea`, `fed-speeches` |
+| EUR | `ecb-stats`, `insee` |
+| GBP | `uk-ons-hmt` (ons.gov.uk), `hm-treasury`, `boe-speeches`, `bbc` |
+| CAD | `statcan`, `finance-canada`, `cbc` |
+| AUD | `abc-au`, `smh` |
+| NZD | `nz-press` (interest.co.nz), `nz-herald`, `businessdesk` |
+| CHF | `snb-all`, `snb-deposits`, `ch-cpi`, `ch-press` (cash.ch), `nzz`, `srf` |
 
 ### 3.6 Calendario
 

@@ -17,6 +17,8 @@ import { buildPairRisk, buildRiskMap } from './riskMap.js';
 import { sourceHealth, RELEASE } from './operations.js';
 import { buildExecutionWindows, fetchFxvolShadow, resolvePublishedFxvolInput } from './executionWindows.js';
 import { surpPublishEnabled } from './surp.js';
+import { FEED_READERS } from './officialFeeds.js';
+import { fillOfficialFigures } from './officialFigures.js';
 
 /** Contrato IRIS publicado (Parte F + execution_windows, FLUJOS-01). Ningún campo fuera de esta lista salvo el bloque method cuando SURP_PUBLISH=true. */
 export const IRIS_SCHEMA_VERSION = 'iris-g8-feed/v3-risk';
@@ -97,6 +99,9 @@ export const IRIS_CURRENCY_RULES = {
 /**
  * Diccionario determinista de categorías institucionales IRIS.
  */
+/** Lo que publica un banco central es de banco central, aunque el titular no lo nombre. */
+const CENTRAL_BANK_SOURCES = /^(?:fed|ecb|boe|boj|boc|rba|rbnz|snb-\w+|bis-speeches|fed-speeches|boe-speeches|ecb-stats)$/;
+
 export const IRIS_CATEGORY_RULES = [
   {
     id: 'Intervencion_EA4',
@@ -104,19 +109,20 @@ export const IRIS_CATEGORY_RULES = [
   },
   {
     id: 'BC',
-    regex: /\b(fed\b|fomc|powell|ecb\b|bce\b|lagarde|boe\b|bank of england|bailey|boj\b|bank of japan|ueda|rba\b|bullock|rbnz|ocr\b|boc\b|bank of canada|macklem|snb\b|schlegel|jordan|central bank|interest rate|policy rate|rate hike|rate cut|rate decision|basis points|\bbps\b|monetary policy|hawkish|dovish|speech|minutes|quantitative|qt\b|qe\b|governing council|mpc\b|board member|governor)\b/i,
+    // Solo bancos centrales (lote 2). «speech», «minutes», «governor», «jordan» o «interest rate» sueltos no lo prueban.
+    regex: /\b(fed\b|federal reserve|fomc|powell|ecb\b|bce\b|european central bank|lagarde|boe\b|bank of england|bailey|boj\b|bank of japan|ueda|rba\b|bullock|rbnz|reserve bank|breman|ocr\b|cash rate|boc\b|bank of canada|macklem|snb\b|swiss national bank|nationalbank|schlegel|leitzins\w*|geldpolitik|central banks?|central bankers?|policy rates?|rate hikes?|rate cuts?|rate decisions?|monetary policy|hawkish|dovish|quantitative (?:easing|tightening)|governing council|mpc\b)\b/i,
   },
   {
     id: 'Inflacion_Empleo',
-    regex: /\b(cpi\b|pce\b|ppi\b|inflation|deflation|disinflation|core cpi|trimmed mean|nfp\b|nonfarm|payrolls?|pmi\b|ism\b|gdp\b|unemployment|jobless|initial claims|continuing claims|jolts|adp\b|wages?|average hourly earnings|employment|labor market|labour market|retail sales|industrial production|consumer confidence|zew\b|ifo\b|tankan)\b/i,
+    regex: /\b(cpi\b|pce\b|ppi\b|inflation|deflation|disinflation|core cpi|trimmed mean|nfp\b|nonfarm|payrolls?|pmi\b|ism\b|gdp\b|unemployment|jobless|initial claims|continuing claims|jolts|adp\b|wages?|average hourly earnings|employment|labor market|labour market|retail sales|industrial production|consumer confidence|zew\b|ifo\b|tankan|personal income|outlays|home sales|housing starts|residential construction|construction spending|inventories|durable goods|factory orders|consumer prices?|producer prices?|labou?r force|hicp\b|prix (?:à la consommation|de production)|taux de chômage|climat des affaires|konsumentenpreise|teuerung|arbeitslos\w*)\b/i,
   },
   {
     id: 'Commodities_ToT',
-    regex: /\b(wti\b|brent|crude|oil\b|opec|ttf\b|natural gas|lng\b|iron ore|copper|gold\b|xau\b|bullion|gdt\b|dairy|fonterra|terms of trade|tariff|tariffs|trade war|trade balance|exports?|imports?|customs|duties)\b/i,
+    regex: /\b(wti\b|brent|crude|oil\b|opec|ttf\b|natural gas|lng\b|iron ore|copper|gold\b|xau\b|bullion|gdt\b|dairy|fonterra|terms of trade|tariffs?|surtax|trade (?:war|truce|balance|deals?|agreements?|remed(?:y|ies))|(?:international|merchandise|wholesale) trade|exports?|imports?|customs|duties)\b/i,
   },
   {
     id: 'Fiscal',
-    regex: /\b(treasury|budget|auction|deficit|surplus|bond yield|yields|10-year|2-year|30-year|ust\b|oat\b|btp\b|gilts?|bunds?|jgb\b|debt ceiling|issuance|fiscal|spending|tax\b|taxes|refunding|bid-to-cover|sovereign debt|credit rating|moody's|fitch|s&p global ratings)\b/i,
+    regex: /\b(treasury|budget|auction|deficit|surplus|bond yield|yields|10-year|2-year|30-year|ust\b|oat\b|btp\b|gilts?|bunds?|jgb\b|debt ceiling|issuance|fiscal|spending|tax\b|taxes|refunding|bid-to-cover|sovereign debt|credit rating|public sector finances|dette publique|dette des administrations|moody's|fitch|s&p global ratings)\b/i,
   },
   {
     id: 'Riesgo_Sistemico',
@@ -150,7 +156,8 @@ export function classifyIrisItem(rawItem) {
   const matchedCategories = [];
   const { kind: intervention, at: interventionTime, actions: interventionActions } = interventionOf(rawItem.title, rawItem.published_at);
   for (const rule of IRIS_CATEGORY_RULES) {
-    if (rule.id === 'Intervencion_EA4' ? intervention : rule.regex.test(text)) {
+    const hit = rule.id === 'Intervencion_EA4' ? intervention : rule.regex.test(text) || (rule.id === 'BC' && CENTRAL_BANK_SOURCES.test(rawItem.source_id || ''));
+    if (hit) {
       matchedCategories.push(rule.id);
     }
   }
@@ -162,7 +169,7 @@ export function classifyIrisItem(rawItem) {
     else if (legacy === 'dato_macro') matchedCategories.push('Inflacion_Empleo');
     else if (legacy === 'geopolitica') matchedCategories.push('Riesgo_Sistemico');
     else if (legacy === 'mercado') matchedCategories.push('Fiscal');
-    else matchedCategories.push('BC');
+    else matchedCategories.push('Otros');
   }
 
   const allCurrencies = [...detectedSet];
@@ -234,6 +241,7 @@ async function fetchFeedWithTimeout(url, timeoutMs = 4000, retries = 1) {
 function parseByKind(source, text) {
   if (source.kind === 'telegram') return parseTelegram(text);
   if (source.kind === 'html') return parseHtmlList(text, source.url);
+  if (FEED_READERS[source.kind]) return FEED_READERS[source.kind](text, source);
   return parseRss(text);
 }
 
@@ -327,7 +335,9 @@ export async function pullSingleSourceFast(source, nowMs = Date.now(), timeoutMs
           ? await parseIssuedSnbBillsPdf(fb.buf || fb.text)
           : parseByKind({ ...source, kind: source.fallbackKind || 'rss', url: source.fallbackUrl }, fb.text);
         if (fbItems.length > 0) {
+          if (source.fallbackName) for (const it of fbItems) it.source_name = source.fallbackName;
           raw = raw.length === 0 ? fbItems : mergeRawItems(raw, fbItems);
+          baseHealth.used_fallback = true;
           finalUrl = fb.finalUrl;
           baseHealth.last_http_status = fb.httpStatus;
         }
@@ -386,11 +396,27 @@ export async function pullSingleSourceFast(source, nowMs = Date.now(), timeoutMs
  * Deduplica estrictamente por `sha256(url || title)` y por título normalizado,
  * conservando una ventana limpia de 72h para noticias de alta frecuencia y hasta 45d para bancos centrales/tesoros oficiales.
  */
+/** El título sin quién lo sirve: ni el medio que añade Google News, ni el orador que añade cada banco central. */
+export function comparableTitle(title) {
+  return String(title || '').replace(/\s+-\s+(?:U\.S\. Department of the Treasury|Office for National Statistics|(?:U\.S\. )?Bureau of (?:Economic Analysis|Labor Statistics))(?: \(BEA\))?(?: \(\.gov\))?$/, '')
+    .replace(/\s*[-–−]\s*speech by [^-–−]+$/i, '').trim().toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+}
+
+/** Identidad de un documento del SNB, sin el idioma. */
+export function documentKey(item) {
+  let url;
+  try { url = new URL(String(item?.url || '')); } catch { return null; }
+  const snb = /(?:^|\.)snb\.ch$/.test(url.hostname) && /^\/(?:en|de|fr|it)\/publications\/(?!financial-markets\/).*\/([\w-]+)$/.exec(url.pathname);
+  if (snb) return `snb:${snb[1].replace(/\.(?:en|de|fr|it)$/, '')}`;
+  return null;
+}
+
 export function deduplicateAndFilterWindow(items, existingItems = [], nowMs = Date.now(), windowHours = 72) {
   const windowCutoffMs = nowMs - windowHours * 3600_000;
   const officialCutoffMs = nowMs - 45 * 86400_000;
   const bySha = new Map();
   const byNormTitle = new Map();
+  const byDocument = new Set();
 
   const allInput = [...items, ...existingItems];
   for (const incoming of allInput) {
@@ -416,12 +442,17 @@ export function deduplicateAndFilterWindow(items, existingItems = [], nowMs = Da
     const minAllowedMs = isOfficial ? officialCutoffMs : windowCutoffMs;
     if (Number.isFinite(pubMs) && pubMs < minAllowedMs) continue;
 
-    const normTitle = String(item.title).trim().toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim();
+    const normTitle = comparableTitle(item.title);
     if (bySha.has(item.sha256)) continue;
+    // Un documento es un solo evento, aunque llegue por varios canales o en varios idiomas.
+    const doc = documentKey(item);
+    if (doc && byDocument.has(doc)) continue;
+    if (doc) byDocument.add(doc);
     if (normTitle.length >= 18 && byNormTitle.has(normTitle)) {
       const prev = byNormTitle.get(normTitle);
-      const prevOfficialHost = /rnz\.co\.nz/i.test(prev.url || '');
-      const nextOfficialHost = /rnz\.co\.nz/i.test(item.url || '');
+      const direct = (n) => /^https?:/i.test(n.url || '') && !/^https:\/\/news\.google\.com\//i.test(n.url);
+      const prevOfficialHost = direct(prev);
+      const nextOfficialHost = direct(item);
       if (nextOfficialHost && !prevOfficialHost) {
         bySha.delete(prev.sha256);
         bySha.set(item.sha256, item);
@@ -588,6 +619,18 @@ export function publicLens(lens) {
   return NEUTRAL_LENS[lens] || lens || 'CONTEXTO_GENERAL';
 }
 
+/** Un dato o una decisión da una alerta, no una por cada medio que lo cuenta. Las de intervención no se agrupan. */
+export function oneAlertPerRelease() {
+  const seen = new Set();
+  return (n) => {
+    if (!n.calendar_title || n.iris_category === 'Intervencion_EA4') return true;
+    const key = `${[...(n.currencies || [])].sort().join('/')}|${n.calendar_title}|${String(n.published_at || '').slice(0, 10)}`;
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  };
+}
+
 /** Una alerta de intervención lleva la divisa de quien actúa, no todas las que nombra el titular. */
 function alertCurrencies(n) {
   return n.intervention_actions?.length ? n.intervention_actions.map((a) => a.currency) : (n.currencies || []);
@@ -662,6 +705,21 @@ export function readRadarStore(value) {
 /**
  * Ejecuta la recolección paralela determinista completa (fuentes + Calendario + Spot FX + mapa de riesgo + Polymarket geo).
  */
+/**
+ * Las fuentes `updaterOnly` (lote 2) no se piden desde la función de la página: enseña lo último que
+ * publicó el actualizador. Y el actualizador respeta su `pollMs`: entre dos lecturas vale la anterior.
+ */
+export async function pullOrReuse(source, { updater = false, previous = [], nowMs = Date.now(), timeoutMs = 4000 } = {}) {
+  if (!source.updaterOnly) return pullSingleSourceFast(source, nowMs, timeoutMs);
+  const prev = (previous || []).find((s) => s.id === source.id);
+  if (!updater) {
+    return { items: [], health: { id: source.id, source_id: source.id, name: source.name, url: source.url, type: source.type, kind: source.kind, currency: source.currency || null, poll_ms: source.pollMs, channel_note: source.channel_note || null, last_success_at: null, last_http_status: null, status: 'error', ok: false, last_error: 'la lee el actualizador' } };
+  }
+  const age = nowMs - Date.parse(prev?.last_attempt_at || '');
+  if (prev?.status === 'ok' && prev.url === source.url && age >= 0 && age < source.pollMs - 60_000) return { items: [], health: prev };
+  return pullSingleSourceFast(source, nowMs, timeoutMs);
+}
+
 export async function collectRadarAndIrisData({
   existingItems = [],
   previousMarket = null,
@@ -670,13 +728,15 @@ export async function collectRadarAndIrisData({
   previousAgenda = null,
   polymarketHistory = null,
   previousExecutionWindows = null,
+  previousSources = [],
+  updater = false,
   timeoutMs = 4000,
 } = {}) {
   const startedAt = new Date().toISOString();
   const nowMs = Date.now();
 
   const [pulledSources, calResult, mktResult, polyResult, fxvol] = await Promise.all([
-    Promise.all(SOURCES.map((s) => pullSingleSourceFast(s, nowMs, timeoutMs))),
+    Promise.all(SOURCES.map((s) => pullOrReuse(s, { updater, previous: previousSources, nowMs, timeoutMs }))),
     fetchCalendar().catch((err) => ({ events: previousCalendar || [], error: String(err.message || err) })),
     fetchMarket(previousMarket).catch(() => previousMarket || { updated_at: null, basketPct: {}, pairs: {} }),
     fetchPolymarketGeo({ history: polymarketHistory, now: nowMs }),
@@ -709,6 +769,8 @@ export async function collectRadarAndIrisData({
     nowMs,
   });
   linkNewsToCalendar(allWindowItems, calendarEvents, { capturedAt: new Date(nowMs).toISOString() });
+  // Las cifras de la agenda se completan y se confirman en la serie del organismo (lote 2). Si falla, el ciclo sigue.
+  const officialFigures = updater ? await fillOfficialFigures(calendarEvents).catch((err) => ({ error: String(err?.message || err) })) : null;
 
   // Un titular con sello futuro, o con la cifra de un dato cuya hora no ha llegado, no sale por ningún
   // sitio: ni texto, ni enlace, ni alerta, ni memoria pública. Se vuelve a leer en el ciclo siguiente.
@@ -733,6 +795,7 @@ export async function collectRadarAndIrisData({
   const alerts = irisWindowItems
     .filter((n) => !isPromotional(n))
     .filter((n) => n.impact >= 4 || n.source_type === 'breaking' || n.iris_category === 'Intervencion_EA4')
+    .filter(oneAlertPerRelease())
     .slice(0, 40)
     .map((n, idx) => ({
       id: idx + 1,
@@ -841,5 +904,5 @@ export async function collectRadarAndIrisData({
     unread: 0,
   };
 
-  return { irisFeed, fullState, memoryItems, polymarketHistory: polyResult.history };
+  return { irisFeed, fullState, memoryItems, polymarketHistory: polyResult.history, officialFigures };
 }
