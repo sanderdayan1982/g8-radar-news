@@ -7,14 +7,14 @@
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
   <meta name="apple-mobile-web-app-title" content="RadarNews" />
-  <title>RadarNews v6.4 · Event risk</title>
+  <title>RadarNews v7.2 · Event risk</title>
   <link rel="icon" href="/icon.svg?v=2" type="image/svg+xml" />
   <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
   <link rel="manifest" href="/manifest.webmanifest" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/styles.css?v=6.4" />
+  <link rel="stylesheet" href="/styles.css?v=7.2" />
 </head>
 <body>
   <header class="topbar">
@@ -192,7 +192,7 @@
         </div>
         <h4>What creates an alert</h4>
         <ul class="rules">
-          <li><b>High-impact or breaking headlines</b> of the 34 sources (promotions without a currency or a figure are left out)</li>
+          <li><b>High-impact or breaking headlines</b> of the 54 sources (promotions without a currency or a figure are left out)</li>
           <li><b>Agenda</b>: notice 15 minutes before each high-impact release</li>
           <li><b>FX intervention headline</b> (buying or selling currency) in the recent window; verbal warnings are labelled apart</li>
         </ul>
@@ -200,7 +200,7 @@
 
       <section class="tab" data-pane="sources" hidden>
         <h3>Selected sources</h3>
-        <p class="muted">The tape and the alerts keep every headline of each source; the macro/MMT relevance filters apply only to the analysis layer. An HTTP 200 with 0 headlines is reported as empty coverage.</p>
+        <p class="muted">Sources that publish on every subject keep only their economy, rates, trade and public finance headlines. An HTTP 200 with 0 headlines is reported as empty coverage.</p>
         <table class="sources-table">
           <thead>
             <tr>
@@ -263,7 +263,7 @@
     <article id="spec-body" class="spec-body">Loading…</article>
   </dialog>
 
-  <script type="module" src="/app.js?v=6.4"></script>
-  <script type="module" src="/elite.js?v=6.4"></script>
+  <script type="module" src="/app.js?v=7.2"></script>
+  <script type="module" src="/elite.js?v=7.2"></script>
 </body>
 </html>

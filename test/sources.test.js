@@ -84,9 +84,9 @@ test('enrich asigna fuente oficial NZD', () => {
   assert.equal(item.source_type, 'oficial');
 });
 
-test('Parte C: prensa NZD/CHF/AUD por Google News y RNZ negocios; swissinfo queda fuera', () => {
-  assert.equal(SOURCES.length, 34); // T20DIC-FJ: retirado el espejo de Telegram de FinancialJuice (orden del dueño)
-  assert.equal(new Set(SOURCES.map((s) => s.id)).size, 34);
+test('Parte C: prensa NZD/CHF/AUD por su propio canal, Google News solo de reserva, y RNZ negocios; swissinfo queda fuera', () => {
+  assert.equal(SOURCES.length, 54); // LOTE2: fuentes nuevas, orden «AHORA LOTE 2», 27-dic-2026
+  assert.equal(new Set(SOURCES.map((s) => s.id)).size, 54);
 
   const expected = {
     'nz-press': {
@@ -117,10 +117,12 @@ test('Parte C: prensa NZD/CHF/AUD por Google News y RNZ negocios; swissinfo qued
     assert.equal(source.type, 'agencia');
     assert.equal(source.kind, 'rss');
     assert.equal(source.currency, spec.currency);
-    const url = new URL(source.url);
+    // LOTE2 (orden «AHORA LOTE 2», 27-dic-2026): con sustituto que funciona, Google News pasa a ser la reserva.
+    if (id !== 'au-press') assert.doesNotMatch(source.url, /news\.google\.com/);
+    const url = new URL(source.fallbackUrl || source.url);
     assert.equal(url.origin + url.pathname, 'https://news.google.com/rss/search');
     assert.equal(url.searchParams.get('q'), spec.q);
-    assert.match(source.url, /when:3d/);
+    assert.match(source.fallbackUrl || source.url, /when:3d/);
     assert.equal(url.searchParams.get('hl'), spec.hl);
     assert.equal(url.searchParams.get('gl'), spec.gl);
     assert.equal(url.searchParams.get('ceid'), spec.ceid);
@@ -148,7 +150,7 @@ test('Parte C: prensa NZD/CHF/AUD por Google News y RNZ negocios; swissinfo qued
   }
 
   const spec = readFileSync(new URL('../SPEC.md', import.meta.url), 'utf8');
-  assert.match(spec, /34 fuentes/);
+  assert.match(spec, /54 fuentes/);
   assert.match(spec, /nz-press/);
   assert.match(spec, /ch-press/);
   assert.match(spec, /au-press/);
@@ -157,7 +159,7 @@ test('Parte C: prensa NZD/CHF/AUD por Google News y RNZ negocios; swissinfo qued
   assert.match(spec, /HTTP 410/);
   assert.match(spec, /### 3\.7 Descartadas/);
   const html = readFileSync(new URL('../public/index.html', import.meta.url), 'utf8');
-  assert.match(html, /34 sources/);
+  assert.match(html, /54 sources/);
   assert.doesNotMatch(html, /31 sources/);
   const live = readFileSync(new URL('../netlify/functions/radar_live.mjs', import.meta.url), 'utf8');
   assert.match(live, /SOURCES\.length/);

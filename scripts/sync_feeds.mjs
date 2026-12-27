@@ -53,6 +53,8 @@ const collected = await collectRadarAndIrisData({
   figuresLedger: prevLedger,
   polymarketHistory: prevPoly,
   previousExecutionWindows: prevIris?.execution_windows || prevFull?.execution_windows || null,
+  previousSources: prevFull?.sources || [],
+  updater: true,
   timeoutMs: 8000,
 });
 let { irisFeed } = collected;
@@ -148,4 +150,5 @@ console.log(JSON.stringify({
   newItemsCount,
   wroteFiles: shouldWrite,
   wroteStore: storeChanged,
+  officialFigures: collected.officialFigures,
 }));

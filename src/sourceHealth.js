@@ -55,7 +55,8 @@ function liveFetchFailed(source) {
 // Live API status. A successful pull is `live`. A failure or timeout is `cached` only when
 // radar_status.last_check_at is within 15 minutes and the source id is not in failing_sources.
 // Missing, unreadable, or heartbeat-less status fails closed (`error`).
-// Per-source status and last_success_at in radar_news_full.json do not decide this label.
+// R70-01: the heartbeat is global, so it cannot vouch for a source on its own. The published file must also
+// hold a row of that same source, read at the same URL, with a past success. Otherwise there is no copy to show.
 // An HTTP response with zero headlines stays `empty_feed`.
 export function labelLiveAgainstActions(current = [], actionsSources = [], nowMs = Date.now(), radarStatus = null) {
   const fresh = heartbeatWithinCadence(radarStatus, nowMs);
@@ -71,7 +72,8 @@ export function labelLiveAgainstActions(current = [], actionsSources = [], nowMs
       stored_count: s.stored_count || prev?.stored_count || 0,
     };
     if (!liveFetchFailed(s)) return { ...carried, ok: false };
-    if (fresh && !failing.has(s.id)) {
+    const hasCopy = Boolean(prev?.last_success_at) && prev.url === s.url;
+    if (fresh && !failing.has(s.id) && hasCopy) {
       return {
         ...carried,
         status: 'cached',
@@ -97,7 +99,7 @@ export function healthSummary(sources = []) {
 // Stable fingerprint of what consumers rely on besides headlines: calendar values and source states.
 export function publishSignature(full) {
   const cal = (full?.calendar || []).map((e) => `${e.id}|${e.event_at ?? ''}|${e.impact ?? ''}|${e.forecast ?? ''}|${e.actual ?? ''}|${e.previous ?? ''}|${e.unverified ? 'u' : ''}`).sort().join(';');
-  const src = (full?.sources || []).map((s) => `${s.id}:${s.status}`).sort().join(';');
+  const src = (full?.sources || []).map((s) => `${s.id}:${s.status}:${s.url ?? ''}`).sort().join(';');
   return `${cal}#${src}#${full?.calendar_sync?.state ?? ''}`;
 }
 

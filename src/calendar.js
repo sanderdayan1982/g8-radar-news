@@ -4,6 +4,7 @@ import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { CURRENCIES, UA, WINDOWS } from './config.js';
 import { parseNumber } from './enrich.js';
+import { disprovenEvidence } from './disprovenHeadlines.js';
 import { linkReleases, RELEASE_RULE, capturedEarly } from './releaseMatch.js';
 
 const FF = 'https://nfs.faireconomy.media/ff_calendar_thisweek.json';
@@ -22,13 +23,14 @@ async function fetchCalendarRemote() {
   const events = [];
   for (const r of rows) {
     const currency = CURRENCIES.includes(r.country) ? r.country : null;
-    if (!currency && r.impact !== 'Holiday') continue;
+    // Un festivo de un país fuera del G8 (China, por ejemplo) no es un festivo del dólar.
+    if (!currency) continue;
     const eventAt = new Date(r.date).toISOString();
     const id = createHash('sha1').update(`${r.title}|${r.country}|${eventAt}`).digest('hex').slice(0, 16);
     events.push({
       id,
       title: r.title,
-      currency: currency || 'USD',
+      currency,
       event_at: eventAt,
       impact: r.impact || 'Low',
       forecast: r.forecast || null,
@@ -175,7 +177,7 @@ const DAY_MS = 86_400_000;
  * reconoce por título y divisa, y la cifra solo sigue si salió después de la hora nueva.
  */
 export function carryActuals(events, previous) {
-  const proven = (previous || []).filter((e) => e?.actual != null && e.actual_evidence?.rule === RELEASE_RULE);
+  const proven = (previous || []).filter((e) => e?.actual != null && e.actual_evidence?.rule === RELEASE_RULE && !disprovenEvidence(e.actual_evidence));
   for (const e of events) {
     if (e.actual != null && e.actual_evidence?.rule === RELEASE_RULE) continue; // una cifra sin prueba no tapa a la probada
     const p = proven.find((x) => x.id === e.id)

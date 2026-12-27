@@ -12,7 +12,10 @@ const { DISPROVEN } = await import('../src/disprovenHeadlines.js');
 const { classifyIrisItem, collectRadarAndIrisData } = await import('../src/irisCollector.js');
 
 const T = '2026-12-23T13:30:00Z';
-const ledger = JSON.parse(readFileSync(new URL('../public/data/figures_ledger.json', import.meta.url), 'utf8')).figures;
+const { updateLedger } = await import('../src/agenda.js');
+// LOTE2 v7.1 (R70-03, auditoría de Astra, 27-dic-2026): copia fija del registro, pasada por el código de hoy.
+// El registro vivo borra a los 45 días y esta prueba habría empezado a fallar sola en enero.
+const ledger = updateLedger(JSON.parse(readFileSync(new URL('./fixtures/figures_ledger_2026-12-27.json', import.meta.url), 'utf8')), [], '2026-12-27T13:00:00Z').figures;
 const fill = (currency, title, forecast, previous, headlines, event_at = T, extra = {}) => {
   const e = { id: 'e', currency, title, event_at, impact: 'High', forecast, previous, actual: null };
   linkReleases(headlines.map((h) => ({ title: h, published_at: event_at, source_type: 'breaking', ...extra })), [e], { capturedAt: new Date(Date.parse(event_at) + 3600_000).toISOString() });

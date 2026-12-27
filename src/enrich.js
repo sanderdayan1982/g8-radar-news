@@ -315,14 +315,25 @@ export function decodeEntities(s) {
 
 function tagText(block, tag) {
   const re = new RegExp(`<${tag}[^>]*>(?:<!\\[CDATA\\[([\\s\\S]*?)\\]\\]>|([^<]*))</${tag}>`, 'i');
-  const m = re.exec(block);
+  // Atom puede traer etiquetas dentro del título (Statistics Canada).
+  const m = re.exec(block) || new RegExp(`<${tag}\\s[^>]*type="xhtml"[^>]*>()([\\s\\S]*?)</${tag}>`, 'i').exec(block);
   return decodeEntities((m?.[1] || m?.[2] || '').trim());
+}
+
+/** interest.co.nz fecha en hora de Nueva Zelanda y con formato propio: «26th Dec 26, 12:06pm». */
+function parseFeedDate(raw) {
+  const m = /^(\d{1,2})(?:st|nd|rd|th) ([A-Z][a-z]{2}) (\d{2}), (\d{1,2}):(\d{2})(am|pm)$/.exec(String(raw).trim());
+  if (!m) return Date.parse(raw);
+  const month = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'].indexOf(m[2]) + 1;
+  const two = (n) => String(n).padStart(2, '0');
+  return parseNaiveInTimeZone(`20${m[3]}-${two(month)}-${two(m[1])}T${two((Number(m[4]) % 12) + (m[6] === 'pm' ? 12 : 0))}:${m[5]}`, 'Pacific/Auckland');
 }
 
 export function parseRss(xml) {
   const items = [];
   // `<item(?:\s|>)` so RDF `<items>` wrappers (RBA RSS 1.0) are not treated as a headline.
-  const chunks = String(xml).match(/<item(?:\s[^>]*)?>[\s\S]*?<\/item>/gi) || String(xml).match(/<rdf:li[\s\S]*?<\/rdf:li>/gi) || [];
+  const chunks = String(xml).match(/<item(?:\s[^>]*)?>[\s\S]*?<\/item>/gi) || String(xml).match(/<rdf:li[\s\S]*?<\/rdf:li>/gi)
+    || String(xml).match(/<entry(?:\s[^>]*)?>[\s\S]*?<\/entry>/gi) || [];
   for (const block of chunks) {
     const title = tagText(block, 'title');
     const url = (tagText(block, 'link')
@@ -334,9 +345,9 @@ export function parseRss(xml) {
       || tagText(block, 'updated')
       || /^(\d{4}-\d{2}-\d{2})\b/.exec(title)?.[1]
       || '';
-    const body = tagText(block, 'description');
+    const body = (tagText(block, 'description') || tagText(block, 'summary')).replace(/<[^>]+>/g, ' ').trim();
     if (!title) continue;
-    const published = Date.parse(dateRaw);
+    const published = parseFeedDate(dateRaw);
     const feedIso = Number.isFinite(published) ? new Date(published).toISOString() : null;
     const published_at = preferPublishedAt(url, feedIso);
     if (!published_at) continue;
@@ -811,13 +822,15 @@ export function isSameReleaseDuplicate(a, b) {
 }
 
 export function enrichRaw(raw, source) {
-  const sourceName = source.name.replace(/\s*\(Telegram\s*·[^)]*\)/i, '').replace(/ ·.*/, '').replace(/ \/ NZDM/, '');
+  const sourceName = (raw.source_name || source.name).replace(/\s*\(Telegram\s*·[^)]*\)/i, '').replace(/ ·.*/, '').replace(/ \/ NZDM/, '');
   const tgFallback = isTelegramPermalink(raw.url) ? raw.url : '';
   const article = articleUrlFromText(`${raw.title} ${raw.body || ''}`, tgFallback || (source.kind === 'telegram' ? '' : (raw.url || source.url)));
   const title = cleanHeadline(raw.title, article, sourceName);
   const text = `${title} ${raw.body || ''}`;
   const macro = parseMacro(text);
   let currencies = detectCurrencies(text, source.currency || null);
+  // Un diario local también habla de otros países: si el titular nombra otra divisa y no la suya, no se le pone la suya.
+  if (source.localPress && currencies.length > 1 && !CCY_KEYWORDS[source.currency].test(text)) currencies = currencies.filter((c) => c !== source.currency);
   const category = categorize(text);
   if (category === 'geopolitica') currencies = geoCurrencies(text, currencies);
   const published_at = preferPublishedAt(article, raw.published_at) || new Date().toISOString();

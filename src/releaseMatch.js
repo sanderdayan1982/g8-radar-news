@@ -6,7 +6,7 @@
  * previsión o el dato previo del propio titular. Si algo no cuadra o falta, la cifra queda vacía.
  * Reglas completas: docs/LOTE1_REGLAS.md
  */
-import { isDisproven } from './disprovenHeadlines.js';
+import { disprovenEvidence, isDisproven } from './disprovenHeadlines.js';
 import { EARLY_FIGURE_MS, looksLikeResult } from './imminentResult.js';
 import { isSeriesIssuer } from './officialIssuers.js';
 
@@ -164,6 +164,8 @@ export function releaseIdentity(label, fallbackCcy = null) {
   let core = /\b(?:core|underlying)\b|\bex[ .-]+(?:trans|food|autos?|energy)\w*/.test(t) ? 'core' : 'head';
   if (/\btrimmed\b/.test(t)) core = 'trimmed'; else if (/\bmedian\b/.test(t)) core = 'median'; else if (/\bcommon\b/.test(t)) core = 'common';
   if (/\bex[ .-]+defen[cs]e\b/.test(t)) core = 'exdef';
+  // Los salarios británicos salen con bonus y sin él: la agenda sigue el total.
+  if (indicator === 'earnings_index' && /\bex(?:cl\w*)?\.?[ .-]*bonus|\bregular pay\b/.test(t)) core = 'exbonus';
   if (indicator === 'tankan') core = `${/\bsmall\b/.test(t) ? 'small' : 'large'}_${/\bnon[- ]?manuf/.test(t) ? 'svc' : 'mfg'}${/\boutlook\b/.test(t) ? '_outlook' : ''}`;
   if (indicator === 'cpi' && /\btokyo\b/.test(t)) core += '_tokyo';
   const places = placesOf(t);
@@ -190,7 +192,7 @@ export function releaseIdentity(label, fallbackCcy = null) {
 const NUM = '[-+−–]?(?:\\d{1,3}(?:,\\d{3})+|\\d+)(?:\\.\\d+)?';
 const VAL = `(${NUM})(?![\\d,.]*[,.]?\\d)\\s*(%|[kmbt]\\b|bln\\b|mln\\b|trln\\b|billion\\b|million\\b|trillion\\b|thousand\\b)?`;
 const UNIT = { '%': '%', k: 'K', thousand: 'K', m: 'M', mln: 'M', million: 'M', b: 'B', bln: 'B', billion: 'B', t: 'T', trln: 'T', trillion: 'T' };
-const MULT = { K: 1e3, M: 1e6, B: 1e9, T: 1e12 };
+export const MULT = { K: 1e3, M: 1e6, B: 1e9, T: 1e12 };
 
 export function parseValue(raw) {
   const m = new RegExp(`^\\s*${VAL}\\s*$`, 'i').exec(String(raw ?? '').replace(/^\s*[<>≤≥]/, ''));
@@ -260,7 +262,7 @@ export function rateDecisionOf(title) {
   return { place: banks[0][0], verb, value: Number(m[2]), text: m[2] };
 }
 
-function same(a, b, unitHint) {
+export function same(a, b, unitHint) {
   if (!a || !b) return null;
   let x = a.n; let y = b.n;
   if (a.unit && b.unit && a.unit !== b.unit) {
@@ -274,7 +276,7 @@ function same(a, b, unitHint) {
 }
 
 /** Igual a la precisión publicada: 2,083 y 2,08 son el mismo dato; 0,3 y 0,1 no. */
-function exact(a, b) {
+export function exact(a, b) {
   if (!a || !b) return null;
   if (a.unit && b.unit && a.unit !== b.unit && (!MULT[a.unit] || !MULT[b.unit])) return false;
   const scale = (v, other) => (MULT[v.unit] || MULT[other.unit] || 1);
@@ -394,9 +396,10 @@ export function linkDisagrees(reading, url) {
 }
 
 function evidence(n, reading, event, verdict, capturedAt) {
+  const official = isSeriesIssuer(n, releaseIdentity(event.title, event.currency));
   return {
     rule: RELEASE_RULE, value: verdict.value, proof: verdict.reason,
-    source: n.source || null, source_id: n.source_id || null, official: isSeriesIssuer(n, releaseIdentity(event.title, event.currency)), url: n.url || null, headline: n.title,
+    source: n.source || null, source_id: n.source_id || null, official, origin: official ? 'primary' : 'secondary', url: n.url || null, headline: n.title,
     headline_forecast: reading?.forecast ? `${reading.forecast.text}${reading.forecast.unit}` : null,
     headline_previous: reading?.previous ? `${reading.previous.text}${reading.previous.unit}` : null,
     ...(verdict.exact === undefined ? {} : { proof_exact: verdict.exact }),
@@ -422,7 +425,7 @@ export function capturedEarly(proof, eventAt) {
 export function linkReleases(news, events, { capturedAt = new Date().toISOString() } = {}) {
   const rejected = [];
   const clock = Date.parse(capturedAt);
-  for (const e of events) if (e.actual != null && (e.actual_evidence?.rule !== RELEASE_RULE || Date.parse(e.event_at) > clock || capturedEarly(e.actual_evidence, e.event_at))) { e.actual = null; e.news_item_id = null; e.actual_evidence = null; }
+  for (const e of events) if (e.actual != null && (e.actual_evidence?.rule !== RELEASE_RULE || disprovenEvidence(e.actual_evidence) || Date.parse(e.event_at) > clock || capturedEarly(e.actual_evidence, e.event_at))) { e.actual = null; e.news_item_id = null; e.actual_evidence = null; }
   const list = news.filter((n) => !isDisproven(n)).sort((a, b) => Date.parse(a.published_at) - Date.parse(b.published_at));
   // Una hora orientativa (el Banco de Japón no fija la suya) no es hora oficial: no retiene nada.
   const imminent = events.filter((e) => { if (e.time_tentative) return false; const left = Date.parse(e.event_at) - clock; return left > 0 && left <= EARLY_FIGURE_MS; });

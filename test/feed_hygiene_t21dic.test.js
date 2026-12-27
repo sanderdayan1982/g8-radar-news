@@ -34,7 +34,7 @@ test('deduplicateAndFilterWindow colapsa pares rnz-business que solo difieren en
     title: 'AI agents can now do our Christmas shopping. But can we trust them?',
     url: 'https://www.rnz.co.nz/news/business/3282262/ai-agents-can-now-do-our-christmas-shopping-but-can-we-trust-them',
     source: 'RNZ',
-    source_id: 'rnz-business',
+    source_id: 'rnz', // LOTE2 (orden «AHORA LOTE 2», 27-dic-2026): rnz-business solo publica titulares de economía
     source_type: 'agencia',
     published_at: '2026-12-20T06:10:00.000Z',
     currencies: ['NZD'],
@@ -43,7 +43,7 @@ test('deduplicateAndFilterWindow colapsa pares rnz-business que solo difieren en
     title: 'AI agents can now do our Christmas shopping. But can we trust them? - RNZ',
     url: 'https://news.google.com/rss/articles/CBMirgFBVV95cUxNexample',
     source: 'RNZ',
-    source_id: 'rnz-business',
+    source_id: 'rnz', // LOTE2 (orden «AHORA LOTE 2», 27-dic-2026): rnz-business solo publica titulares de economía
     source_type: 'agencia',
     published_at: '2026-12-20T06:20:44.000Z',
     currencies: ['NZD'],
@@ -52,7 +52,7 @@ test('deduplicateAndFilterWindow colapsa pares rnz-business que solo difieren en
     title: 'Hundreds of IKEA workers strike for third time this year - RNZ',
     url: 'https://news.google.com/rss/articles/ikea',
     source: 'RNZ',
-    source_id: 'rnz-business',
+    source_id: 'rnz', // LOTE2 (orden «AHORA LOTE 2», 27-dic-2026): rnz-business solo publica titulares de economía
     source_type: 'agencia',
     published_at: '2026-12-19T08:00:00.000Z',
     currencies: ['NZD'],
@@ -61,7 +61,7 @@ test('deduplicateAndFilterWindow colapsa pares rnz-business que solo difieren en
     title: 'Hundreds of IKEA workers strike for third time this year',
     url: 'https://www.rnz.co.nz/news/business/3269268/hundreds-of-ikea-workers-strike-for-third-time-this-year',
     source: 'RNZ',
-    source_id: 'rnz-business',
+    source_id: 'rnz', // LOTE2 (orden «AHORA LOTE 2», 27-dic-2026): rnz-business solo publica titulares de economía
     source_type: 'agencia',
     published_at: '2026-12-19T07:50:00.000Z',
     currencies: ['NZD'],
@@ -70,7 +70,7 @@ test('deduplicateAndFilterWindow colapsa pares rnz-business que solo difieren en
     title: 'Rents show once in a generation weakness',
     url: 'https://www.rnz.co.nz/news/business/3267687/rents-show-once-in-a-generation-weakness',
     source: 'RNZ',
-    source_id: 'rnz-business',
+    source_id: 'rnz', // LOTE2 (orden «AHORA LOTE 2», 27-dic-2026): rnz-business solo publica titulares de economía
     source_type: 'agencia',
     published_at: '2026-12-18T12:00:00.000Z',
     currencies: ['NZD'],

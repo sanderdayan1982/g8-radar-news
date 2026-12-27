@@ -8,12 +8,14 @@
 //
 // Regla: (1) patrones globales de página no-noticia, válidos para cualquier fuente que no sea oficial;
 // (2) guardia temática por fuente: una fuente con `topicGuard` solo publica titulares que
-// contengan al menos un término macro/BC de su divisa. Las fuentes oficiales nunca se filtran.
+// contengan al menos un término macro/BC de su divisa; (3) desde el lote 2 (27-dic-2026), una fuente con
+// `titleGuard`, sea oficial o no, solo publica lo que interesa a esta mesa: un organismo de estadística
+// también cuenta defunciones, y un gobierno, autopistas. Sin `titleGuard`, las oficiales no se filtran.
 // No cambia puntuación, fichas ni umbrales: solo decide qué titulares son noticia.
 
 import { SOURCES } from './config.js';
 
-export const NOISE_FILTER_VERSION = 'noise-1.1 (2026-12-21)';
+export const NOISE_FILTER_VERSION = 'noise-2.0 (2026-12-27)';
 
 // Páginas de cotización/conversión (no son noticias).
 // Incluye consultas tipo «USD to CHF Currency Converter» y fichas «(CHF - USD) Exchange Rate».
@@ -21,12 +23,15 @@ const CONVERTER_PAGE = /\blive exchange rate\b|^\s*convert\s+[\d.,]+\s+\S+|\bcur
 // Publicador final del titular de Google News («… - Bleap»).
 const CRYPTO_PUBLISHER = /\s-\s*(bleap|bybit|binance|coinbase|coingecko|coinmarketcap|kraken|mexc|okx|kucoin|gate\.io|bitget|crypto\.com|htx|bingx|changelly|currency\.com)\s*$/i;
 // Contenido de «prop trading» / retos de cuentas fondeadas.
+// «SNB Capital» es un banco saudí, no el banco central suizo.
+const OTHER_SNB = /\bsnb capital\b|\bsaudi national bank\b/i;
 const PROP_TRADING = /\bprop(?:\s|-)?(?:firm|trading)\b|\bfunded account\b/i;
 
 export const GLOBAL_NOISE_PATTERNS = Object.freeze([
   { id: 'converter_page', regex: CONVERTER_PAGE },
   { id: 'crypto_publisher', regex: CRYPTO_PUBLISHER },
   { id: 'prop_trading', regex: PROP_TRADING },
+  { id: 'other_snb', regex: OTHER_SNB },
 ]);
 
 const SOURCE_BY_ID = new Map(SOURCES.map((s) => [s.id, s]));
@@ -40,8 +45,9 @@ export function noiseReason(item, source) {
   if (!item?.title) return null;
   const src = source || SOURCE_BY_ID.get(item.source_id) || null;
   const type = item.source_type || src?.type;
-  if (type === 'oficial') return null;
   const title = String(item.title);
+  if (src?.titleGuard && !src.titleGuard.test(type === 'oficial' ? title : `${title} ${item.body || ''}`)) return 'off_topic';
+  if (type === 'oficial') return null;
   for (const rule of GLOBAL_NOISE_PATTERNS) {
     if (rule.regex.test(title)) return rule.id;
   }

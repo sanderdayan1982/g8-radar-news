@@ -481,13 +481,18 @@ export function figureProof(e) {
   const v = e?.actual_evidence;
   if (!v) return '';
   const pair = (name, mine, agenda) => `${name}: headline ${mine ?? '—'}, agenda ${agenda ?? '—'}${v.proof_exact === false ? ' (close, not identical)' : ''}`;
-  const how = v.proof === 'documento' ? 'taken from the official release itself'
+  const before = v.headline_previous == null ? '' : v.proof_exact ? '; its previous value matches the agenda' : `; it now shows ${v.headline_previous} as the previous value, the agenda shows ${v.calendar_previous ?? '—'}`;
+  const day = v.published_basis === 'scheduled' ? `released on ${v.issuer_released ? new Date(v.issuer_released).toLocaleDateString('en-CA', { timeZone: 'Europe/London' }) : 'an unknown day'} (the issuer gives only the day)` : `released ${v.issuer_released}`;
+  const how = v.proof === 'serie' ? `read from the ${v.source || 'data'} series, a copy of the official data, first seen at the time shown${before}`
+    : v.proof === 'documento' && v.origin === 'primary' ? `read from the issuer's own data, ${day}${before}`
+    : v.proof === 'documento' ? 'taken from the official release itself'
     : v.proof === 'previo' ? pair('matched by the previous value', v.headline_previous, v.calendar_previous)
     : v.proof === 'decisión' ? 'rate decision after the official time'
       : pair('matched by the forecast', v.headline_forecast, v.calendar_forecast);
   const fixed = v.corrected?.length ? ` · corrected from ${v.corrected.map((c) => `${c.value} (${c.source || 'source'})`).join(', ')}` : '';
+  const confirmed = v.issuer_last && !v.official ? ' · confirmed by the official issuer' : '';
   const rebuilt = v.reconstructed_at ? ' · rebuilt later from the archive, not captured live' : '';
-  return `${v.official ? 'Official: ' : ''}${v.source || 'source'} · ${v.published_at || ''} · ${how}${fixed}${rebuilt} · \"${v.headline || ''}\"`;
+  return `${v.official ? 'Official: ' : ''}${v.source || 'source'} · ${v.published_at || ''} · ${how}${confirmed}${fixed}${rebuilt} · \"${v.headline || ''}\"`;
 }
 
 function renderCalendar() {
