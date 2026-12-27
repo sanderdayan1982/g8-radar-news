@@ -235,6 +235,7 @@ async function getFreshOrCachedBundle(forceRefresh = false) {
     existingItems,
     previousMarket,
     previousCalendar,
+    previousAgenda: baseFull?.calendar_sync || null,
     polymarketHistory: polyHistory,
     timeoutMs: perSourceTimeoutMs,
   });
@@ -247,7 +248,7 @@ async function getFreshOrCachedBundle(forceRefresh = false) {
   // as `live`; that row is shown to the same function as `ok` so the v5.0 counts stay true.
   const healthSources = fullState.sources.map((s) => (s.status === 'live' ? { ...s, status: 'ok' } : s));
   const health = {
-    ...irisHealth(healthSources, fullState.calendar?.length || 0),
+    ...irisHealth(healthSources, fullState.calendar?.length || 0, fullState.calendar_sync),
     base_source: base.baseSource,
     base_published_at: base.basePublishedAt,
   };

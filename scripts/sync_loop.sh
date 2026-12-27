@@ -23,7 +23,8 @@ while :; do
       public/data/iris_g8_feed.json \
       public/data/radar_status.json \
       public/data/radar_store.json \
-      public/data/polymarket_geo_history.json
+      public/data/polymarket_geo_history.json \
+      public/data/figures_ledger.json
   fi
   INTERVAL=$(node scripts/next_interval.mjs 2>/dev/null || echo 300)
   ELAPSED=$(( $(date +%s) - START ))

@@ -1,3 +1,4 @@
+import { readingsOf, signIsSafe } from './releaseMatch.js';
 import { createHash } from 'node:crypto';
 import { CCY_KEYWORDS, CURRENCIES, SOURCES } from './config.js';
 
@@ -200,22 +201,24 @@ export function parseNumber(v) {
   return m ? Number(m[0]) : null;
 }
 
+const TAGGED = String.raw`[:\s]+([-+−]?\d[\d,]*(?:\.\d+)?)(?!\d)\s*(%?)`;
+function tagged(t, word) {
+  const m = new RegExp(`\\b${word}${TAGGED}`, 'i').exec(t);
+  return m ? `${m[1].replace(/,+$/, '').replace('−', '-')}${m[2]}` : null;
+}
+
+/**
+ * Cifras de un titular. Sin las etiquetas ACTUAL/FORECAST hace falta «x vs y expected|estimate|prior»:
+ * «Trump 1.0 vs Biden» no es un dato. Si el titular viene de una dirección web y pudo perder el signo, no hay cifra.
+ */
 export function parseMacro(text) {
   const t = String(text || '');
-  const vsExpected = /(\-?\d[\d.,]*%?)\s+vs\s+(\-?\d[\d.,]*%?)\s+expected/i.exec(t);
-  const actual = /ACTUAL[:\s]+(-?\d[\d.,]*%?)/i.exec(t)?.[1]
-    || vsExpected?.[1]
-    || /(\-?\d[\d.,]*%?)\s+vs\s+/i.exec(t)?.[1]
-    || null;
-  const forecast = /FORECAST[:\s]+(-?\d[\d.,]*%?)/i.exec(t)?.[1]
-    || vsExpected?.[2]
-    || /expected\s+(-?\d[\d.,]*%?)/i.exec(t)?.[1]
-    || /vs\s+(-?\d[\d.,]*%?)/i.exec(t)?.[1]
-    || null;
-  const previous = /PREVIOUS[:\s]+(-?\d[\d.,]*%?)/i.exec(t)?.[1]
-    || /\(previous\s+(-?\d[\d.,]*%?)\)/i.exec(t)?.[1]
-    || null;
-  return { actual, forecast, previous };
+  const actual = tagged(t, 'ACTUAL');
+  if (actual != null) return { actual, forecast: tagged(t, 'FORECAST'), previous: tagged(t, 'PREVIOUS') };
+  const [r] = readingsOf(t);
+  if (!r || !signIsSafe(r)) return { actual: null, forecast: tagged(t, 'FORECAST'), previous: tagged(t, 'PREVIOUS') };
+  const show = (v) => (v ? `${v.text}${v.unit}` : null);
+  return { actual: show(r.actual), forecast: show(r.forecast), previous: show(r.previous) };
 }
 
 export function surpriseZ(item) {
@@ -356,7 +359,13 @@ export function parseTelegram(html) {
     const telegram_msg_id = msgIdMatch ? Number(msgIdMatch[1]) : null;
     const article = articleUrlFromText(text, msgUrl);
     const rawLine = text.split('\n')[0].slice(0, 400);
-    const title = cleanHeadline(rawLine, article, '');
+    // InvestingLive solo escribe el enlace; su título completo, con signos y porcentajes, está en la vista previa.
+    const preview = decodeEntities(/link_preview_title"[^>]*>([\s\S]*?)<\/div>/i.exec(block)?.[1] || '');
+    const previewUrl = /class="tgme_widget_message_link_preview"[^>]*href="([^"]+)"/i.exec(block)?.[1] || '';
+    const sameArticle = previewUrl && canonicalPath(previewUrl) === canonicalPath(article);
+    const title = /investinglive\.com\//i.test(article) && sameArticle && preview.length >= 12
+      ? cleanHeadline(preview, article, '')
+      : cleanHeadline(rawLine, article, '');
     const key = `${telegram_msg_id || ''}:${title.toLowerCase()}`;
     if (seen.has(key)) continue;
     seen.add(key);
@@ -376,6 +385,122 @@ function skipHtmlTitle(title) {
   return !title || title.length < 24 || title.length > 220
     || /^(home|menu|skip|subscribe|contact|rss|linkedin|twitter|facebook|more about)/i.test(title)
     || /notice of vesting/i.test(title);
+}
+
+const STATS_NZ_TIME_ZONE = 'Pacific/Auckland';
+const EXPLICIT_ZONE_RE = /(?:Z|[+-]\d{2}(?::?\d{2})?)$/i;
+const NAIVE_LOCAL_RE = /^(\d{4})-(\d{2})-(\d{2})[T ](\d{2}):(\d{2})(?::(\d{2}))?/;
+/** Tolerancia de reloj: un titular no puede ir más de 15 min por delante de ahora. */
+export const FUTURE_PUBLISH_TOLERANCE_MS = 15 * 60_000;
+
+function zoneParts(ms, timeZone) {
+  const fmt = new Intl.DateTimeFormat('en-US', {
+    timeZone,
+    hourCycle: 'h23',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+    hour: '2-digit',
+    minute: '2-digit',
+    second: '2-digit',
+  });
+  const parts = {};
+  for (const part of fmt.formatToParts(new Date(ms))) {
+    if (part.type !== 'literal') parts[part.type] = part.value;
+  }
+  if (parts.hour === '24') parts.hour = '00';
+  return parts;
+}
+
+function zoneOffsetMs(ms, timeZone) {
+  const parts = zoneParts(ms, timeZone);
+  const asUtc = Date.UTC(
+    Number(parts.year),
+    Number(parts.month) - 1,
+    Number(parts.day),
+    Number(parts.hour),
+    Number(parts.minute),
+    Number(parts.second),
+  );
+  return asUtc - ms;
+}
+
+/** Interpreta una fecha-hora naive en `timeZone`, con DST dinámico vía Intl. */
+export function parseNaiveInTimeZone(raw, timeZone) {
+  const match = NAIVE_LOCAL_RE.exec(String(raw || '').trim());
+  if (!match) return NaN;
+  const utcGuess = Date.UTC(
+    Number(match[1]),
+    Number(match[2]) - 1,
+    Number(match[3]),
+    Number(match[4]),
+    Number(match[5]),
+    Number(match[6] || 0),
+  );
+  const offset1 = zoneOffsetMs(utcGuess, timeZone);
+  let utc = utcGuess - offset1;
+  const offset2 = zoneOffsetMs(utc, timeZone);
+  if (offset2 !== offset1) utc = utcGuess - offset2;
+  return utc;
+}
+
+function isStatsNzHost(value = '') {
+  try {
+    return new URL(value, 'https://www.stats.govt.nz').hostname.replace(/^www\./i, '') === 'stats.govt.nz';
+  } catch {
+    return /stats\.govt\.nz/i.test(String(value || ''));
+  }
+}
+
+function isStatsNzHtmlItem(item) {
+  if (!item) return false;
+  if (item.source_id === 'stats-nz' && (!item.url || isStatsNzHost(item.url))) return true;
+  return isStatsNzHost(item.url || '');
+}
+
+/**
+ * PageDate / IsPublished de Stats NZ llega sin zona (hora local Pacific/Auckland).
+ * Si el valor ya trae Z u offset, se respeta. El resto de listados HTML conserva
+ * el parseo previo.
+ */
+export function parseHtmlPublishedMs(rawDate, baseUrl) {
+  const raw = String(rawDate || '').trim().replace(' ', 'T');
+  if (!raw) return NaN;
+  if (EXPLICIT_ZONE_RE.test(raw)) return Date.parse(raw);
+  if (isStatsNzHost(baseUrl)) return parseNaiveInTimeZone(raw, STATS_NZ_TIME_ZONE);
+  return Date.parse(`${raw}Z`);
+}
+
+function clockOf(parts) {
+  return `${parts.hour}:${parts.minute}:${parts.second}`;
+}
+
+/**
+ * El parser antiguo sellaba la hora local de Stats NZ como UTC (`…T10:45:00.000Z`).
+ * Reinterpreta esos campos como Pacific/Auckland. Un sello ya convertido
+ * (`…T21:45:00.000Z` en NZDT / `…T22:45:00.000Z` en NZST) no se vuelve a mover.
+ */
+export function repairStatsNzPublishedAt(item, nowMs = Date.now()) {
+  if (!isStatsNzHtmlItem(item)) return item;
+  const storedMs = Date.parse(item.published_at || '');
+  if (!Number.isFinite(storedMs)) return item;
+
+  const utc = zoneParts(storedMs, 'UTC');
+  const auckland = zoneParts(storedMs, STATS_NZ_TIME_ZONE);
+  const utcClock = clockOf(utc);
+  const aucklandClock = clockOf(auckland);
+  const naive = `${utc.year}-${utc.month}-${utc.day}T${utcClock}`;
+  const repairedMs = parseNaiveInTimeZone(naive, STATS_NZ_TIME_ZONE);
+  if (!Number.isFinite(repairedMs) || repairedMs === storedMs) return item;
+
+  const future = Number.isFinite(nowMs) && storedMs > nowMs + FUTURE_PUBLISH_TOLERANCE_MS;
+  const utcHour = Number(utc.hour);
+  const aucklandHour = Number(auckland.hour);
+  // El sello naive guarda la hora diurna de NZ como UTC; Auckland cae entonces de noche.
+  const looksNaiveDaytime = utcHour < 18 && aucklandHour >= 18;
+  const looksLikeListingClock = utcClock === '10:45:00' && aucklandClock !== '10:45:00';
+  if (!future && !looksNaiveDaytime && !looksLikeListingClock) return item;
+  return { ...item, published_at: new Date(repairedMs).toISOString() };
 }
 
 export function parseHtmlList(html, baseUrl) {
@@ -436,8 +561,8 @@ export function parseHtmlList(html, baseUrl) {
           try { url = new URL(href, baseUrl).href; } catch { continue; }
           seen.add(title);
           byTitle.set(title, url);
-          const rawDate = String(p.PageDate || p.IsPublished || '').trim().replace(' ', 'T');
-          const parsedMs = rawDate ? Date.parse(rawDate.endsWith('Z') ? rawDate : `${rawDate}Z`) : NaN;
+          const rawDate = String(p.PageDate || p.IsPublished || '').trim();
+          const parsedMs = rawDate ? parseHtmlPublishedMs(rawDate, baseUrl) : NaN;
           const published_at = Number.isFinite(parsedMs)
             ? new Date(parsedMs).toISOString()
             : preferPublishedAt(url, new Date(Date.now() - 6 * 3600_000).toISOString());

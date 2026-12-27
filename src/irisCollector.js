@@ -2,11 +2,14 @@ import { isPromotional } from './sourceHealth.js';
 import { splitNoise, isNoiseItem } from './noiseFilter.js';
 import { createHash } from 'node:crypto';
 import { assignsUsd, SOURCES, UA, ENGINE_NAME } from './config.js';
-import { enrichRaw, parseRss, parseTelegram, parseHtmlList, stripRnzSuffix, categorize, impactOf } from './enrich.js';
+import { enrichRaw, parseMacro, surpriseZ, parseRss, parseTelegram, parseHtmlList, stripRnzSuffix, categorize, impactOf, repairStatsNzPublishedAt, FUTURE_PUBLISH_TOLERANCE_MS } from './enrich.js';
 import { classifyItemMmtV4 } from './classifyCurrencies.js';
 import { buildAgendaWindow } from './lockSeverity.js';
 import { OP_VERSION, SHADOW_VERSION } from './shadowCalibration.js';
-import { fetchCalendar, linkNewsToCalendar, turboEvent } from './calendar.js';
+import { fetchCalendar, linkNewsToCalendar, carryActuals, turboEvent } from './calendar.js';
+import { agendaStatus, ledgerAsEvents } from './agenda.js';
+import { interventionKind } from './intervention.js';
+import { withOfficialMeetings } from './cbMeetings.js';
 import { fetchMarket } from './market.js';
 import { isSnbBillsFallback, parseIssuedSnbBillsPdf } from './snbBills.js';
 import { fetchPolymarketGeo } from './polymarketGeo.js';
@@ -97,7 +100,7 @@ export const IRIS_CURRENCY_RULES = {
 export const IRIS_CATEGORY_RULES = [
   {
     id: 'Intervencion_EA4',
-    regex: /\b(snb intervention|fx intervention|currency intervention|rate check|verbal warning|verbal intervention|excessive moves|one-sided|disorderly|speculative moves|smoothing operation|sight deposits|forex reserves intervention|kanda\b|mimura\b|(?:mof|ministry of finance).{0,45}(?:interven|yen|fx|rate check|warning|excessive|disorderly))\b/i,
+    // Regla en intervention.js: solo compra o venta de divisa, o su aviso.
   },
   {
     id: 'BC',
@@ -145,8 +148,9 @@ export function classifyIrisItem(rawItem) {
   }
 
   const matchedCategories = [];
+  const intervention = interventionKind(rawItem.title);
   for (const rule of IRIS_CATEGORY_RULES) {
-    if (rule.regex.test(text)) {
+    if (rule.id === 'Intervencion_EA4' ? intervention : rule.regex.test(text)) {
       matchedCategories.push(rule.id);
     }
   }
@@ -176,6 +180,7 @@ export function classifyIrisItem(rawItem) {
     iris_category: matchedCategories[0],
     iris_categories: matchedCategories,
     category_iris: matchedCategories[0],
+    intervention_kind: intervention,
     categories_iris: matchedCategories,
   };
   const mmtMeta = classifyItemMmtV4(baseObj);
@@ -394,9 +399,17 @@ export function deduplicateAndFilterWindow(items, existingItems = [], nowMs = Da
     const text = `${title} ${incoming.body || ''}`;
     const category = categorize(text);
     const rescored = { ...incoming, title, category };
+    // Las cifras guardadas antes del lote 1 se vuelven a leer con las reglas nuevas.
+    if (/\bvs\b/i.test(title) && !/\bactual\b/i.test(text)) {
+      Object.assign(rescored, parseMacro(title));
+      const z = surpriseZ(rescored);
+      rescored.z = z.z;
+      rescored.absZ = z.absZ;
+    }
     rescored.impact = impactOf(rescored);
-    const item = classifyIrisItem(rescored);
+    const item = repairStatsNzPublishedAt(classifyIrisItem(rescored), nowMs);
     const pubMs = Date.parse(item.published_at || '');
+    if (Number.isFinite(pubMs) && pubMs > nowMs + FUTURE_PUBLISH_TOLERANCE_MS) continue;
     const isOfficial = item.source_type === 'oficial';
     const minAllowedMs = isOfficial ? officialCutoffMs : windowCutoffMs;
     if (Number.isFinite(pubMs) && pubMs < minAllowedMs) continue;
@@ -532,6 +545,7 @@ export function buildCoverage(items, nowMs = Date.now()) {
       if (!currencies.includes(currency)) continue;
       const ms = itemTime(item);
       if (!Number.isFinite(ms)) continue;
+      if (ms > nowMs + FUTURE_PUBLISH_TOLERANCE_MS) continue;
       if (ms >= cutoff72) count72 += 1;
       if (item.source_type === 'oficial' && ms >= cutoff45) countOfficial += 1;
       if (!Number.isFinite(lastMs) || ms > lastMs) {
@@ -557,6 +571,21 @@ export function buildCoverage(items, nowMs = Date.now()) {
   return coverage;
 }
 
+/** Etiquetas que publicaban una dirección sin probarla (refugio, expansión…). Hacia fuera sale solo el tema. */
+const NEUTRAL_LENS = Object.freeze({
+  SAFE_HAVEN_A6: 'GEOPOLITICAL_RISK',
+  RISK_OFF_CYCLICAL_B5: 'GEOPOLITICAL_RISK',
+  EXPANSION_REAL_A5: 'REAL_ACTIVITY',
+  CONTRACCION_REAL: 'REAL_ACTIVITY',
+  COST_PUSH_STAG_TRAP: 'COST_PUSH',
+  COST_PUSH_EROSION_REAL: 'COST_PUSH',
+  REPRICING_MONETARIO_A1: 'REPRICING_MONETARIO',
+  REPRICING_MONETARIO_B2: 'REPRICING_MONETARIO',
+});
+export function publicLens(lens) {
+  return NEUTRAL_LENS[lens] || lens || 'CONTEXTO_GENERAL';
+}
+
 export function formatIrisFeedItem(n) {
   return {
     id: n.sha256,
@@ -573,7 +602,8 @@ export function formatIrisFeedItem(n) {
     categories: n.iris_categories || [n.iris_category],
     legacy_category: n.category,
     ficha_v6: n.ficha_v6 ?? null,
-    mmt_lens: n.mmt_lens || 'CONTEXTO_GENERAL',
+    mmt_lens: publicLens(n.mmt_lens),
+    ...(n.intervention_kind ? { intervention_kind: n.intervention_kind } : {}),
     sovereignty_mmt: n.sovereignty_mmt || 'SOBERANO_EMISOR',
     impact: n.impact ?? 1,
     actual: n.actual ?? null,
@@ -629,6 +659,8 @@ export async function collectRadarAndIrisData({
   existingItems = [],
   previousMarket = null,
   previousCalendar = [],
+  figuresLedger = null,
+  previousAgenda = null,
   polymarketHistory = null,
   previousExecutionWindows = null,
   timeoutMs = 4000,
@@ -651,34 +683,21 @@ export async function collectRadarAndIrisData({
   const { allWindowItems, irisWindowItems, memoryItems, feedItems, tapeItems, coverage } = retained;
   const existingKeys = new Set((existingItems || []).map((x) => x.sha256 || x.id).filter(Boolean));
 
-  const calendarEvents = Array.isArray(calResult?.events) && calResult.events.length
+  let calendarEvents = Array.isArray(calResult?.events) && calResult.events.length
     ? calResult.events
     : (previousCalendar || []);
-  // ENZO 2026-11-04: FF no publica `actual`; conservar el `actual` ya cruzado en corridas previas (mismo id de evento). Nunca inventa valores.
-  // ENZO 2026-11-04b: actuals cruzados por error (titular Italia 52.0 -> German Final Services PMI). No se arrastran.
-  const VOID_ACTUALS = new Set(['5518ded651ae10dd']);
-  for (const e of calendarEvents) if (e && VOID_ACTUALS.has(e.id) && e.news_item_id === '7ddb7240e1274465') { e.actual = null; e.news_item_id = null; }
-  if (calendarEvents !== previousCalendar && Array.isArray(previousCalendar) && previousCalendar.length) {
-    const prevActual = new Map(previousCalendar.filter((e) => e && e.id && e.actual).map((e) => [e.id, e]));
-    for (const e of calendarEvents) {
-      const p = prevActual.get(e.id);
-      if (p && !e.actual && !VOID_ACTUALS.has(e.id)) { e.actual = p.actual; if (!e.news_item_id) e.news_item_id = p.news_item_id || null; }
-    }
-  }
-  // ENZO 2026-11-04: actuals verificados en fuente oficial (RBA MR 2026-30 del 03-nov; BFS/FSO IPC oct 2026 publicado 03-nov). Solo rellena si sigue vacio.
-  const MANUAL_ACTUALS = {
-    'c867a826e851f88e': '4.85%', '2388a2d8b146948e': '0.2%',
-    // ENZO 2026-11-04b: S&P Global/HCOB finales oct-2026 (04-nov), BLS JOLTS sep-2026 (03-nov), ABS MHSI sep-2026 (04-nov)
-    '5518ded651ae10dd': '52.5', 'e4b0e7ec11c7431f': '46.2', 'b0032a106721ab9f': '57.2', '551bc9118d35e3eb': '52.0',
-    'c7cdaa12c16213e2': '7.523M', 'bee8029b5fac6711': '0.6%',
-  };
-  for (const e of calendarEvents) {
-    if (e && !e.actual && MANUAL_ACTUALS[e.id]) e.actual = MANUAL_ACTUALS[e.id];
-  }
-
-  if (calendarEvents.length > 0) {
-    linkNewsToCalendar(allWindowItems, calendarEvents);
-  }
+  const fresh = calendarEvents !== previousCalendar && calResult?.events === calendarEvents;
+  if (fresh) carryActuals(calendarEvents, previousCalendar);
+  // El registro de cifras es la memoria: una cifra probada no se pierde aunque caduque su titular.
+  carryActuals(calendarEvents, ledgerAsEvents(figuresLedger));
+  calendarEvents = withOfficialMeetings(calendarEvents, nowMs);
+  const agenda = agendaStatus({
+    events: calendarEvents,
+    fetchedAt: fresh ? (calResult.fetched_at || null) : (previousAgenda?.fetched_at || null),
+    failed: !fresh || calResult.failed === true,
+    nowMs,
+  });
+  linkNewsToCalendar(allWindowItems, calendarEvents);
 
   const finishedAt = new Date().toISOString();
 
@@ -687,7 +706,7 @@ export async function collectRadarAndIrisData({
     : (previousMarket || { updated_at: null, basketPct: {}, pairs: {} });
 
   const turbo = turboEvent(calendarEvents);
-  const tapeNews = tapeItems;
+  const tapeNews = tapeItems.map((n) => ({ ...n, mmt_lens: publicLens(n.mmt_lens) }));
 
   // Alertas recientes derivadas de titulares de alto impacto o breaking en las últimas 24h
   const alerts = irisWindowItems
@@ -697,7 +716,7 @@ export async function collectRadarAndIrisData({
     .map((n, idx) => ({
       id: idx + 1,
       title: `${n.currencies?.length ? `[${n.currencies.join('/')}] ` : ''}${n.title}`.slice(0, 180),
-      body: `${n.source} · Categoría IRIS: ${n.iris_category}${n.ficha_v6 ? ` · Ficha v6.0: ${n.ficha_v6}` : ` · ${n.mmt_lens || 'CONTEXTO_GENERAL'}`}${n.actual ? ` · Act ${n.actual}` : ''}`,
+      body: `${n.source} · IRIS category: ${n.iris_category}${n.ficha_v6 ? ` · Card v6.0: ${n.ficha_v6}` : ` · ${publicLens(n.mmt_lens)}`}${n.actual ? ` · Act ${n.actual}` : ''}`,
       level: n.impact >= 5 ? 'critico' : n.impact >= 4 ? 'alto' : 'medio',
       alert_type: n.category === 'dato_macro' ? 'dato_macro' : 'breaking',
       currency: (n.currencies || [])[0] || null,
@@ -716,6 +735,7 @@ export async function collectRadarAndIrisData({
     calendarEvents,
     items: allWindowItems,
     polymarketGeo: polyResult.block,
+    agenda,
     nowMs,
   });
   const pairRisk = buildPairRisk(riskMap);
@@ -747,7 +767,7 @@ export async function collectRadarAndIrisData({
       pulled: freshItems.length,
       inserted: allWindowItems.filter((n) => !existingKeys.has(n.sha256 || n.id)).length,
       updated: 0,
-      calendar_sync: { events: calendarEvents.length, ok: calendarEvents.length > 0 },
+      calendar_sync: { ...agenda, ok: agenda.confirmed },
     },
     // GitHub schedules every 5 min are best-effort: this is the expected time, not a guarantee.
     next_sync_at: new Date(Date.now() + 300_000).toISOString(),
@@ -782,7 +802,7 @@ export async function collectRadarAndIrisData({
     engines: [],
     market,
     calendar: calendarEvents,
-    calendar_sync: { events: calendarEvents.length, ok: calendarEvents.length > 0 },
+    calendar_sync: { ...agenda, ok: agenda.confirmed },
     push_devices: 0,
     push_queue: {
       counts: {

@@ -62,11 +62,14 @@ export const RISK_REASONS = Object.freeze({
   aviso: 'evento de alto impacto',
   ea4: 'intervención en 24 h',
   silence: 'silencio con evento',
+  agenda: 'agenda sin confirmar',
 });
 
 const EA4_CATEGORY = 'Intervencion_EA4';
 const EA4_CURRENCIES = new Set(['JPY', 'CHF']);
-const RISK_RANK = Object.freeze({ BAJO: 0, MEDIO: 1, ALTO: 2 });
+/** Sin agenda al día, «bajo» no está comprobado (lote 1, 27-dic-2026). Nunca rebaja un aviso ya conocido. */
+export const NOT_CONFIRMED = 'NO_CONFIRMADO';
+const RISK_RANK = Object.freeze({ BAJO: 0, [NOT_CONFIRMED]: 0.5, MEDIO: 1, ALTO: 2 });
 const LEVEL_UP = Object.freeze({ BAJO: 'MEDIO', MEDIO: 'ALTO', ALTO: 'ALTO' });
 
 function itemCategory(item) {
@@ -114,8 +117,10 @@ function polyReason(market, delta) {
   return `geopolítica ${theme} ${formatPp(delta)} pp`;
 }
 
+const EA4_ORDER = ['VERBAL', 'SUSPECTED', 'CONFIRMED'];
+
 function ea4Currencies(items, nowMs) {
-  const hit = new Set();
+  const hit = new Map();
   for (const item of items || []) {
     if (itemCategory(item) !== EA4_CATEGORY) continue;
     const ms = Date.parse(item?.published_at || '');
@@ -123,7 +128,9 @@ function ea4Currencies(items, nowMs) {
     const age = nowMs - ms;
     if (age < 0 || age > EA4_WINDOW_MS) continue;
     for (const currency of item.currencies || item.divisas || []) {
-      if (EA4_CURRENCIES.has(currency)) hit.add(currency);
+      if (!EA4_CURRENCIES.has(currency)) continue;
+      const kind = item.intervention_kind || null;
+      if (!hit.has(currency) || EA4_ORDER.indexOf(kind) > EA4_ORDER.indexOf(hit.get(currency))) hit.set(currency, kind);
     }
   }
   return hit;
@@ -154,7 +161,7 @@ function marketsFor(block, currency) {
   return markets.filter((market) => Array.isArray(market?.currencies) && market.currencies.includes(currency));
 }
 
-function currencyRow(currency, { coverage, calendarEvents, ea4Hit, polymarketGeo, nowMs }) {
+function currencyRow(currency, { coverage, calendarEvents, ea4Hit, polymarketGeo, agenda, nowMs }) {
   const lock = publishLock(currency, calendarEvents, nowMs);
   const exposing = marketsFor(polymarketGeo, currency);
   const silence = currency !== 'XAU' && coverage?.[currency]?.silence === true;
@@ -214,6 +221,12 @@ function currencyRow(currency, { coverage, calendarEvents, ea4Hit, polymarketGeo
     reasons.push(RISK_REASONS.silence);
   }
 
+  const agendaConfirmed = currency === 'XAU' || !agenda || agenda.confirmed === true;
+  if (!agendaConfirmed) {
+    level = raise(level, NOT_CONFIRMED);
+    reasons.push(RISK_REASONS.agenda);
+  }
+
   const row = {
     currency,
     risk_level: level,
@@ -224,6 +237,8 @@ function currencyRow(currency, { coverage, calendarEvents, ea4Hit, polymarketGeo
   if (currency !== 'XAU') row.silence = silence;
   row.polymarket = polymarket;
   row.ea4_24h = ea4;
+  if (ea4 && ea4Hit.get(currency)) row.ea4_kind = ea4Hit.get(currency);
+  if (agenda) row.agenda_confirmed = agendaConfirmed;
   row.reasons = dedupe(reasons);
   return row;
 }
@@ -233,6 +248,7 @@ export function buildRiskMap({
   calendarEvents = [],
   items = [],
   polymarketGeo = null,
+  agenda = null,
   nowMs = Date.now(),
 } = {}) {
   const ea4Hit = ea4Currencies(items, nowMs);
@@ -241,6 +257,7 @@ export function buildRiskMap({
     calendarEvents,
     ea4Hit,
     polymarketGeo,
+    agenda,
     nowMs,
   }));
 }

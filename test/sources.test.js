@@ -1,3 +1,4 @@
+// Lote 1 (27-dic-2026): página en inglés; aquí solo cambia el texto esperado.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -156,8 +157,8 @@ test('Parte C: prensa NZD/CHF/AUD por Google News y RNZ negocios; swissinfo qued
   assert.match(spec, /HTTP 410/);
   assert.match(spec, /### 3\.7 Descartadas/);
   const html = readFileSync(new URL('../public/index.html', import.meta.url), 'utf8');
-  assert.match(html, /34 fuentes/);
-  assert.doesNotMatch(html, /31 fuentes/);
+  assert.match(html, /34 sources/);
+  assert.doesNotMatch(html, /31 sources/);
   const live = readFileSync(new URL('../netlify/functions/radar_live.mjs', import.meta.url), 'utf8');
   assert.match(live, /SOURCES\.length/);
   assert.doesNotMatch(live, /31sources/);

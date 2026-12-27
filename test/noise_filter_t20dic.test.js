@@ -1,3 +1,4 @@
+// Lote 1 (27-dic-2026): página en inglés; aquí solo cambia el texto esperado.
 // 20-dic-2026 (acta T20DIC-NOISE): spam de conversores cripto, prop trading y homónimos fuera de la cinta.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
@@ -73,6 +74,6 @@ test('T20DIC-COV: el banner cuenta las fuentes en caché como activas y nombra l
   const fn = app.slice(app.indexOf('function isSourceActiveWithinWindow'), app.indexOf('function liveCoverage'));
   assert.match(fn, /!sourceActive\(s\)/);
   assert.doesNotMatch(app, /Datos degradados: cobertura Act/);
-  assert.match(app, /sin publicar: /);
+  assert.match(app, /not publishing: /);
   assert.doesNotMatch(app, /Actual publicado \$\{cov\.matched\}/);
 });

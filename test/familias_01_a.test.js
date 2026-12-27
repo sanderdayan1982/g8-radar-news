@@ -1,3 +1,4 @@
+// Lote 1 (27-dic-2026): página en inglés; aquí solo cambia el texto esperado.
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
@@ -123,7 +124,7 @@ test('el JSON ausente deja fx_roll, imm y opex en UNAVAILABLE y no toca lo publi
     assert.equal(row.effect, 'TGA/reserves');
   }
   assert.deepEqual(legacyWindows(block), PUBLISHED_BEFORE);
-  assert.equal(executionWindowHeader(block), '⏱ sin ventana');
+  assert.equal(executionWindowHeader(block), '⏱ no window');
   for (const key of SHADOW_KEYS) {
     walk(block.analysis[key], (leaf) => {
       assert.notEqual(leaf, 0);
@@ -360,7 +361,7 @@ test('Tokio deja de tratar el 31-dic como hábil y el 2 y el 3 de enero están e
   assert.equal(yearEnd.analysis.yend_window, false);
   assert.equal(yearEnd.analysis.gotobi, false);
   assert.deepEqual(yearEnd.analysis.blocked_entry, []);
-  assert.equal(executionWindowHeader(yearEnd), '⏱ sin ventana');
+  assert.equal(executionWindowHeader(yearEnd), '⏱ no window');
   assert.equal(yearEnd.next_business_day.date, '2027-01-04');
   assert.equal(shiftGotobi('2026-12-31'), '2026-12-30');
 
@@ -368,7 +369,7 @@ test('Tokio deja de tratar el 31-dic como hábil y el 2 y el 3 de enero están e
   assert.equal(nextYear.analysis.eom, false);
   assert.equal(nextYear.analysis.gotobi, false);
   assert.deepEqual(nextYear.analysis.blocked_entry, []);
-  assert.equal(executionWindowHeader(nextYear), '⏱ sin ventana');
+  assert.equal(executionWindowHeader(nextYear), '⏱ no window');
   assert.equal(shiftGotobi('2027-12-31'), '2027-12-30');
   const untouchedSunday = buildExecutionWindows('2027-12-26T12:00:00+01:00');
   assert.equal(weekday('2027-12-26'), 0);

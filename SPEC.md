@@ -262,6 +262,10 @@ FAMILIAS-01 A (Sander, 15-nov-2026), diseño REVISION_TRIPLE §3.A. Cada día de
 
 `health` es el bloque de hoy: `sources_active`, `sources_live`, `sources_cached`, `sources_total`, `sources_empty`, `sources_error`, `agenda_events_count` y `status`. En `/api/iris-feed` el mismo objeto añade `base_source` y `base_published_at` (Parte C-bis). Esos dos no son campos sueltos del feed: van dentro de `health`. `/api/health` y `/api/radar-full` siguen publicándolos también en la raíz de su propia respuesta.
 
+## Lote 1 «Nada falso» (27-dic-2026)
+
+Reglas completas en `docs/LOTE1_REGLAS.md`. Mandan sobre cualquier apartado anterior que diga otra cosa: cifras solo con prueba RM-1, agenda con cuatro estados, `NO_CONFIRMADO` en `risk_level` cuando la agenda no cubre las próximas 48 h, decisiones de los ocho bancos centrales desde sus calendarios oficiales, intervención solo si habla de comprar o vender divisa, SURP con 12 publicaciones propias y página en inglés. `CLEAN` exige agenda confirmada.
+
 ## Contrato de salud IRIS
 `iris_g8_feed.json` y `/api/health` publican `health`: `sources_active` (vivas + copia de la última sincronización), `sources_live`, `sources_cached`, `sources_total`, `sources_empty`, `sources_error`, `agenda_events_count` y `status`: `CLEAN` si no hay errores ni fuentes vacías, `DEGRADED` si al menos el 80 % están activas, `CRITICAL` por debajo y `UNKNOWN` sin fuentes. `sources_total` es el número de fuentes configuradas: 35 desde la Parte C (31 anteriores, más `nz-press`, `ch-press`, `au-press` y `rnz-business`). Las reglas CLEAN / DEGRADED / CRITICAL no cambian: `cached` cuenta como activa. `public/data/radar_status.json` es el latido de cada ciclo (`last_check_at`) y publica `failing_sources`: objetos con el `id` de cada fuente que no quedó `ok`. La función live usa ese latido y esa lista para `cached` / `error`.
 

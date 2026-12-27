@@ -2,6 +2,7 @@ import { readFileSync, writeFileSync, existsSync, mkdirSync, appendFileSync } fr
 import { dirname, join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { collectRadarAndIrisData, buildRadarStore, readRadarStore, projectIrisFeed } from '../src/irisCollector.js';
+import { updateLedger } from '../src/agenda.js';
 import { runSurpCycle, surpPublishEnabled } from '../src/surp.js';
 import { readPolymarketHistory, writePolymarketHistory } from '../src/polymarketGeo.js';
 import { mergeSourceHealth, healthSummary, publishSignature, irisHealth } from '../src/sourceHealth.js';
@@ -13,6 +14,7 @@ const FULL_PATH = join(DATA_DIR, 'radar_news_full.json');
 const IRIS_PATH = join(DATA_DIR, 'iris_g8_feed.json');
 const STATUS_PATH = join(DATA_DIR, 'radar_status.json');
 const STORE_PATH = join(DATA_DIR, 'radar_store.json');
+const LEDGER_PATH = join(DATA_DIR, 'figures_ledger.json');
 const POLY_PATH = join(DATA_DIR, 'polymarket_geo_history.json');
 
 mkdirSync(DATA_DIR, { recursive: true });
@@ -41,11 +43,14 @@ const prevShaSet = new Set(
 );
 
 const prevIris = readJson(IRIS_PATH);
+const prevLedger = readJson(LEDGER_PATH);
 const t0 = Date.now();
 const collected = await collectRadarAndIrisData({
   existingItems,
   previousMarket: prevFull?.market || null,
   previousCalendar: prevFull?.calendar || [],
+  previousAgenda: prevFull?.calendar_sync || null,
+  figuresLedger: prevLedger,
   polymarketHistory: prevPoly,
   previousExecutionWindows: prevIris?.execution_windows || prevFull?.execution_windows || null,
   timeoutMs: 8000,
@@ -59,7 +64,7 @@ fullState.sources = mergeSourceHealth(fullState.sources, prevFull?.sources || []
 const health = healthSummary(fullState.sources);
 irisFeed = projectIrisFeed({
   ...irisFeed,
-  health: irisHealth(fullState.sources, fullState.calendar?.length || 0),
+  health: irisHealth(fullState.sources, fullState.calendar?.length || 0, fullState.calendar_sync),
 });
 
 if (surpPublishEnabled()) {
@@ -108,6 +113,8 @@ const shouldWrite = !prevFull
 if (storeChanged) {
   writeFileSync(STORE_PATH, JSON.stringify(buildRadarStore(memoryItems, fullState.generated_at), null, 2));
 }
+const ledger = updateLedger(prevLedger, fullState.calendar, fullState.generated_at);
+if (JSON.stringify(ledger) !== JSON.stringify(prevLedger)) writeFileSync(LEDGER_PATH, JSON.stringify(ledger, null, 2));
 if (historyChanged) writePolymarketHistory(POLY_PATH, polymarketHistory);
 if (shouldWrite) {
   writeFileSync(FULL_PATH, JSON.stringify(fullState, null, 2));

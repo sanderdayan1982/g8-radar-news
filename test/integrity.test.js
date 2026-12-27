@@ -133,12 +133,16 @@ test('el matcher hidrata actuals por familia de evento fuera de ±30 min', () =>
   }];
   const news = [{
     id: 11,
-    title: 'Pmi 47.3 vs 51.0 expected',
+    // Lote 1 «Nada falso» (27-dic-2026): el titular era «Pmi 47.3 vs 51.0 expected», sin país ni sector.
+    // Con las reglas nuevas ese titular no rellena ningún dato (se comprueba abajo); aquí lleva su identidad.
+    title: 'UK S&P Global manufacturing PMI 47.3 vs 51.0 expected',
     actual: '47.3',
     forecast: '51.0',
     currencies: ['GBP'],
     published_at: '2026-10-24T12:00:00.000Z',
   }];
+  linkNewsToCalendar([{ ...news[0], title: 'Pmi 47.3 vs 51.0 expected' }], events);
+  assert.equal(events[0].actual, null);
   linkNewsToCalendar(news, events);
   assert.equal(events[0].actual, '47.3');
   assert.equal(news[0].calendar_title, 'S&P Global Manufacturing PMI');
