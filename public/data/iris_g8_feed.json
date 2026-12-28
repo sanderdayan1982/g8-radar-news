@@ -3,14 +3,14 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-28T22:33:56.371Z",
+  "generated_at": "2026-12-28T22:39:01.646Z",
   "health": {
-    "sources_active": 53,
-    "sources_live": 53,
+    "sources_active": 52,
+    "sources_live": 52,
     "sources_cached": 0,
     "sources_total": 54,
     "sources_empty": 0,
-    "sources_error": 1,
+    "sources_error": 2,
     "agenda_events_count": 36,
     "status": "DEGRADED",
     "agenda_state": "UP_TO_DATE",
@@ -21,8 +21,8 @@
       "count_72h": 61,
       "count_official_45d": 246,
       "last_item_at": "2026-12-28T22:02:43.000Z",
-      "hours_since_last": 0.5,
-      "hours_since_last_business": 0.5,
+      "hours_since_last": 0.6,
+      "hours_since_last_business": 0.6,
       "silence": false
     },
     "EUR": {
@@ -37,16 +37,16 @@
       "count_72h": 5,
       "count_official_45d": 110,
       "last_item_at": "2026-12-28T05:46:01.000Z",
-      "hours_since_last": 16.8,
-      "hours_since_last_business": 16.8,
+      "hours_since_last": 16.9,
+      "hours_since_last_business": 16.9,
       "silence": true
     },
     "JPY": {
       "count_72h": 13,
       "count_official_45d": 198,
       "last_item_at": "2026-12-28T19:53:00.000Z",
-      "hours_since_last": 2.7,
-      "hours_since_last_business": 2.7,
+      "hours_since_last": 2.8,
+      "hours_since_last_business": 2.8,
       "silence": false
     },
     "CHF": {
@@ -69,8 +69,8 @@
       "count_72h": 35,
       "count_official_45d": 28,
       "last_item_at": "2026-12-28T19:53:00.000Z",
-      "hours_since_last": 2.7,
-      "hours_since_last_business": 2.7,
+      "hours_since_last": 2.8,
+      "hours_since_last_business": 2.8,
       "silence": false
     },
     "NZD": {
@@ -85,8 +85,8 @@
       "count_72h": 6,
       "count_official_45d": 0,
       "last_item_at": "2026-12-28T19:53:00.000Z",
-      "hours_since_last": 2.7,
-      "hours_since_last_business": 2.7
+      "hours_since_last": 2.8,
+      "hours_since_last_business": 2.8
     }
   },
   "risk_map": [
@@ -935,7 +935,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -22.7,
+      "hours_from_now": -22.8,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -950,7 +950,7 @@
       "actual": null,
       "forecast": "1.3%",
       "previous": "-1.6%",
-      "hours_from_now": -22.7,
+      "hours_from_now": -22.8,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -965,7 +965,7 @@
       "actual": null,
       "forecast": "2.7%",
       "previous": "3.6%",
-      "hours_from_now": -22.7,
+      "hours_from_now": -22.8,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1175,7 +1175,7 @@
       "actual": null,
       "forecast": "56.1",
       "previous": "57.4",
-      "hours_from_now": 40.2,
+      "hours_from_now": 40.1,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1815,6 +1815,32 @@
     }
   },
   "items": [
+    {
+      "id": "c5d34e61391090fef861ff4e975ee98fcf8de6e4dba12ceac5e2f0965e31f8e9",
+      "sha256": "c5d34e61391090fef861ff4e975ee98fcf8de6e4dba12ceac5e2f0965e31f8e9",
+      "title": "Five companies are driving 55% of America's investment surge. History has seen the like",
+      "url": "",
+      "source": "InvestingLive",
+      "source_id": "investinglive",
+      "source_type": "agencia",
+      "published_at": "2026-12-28T22:35:08.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "Otros",
+      "categories": [
+        "Otros"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
     {
       "id": "fd39c9a85c0424962cd68779448d078b7bc1a5bea17caa602d6651e140d6b0ed",
       "sha256": "fd39c9a85c0424962cd68779448d078b7bc1a5bea17caa602d6651e140d6b0ed",
@@ -3362,36 +3388,6 @@
       "z": null
     },
     {
-      "id": "32888656d8c09e27766c48437cef842991908c06ef7a32b0315bdb21cc0fcbe5",
-      "sha256": "32888656d8c09e27766c48437cef842991908c06ef7a32b0315bdb21cc0fcbe5",
-      "title": "SNB sight deposits, week ending 25 December 2026: CHF 461.3bn (+5.2bn on the week)",
-      "url": "https://data.snb.ch/en/topics/snb/cube/snbgwdchfsgw?week=2026-12-25",
-      "source": "SNB",
-      "source_id": "snb-deposits",
-      "source_type": "oficial",
-      "published_at": "2026-12-28T09:00:00.000Z",
-      "currencies": [
-        "CHF"
-      ],
-      "divisas": [
-        "CHF"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "EA-4",
-      "mmt_lens": "INTERVENCION_SOBERANA_EA4",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "27a621b6353ccd1b9e8dcbd76b690d3497d9a2965b97a1aafc5a5b9f3f869dee",
       "sha256": "27a621b6353ccd1b9e8dcbd76b690d3497d9a2965b97a1aafc5a5b9f3f869dee",
       "title": "U.S. auto sector dreads Trump's 'catastrophic' Jan. 1 tariffs — just like Canadians",
@@ -3417,6 +3413,36 @@
       "mmt_lens": "COST_PUSH",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "32888656d8c09e27766c48437cef842991908c06ef7a32b0315bdb21cc0fcbe5",
+      "sha256": "32888656d8c09e27766c48437cef842991908c06ef7a32b0315bdb21cc0fcbe5",
+      "title": "SNB sight deposits, week ending 25 December 2026: CHF 461.3bn (+5.2bn on the week)",
+      "url": "https://data.snb.ch/en/topics/snb/cube/snbgwdchfsgw?week=2026-12-25",
+      "source": "SNB",
+      "source_id": "snb-deposits",
+      "source_type": "oficial",
+      "published_at": "2026-12-28T09:00:00.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "EA-4",
+      "mmt_lens": "INTERVENCION_SOBERANA_EA4",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
       "actual": null,
       "forecast": null,
       "previous": null,
@@ -4514,7 +4540,7 @@
       "id": "d804218988468717418d2dd3a9cedab487576df59a7516b7d716009fa20884ab",
       "sha256": "d804218988468717418d2dd3a9cedab487576df59a7516b7d716009fa20884ab",
       "title": "Summary of Opinions at the Monetary Policy Meeting on December 17 and 18, 2026",
-      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
+      "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/opinion_2026/opi261218.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -6198,7 +6224,7 @@
       "id": "4664ac18d1c703d893da9c92bdddd5b57b0cd12a4580eed3de22fceeabe8fa59",
       "sha256": "4664ac18d1c703d893da9c92bdddd5b57b0cd12a4580eed3de22fceeabe8fa59",
       "title": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (January-March 2027)",
-      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
+      "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261225a.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -6229,7 +6255,7 @@
       "id": "382b60ef65884cb8d0b6290d2fca5958bf728dd085d29744cba99dd6290a5c2f",
       "sha256": "382b60ef65884cb8d0b6290d2fca5958bf728dd085d29744cba99dd6290a5c2f",
       "title": "Liquidity Indicators in the JGB Markets (November)",
-      "url": "https://www.boj.or.jp/en/paym/bond/ryudo.pdf",
+      "url": "http://www.boj.or.jp/en/paym/bond/ryudo.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -6595,7 +6621,7 @@
       "id": "d26bb07dcaedce672cb72fa67f14a3ba428427dd259412c3fcd2a0d24a73fc02",
       "sha256": "d26bb07dcaedce672cb72fa67f14a3ba428427dd259412c3fcd2a0d24a73fc02",
       "title": "Minutes of the Twenty-fifth Round of the \"Bond Market Group\" Meetings (December 7-8, 2026)",
-      "url": "https://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
+      "url": "http://www.boj.or.jp/en/paym/bond/mbond_list/mbond261224.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -6655,7 +6681,7 @@
       "id": "b12eb736f53275dd4e137a914a3ba777a21fbe14fc1f1ca76e408f58b7a1fd3d",
       "sha256": "b12eb736f53275dd4e137a914a3ba777a21fbe14fc1f1ca76e408f58b7a1fd3d",
       "title": "Speech by Governor UEDA at the Meeting of Councillors of Keidanren (AI and Japan's Economy)",
-      "url": "https://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
+      "url": "http://www.boj.or.jp/en/about/press/koen_2026/ko261224a.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -6777,7 +6803,7 @@
       "id": "fd7ce069c899ea74d485f9a71fc3003337a3e0b68b8f00045ff012c84835d543",
       "sha256": "fd7ce069c899ea74d485f9a71fc3003337a3e0b68b8f00045ff012c84835d543",
       "title": "Services Producer Price Index (Nov.)",
-      "url": "https://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
+      "url": "http://www.boj.or.jp/en/statistics/pi/cspi_release/sppi2611.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -7141,7 +7167,7 @@
       "id": "7a55e5c4afcc8f2dc9b334cc525f62eae3bd910f035ef84d08cf408ec69d341e",
       "sha256": "7a55e5c4afcc8f2dc9b334cc525f62eae3bd910f035ef84d08cf408ec69d341e",
       "title": "Minutes of the Monetary Policy Meeting on October 29 and 30, 2026",
-      "url": "https://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
+      "url": "http://www.boj.or.jp/en/mopo/mpmsche_minu/minu_2026/g261030.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -7171,7 +7197,7 @@
       "id": "8f6aff8459dd19bb44685fa91f688e98bef20653bd64a94218764ec165ca0ded",
       "sha256": "8f6aff8459dd19bb44685fa91f688e98bef20653bd64a94218764ec165ca0ded",
       "title": "Results of BIS International Locational Banking Statistics and International Consolidated Banking Statistics in Japan",
-      "url": "https://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
+      "url": "http://www.boj.or.jp/en/statistics/bis/ibs/index.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -7533,7 +7559,7 @@
       "id": "072d30c43ef761e42736cc561bd8fa5e87df8461da84cc352596eebb8a2a7c8f",
       "sha256": "072d30c43ef761e42736cc561bd8fa5e87df8461da84cc352596eebb8a2a7c8f",
       "title": "Japanese Government Bonds Held by the Bank of Japan",
-      "url": "https://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
+      "url": "http://www.boj.or.jp/en/statistics/boj/other/mei/release/2026/mei261218.xlsx",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -7804,7 +7830,7 @@
       "id": "c238f36f3a2b16f4417d31fc1d93c689ce721d4eca4ba86331e02bdfc736e0c8",
       "sha256": "c238f36f3a2b16f4417d31fc1d93c689ce721d4eca4ba86331e02bdfc736e0c8",
       "title": "Indicators for Core CPI",
-      "url": "https://www.boj.or.jp/en/research/research_data/cpi/index.htm",
+      "url": "http://www.boj.or.jp/en/research/research_data/cpi/index.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -7868,7 +7894,7 @@
       "id": "59b134ffb217a19925c03ae1ce27733d8e49e51c719066dea2c3995266046656",
       "sha256": "59b134ffb217a19925c03ae1ce27733d8e49e51c719066dea2c3995266046656",
       "title": "Bank of Japan Accounts (December 20)",
-      "url": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm",
+      "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261220.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -8318,7 +8344,7 @@
       "id": "558ac8655f3e8ca93771fa10bbc27fe91d8353b38541bd7dfdbf6f2c9e454bc4",
       "sha256": "558ac8655f3e8ca93771fa10bbc27fe91d8353b38541bd7dfdbf6f2c9e454bc4",
       "title": "(Research Paper) IMES DPS: Monetary-Fiscal Nexus and Unintended Equilibria",
-      "url": "https://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm",
+      "url": "http://www.boj.or.jp/en/research/imes/dps/dpse261221b.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -8349,7 +8375,7 @@
       "id": "f3593cac67eecf4ee0bff1d567e7e8aabf2b54b941803c1f89028221f7c83711",
       "sha256": "f3593cac67eecf4ee0bff1d567e7e8aabf2b54b941803c1f89028221f7c83711",
       "title": "(Research Paper) IMES DPS: Supply Shocks and Inflationary Pressures in Global Value Chains: The Role of Network Centrality",
-      "url": "https://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm",
+      "url": "http://www.boj.or.jp/en/research/imes/dps/dpse261221a.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -8439,7 +8465,7 @@
       "id": "215d1176d27bcff662d77164eeace19e556571d8f61d2b7cd3fae5de2e20b866",
       "sha256": "215d1176d27bcff662d77164eeace19e556571d8f61d2b7cd3fae5de2e20b866",
       "title": "Statistics on Securities Financing Transactions in Japan",
-      "url": "https://www.boj.or.jp/en/statistics/bis/repo/index.htm",
+      "url": "http://www.boj.or.jp/en/statistics/bis/repo/index.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -9291,7 +9317,7 @@
       "id": "24159a5b0a498b1caf1791b4e9b5ff8c867f3ea17590381294d087e56c835d85",
       "sha256": "24159a5b0a498b1caf1791b4e9b5ff8c867f3ea17590381294d087e56c835d85",
       "title": "(Reference) Change in the Guideline for Money Market Operations (December 2026 MPM)",
-      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
+      "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218b.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -10440,7 +10466,7 @@
       "id": "067d08d81162986fab0281f4666f48001d5616e5ab252c808e6be7f299e7f21f",
       "sha256": "067d08d81162986fab0281f4666f48001d5616e5ab252c808e6be7f299e7f21f",
       "title": "Developments in Real Exports and Real Imports",
-      "url": "https://www.boj.or.jp/en/research/research_data/reri/index.htm",
+      "url": "http://www.boj.or.jp/en/research/research_data/reri/index.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -10684,6 +10710,67 @@
       "z": null
     },
     {
+      "id": "b477d4b80be19ac6ef5d522db4f57145babeb0333ea9c9a3d20944b37d036ad4",
+      "sha256": "b477d4b80be19ac6ef5d522db4f57145babeb0333ea9c9a3d20944b37d036ad4",
+      "title": "Introductory remarks - Financial Stability Board outreach event on the Consultation Report for Regulatory and Supervisory Modernisation",
+      "url": "https://www.bis.org/speeches/20261217-introductory-remarks-financial-stability-board-outreach-event-consultation-report-regulatory-and-supervisory",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-17T00:00:00.000Z",
+      "currencies": [
+        "USD"
+      ],
+      "divisas": [
+        "USD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Riesgo_Sistemico"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "3565f9250317b154cb8bc780399dfb773085b9e45bee097a84c3021f8f508395",
+      "sha256": "3565f9250317b154cb8bc780399dfb773085b9e45bee097a84c3021f8f508395",
+      "title": "Cross currents in the US economy and outlook for monetary policy",
+      "url": "https://www.bis.org/speeches/20261217-cross-currents-us-economy-and-outlook-monetary-policy",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-17T00:00:00.000Z",
+      "currencies": [
+        "USD"
+      ],
+      "divisas": [
+        "USD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "80d9a815b9ef82483119f2fff1b069845682bb3064ef2188c0faa54020590222",
       "sha256": "80d9a815b9ef82483119f2fff1b069845682bb3064ef2188c0faa54020590222",
       "title": "60 years of the IEOM",
@@ -10829,67 +10916,6 @@
       "z": null
     },
     {
-      "id": "b477d4b80be19ac6ef5d522db4f57145babeb0333ea9c9a3d20944b37d036ad4",
-      "sha256": "b477d4b80be19ac6ef5d522db4f57145babeb0333ea9c9a3d20944b37d036ad4",
-      "title": "Introductory remarks - Financial Stability Board outreach event on the Consultation Report for Regulatory and Supervisory Modernisation",
-      "url": "https://www.bis.org/speeches/20261217-introductory-remarks-financial-stability-board-outreach-event-consultation-report-regulatory-and-supervisory",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-17T00:00:00.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC",
-        "Riesgo_Sistemico"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "3565f9250317b154cb8bc780399dfb773085b9e45bee097a84c3021f8f508395",
-      "sha256": "3565f9250317b154cb8bc780399dfb773085b9e45bee097a84c3021f8f508395",
-      "title": "Cross currents in the US economy and outlook for monetary policy",
-      "url": "https://www.bis.org/speeches/20261217-cross-currents-us-economy-and-outlook-monetary-policy",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-17T00:00:00.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "29b470c92e5edc934322195b02ff175ae2561247c9bdce2474039a3c5fc41418",
       "sha256": "29b470c92e5edc934322195b02ff175ae2561247c9bdce2474039a3c5fc41418",
       "title": "Africa’s domestic debt markets: costs, maturities and responses to shocks",
@@ -10945,7 +10971,7 @@
       "id": "8d8eb655cd07df504cff42bb02bc75e1cefafe03823cb768cf42ffc6d153217b",
       "sha256": "8d8eb655cd07df504cff42bb02bc75e1cefafe03823cb768cf42ffc6d153217b",
       "title": "Flow of Funds Accounts (3rd Quarter 2026, Preliminary Figures)",
-      "url": "https://www.boj.or.jp/en/statistics/sj/sj.htm",
+      "url": "http://www.boj.or.jp/en/statistics/sj/sj.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -11766,7 +11792,7 @@
       "id": "6a1547bb9e1dd06e380e96142ad4b5256a2b0c5c775e97a360d1403855c95386",
       "sha256": "6a1547bb9e1dd06e380e96142ad4b5256a2b0c5c775e97a360d1403855c95386",
       "title": "BOJ Current Account Balances by Sector (Nov.)",
-      "url": "https://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
+      "url": "http://www.boj.or.jp/en/statistics/boj/other/cabs/cabs.xlsx",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -12174,6 +12200,36 @@
       "z": null
     },
     {
+      "id": "0c0b4bc5fbf651c91747eaab820976b898b2a524a175bb3a3ea495b8be691029",
+      "sha256": "0c0b4bc5fbf651c91747eaab820976b898b2a524a175bb3a3ea495b8be691029",
+      "title": "Supervision and regulation",
+      "url": "https://www.bis.org/speeches/20261216-supervision-and-regulation",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-16T00:00:00.000Z",
+      "currencies": [
+        "USD"
+      ],
+      "divisas": [
+        "USD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "dato_macro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "2f725eb3b31b5a9115f676238266e408409ab2f51a6c4b33917665ff8a16cae4",
       "sha256": "2f725eb3b31b5a9115f676238266e408409ab2f51a6c4b33917665ff8a16cae4",
       "title": "Strengthening investor confidence - foreign exchange reform and Papua New Guinea’s Response to FATF grey-listing",
@@ -12246,36 +12302,6 @@
         "BC"
       ],
       "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "0c0b4bc5fbf651c91747eaab820976b898b2a524a175bb3a3ea495b8be691029",
-      "sha256": "0c0b4bc5fbf651c91747eaab820976b898b2a524a175bb3a3ea495b8be691029",
-      "title": "Supervision and regulation",
-      "url": "https://www.bis.org/speeches/20261216-supervision-and-regulation",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-16T00:00:00.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "dato_macro",
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
@@ -13136,6 +13162,119 @@
       "z": null
     },
     {
+      "id": "0c3d6d0f9e6475df881630eef649676a035e92698f74cff7bcfa51a508a54dd7",
+      "sha256": "0c3d6d0f9e6475df881630eef649676a035e92698f74cff7bcfa51a508a54dd7",
+      "title": "Introductory remarks by the Governing Board, Swiss National Bank news conference",
+      "url": "https://www.bis.org/speeches/20261215-introductory-remarks-governing-board-swiss-national-bank-news-conference",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "fbdd7f9157fb48689f7bda0387587a86345fa16010c221a66138aef65d1a782b",
+      "sha256": "fbdd7f9157fb48689f7bda0387587a86345fa16010c221a66138aef65d1a782b",
+      "title": "Continuous improvement in financial stability analysis",
+      "url": "https://www.bis.org/speeches/20261215-continuous-improvement-financial-stability-analysis",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Riesgo_Sistemico"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "fd49b64555898370a07899c50706aba10220cea762133a89270fc07be1876914",
+      "sha256": "fd49b64555898370a07899c50706aba10220cea762133a89270fc07be1876914",
+      "title": "From knowledge to innovation - the role of finance",
+      "url": "https://www.bis.org/speeches/20261215-knowledge-innovation-role-finance",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "404c9bb8ba81efa6c7e7d03a48fb4bca927bb769a8b49a1929ef844037e0c7a7",
+      "sha256": "404c9bb8ba81efa6c7e7d03a48fb4bca927bb769a8b49a1929ef844037e0c7a7",
+      "title": "Bank resilience in the age of AI and emerging risks to cryptography",
+      "url": "https://www.bis.org/speeches/20261215-bank-resilience-age-ai-and-emerging-risks-cryptography",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "e24ca348008ce69c5ff6a0cfa6bd34018409b4c090b9ef2dc91ca0c674e7eaf5",
       "sha256": "e24ca348008ce69c5ff6a0cfa6bd34018409b4c090b9ef2dc91ca0c674e7eaf5",
       "title": "Modernising UK financial markets - from experimentation to adoption",
@@ -13409,119 +13548,6 @@
       "z": null
     },
     {
-      "id": "0c3d6d0f9e6475df881630eef649676a035e92698f74cff7bcfa51a508a54dd7",
-      "sha256": "0c3d6d0f9e6475df881630eef649676a035e92698f74cff7bcfa51a508a54dd7",
-      "title": "Introductory remarks by the Governing Board, Swiss National Bank news conference",
-      "url": "https://www.bis.org/speeches/20261215-introductory-remarks-governing-board-swiss-national-bank-news-conference",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-15T00:00:00.000Z",
-      "currencies": [
-        "CHF"
-      ],
-      "divisas": [
-        "CHF"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "fbdd7f9157fb48689f7bda0387587a86345fa16010c221a66138aef65d1a782b",
-      "sha256": "fbdd7f9157fb48689f7bda0387587a86345fa16010c221a66138aef65d1a782b",
-      "title": "Continuous improvement in financial stability analysis",
-      "url": "https://www.bis.org/speeches/20261215-continuous-improvement-financial-stability-analysis",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-15T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC",
-        "Riesgo_Sistemico"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "fd49b64555898370a07899c50706aba10220cea762133a89270fc07be1876914",
-      "sha256": "fd49b64555898370a07899c50706aba10220cea762133a89270fc07be1876914",
-      "title": "From knowledge to innovation - the role of finance",
-      "url": "https://www.bis.org/speeches/20261215-knowledge-innovation-role-finance",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-15T00:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "404c9bb8ba81efa6c7e7d03a48fb4bca927bb769a8b49a1929ef844037e0c7a7",
-      "sha256": "404c9bb8ba81efa6c7e7d03a48fb4bca927bb769a8b49a1929ef844037e0c7a7",
-      "title": "Bank resilience in the age of AI and emerging risks to cryptography",
-      "url": "https://www.bis.org/speeches/20261215-bank-resilience-age-ai-and-emerging-risks-cryptography",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-15T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "ccd13257fd30825431b84118a66c2c12d86f2e091fd3df910f0c3a1eaf45fa19",
       "sha256": "ccd13257fd30825431b84118a66c2c12d86f2e091fd3df910f0c3a1eaf45fa19",
       "title": "Inflation, households, and central banks around the world",
@@ -13552,7 +13578,7 @@
       "id": "cbf4a4c27699f3cb877fd5566218e6302f8545c5e06376f806e1f740af05cc49",
       "sha256": "cbf4a4c27699f3cb877fd5566218e6302f8545c5e06376f806e1f740af05cc49",
       "title": "Tankan (Dec.): Comprehensive Data Set",
-      "url": "https://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
+      "url": "http://www.boj.or.jp/en/statistics/tk/tankan12b.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -13860,7 +13886,7 @@
       "id": "1e37e5dd01a1114f5d8f6ff735c0137ebcf9ace3e67904fc0f93d5f091b5ca2b",
       "sha256": "1e37e5dd01a1114f5d8f6ff735c0137ebcf9ace3e67904fc0f93d5f091b5ca2b",
       "title": "Bank of Japan Accounts (December 10)",
-      "url": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
+      "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261210.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -13920,7 +13946,7 @@
       "id": "ee8ee1069b52d8d42b6e43a5a7fc97d37e8d9573552d42072a926d3eae3e37bc",
       "sha256": "ee8ee1069b52d8d42b6e43a5a7fc97d37e8d9573552d42072a926d3eae3e37bc",
       "title": "Tankan (Dec.): Summary and Outline",
-      "url": "https://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
+      "url": "http://www.boj.or.jp/en/statistics/tk/tankan12a.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -14814,7 +14840,7 @@
       "id": "dbad01fc7fbba7d408070097209adb9ef3cfd58180be6a568f13d23e5308c714",
       "sha256": "dbad01fc7fbba7d408070097209adb9ef3cfd58180be6a568f13d23e5308c714",
       "title": "Semiannual Report on Currency and Monetary Control (Summary)",
-      "url": "https://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
+      "url": "http://www.boj.or.jp/en/mopo/diet/d_report/hanki26b.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -15504,7 +15530,7 @@
       "id": "6b50d07222b337f8d3ecd25a66b85c4478691ff037c60fe179d9f0ae88e42904",
       "sha256": "6b50d07222b337f8d3ecd25a66b85c4478691ff037c60fe179d9f0ae88e42904",
       "title": "Basic Figures on Fails (Nov.)",
-      "url": "https://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf",
+      "url": "http://www.boj.or.jp/en/statistics/set/bffail/sjgb2611.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -15686,7 +15712,7 @@
       "id": "7ce4c4449d8ec4f0e19c8333ce7d42a54e597000015753df68f9f2ce04adb240",
       "sha256": "7ce4c4449d8ec4f0e19c8333ce7d42a54e597000015753df68f9f2ce04adb240",
       "title": "(Research Paper) IMES DPS: Estimating the Effects of Bank Lending Attitude on Corporate Credit: A Machine Learning Approach",
-      "url": "https://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
+      "url": "http://www.boj.or.jp/en/research/imes/dps/dpse261210b.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -15716,7 +15742,7 @@
       "id": "87b29d69eae72623ad206748fb9102e210dd477617fa83ad252fda618de439cf",
       "sha256": "87b29d69eae72623ad206748fb9102e210dd477617fa83ad252fda618de439cf",
       "title": "(Research Paper) IMES DPS: Nonlinearities in Passive Demand Shocks: An Explainable AI Approach to the Bank of Japan's ETF Purchases",
-      "url": "https://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
+      "url": "http://www.boj.or.jp/en/research/imes/dps/dpse261210a.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -15796,6 +15822,154 @@
       "legacy_category": "otro",
       "ficha_v6": "A12 / B10 / C3",
       "mmt_lens": "FLUJO_FISCAL_NFA",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "4a09b815ee4a7716f5a89c8234f33f3d70628bf664bfe8572ef6084b80ba1b86",
+      "sha256": "4a09b815ee4a7716f5a89c8234f33f3d70628bf664bfe8572ef6084b80ba1b86",
+      "title": "Japan's economy and monetary policy",
+      "url": "https://www.bis.org/speeches/20261210-japans-economy-and-monetary-policy",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "currencies": [
+        "JPY"
+      ],
+      "divisas": [
+        "JPY"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "1ed798b04cc0628ea3d47488e3c535a9cc0cd6714c0dbd053562cdc69ee6d017",
+      "sha256": "1ed798b04cc0628ea3d47488e3c535a9cc0cd6714c0dbd053562cdc69ee6d017",
+      "title": "Third-party risk in the digital age - lessons learned from DORA and future challenges",
+      "url": "https://www.bis.org/speeches/20261210-third-party-risk-digital-age-lessons-learned-dora-and-future-challenges",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "5f4b539583aa76d6df79069b4565331257d99bbea4c6ed39e3536f86d5d03d16",
+      "sha256": "5f4b539583aa76d6df79069b4565331257d99bbea4c6ed39e3536f86d5d03d16",
+      "title": "The euro yield curve - 2026 versus 2019",
+      "url": "https://www.bis.org/speeches/20261210-euro-yield-curve-2026-versus-2019",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "cb9f854d4785eee9bf3c58d4f7bdb9ea57b55d4d99e395ccea6c421a68a669af",
+      "sha256": "cb9f854d4785eee9bf3c58d4f7bdb9ea57b55d4d99e395ccea6c421a68a669af",
+      "title": "Effective macroprudential policy in an uncertain world",
+      "url": "https://www.bis.org/speeches/20261210-effective-macroprudential-policy-uncertain-world",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Riesgo_Sistemico"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "5e05072bad3c5218c33e90a5caee88a0b16f488c3a73f7dbd72d1ef261544d23",
+      "sha256": "5e05072bad3c5218c33e90a5caee88a0b16f488c3a73f7dbd72d1ef261544d23",
+      "title": "Presentation of the Financial Stability Report Second Half 2026",
+      "url": "https://www.bis.org/speeches/20261210-presentation-financial-stability-report-second-half-2026",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Riesgo_Sistemico"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 2,
       "actual": null,
@@ -16051,158 +16225,10 @@
       "z": null
     },
     {
-      "id": "4a09b815ee4a7716f5a89c8234f33f3d70628bf664bfe8572ef6084b80ba1b86",
-      "sha256": "4a09b815ee4a7716f5a89c8234f33f3d70628bf664bfe8572ef6084b80ba1b86",
-      "title": "Japan's economy and monetary policy",
-      "url": "https://www.bis.org/speeches/20261210-japans-economy-and-monetary-policy",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-10T00:00:00.000Z",
-      "currencies": [
-        "JPY"
-      ],
-      "divisas": [
-        "JPY"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "1ed798b04cc0628ea3d47488e3c535a9cc0cd6714c0dbd053562cdc69ee6d017",
-      "sha256": "1ed798b04cc0628ea3d47488e3c535a9cc0cd6714c0dbd053562cdc69ee6d017",
-      "title": "Third-party risk in the digital age - lessons learned from DORA and future challenges",
-      "url": "https://www.bis.org/speeches/20261210-third-party-risk-digital-age-lessons-learned-dora-and-future-challenges",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-10T00:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "5f4b539583aa76d6df79069b4565331257d99bbea4c6ed39e3536f86d5d03d16",
-      "sha256": "5f4b539583aa76d6df79069b4565331257d99bbea4c6ed39e3536f86d5d03d16",
-      "title": "The euro yield curve - 2026 versus 2019",
-      "url": "https://www.bis.org/speeches/20261210-euro-yield-curve-2026-versus-2019",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-10T00:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "cb9f854d4785eee9bf3c58d4f7bdb9ea57b55d4d99e395ccea6c421a68a669af",
-      "sha256": "cb9f854d4785eee9bf3c58d4f7bdb9ea57b55d4d99e395ccea6c421a68a669af",
-      "title": "Effective macroprudential policy in an uncertain world",
-      "url": "https://www.bis.org/speeches/20261210-effective-macroprudential-policy-uncertain-world",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-10T00:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC",
-        "Riesgo_Sistemico"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "5e05072bad3c5218c33e90a5caee88a0b16f488c3a73f7dbd72d1ef261544d23",
-      "sha256": "5e05072bad3c5218c33e90a5caee88a0b16f488c3a73f7dbd72d1ef261544d23",
-      "title": "Presentation of the Financial Stability Report Second Half 2026",
-      "url": "https://www.bis.org/speeches/20261210-presentation-financial-stability-report-second-half-2026",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-10T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC",
-        "Riesgo_Sistemico"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "8d381a2563fe67f628cadbc557a802b8e1e8abe9558a3d0b6b930c8f8df51132",
       "sha256": "8d381a2563fe67f628cadbc557a802b8e1e8abe9558a3d0b6b930c8f8df51132",
       "title": "Corporate Goods Price Index (Nov.)",
-      "url": "https://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
+      "url": "http://www.boj.or.jp/en/statistics/pi/cgpi_release/cgpi2611.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -16601,7 +16627,7 @@
       "id": "98182d3d93e5f40fd68afc13cbadead86d900c4a85a3275ed93ed1f776aee59c",
       "sha256": "98182d3d93e5f40fd68afc13cbadead86d900c4a85a3275ed93ed1f776aee59c",
       "title": "Trends in the Money Market in Japan",
-      "url": "https://www.boj.or.jp/en/paym/market/market2612.htm",
+      "url": "http://www.boj.or.jp/en/paym/market/market2612.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -16819,7 +16845,7 @@
       "id": "f00522ce9f8b5e7113af279737b0e5aa6400eddd11ff1dc4ece2a6e35548ac7a",
       "sha256": "f00522ce9f8b5e7113af279737b0e5aa6400eddd11ff1dc4ece2a6e35548ac7a",
       "title": "Money Stock (Nov.)",
-      "url": "https://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
+      "url": "http://www.boj.or.jp/en/statistics/money/ms/ms2611.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -17459,7 +17485,7 @@
       "id": "9e5697239960e314f531e26b712ffc05be60d47aab2d7b80ab1900eddf77fc8f",
       "sha256": "9e5697239960e314f531e26b712ffc05be60d47aab2d7b80ab1900eddf77fc8f",
       "title": "Warning against Scams Using the Bank of Japan's Name",
-      "url": "https://www.boj.or.jp/en/about/organization/notice/index.htm",
+      "url": "http://www.boj.or.jp/en/about/organization/notice/index.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -17503,6 +17529,89 @@
       "legacy_category": "otro",
       "ficha_v6": null,
       "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "98db9ff444916ffed2c0c7397c44e33f6cd97f3edb6fbf275684bcd5e61c92fd",
+      "sha256": "98db9ff444916ffed2c0c7397c44e33f6cd97f3edb6fbf275684bcd5e61c92fd",
+      "title": "Sparks catching and damp squibs - where could we be really wrong?",
+      "url": "https://www.bis.org/speeches/20261208-sparks-catching-and-damp-squibs-where-could-we-be-really-wrong",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-08T00:00:00.000Z",
+      "currencies": [
+        "GBP"
+      ],
+      "divisas": [
+        "GBP"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC",
+        "Riesgo_Sistemico"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "1a2e5e30da58c4f2f3637fcedda5f5b70304f6404ed884c4b5557f631f4a332d",
+      "sha256": "1a2e5e30da58c4f2f3637fcedda5f5b70304f6404ed884c4b5557f631f4a332d",
+      "title": "India’s debt markets - shaping the next chapter",
+      "url": "https://www.bis.org/speeches/20261208-indias-debt-markets-shaping-next-chapter",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-08T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "eae3406cadb2bb32373e4a333254a98c56df4daf6abda7778e160ab1866e992b",
+      "sha256": "eae3406cadb2bb32373e4a333254a98c56df4daf6abda7778e160ab1866e992b",
+      "title": "Towards a reconstitution of Islamic economics in meeting the challenges of global economics and finance",
+      "url": "https://www.bis.org/speeches/20261208-towards-reconstitution-islamic-economics-meeting-challenges-global-economics-and-finance",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-08T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 2,
       "actual": null,
@@ -17594,58 +17703,6 @@
       "z": null
     },
     {
-      "id": "1a2e5e30da58c4f2f3637fcedda5f5b70304f6404ed884c4b5557f631f4a332d",
-      "sha256": "1a2e5e30da58c4f2f3637fcedda5f5b70304f6404ed884c4b5557f631f4a332d",
-      "title": "India’s debt markets - shaping the next chapter",
-      "url": "https://www.bis.org/speeches/20261208-indias-debt-markets-shaping-next-chapter",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-08T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "eae3406cadb2bb32373e4a333254a98c56df4daf6abda7778e160ab1866e992b",
-      "sha256": "eae3406cadb2bb32373e4a333254a98c56df4daf6abda7778e160ab1866e992b",
-      "title": "Towards a reconstitution of Islamic economics in meeting the challenges of global economics and finance",
-      "url": "https://www.bis.org/speeches/20261208-towards-reconstitution-islamic-economics-meeting-challenges-global-economics-and-finance",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-08T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "e16441f02d677e778d2a5017067e92f487f24685d0b1a3fdfd074e582d297091",
       "sha256": "e16441f02d677e778d2a5017067e92f487f24685d0b1a3fdfd074e582d297091",
       "title": "MSMEs as catalysts for building a resilient and inclusive economy",
@@ -17675,7 +17732,7 @@
       "id": "245f4ea13f02be00c79e3ab5976c8f87e9d74c12ecb3fba3c0e836f8fe024624",
       "sha256": "245f4ea13f02be00c79e3ab5976c8f87e9d74c12ecb3fba3c0e836f8fe024624",
       "title": "Principal Figures of Financial Institutions (Nov.)",
-      "url": "https://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
+      "url": "http://www.boj.or.jp/en/statistics/dl/depo/kashi/kasi2611.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -18040,7 +18097,7 @@
       "id": "e8992bc6262c2a84d25ee1156abf4345d366ad23dcb3bdd373de2d9a0fc3b3f4",
       "sha256": "e8992bc6262c2a84d25ee1156abf4345d366ad23dcb3bdd373de2d9a0fc3b3f4",
       "title": "Amounts Outstanding in the Call Money Market (Nov.)",
-      "url": "https://www.boj.or.jp/en/statistics/market/short/call/call.xlsx",
+      "url": "http://www.boj.or.jp/en/statistics/market/short/call/call.xlsx",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -18070,7 +18127,7 @@
       "id": "78dae62664edf58560c8068ef90550e498d1392168fa404b5c0731220ce2be6d",
       "sha256": "78dae62664edf58560c8068ef90550e498d1392168fa404b5c0731220ce2be6d",
       "title": "Consumption Activity Index",
-      "url": "https://www.boj.or.jp/en/research/research_data/cai/index.htm",
+      "url": "http://www.boj.or.jp/en/research/research_data/cai/index.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -18156,7 +18213,7 @@
       "id": "7be648170d2fcdc38b21c91c6f5f77cd5231115791c5930f3a71cba8ee7d71b5",
       "sha256": "7be648170d2fcdc38b21c91c6f5f77cd5231115791c5930f3a71cba8ee7d71b5",
       "title": "Monetary Base and the Bank of Japan's Transactions (Nov.)",
-      "url": "https://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
+      "url": "http://www.boj.or.jp/en/statistics/boj/other/mbt/mbt2611.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -18186,7 +18243,7 @@
       "id": "9e7c38ae64ffb73e70114bf1b9cb9ea2947ba419b147604d0c8d0ae6decc52b2",
       "sha256": "9e7c38ae64ffb73e70114bf1b9cb9ea2947ba419b147604d0c8d0ae6decc52b2",
       "title": "Bank of Japan's Transactions with the Government (Nov.)",
-      "url": "https://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
+      "url": "http://www.boj.or.jp/en/statistics/boj/other/tseifu/release/2026/seifu2611.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -18216,7 +18273,7 @@
       "id": "e68f94a7ca5ed5dc6bfdea8cfa8074de60f1f9392e0ce0522362bb22b42de864",
       "sha256": "e68f94a7ca5ed5dc6bfdea8cfa8074de60f1f9392e0ce0522362bb22b42de864",
       "title": "Market Operations by the Bank of Japan (Nov.)",
-      "url": "https://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
+      "url": "http://www.boj.or.jp/en/statistics/boj/fm/ope/m_release/2026/ope2611.xlsx",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -18609,7 +18666,7 @@
       "id": "3e6a7fbf4340ef8165685faaeb401761803ba109acae7b5d4b54b4a973caf592",
       "sha256": "3e6a7fbf4340ef8165685faaeb401761803ba109acae7b5d4b54b4a973caf592",
       "title": "(Research Paper) Households' Inflation Expectations Formation: the Role of Perceived Inflation and Inflation Experience",
-      "url": "https://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
+      "url": "http://www.boj.or.jp/en/research/wps_rev/wps_2026/wp26e15.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -19654,7 +19711,7 @@
       "id": "cb57d494c81fe92ba2d56900877b76da9f65cef22acf80ba419aa50adac12343",
       "sha256": "cb57d494c81fe92ba2d56900877b76da9f65cef22acf80ba419aa50adac12343",
       "title": "Sources of Changes in Current Account Balances (Projections for Dec.)",
-      "url": "https://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx",
+      "url": "http://www.boj.or.jp/en/statistics/boj/fm/juqp/juqp2612.xlsx",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -20076,7 +20133,7 @@
       "id": "f3395f201193386be686f048317b60918b6085b16ad1b42ba1926d3c3ea45688",
       "sha256": "f3395f201193386be686f048317b60918b6085b16ad1b42ba1926d3c3ea45688",
       "title": "Collateral Accepted by the Bank of Japan (End of Nov.)",
-      "url": "https://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx",
+      "url": "http://www.boj.or.jp/en/statistics/boj/other/col/col2611.xlsx",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -20420,7 +20477,7 @@
       "id": "80a2178d3fc395253b07157468c13a6e1cec0bbdbcf107437e52c0304951d975",
       "sha256": "80a2178d3fc395253b07157468c13a6e1cec0bbdbcf107437e52c0304951d975",
       "title": "Bank of Japan Accounts (November 30)",
-      "url": "https://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm",
+      "url": "http://www.boj.or.jp/en/statistics/boj/other/acmai/release/2026/ac261130.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -20477,7 +20534,7 @@
       "id": "566fd804da2e4ab5cb8742c62a93c6d69e789806faac5681fd29737093ee8ade",
       "sha256": "566fd804da2e4ab5cb8742c62a93c6d69e789806faac5681fd29737093ee8ade",
       "title": "Average Contract Interest Rates on Loans and Discounts (Oct.)",
-      "url": "https://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf",
+      "url": "http://www.boj.or.jp/en/statistics/dl/loan/yaku/yaku2610.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -20507,7 +20564,7 @@
       "id": "349b955e0f01bef8c66a966bdd67f2af6b567533ac3abd44c826eae0e8b40dd6",
       "sha256": "349b955e0f01bef8c66a966bdd67f2af6b567533ac3abd44c826eae0e8b40dd6",
       "title": "Monetary Base (Nov.)",
-      "url": "https://www.boj.or.jp/en/statistics/boj/other/mb/mb.htm",
+      "url": "http://www.boj.or.jp/en/statistics/boj/other/mb/mb.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -20726,36 +20783,6 @@
       "source_id": "boe",
       "source_type": "oficial",
       "published_at": "2026-12-01T13:17:16.000Z",
-      "currencies": [
-        "GBP"
-      ],
-      "divisas": [
-        "GBP"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "78d72bbd24f4a18cd8fd8d4c90c7b7a009ad36025c53cc2f340a594d1aac7c3c",
-      "sha256": "78d72bbd24f4a18cd8fd8d4c90c7b7a009ad36025c53cc2f340a594d1aac7c3c",
-      "title": "Sparks catching and damp squibs: where could we be really wrong? – speech by Sarah Breeden",
-      "url": "https://www.bankofengland.co.uk/speech/2026/december/sarah-breeden-speech-at-the-society-of-professional-economists-annual-conference",
-      "source": "BoE",
-      "source_id": "boe-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-01T13:00:00.000Z",
       "currencies": [
         "GBP"
       ],
@@ -21087,7 +21114,7 @@
       "id": "5602eea38c984d999de9f17ce857dd1e6c89fd8ef1050dcd0ae3ddfc6e9d93e6",
       "sha256": "5602eea38c984d999de9f17ce857dd1e6c89fd8ef1050dcd0ae3ddfc6e9d93e6",
       "title": "Bond Market Survey (November 2026)",
-      "url": "https://www.boj.or.jp/en/paym/bond/bond_list/bond2611.pdf",
+      "url": "http://www.boj.or.jp/en/paym/bond/bond_list/bond2611.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -21117,7 +21144,7 @@
       "id": "40ce3de78f22ad1c5edf5b3ca7f3bb5e8d2cbd8bf5576d328d7f9cd5ab499cd8",
       "sha256": "40ce3de78f22ad1c5edf5b3ca7f3bb5e8d2cbd8bf5576d328d7f9cd5ab499cd8",
       "title": "Renewal of Bilateral Swap Arrangement between Japan and Korea",
-      "url": "https://www.boj.or.jp/en/intl_finance/cooperate/coop261201a.pdf",
+      "url": "http://www.boj.or.jp/en/intl_finance/cooperate/coop261201a.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -21147,7 +21174,7 @@
       "id": "c11f525015fa9a229c04b4b320163e81062fc2152f0870795c303179c34acf26",
       "sha256": "c11f525015fa9a229c04b4b320163e81062fc2152f0870795c303179c34acf26",
       "title": "Sources of Changes in Current Account Balances and Market Operations (Nov.)",
-      "url": "https://www.boj.or.jp/en/statistics/boj/fm/juqf/juqf11.xlsx",
+      "url": "http://www.boj.or.jp/en/statistics/boj/fm/juqf/juqf11.xlsx",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -21623,7 +21650,7 @@
       "id": "242959115914d9d43fe1bfe26b46b0ee480a07736fa798327582be44fd2ec4af",
       "sha256": "242959115914d9d43fe1bfe26b46b0ee480a07736fa798327582be44fd2ec4af",
       "title": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (October-December 2026)(Schedule Updates)",
-      "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261130a.pdf",
+      "url": "http://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/mpr261130a.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -21808,7 +21835,7 @@
       "id": "19dad94d604437e6efebef74f7a255e4ece555478d276f4c184b24342c1f8551",
       "sha256": "19dad94d604437e6efebef74f7a255e4ece555478d276f4c184b24342c1f8551",
       "title": "Payment and Settlement Statistics (Oct.)",
-      "url": "https://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2610.pdf",
+      "url": "http://www.boj.or.jp/en/statistics/set/kess/release/2026/kess2610.pdf",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
@@ -22530,7 +22557,7 @@
       "id": "930009d580586f86f36942a9359b7210fa13c351841e07b1fe8418525461d2e0",
       "sha256": "930009d580586f86f36942a9359b7210fa13c351841e07b1fe8418525461d2e0",
       "title": "(BOJ Review) Developments in JGB Market-Making Business by Securities Companies",
-      "url": "https://www.boj.or.jp/en/research/wps_rev/rev_2026/rev26e14.htm",
+      "url": "http://www.boj.or.jp/en/research/wps_rev/rev_2026/rev26e14.htm",
       "source": "BoJ",
       "source_id": "boj",
       "source_type": "oficial",
