@@ -3,7 +3,7 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-28T18:54:59.642Z",
+  "generated_at": "2026-12-28T19:00:05.911Z",
   "health": {
     "sources_active": 54,
     "sources_live": 54,
@@ -29,72 +29,80 @@
       "count_72h": 4,
       "count_official_45d": 141,
       "last_item_at": "2026-12-28T17:00:00.000Z",
-      "hours_since_last": 1.9,
-      "hours_since_last_business": 1.9,
+      "hours_since_last": 2,
+      "hours_since_last_business": 2,
       "silence": false
     },
     "GBP": {
       "count_72h": 5,
       "count_official_45d": 110,
       "last_item_at": "2026-12-28T05:46:01.000Z",
-      "hours_since_last": 13.1,
-      "hours_since_last_business": 13.1,
+      "hours_since_last": 13.2,
+      "hours_since_last_business": 13.2,
       "silence": true
     },
     "JPY": {
       "count_72h": 12,
       "count_official_45d": 198,
       "last_item_at": "2026-12-28T11:40:26.000Z",
-      "hours_since_last": 7.2,
-      "hours_since_last_business": 7.2,
+      "hours_since_last": 7.3,
+      "hours_since_last_business": 7.3,
       "silence": false
     },
     "CHF": {
       "count_72h": 17,
       "count_official_45d": 40,
       "last_item_at": "2026-12-28T17:00:00.000Z",
-      "hours_since_last": 1.9,
-      "hours_since_last_business": 1.9,
+      "hours_since_last": 2,
+      "hours_since_last_business": 2,
       "silence": false
     },
     "CAD": {
       "count_72h": 2,
       "count_official_45d": 62,
       "last_item_at": "2026-12-28T09:00:00.000Z",
-      "hours_since_last": 9.9,
-      "hours_since_last_business": 9.9,
+      "hours_since_last": 10,
+      "hours_since_last_business": 10,
       "silence": false
     },
     "AUD": {
       "count_72h": 35,
       "count_official_45d": 28,
       "last_item_at": "2026-12-28T18:06:29.000Z",
-      "hours_since_last": 0.8,
-      "hours_since_last_business": 0.8,
+      "hours_since_last": 0.9,
+      "hours_since_last_business": 0.9,
       "silence": false
     },
     "NZD": {
       "count_72h": 3,
       "count_official_45d": 55,
       "last_item_at": "2026-12-27T23:36:03.000Z",
-      "hours_since_last": 19.3,
-      "hours_since_last_business": 18.9,
+      "hours_since_last": 19.4,
+      "hours_since_last_business": 19,
       "silence": true
     },
     "XAU": {
       "count_72h": 5,
       "count_official_45d": 0,
       "last_item_at": "2026-12-28T17:10:08.000Z",
-      "hours_since_last": 1.7,
-      "hours_since_last_business": 1.7
+      "hours_since_last": 1.8,
+      "hours_since_last_business": 1.8
     }
   },
   "risk_map": [
     {
       "currency": "USD",
-      "risk_level": "BAJO",
-      "lock_level": "NINGUNO",
-      "lock_events": [],
+      "risk_level": "MEDIO",
+      "lock_level": "AVISO",
+      "lock_events": [
+        {
+          "lock_class": "OTRO_HIGH",
+          "title": "FOMC Meeting Minutes",
+          "time": "2026-12-30T19:00:00.000Z",
+          "hours_until": 48,
+          "retirar_limitadas": false
+        }
+      ],
       "retirar_limitadas": false,
       "silence": false,
       "polymarket": [
@@ -176,7 +184,9 @@
       ],
       "ea4_24h": false,
       "agenda_confirmed": true,
-      "reasons": []
+      "reasons": [
+        "evento de alto impacto"
+      ]
     },
     {
       "currency": "EUR",
@@ -610,73 +620,87 @@
   "pair_risk": [
     {
       "pair": "EURUSD",
-      "risk_level": "BAJO",
-      "lock_level": "NINGUNO",
+      "risk_level": "MEDIO",
+      "lock_level": "AVISO",
       "legs": {
         "base": "EUR",
         "quote": "USD"
       },
-      "reasons": []
+      "reasons": [
+        "evento de alto impacto"
+      ]
     },
     {
       "pair": "GBPUSD",
-      "risk_level": "BAJO",
-      "lock_level": "NINGUNO",
+      "risk_level": "MEDIO",
+      "lock_level": "AVISO",
       "legs": {
         "base": "GBP",
         "quote": "USD"
       },
-      "reasons": []
+      "reasons": [
+        "evento de alto impacto"
+      ]
     },
     {
       "pair": "USDJPY",
-      "risk_level": "BAJO",
-      "lock_level": "NINGUNO",
+      "risk_level": "MEDIO",
+      "lock_level": "AVISO",
       "legs": {
         "base": "USD",
         "quote": "JPY"
       },
-      "reasons": []
+      "reasons": [
+        "evento de alto impacto"
+      ]
     },
     {
       "pair": "USDCHF",
-      "risk_level": "BAJO",
-      "lock_level": "NINGUNO",
+      "risk_level": "MEDIO",
+      "lock_level": "AVISO",
       "legs": {
         "base": "USD",
         "quote": "CHF"
       },
-      "reasons": []
+      "reasons": [
+        "evento de alto impacto"
+      ]
     },
     {
       "pair": "USDCAD",
-      "risk_level": "BAJO",
-      "lock_level": "NINGUNO",
+      "risk_level": "MEDIO",
+      "lock_level": "AVISO",
       "legs": {
         "base": "USD",
         "quote": "CAD"
       },
-      "reasons": []
+      "reasons": [
+        "evento de alto impacto"
+      ]
     },
     {
       "pair": "AUDUSD",
-      "risk_level": "BAJO",
-      "lock_level": "NINGUNO",
+      "risk_level": "MEDIO",
+      "lock_level": "AVISO",
       "legs": {
         "base": "AUD",
         "quote": "USD"
       },
-      "reasons": []
+      "reasons": [
+        "evento de alto impacto"
+      ]
     },
     {
       "pair": "NZDUSD",
-      "risk_level": "BAJO",
-      "lock_level": "NINGUNO",
+      "risk_level": "MEDIO",
+      "lock_level": "AVISO",
       "legs": {
         "base": "NZD",
         "quote": "USD"
       },
-      "reasons": []
+      "reasons": [
+        "evento de alto impacto"
+      ]
     },
     {
       "pair": "EURGBP",
@@ -890,13 +914,15 @@
     },
     {
       "pair": "XAUUSD",
-      "risk_level": "BAJO",
-      "lock_level": "NINGUNO",
+      "risk_level": "MEDIO",
+      "lock_level": "AVISO",
       "legs": {
         "base": "XAU",
         "quote": "USD"
       },
-      "reasons": []
+      "reasons": [
+        "evento de alto impacto"
+      ]
     }
   ],
   "agenda_window": [
@@ -909,7 +935,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -22.9,
+      "hours_from_now": -23,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -924,7 +950,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -21.9,
+      "hours_from_now": -22,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -939,7 +965,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -19.1,
+      "hours_from_now": -19.2,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -954,7 +980,7 @@
       "actual": null,
       "forecast": "1.3%",
       "previous": "-1.6%",
-      "hours_from_now": -19.1,
+      "hours_from_now": -19.2,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -969,7 +995,7 @@
       "actual": null,
       "forecast": "2.7%",
       "previous": "3.6%",
-      "hours_from_now": -19.1,
+      "hours_from_now": -19.2,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -984,7 +1010,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -10.9,
+      "hours_from_now": -11,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -999,7 +1025,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -5.9,
+      "hours_from_now": -6,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1014,7 +1040,7 @@
       "actual": null,
       "forecast": "-145.7B",
       "previous": "-149.5B",
-      "hours_from_now": -5.4,
+      "hours_from_now": -5.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1029,7 +1055,7 @@
       "actual": null,
       "forecast": "0.5%",
       "previous": "0.9%",
-      "hours_from_now": -5.4,
+      "hours_from_now": -5.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1044,7 +1070,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -4.4,
+      "hours_from_now": -4.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": "DISCURSO",
       "lock_level": "NINGUNO",
@@ -1059,7 +1085,7 @@
       "actual": null,
       "forecast": "0.1%",
       "previous": "0.0%",
-      "hours_from_now": 19.1,
+      "hours_from_now": 19,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1074,7 +1100,7 @@
       "actual": null,
       "forecast": "2.4%",
       "previous": "2.6%",
-      "hours_from_now": 19.1,
+      "hours_from_now": 19,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1089,7 +1115,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 26.6,
+      "hours_from_now": 26.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1104,7 +1130,7 @@
       "actual": null,
       "forecast": null,
       "previous": "-0.2%",
-      "hours_from_now": 36.1,
+      "hours_from_now": 36,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1119,7 +1145,7 @@
       "actual": null,
       "forecast": "105.6",
       "previous": "106.1",
-      "hours_from_now": 37.1,
+      "hours_from_now": 37,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1134,7 +1160,7 @@
       "actual": null,
       "forecast": "3.7%",
       "previous": "4.1%",
-      "hours_from_now": 37.1,
+      "hours_from_now": 37,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1149,7 +1175,7 @@
       "actual": null,
       "forecast": "3.5%",
       "previous": "3.6%",
-      "hours_from_now": 38.1,
+      "hours_from_now": 38,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1164,7 +1190,7 @@
       "actual": null,
       "forecast": "3.1%",
       "previous": "3.1%",
-      "hours_from_now": 38.1,
+      "hours_from_now": 38,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1179,7 +1205,7 @@
       "actual": null,
       "forecast": "56.1",
       "previous": "57.4",
-      "hours_from_now": 43.8,
+      "hours_from_now": 43.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1194,10 +1220,25 @@
       "actual": null,
       "forecast": null,
       "previous": "0.8M",
-      "hours_from_now": 44.6,
+      "hours_from_now": 44.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
+      "retirar_limitadas": false
+    },
+    {
+      "id": "1d9f728b8ba7e928",
+      "currency": "USD",
+      "title": "FOMC Meeting Minutes",
+      "event_at": "2026-12-30T19:00:00.000Z",
+      "impact": "High",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "hours_from_now": 48,
+      "window_status": "AVISO",
+      "lock_class": "OTRO_HIGH",
+      "lock_level": "AVISO",
       "retirar_limitadas": false
     }
   ],
@@ -2925,36 +2966,6 @@
       "z": null
     },
     {
-      "id": "32888656d8c09e27766c48437cef842991908c06ef7a32b0315bdb21cc0fcbe5",
-      "sha256": "32888656d8c09e27766c48437cef842991908c06ef7a32b0315bdb21cc0fcbe5",
-      "title": "SNB sight deposits, week ending 25 December 2026: CHF 461.3bn (+5.2bn on the week)",
-      "url": "https://data.snb.ch/en/topics/snb/cube/snbgwdchfsgw?week=2026-12-25",
-      "source": "SNB",
-      "source_id": "snb-deposits",
-      "source_type": "oficial",
-      "published_at": "2026-12-28T09:00:00.000Z",
-      "currencies": [
-        "CHF"
-      ],
-      "divisas": [
-        "CHF"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "EA-4",
-      "mmt_lens": "INTERVENCION_SOBERANA_EA4",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "27a621b6353ccd1b9e8dcbd76b690d3497d9a2965b97a1aafc5a5b9f3f869dee",
       "sha256": "27a621b6353ccd1b9e8dcbd76b690d3497d9a2965b97a1aafc5a5b9f3f869dee",
       "title": "U.S. auto sector dreads Trump's 'catastrophic' Jan. 1 tariffs — just like Canadians",
@@ -2980,6 +2991,36 @@
       "mmt_lens": "COST_PUSH",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "32888656d8c09e27766c48437cef842991908c06ef7a32b0315bdb21cc0fcbe5",
+      "sha256": "32888656d8c09e27766c48437cef842991908c06ef7a32b0315bdb21cc0fcbe5",
+      "title": "SNB sight deposits, week ending 25 December 2026: CHF 461.3bn (+5.2bn on the week)",
+      "url": "https://data.snb.ch/en/topics/snb/cube/snbgwdchfsgw?week=2026-12-25",
+      "source": "SNB",
+      "source_id": "snb-deposits",
+      "source_type": "oficial",
+      "published_at": "2026-12-28T09:00:00.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "EA-4",
+      "mmt_lens": "INTERVENCION_SOBERANA_EA4",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
       "actual": null,
       "forecast": null,
       "previous": null,
