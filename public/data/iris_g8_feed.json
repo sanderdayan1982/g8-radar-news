@@ -3,16 +3,16 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-28T11:41:57.031Z",
+  "generated_at": "2026-12-28T11:47:17.517Z",
   "health": {
-    "sources_active": 54,
-    "sources_live": 54,
+    "sources_active": 52,
+    "sources_live": 52,
     "sources_cached": 0,
     "sources_total": 54,
     "sources_empty": 0,
-    "sources_error": 0,
+    "sources_error": 2,
     "agenda_events_count": 35,
-    "status": "CLEAN",
+    "status": "DEGRADED",
     "agenda_state": "UP_TO_DATE",
     "agenda_covered_until": "2027-01-03T21:00:00.000Z"
   },
@@ -21,72 +21,72 @@
       "count_72h": 32,
       "count_official_45d": 245,
       "last_item_at": "2026-12-28T11:40:26.000Z",
-      "hours_since_last": 0,
-      "hours_since_last_business": 0,
+      "hours_since_last": 0.1,
+      "hours_since_last_business": 0.1,
       "silence": false
     },
     "EUR": {
       "count_72h": 3,
       "count_official_45d": 141,
       "last_item_at": "2026-12-28T05:00:02.000Z",
-      "hours_since_last": 6.7,
-      "hours_since_last_business": 6.7,
+      "hours_since_last": 6.8,
+      "hours_since_last_business": 6.8,
       "silence": false
     },
     "GBP": {
       "count_72h": 5,
       "count_official_45d": 111,
       "last_item_at": "2026-12-28T05:46:01.000Z",
-      "hours_since_last": 5.9,
-      "hours_since_last_business": 5.9,
+      "hours_since_last": 6,
+      "hours_since_last_business": 6,
       "silence": false
     },
     "JPY": {
       "count_72h": 12,
       "count_official_45d": 198,
       "last_item_at": "2026-12-28T11:40:26.000Z",
-      "hours_since_last": 0,
-      "hours_since_last_business": 0,
+      "hours_since_last": 0.1,
+      "hours_since_last_business": 0.1,
       "silence": false
     },
     "CHF": {
       "count_72h": 11,
       "count_official_45d": 40,
       "last_item_at": "2026-12-28T09:00:00.000Z",
-      "hours_since_last": 2.7,
-      "hours_since_last_business": 2.7,
+      "hours_since_last": 2.8,
+      "hours_since_last_business": 2.8,
       "silence": false
     },
     "CAD": {
       "count_72h": 1,
       "count_official_45d": 66,
       "last_item_at": "2026-12-27T05:00:11.000Z",
-      "hours_since_last": 30.7,
-      "hours_since_last_business": 11.7,
+      "hours_since_last": 30.8,
+      "hours_since_last_business": 11.8,
       "silence": false
     },
     "AUD": {
       "count_72h": 34,
       "count_official_45d": 28,
       "last_item_at": "2026-12-28T09:03:37.000Z",
-      "hours_since_last": 2.6,
-      "hours_since_last_business": 2.6,
+      "hours_since_last": 2.7,
+      "hours_since_last_business": 2.7,
       "silence": false
     },
     "NZD": {
       "count_72h": 3,
       "count_official_45d": 53,
       "last_item_at": "2026-12-27T23:36:03.000Z",
-      "hours_since_last": 12.1,
-      "hours_since_last_business": 11.7,
+      "hours_since_last": 12.2,
+      "hours_since_last_business": 11.8,
       "silence": false
     },
     "XAU": {
       "count_72h": 4,
       "count_official_45d": 0,
       "last_item_at": "2026-12-28T02:39:01.000Z",
-      "hours_since_last": 9,
-      "hours_since_last_business": 9
+      "hours_since_last": 9.1,
+      "hours_since_last_business": 9.1
     }
   },
   "risk_map": [
@@ -909,7 +909,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -15.7,
+      "hours_from_now": -15.8,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -924,7 +924,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -14.7,
+      "hours_from_now": -14.8,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -984,7 +984,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -3.7,
+      "hours_from_now": -3.8,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -999,7 +999,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 1.3,
+      "hours_from_now": 1.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1014,7 +1014,7 @@
       "actual": null,
       "forecast": "-145.7B",
       "previous": "-149.5B",
-      "hours_from_now": 1.8,
+      "hours_from_now": 1.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1029,7 +1029,7 @@
       "actual": null,
       "forecast": "0.5%",
       "previous": "0.9%",
-      "hours_from_now": 1.8,
+      "hours_from_now": 1.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1044,7 +1044,7 @@
       "actual": null,
       "forecast": "0.1%",
       "previous": "0.0%",
-      "hours_from_now": 26.3,
+      "hours_from_now": 26.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1059,7 +1059,7 @@
       "actual": null,
       "forecast": "2.4%",
       "previous": "2.6%",
-      "hours_from_now": 26.3,
+      "hours_from_now": 26.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1074,7 +1074,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 33.8,
+      "hours_from_now": 33.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1089,7 +1089,7 @@
       "actual": null,
       "forecast": null,
       "previous": "-0.2%",
-      "hours_from_now": 43.3,
+      "hours_from_now": 43.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1104,7 +1104,7 @@
       "actual": null,
       "forecast": "105.6",
       "previous": "106.1",
-      "hours_from_now": 44.3,
+      "hours_from_now": 44.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1119,7 +1119,7 @@
       "actual": null,
       "forecast": "3.7%",
       "previous": "4.1%",
-      "hours_from_now": 44.3,
+      "hours_from_now": 44.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1134,7 +1134,7 @@
       "actual": null,
       "forecast": "3.5%",
       "previous": "3.6%",
-      "hours_from_now": 45.3,
+      "hours_from_now": 45.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1149,7 +1149,7 @@
       "actual": null,
       "forecast": "3.1%",
       "previous": "3.1%",
-      "hours_from_now": 45.3,
+      "hours_from_now": 45.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -6110,36 +6110,6 @@
       "z": null
     },
     {
-      "id": "9eac102ec2c9888014226990a70c68b07729fb4279404e938d2914cf8d95ad83",
-      "sha256": "9eac102ec2c9888014226990a70c68b07729fb4279404e938d2914cf8d95ad83",
-      "title": "2026-12-22 - Swiss balance of payments and international investment position",
-      "url": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261222",
-      "source": "SNB",
-      "source_id": "snb-press",
-      "source_type": "oficial",
-      "published_at": "2026-12-22T08:00:00.000Z",
-      "currencies": [
-        "CHF"
-      ],
-      "divisas": [
-        "CHF"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "7f2a4605bce68b6b463d2f88c41ee0763193dc65096f73f126018c2df60d56bd",
       "sha256": "7f2a4605bce68b6b463d2f88c41ee0763193dc65096f73f126018c2df60d56bd",
       "title": "JGB Monthly Newsletter (December 2026)",
@@ -6192,6 +6162,36 @@
       "legacy_category": "mercado",
       "ficha_v6": "A12 / B10 / C3",
       "mmt_lens": "FLUJO_FISCAL_NFA",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "9eac102ec2c9888014226990a70c68b07729fb4279404e938d2914cf8d95ad83",
+      "sha256": "9eac102ec2c9888014226990a70c68b07729fb4279404e938d2914cf8d95ad83",
+      "title": "2026-12-22 - Swiss balance of payments and international investment position",
+      "url": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261222",
+      "source": "SNB",
+      "source_id": "snb-press",
+      "source_type": "oficial",
+      "published_at": "2026-12-22T08:00:00.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 2,
       "actual": null,
@@ -9918,36 +9918,6 @@
       "z": null
     },
     {
-      "id": "0f44c9379f71f3ca505e274d4e9846a4f81aea30147fc6514335d7d591de8166",
-      "sha256": "0f44c9379f71f3ca505e274d4e9846a4f81aea30147fc6514335d7d591de8166",
-      "title": "2026-12-16 - Quarterly Bulletin 4/2026",
-      "url": "https://www.snb.ch/en/publications/quarterly-bulletin/2026/quartbul_2026_4_komplett",
-      "source": "SNB",
-      "source_id": "snb-mopo",
-      "source_type": "oficial",
-      "published_at": "2026-12-16T14:00:00.000Z",
-      "currencies": [
-        "CHF"
-      ],
-      "divisas": [
-        "CHF"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "73d88621ca1b67eceba484f10be5b68149f85921b3af394718f560db4ea2966e",
       "sha256": "73d88621ca1b67eceba484f10be5b68149f85921b3af394718f560db4ea2966e",
       "title": "2026-12-16 - 4/2026 – Business cycle signals: SNB regional network",
@@ -9971,6 +9941,36 @@
       "mmt_lens": "REPRICING_MONETARIO",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "0f44c9379f71f3ca505e274d4e9846a4f81aea30147fc6514335d7d591de8166",
+      "sha256": "0f44c9379f71f3ca505e274d4e9846a4f81aea30147fc6514335d7d591de8166",
+      "title": "2026-12-16 - Quarterly Bulletin 4/2026",
+      "url": "https://www.snb.ch/en/publications/quarterly-bulletin/2026/quartbul_2026_4_komplett",
+      "source": "SNB",
+      "source_id": "snb-mopo",
+      "source_type": "oficial",
+      "published_at": "2026-12-16T14:00:00.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
       "actual": null,
       "forecast": null,
       "previous": null,
