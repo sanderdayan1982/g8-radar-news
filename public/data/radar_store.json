@@ -1,6 +1,6 @@
 {
   "schema": "radar-store/v1",
-  "generated_at": "2026-12-29T03:00:29.668Z",
+  "generated_at": "2026-12-29T03:05:37.071Z",
   "retention": {
     "breaking_hours": 72,
     "official_days": 45,
@@ -2876,20 +2876,22 @@
       "sovereignty_mmt": "SOBERANO_EMISOR"
     },
     {
-      "title": "Us advanced good trade balance 162.7b vs 147.2b estimate",
+      "title": "US advanced good trade balance -162.7B vs -147.2B estimate",
       "body": "",
       "source": "InvestingLive",
       "source_id": "investinglive",
       "source_type": "agencia",
       "url": "",
       "published_at": "2026-12-28T13:45:28.000Z",
-      "currencies": [],
+      "currencies": [
+        "USD"
+      ],
       "category": "dato_macro",
-      "actual": null,
-      "forecast": null,
+      "actual": "-162.7B",
+      "forecast": "-147.2B",
       "previous": null,
       "calendar_title": null,
-      "fingerprint": "15a6ece57a0c322cbd031c49a1f7add4b368f161",
+      "fingerprint": "0c02c8e4ca199de718bc81b0f0058f4353095c61",
       "telegram_msg_id": 182271,
       "release_meta": {
         "country": "US",
@@ -2898,13 +2900,17 @@
         "period": "2026-12-28",
         "explicitPeriod": null
       },
-      "z": null,
-      "absZ": null,
-      "impact": 1,
-      "id": "2ab9cb4de8580034",
-      "sha256": "2ab9cb4de85800342a19d9cae84f18ef2d5cd57b4a308b60018701fd738eb7f9",
-      "divisas": [],
-      "g8_currencies": [],
+      "z": -2.6,
+      "absZ": 2.6324728260869565,
+      "impact": 4,
+      "id": "c4b9ebf083101ccf",
+      "sha256": "c4b9ebf083101ccfafc0e3e48c34d55f2625a1fc8db12152491485893b17c084",
+      "divisas": [
+        "USD"
+      ],
+      "g8_currencies": [
+        "USD"
+      ],
       "iris_category": "Commodities_ToT",
       "iris_categories": [
         "Commodities_ToT"
@@ -3448,6 +3454,57 @@
       "sovereignty_mmt": "SOBERANO_EMISOR"
     },
     {
+      "title": "SNB sight deposits, week ending 25 December 2026: CHF 461.3bn (+5.2bn on the week)",
+      "body": "Domestic banks CHF 434.7bn, other CHF 26.6bn. Weekly data: not evidence of intervention on its own.",
+      "source": "SNB",
+      "source_id": "snb-deposits",
+      "source_type": "oficial",
+      "url": "https://data.snb.ch/en/topics/snb/cube/snbgwdchfsgw?week=2026-12-25",
+      "published_at": "2026-12-28T09:00:00.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "category": "banco_central",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "fingerprint": "6b1ae479a1770dcfc59e8aef39140df7b3857fd4",
+      "telegram_msg_id": null,
+      "release_meta": {
+        "country": "CH",
+        "indicator": "GENERAL",
+        "component": "HEADLINE",
+        "period": "DEC_2026",
+        "explicitPeriod": "DEC_2026"
+      },
+      "z": null,
+      "absZ": null,
+      "impact": 3,
+      "id": "32888656d8c09e27",
+      "sha256": "32888656d8c09e27766c48437cef842991908c06ef7a32b0315bdb21cc0fcbe5",
+      "divisas": [
+        "CHF"
+      ],
+      "g8_currencies": [
+        "CHF"
+      ],
+      "iris_category": "BC",
+      "iris_categories": [
+        "BC"
+      ],
+      "category_iris": "BC",
+      "intervention_kind": null,
+      "intervention_at": null,
+      "intervention_actions": [],
+      "categories_iris": [
+        "BC"
+      ],
+      "ficha_v6": "EA-4",
+      "mmt_lens": "INTERVENCION_SOBERANA_EA4",
+      "sovereignty_mmt": "SOBERANO_EMISOR"
+    },
+    {
       "title": "U.S. auto sector dreads Trump's 'catastrophic' Jan. 1 tariffs — just like Canadians",
       "body": "U.S. auto industry analysts, and at least one executive, warn of a manufacturing standstill if U.S. President Donald Trump hikes import duties on Canadian vehicles, automobile parts and steel to 50 per cent.",
       "source": "CBC",
@@ -3499,57 +3556,6 @@
       ],
       "ficha_v6": "EA-1",
       "mmt_lens": "COST_PUSH_STAG_TRAP",
-      "sovereignty_mmt": "SOBERANO_EMISOR"
-    },
-    {
-      "title": "SNB sight deposits, week ending 25 December 2026: CHF 461.3bn (+5.2bn on the week)",
-      "body": "Domestic banks CHF 434.7bn, other CHF 26.6bn. Weekly data: not evidence of intervention on its own.",
-      "source": "SNB",
-      "source_id": "snb-deposits",
-      "source_type": "oficial",
-      "url": "https://data.snb.ch/en/topics/snb/cube/snbgwdchfsgw?week=2026-12-25",
-      "published_at": "2026-12-28T09:00:00.000Z",
-      "currencies": [
-        "CHF"
-      ],
-      "category": "banco_central",
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "fingerprint": "6b1ae479a1770dcfc59e8aef39140df7b3857fd4",
-      "telegram_msg_id": null,
-      "release_meta": {
-        "country": "CH",
-        "indicator": "GENERAL",
-        "component": "HEADLINE",
-        "period": "DEC_2026",
-        "explicitPeriod": "DEC_2026"
-      },
-      "z": null,
-      "absZ": null,
-      "impact": 3,
-      "id": "32888656d8c09e27",
-      "sha256": "32888656d8c09e27766c48437cef842991908c06ef7a32b0315bdb21cc0fcbe5",
-      "divisas": [
-        "CHF"
-      ],
-      "g8_currencies": [
-        "CHF"
-      ],
-      "iris_category": "BC",
-      "iris_categories": [
-        "BC"
-      ],
-      "category_iris": "BC",
-      "intervention_kind": null,
-      "intervention_at": null,
-      "intervention_actions": [],
-      "categories_iris": [
-        "BC"
-      ],
-      "ficha_v6": "EA-4",
-      "mmt_lens": "INTERVENCION_SOBERANA_EA4",
       "sovereignty_mmt": "SOBERANO_EMISOR"
     },
     {
