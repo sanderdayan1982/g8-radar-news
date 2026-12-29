@@ -7,6 +7,7 @@
  * `primary` = la web del propio organismo. `secondary` = FRED, que copia la serie: rellena, nunca corrige.
  * Reglas completas: docs/LOTE2_REGLAS.md
  */
+import { execFile } from 'node:child_process';
 import { UA } from './config.js';
 import { decodeEntities, parseNaiveInTimeZone } from './enrich.js';
 import { MULT, RELEASE_RULE, exact, parseValue, same } from './releaseMatch.js';
@@ -14,7 +15,7 @@ import { MULT, RELEASE_RULE, exact, parseValue, same } from './releaseMatch.js';
 const MIN = 60_000;
 const H = 60 * MIN;
 /** Hasta cuándo se busca una cifra, y desde cuándo basta con mirar una vez cada media hora. */
-export const OFFICIAL_WINDOW_MS = 24 * H;
+export const OFFICIAL_WINDOW_MS = 72 * H;
 const EAGER_MS = 3 * H;
 
 const fred = (id, how, lag, x = {}) => ({ via: 'fred', id, how, lag, ...x });
@@ -23,6 +24,7 @@ const ons = (path, how, lag, x = {}) => ({ via: 'ons', id: path, how, lag, ...x 
 const eurostat = (query, lag, x = {}) => ({ via: 'eurostat', id: query, how: 'level', lag, ...x });
 const census = (id, how, x = {}) => ({ via: 'census', id, how, lag: 1, ...x });
 const bea = (doc, row, x = {}) => ({ via: 'bea', id: doc, row, how: 'level', lag: 1, ...x });
+const ecb = (key, lag) => ({ via: 'ecb', id: key, how: 'level', lag });
 const bfs = (page) => ({ via: 'bfs', id: page, how: 'level', lag: 1 });
 
 const HICP = 'prc_hicp_minr?geo=EA&coicop18=';
@@ -60,9 +62,13 @@ export const SERIES = Object.freeze({
   'USD|Import Prices m/m': [fred('IR', 'pct1', 1)],
   'USD|Philly Fed Manufacturing Index': [fred('GACDFSA066MSFRBPHI', 'level', 0)],
   'USD|Empire State Manufacturing Index': [fred('GACDISA066MSFRBNY', 'level', 0)],
-  'USD|Trade Balance': [fred('BOPGSTB', 'level', 2, { mult: 1e6 })],
+  'USD|Trade Balance': [census('intl_trade', 'level', { lag: 2 }), fred('BOPGSTB', 'level', 2, { mult: 1e6 })],
   'USD|Federal Budget Balance': [fred('MTSDS133FMS', 'level', 1, { mult: 1e6 })],
   'USD|HPI m/m': [fred('HPIPONM226S', 'pct1', 2)],
+  'USD|S&P/CS Composite-20 HPI y/y': [fred('SPCS20RNSA', 'pct12', 2)],
+  'USD|Goods Trade Balance': [census('adv_intl_trade', 'level')],
+  'USD|Prelim Wholesale Inventories m/m': [census('adv_mwts', 'change')],
+  'USD|Final Wholesale Inventories m/m': [census('wholesale', 'change', { lag: 2 })],
 
   'CAD|CPI m/m': [statcan(18100004, '2.2', 'pct1', 1)],
   'CAD|Median CPI y/y': [statcan(18100256, '1.2', 'level', 1)],
@@ -110,13 +116,16 @@ export const SERIES = Object.freeze({
   'EUR|PPI m/m': [eurostat('sts_inppd_m?geo=EA21&s_adj=NSA&nace_r2=B-E36&unit=PCH_PRE', 2)],
   'EUR|Flash Employment Change q/q': [eurostat('namq_10_pe?geo=EA21&s_adj=SCA&na_item=EMP_DC&unit=PCH_PRE_PER', 1, { freq: 'Q' })],
   'EUR|Final Employment Change q/q': [eurostat('namq_10_pe?geo=EA21&s_adj=SCA&na_item=EMP_DC&unit=PCH_PRE_PER', 1, { freq: 'Q' })],
+  'EUR|M3 Money Supply y/y': [ecb('BSI/M.U2.Y.V.M30.X.I.U2.2300.Z01.A', 1)],
+  'EUR|Private Loans y/y': [ecb('BSI/M.U2.Y.U.A20T.A.I.U2.2250.Z01.A', 1)],
 
   'CHF|CPI m/m': [bfs('konsumentenpreise')],
   'CHF|PPI m/m': [bfs('themen/preise/produzenten-importpreise')],
 });
 
 export const seriesFor = (e) => SERIES[`${e?.currency}|${e?.title}`] || null;
-export const isPrimary = (s) => s.via !== 'fred';
+/** FRED copia la serie; el BCE es el organismo, pero su servicio no dice a qué hora publicó. Los dos solo rellenan. */
+export const isPrimary = (s) => s.via !== 'fred' && s.via !== 'ecb';
 
 // ---------------------------------------------------------------- periodos
 export function shiftPeriod(period, n) {
@@ -164,6 +173,22 @@ async function get(url, { json = false, body = null, timeoutMs = 10_000 } = {}) 
   return json ? res.json() : res.text();
 }
 
+/**
+ * FRED no contesta a un programa que se presenta como un navegador (29-dic-2026: todas las lecturas del
+ * actualizador agotaban el tiempo). Se lee con curl y con su propio nombre, como en los otros paneles.
+ */
+function getPlain(url, timeoutSec = 20) {
+  return new Promise((resolve, reject) => {
+    execFile('curl', ['-sS', '--fail', '-m', String(timeoutSec), url], { maxBuffer: 8 * 1024 * 1024 }, (err, out, said) => {
+      if (err) reject(new Error(String(said || err.message).trim().slice(0, 80))); else resolve(out);
+    });
+  });
+}
+const pause = (ms) => new Promise((r) => setTimeout(r, ms));
+async function getFred(url) {
+  try { return await getPlain(url); } catch { await pause(2_000); return getPlain(url); }
+}
+
 const MONTHS_EN = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'];
 const MONTHS_DE = ['januar', 'februar', 'märz', 'april', 'mai', 'juni', 'juli', 'august', 'september', 'oktober', 'november', 'dezember'];
 const monthPeriod = (name, year, names) => { const k = names.indexOf(String(name).toLowerCase()); return k < 0 ? null : `${year}-${String(k + 1).padStart(2, '0')}`; };
@@ -190,7 +215,7 @@ async function readFred(list) {
     const since = new Date(Date.now() - 500 * 24 * H).toISOString().slice(0, 10);
     // La descarga admite una docena de series: se piden de diez en diez, una petición tras otra.
     const parsed = {};
-    for (let k = 0; k < ids.length; k += 10) Object.assign(parsed, parseFredCsv(await get(`https://fred.stlouisfed.org/graph/fredgraph.csv?id=${ids.slice(k, k + 10).join(',')}&cosd=${since}`), freq));
+    for (let k = 0; k < ids.length; k += 10) Object.assign(parsed, parseFredCsv(await getFred(`https://fred.stlouisfed.org/graph/fredgraph.csv?id=${ids.slice(k, k + 10).join(',')}&cosd=${since}`), freq));
     for (const id of ids) if (parsed[id]) out[id] = { ...parsed[id], source: 'FRED (St. Louis Fed)', source_id: 'fred', url: `https://fred.stlouisfed.org/series/${id}` };
   }
   return out;
@@ -280,8 +305,16 @@ export function parseCensus(xml) {
     const annual_rate = {};
     const a = /in ([A-Z][a-z]+) (20\d{2}) were at a seasonally adjusted annual rate of ([\d,]+)\b[\s\S]*?revised ([A-Z][a-z]+) (20\d{2}) estimate of ([\d,]+)/.exec(text);
     if (a) { annual_rate[monthPeriod(a[1], a[2], MONTHS_EN)] = num(a[3]); annual_rate[monthPeriod(a[4], a[5], MONTHS_EN)] = num(a[6]); }
+    // Balanza: el texto da el saldo y sus dos meses; el año sale de la lista de variaciones.
+    const level = {};
+    const t = /trade (deficit|surplus) in goods(?: and services)? \w+ to \$([\d,.]+) (billion|million) in ([A-Z][a-z]+) from \$([\d,.]+) (billion|million) in ([A-Z][a-z]+)/.exec(text);
+    if (t) {
+      const amount = (n, unit) => (t[1] === 'deficit' ? -1 : 1) * num(n) * (unit === 'billion' ? 1e9 : 1e6);
+      const month = (name) => Object.keys(change).find((k) => k === monthPeriod(name, k.slice(0, 4), MONTHS_EN));
+      for (const [name, n, unit] of [[t[4], t[2], t[3]], [t[7], t[5], t[6]]]) if (month(name)) level[month(name)] = amount(n, unit);
+    }
     const at = Date.parse(tag('pubDate'));
-    out[tag('guid').trim()] = { by: { change, annual_rate }, released: Number.isFinite(at) ? new Date(at).toISOString() : null, title: decodeEntities(tag('title')), url: decodeEntities(tag('link')) };
+    out[tag('guid').trim()] = { by: { change, annual_rate, level }, released: Number.isFinite(at) ? new Date(at).toISOString() : null, title: decodeEntities(tag('title')), url: decodeEntities(tag('link')) };
   }
   return out;
 }
@@ -289,6 +322,24 @@ export function parseCensus(xml) {
 async function readCensus() {
   const out = parseCensus(await get('https://www.census.gov/economic-indicators/indicator.xml'));
   for (const r of Object.values(out)) Object.assign(r, { source: 'US Census Bureau', source_id: 'census' });
+  return out;
+}
+
+/** Portal de datos del BCE: una fila por mes. Su sello es el de la descarga, así que no prueba la hora de publicación. */
+export function parseEcb(text) {
+  const [head, ...rows] = String(text).trim().split(/\r?\n/).map((l) => l.split(','));
+  const t = head.indexOf('TIME_PERIOD'); const v = head.indexOf('OBS_VALUE');
+  const points = {};
+  if (t > 0 && v > 0) for (const r of rows) if (/^\d{4}-\d{2}$/.test(r[t]) && Number.isFinite(num(r[v]))) points[r[t]] = num(r[v]);
+  return { points };
+}
+
+async function readEcb(list) {
+  const out = {};
+  await Promise.all([...new Set(list.map((s) => s.id))].map(async (key) => {
+    const parsed = parseEcb(await get(`https://data-api.ecb.europa.eu/service/data/${key}?lastNObservations=4&format=csvdata`));
+    out[key] = { ...parsed, source: 'ECB Data Portal', source_id: 'ecb-data', url: `https://data.ecb.europa.eu/data/datasets/${key.replace('/', '/BSI.')}` };
+  }));
   return out;
 }
 
@@ -370,7 +421,7 @@ async function readBfs(list) {
   return out;
 }
 
-export const READERS = { fred: readFred, statcan: readStatcan, ons: readOns, eurostat: readEurostat, census: readCensus, bea: readBea, bfs: readBfs };
+export const READERS = { fred: readFred, statcan: readStatcan, ons: readOns, eurostat: readEurostat, census: readCensus, ecb: readEcb, bea: readBea, bfs: readBfs };
 
 // ---------------------------------------------------------------- juicio
 /** Lo que dice una lectura para esa cita: valor, dato anterior y hora de publicación. */

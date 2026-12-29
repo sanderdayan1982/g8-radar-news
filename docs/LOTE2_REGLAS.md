@@ -10,6 +10,7 @@ Antes, una cifra de la agenda solo entraba si algún titular la contaba con prue
 |---|---|---|
 | Primario | Statistics Canada, ONS, Eurostat, Census, BEA, oficina de estadística suiza | rellenar, confirmar y corregir |
 | Secundario | FRED (copia de datos del BLS, la Fed y otros) | solo rellenar una casilla vacía |
+| Organismo sin hora | Portal de datos del BCE (M3 y préstamos a hogares) | solo rellenar una casilla vacía, con el previo comprobado como FRED |
 
 Se exige todo esto:
 
@@ -22,7 +23,7 @@ Se exige todo esto:
 
 **Corregir.** El organismo solo sustituye una cifra ya puesta si su dato anterior es idéntico al previo de la agenda. Si no lo es, se anota el desacuerdo y no se toca. FRED nunca corrige y nunca se usa para un PIB preliminar o final.
 
-**Cuándo se mira.** Las tres primeras horas, en cada ciclo; después, cada media hora, hasta 24 h. Un organismo caído no afecta a los demás ni al resto del ciclo.
+**Cuándo se mira.** Las tres primeras horas, en cada ciclo; después, cada media hora, hasta 72 h (eran 24 h hasta el 29-dic-2026: un corte de un día perdía la cifra). Un organismo caído no afecta a los demás ni al resto del ciclo.
 
 **Qué queda guardado.** Fuente usada, dirección, primaria o secundaria, periodo, hora del organismo, hora de lectura. En pantalla se ve al pasar el ratón por la cifra.
 
@@ -83,3 +84,12 @@ ForexFactory manda también festivos de países de fuera del G8. Se asignaban a 
 - **Rechazan programas y no se leen**: Banco de Canadá (discursos), Guardian, Financial Post, prensa del Gobierno suizo.
 - **Primera lectura semanal de la agenda**: no hay lectura anterior con que comparar. Una cita que falte desde el principio no se detecta, salvo las decisiones de tipos, que salen de los calendarios oficiales.
 - **Repaso de seis semanas (12-nov a 26-dic)**: 476 filas, 20 de ellas repetidas. Quedan 456 citas: 253 ya tenían cifra (55,5 %) y se añadirían 37, hasta 290 (63,6 %). De esas 37, 30 llevan el sello del organismo del mismo día y 7 vienen de FRED, sin hora. Otras 12 solo aparecen con la serie leída después y no se cuentan. Es un ensayo, no una medida de rapidez ni de acierto: ninguna serie se ha visto todavía en directo a la hora de salida.
+
+## Arreglo del 29-dic-2026: cifras vacías
+
+El 28 y el 29 de diciembre seis citas con dato publicado se quedaron sin cifra. Dos causas:
+
+1. **FRED no contestaba al actualizador.** Todas las lecturas agotaban el tiempo porque el programa se presentaba como un navegador. Ahora se lee con `curl` y con su propio nombre, con un segundo intento.
+2. **Citas sin serie.** Se añaden: balanza avanzada de bienes de EE. UU., inventarios mayoristas (preliminar y final) y balanza comercial, leídas en el Census; Case-Shiller de 20 ciudades, en FRED; M3 y préstamos privados de la zona euro, en el BCE.
+
+Siguen sin serie: producción industrial y ventas minoristas de Japón (el METI rechaza programas), petróleo y gas (la EIA cierra el archivo hasta la hora), PMI de Chicago, KOF, Nationwide e IPC adelantado de España. Entran solo si un titular trae la cifra con prueba; si no, la casilla queda vacía.
