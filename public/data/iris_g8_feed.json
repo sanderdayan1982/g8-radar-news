@@ -3,7 +3,7 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-28T23:57:45.253Z",
+  "generated_at": "2026-12-29T00:02:51.148Z",
   "health": {
     "sources_active": 54,
     "sources_live": 54,
@@ -19,10 +19,10 @@
   "coverage": {
     "USD": {
       "count_72h": 64,
-      "count_official_45d": 246,
+      "count_official_45d": 245,
       "last_item_at": "2026-12-28T23:45:09.000Z",
-      "hours_since_last": 0.2,
-      "hours_since_last_business": 0.2,
+      "hours_since_last": 0.3,
+      "hours_since_last_business": 0.3,
       "silence": false
     },
     "EUR": {
@@ -37,40 +37,40 @@
       "count_72h": 5,
       "count_official_45d": 110,
       "last_item_at": "2026-12-28T05:46:01.000Z",
-      "hours_since_last": 18.2,
-      "hours_since_last_business": 18.2,
+      "hours_since_last": 18.3,
+      "hours_since_last_business": 18.3,
       "silence": true
     },
     "JPY": {
       "count_72h": 15,
       "count_official_45d": 199,
       "last_item_at": "2026-12-28T23:50:00.000Z",
-      "hours_since_last": 0.1,
-      "hours_since_last_business": 0.1,
+      "hours_since_last": 0.2,
+      "hours_since_last_business": 0.2,
       "silence": false
     },
     "CHF": {
       "count_72h": 18,
       "count_official_45d": 40,
       "last_item_at": "2026-12-28T23:25:09.000Z",
-      "hours_since_last": 0.5,
-      "hours_since_last_business": 0.5,
+      "hours_since_last": 0.6,
+      "hours_since_last_business": 0.6,
       "silence": false
     },
     "CAD": {
       "count_72h": 3,
       "count_official_45d": 61,
       "last_item_at": "2026-12-28T23:25:09.000Z",
-      "hours_since_last": 0.5,
-      "hours_since_last_business": 0.5,
+      "hours_since_last": 0.6,
+      "hours_since_last_business": 0.6,
       "silence": false
     },
     "AUD": {
       "count_72h": 35,
       "count_official_45d": 28,
       "last_item_at": "2026-12-28T19:53:00.000Z",
-      "hours_since_last": 4.1,
-      "hours_since_last_business": 4.1,
+      "hours_since_last": 4.2,
+      "hours_since_last_business": 4.2,
       "silence": false
     },
     "NZD": {
@@ -85,8 +85,8 @@
       "count_72h": 6,
       "count_official_45d": 0,
       "last_item_at": "2026-12-28T19:53:00.000Z",
-      "hours_since_last": 4.1,
-      "hours_since_last_business": 4.1
+      "hours_since_last": 4.2,
+      "hours_since_last_business": 4.2
     }
   },
   "risk_map": [
@@ -1130,7 +1130,7 @@
       "actual": null,
       "forecast": "56.2",
       "previous": "57.4",
-      "hours_from_now": 38.8,
+      "hours_from_now": 38.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1164,6 +1164,21 @@
       "window_status": "AVISO",
       "lock_class": "OTRO_HIGH",
       "lock_level": "AVISO",
+      "retirar_limitadas": false
+    },
+    {
+      "id": "ebc9b0e1c1ef5c15",
+      "currency": "JPY",
+      "title": "Bank Holiday",
+      "event_at": "2026-12-31T00:00:00.000Z",
+      "impact": "Holiday",
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "hours_from_now": 48,
+      "window_status": null,
+      "lock_class": null,
+      "lock_level": "NINGUNO",
       "retirar_limitadas": false
     }
   ],
@@ -29918,36 +29933,6 @@
       "category": "Fiscal",
       "categories": [
         "Fiscal"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "ec7468319b69ebba497b72278cdc541e37c393581162904e023d7d9818f16bdd",
-      "sha256": "ec7468319b69ebba497b72278cdc541e37c393581162904e023d7d9818f16bdd",
-      "title": "Jefferson, New Technology, Old Questions: Productivity Puzzles and the Macroeconomy",
-      "url": "https://www.federalreserve.gov/newsevents/speech/jefferson20261113a.htm",
-      "source": "Fed",
-      "source_id": "fed-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-11-14T00:00:00.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
       ],
       "legacy_category": "otro",
       "ficha_v6": null,
