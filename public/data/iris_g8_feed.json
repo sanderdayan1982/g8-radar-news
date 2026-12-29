@@ -3,7 +3,7 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-29T07:57:30.359Z",
+  "generated_at": "2026-12-29T08:02:36.244Z",
   "health": {
     "sources_active": 54,
     "sources_live": 54,
@@ -18,11 +18,11 @@
   },
   "coverage": {
     "USD": {
-      "count_72h": 75,
+      "count_72h": 76,
       "count_official_45d": 240,
-      "last_item_at": "2026-12-29T06:42:14.000Z",
-      "hours_since_last": 1.3,
-      "hours_since_last_business": 1.3,
+      "last_item_at": "2026-12-29T07:58:19.000Z",
+      "hours_since_last": 0.1,
+      "hours_since_last_business": 0.1,
       "silence": false
     },
     "EUR": {
@@ -66,11 +66,11 @@
       "silence": false
     },
     "AUD": {
-      "count_72h": 40,
+      "count_72h": 41,
       "count_official_45d": 28,
-      "last_item_at": "2026-12-29T07:40:57.000Z",
-      "hours_since_last": 0.3,
-      "hours_since_last_business": 0.3,
+      "last_item_at": "2026-12-29T07:58:19.000Z",
+      "hours_since_last": 0.1,
+      "hours_since_last_business": 0.1,
       "silence": false
     },
     "NZD": {
@@ -85,8 +85,8 @@
       "count_72h": 9,
       "count_official_45d": 0,
       "last_item_at": "2026-12-29T03:40:11.000Z",
-      "hours_since_last": 4.3,
-      "hours_since_last_business": 4.3
+      "hours_since_last": 4.4,
+      "hours_since_last_business": 4.4
     }
   },
   "risk_map": [
@@ -927,21 +927,6 @@
   ],
   "agenda_window": [
     {
-      "id": "f63c7a7ba6bf595d",
-      "currency": "GBP",
-      "title": "Bank Holiday",
-      "event_at": "2026-12-28T08:00:00.000Z",
-      "impact": "Holiday",
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "hours_from_now": -24,
-      "window_status": "✓ POST-EVENTO",
-      "lock_class": null,
-      "lock_level": "NINGUNO",
-      "retirar_limitadas": false
-    },
-    {
       "id": "f9d162d35e017626",
       "currency": "CAD",
       "title": "Bank Holiday",
@@ -1130,7 +1115,7 @@
       "actual": null,
       "forecast": "56.2",
       "previous": "57.4",
-      "hours_from_now": 30.8,
+      "hours_from_now": 30.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1190,7 +1175,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 47.1,
+      "hours_from_now": 47,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1811,6 +1796,38 @@
     }
   },
   "items": [
+    {
+      "id": "d45164177300351049159b512b56384a23f02d600be335c9423157aa5dbb0d41",
+      "sha256": "d45164177300351049159b512b56384a23f02d600be335c9423157aa5dbb0d41",
+      "title": "Why is the Australian Dollar struggling to attract buyers amid US-China trade jitters and Fed-RBA divergence? - www.tmgm.com",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQZGVrbkVId3d2UGxaRVZkeHVBN1Jxa0xfbktOaDd1VjFKNFJHQ0w1NE9PZjVXRWVCZjBCSFdtNlM4dWpTakExRVVzdzIwWTRXdmFoX0labTNFSDRJSWlwQ2NqXzdKQTNsbEJ2WlVSR2l5RlUtd3dHTDNEbXczVkk4elUyWTRJRmI4Y2h3TW1ockt3NEl2VUpxN2FHbnluZC1zY2dveFF3WVB1dlI3SmVJOUk2MEFnMVpDUVZ0M2ZCUm43N0ZZVEdhUGJrZFdEc1hKbnk4bmhMaXItbXhxbnRTa0dzaG1ZM1VGdGQyOFJoaw?oc=5",
+      "source": "Prensa AU",
+      "source_id": "au-press",
+      "source_type": "agencia",
+      "published_at": "2026-12-29T07:58:19.000Z",
+      "currencies": [
+        "USD",
+        "AUD"
+      ],
+      "divisas": [
+        "USD",
+        "AUD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
     {
       "id": "8a28d9cc3e310463f22beb3d47ecac67f4825218b2508a75cb498bc877d62063",
       "sha256": "8a28d9cc3e310463f22beb3d47ecac67f4825218b2508a75cb498bc877d62063",
@@ -4594,36 +4611,6 @@
       "z": null
     },
     {
-      "id": "32888656d8c09e27766c48437cef842991908c06ef7a32b0315bdb21cc0fcbe5",
-      "sha256": "32888656d8c09e27766c48437cef842991908c06ef7a32b0315bdb21cc0fcbe5",
-      "title": "SNB sight deposits, week ending 25 December 2026: CHF 461.3bn (+5.2bn on the week)",
-      "url": "https://data.snb.ch/en/topics/snb/cube/snbgwdchfsgw?week=2026-12-25",
-      "source": "SNB",
-      "source_id": "snb-deposits",
-      "source_type": "oficial",
-      "published_at": "2026-12-28T09:00:00.000Z",
-      "currencies": [
-        "CHF"
-      ],
-      "divisas": [
-        "CHF"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "EA-4",
-      "mmt_lens": "INTERVENCION_SOBERANA_EA4",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "27a621b6353ccd1b9e8dcbd76b690d3497d9a2965b97a1aafc5a5b9f3f869dee",
       "sha256": "27a621b6353ccd1b9e8dcbd76b690d3497d9a2965b97a1aafc5a5b9f3f869dee",
       "title": "U.S. auto sector dreads Trump's 'catastrophic' Jan. 1 tariffs — just like Canadians",
@@ -4649,6 +4636,36 @@
       "mmt_lens": "COST_PUSH",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "32888656d8c09e27766c48437cef842991908c06ef7a32b0315bdb21cc0fcbe5",
+      "sha256": "32888656d8c09e27766c48437cef842991908c06ef7a32b0315bdb21cc0fcbe5",
+      "title": "SNB sight deposits, week ending 25 December 2026: CHF 461.3bn (+5.2bn on the week)",
+      "url": "https://data.snb.ch/en/topics/snb/cube/snbgwdchfsgw?week=2026-12-25",
+      "source": "SNB",
+      "source_id": "snb-deposits",
+      "source_type": "oficial",
+      "published_at": "2026-12-28T09:00:00.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "EA-4",
+      "mmt_lens": "INTERVENCION_SOBERANA_EA4",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
       "actual": null,
       "forecast": null,
       "previous": null,
@@ -14276,36 +14293,6 @@
       "z": null
     },
     {
-      "id": "cdcae72a654cd7f798b6950ce72593809fb291450f8cecb575431253595df79d",
-      "sha256": "cdcae72a654cd7f798b6950ce72593809fb291450f8cecb575431253595df79d",
-      "title": "Producer Price Indexes - November 2026 - Bureau of Labor Statistics (.gov)",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WLUtfRGU5ZUVDUDByWWI2Qm1XMTFyNDlIQi00d2ZOVHhFMGZUNzJtVlNsN3N4X1hvU2lGbVNQY2xvMkJXSjZSNTA2LWhDN2V1SkpDMkFqcw?oc=5",
-      "source": "BLS / BEA",
-      "source_id": "us-bls-bea",
-      "source_type": "oficial",
-      "published_at": "2026-12-15T08:00:00.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "Inflacion_Empleo",
-      "categories": [
-        "Inflacion_Empleo"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "ddf91618096eb67015975bdd0d9f7ac6f6f2c96d3e3e4b84ed305042147c570d",
       "sha256": "ddf91618096eb67015975bdd0d9f7ac6f6f2c96d3e3e4b84ed305042147c570d",
       "title": "Issues Re-opened through Liquidity Enhancement Auction on December 15, 2026",
@@ -14328,6 +14315,36 @@
       "legacy_category": "mercado",
       "ficha_v6": "A12 / B10 / C3",
       "mmt_lens": "FLUJO_FISCAL_NFA",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "cdcae72a654cd7f798b6950ce72593809fb291450f8cecb575431253595df79d",
+      "sha256": "cdcae72a654cd7f798b6950ce72593809fb291450f8cecb575431253595df79d",
+      "title": "Producer Price Indexes - November 2026 - Bureau of Labor Statistics (.gov)",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WLUtfRGU5ZUVDUDByWWI2Qm1XMTFyNDlIQi00d2ZOVHhFMGZUNzJtVlNsN3N4X1hvU2lGbVNQY2xvMkJXSjZSNTA2LWhDN2V1SkpDMkFqcw?oc=5",
+      "source": "BLS / BEA",
+      "source_id": "us-bls-bea",
+      "source_type": "oficial",
+      "published_at": "2026-12-15T08:00:00.000Z",
+      "currencies": [
+        "USD"
+      ],
+      "divisas": [
+        "USD"
+      ],
+      "category": "Inflacion_Empleo",
+      "categories": [
+        "Inflacion_Empleo"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 2,
       "actual": null,
