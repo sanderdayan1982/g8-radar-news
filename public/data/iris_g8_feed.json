@@ -3,7 +3,7 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-29T18:15:16.471Z",
+  "generated_at": "2026-12-29T18:20:24.611Z",
   "health": {
     "sources_active": 54,
     "sources_live": 54,
@@ -21,56 +21,56 @@
       "count_72h": 97,
       "count_official_45d": 240,
       "last_item_at": "2026-12-29T18:09:02.000Z",
-      "hours_since_last": 0.1,
-      "hours_since_last_business": 0.1,
+      "hours_since_last": 0.2,
+      "hours_since_last_business": 0.2,
       "silence": false
     },
     "EUR": {
       "count_72h": 5,
       "count_official_45d": 141,
       "last_item_at": "2026-12-29T13:28:09.000Z",
-      "hours_since_last": 4.8,
-      "hours_since_last_business": 4.8,
+      "hours_since_last": 4.9,
+      "hours_since_last_business": 4.9,
       "silence": false
     },
     "GBP": {
       "count_72h": 6,
       "count_official_45d": 111,
       "last_item_at": "2026-12-29T09:52:26.000Z",
-      "hours_since_last": 8.4,
-      "hours_since_last_business": 8.4,
+      "hours_since_last": 8.5,
+      "hours_since_last_business": 8.5,
       "silence": false
     },
     "JPY": {
       "count_72h": 23,
       "count_official_45d": 218,
       "last_item_at": "2026-12-29T15:02:43.000Z",
-      "hours_since_last": 3.2,
-      "hours_since_last_business": 3.2,
+      "hours_since_last": 3.3,
+      "hours_since_last_business": 3.3,
       "silence": false
     },
     "CHF": {
       "count_72h": 28,
       "count_official_45d": 40,
       "last_item_at": "2026-12-29T17:46:23.000Z",
-      "hours_since_last": 0.5,
-      "hours_since_last_business": 0.5,
+      "hours_since_last": 0.6,
+      "hours_since_last_business": 0.6,
       "silence": false
     },
     "CAD": {
       "count_72h": 6,
       "count_official_45d": 60,
       "last_item_at": "2026-12-29T15:02:43.000Z",
-      "hours_since_last": 3.2,
-      "hours_since_last_business": 3.2,
+      "hours_since_last": 3.3,
+      "hours_since_last_business": 3.3,
       "silence": false
     },
     "AUD": {
       "count_72h": 45,
       "count_official_45d": 28,
       "last_item_at": "2026-12-29T13:01:00.000Z",
-      "hours_since_last": 5.2,
-      "hours_since_last_business": 5.2,
+      "hours_since_last": 5.3,
+      "hours_since_last_business": 5.3,
       "silence": false
     },
     "NZD": {
@@ -85,8 +85,8 @@
       "count_72h": 9,
       "count_official_45d": 0,
       "last_item_at": "2026-12-29T03:40:11.000Z",
-      "hours_since_last": 14.6,
-      "hours_since_last_business": 14.6
+      "hours_since_last": 14.7,
+      "hours_since_last_business": 14.7
     }
   },
   "risk_map": [
@@ -1055,7 +1055,7 @@
       "actual": null,
       "forecast": "56.2",
       "previous": "57.4",
-      "hours_from_now": 20.5,
+      "hours_from_now": 20.4,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1115,7 +1115,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 36.8,
+      "hours_from_now": 36.7,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -5971,6 +5971,36 @@
       "z": null
     },
     {
+      "id": "32888656d8c09e27766c48437cef842991908c06ef7a32b0315bdb21cc0fcbe5",
+      "sha256": "32888656d8c09e27766c48437cef842991908c06ef7a32b0315bdb21cc0fcbe5",
+      "title": "SNB sight deposits, week ending 25 December 2026: CHF 461.3bn (+5.2bn on the week)",
+      "url": "https://data.snb.ch/en/topics/snb/cube/snbgwdchfsgw?week=2026-12-25",
+      "source": "SNB",
+      "source_id": "snb-deposits",
+      "source_type": "oficial",
+      "published_at": "2026-12-28T09:00:00.000Z",
+      "currencies": [
+        "CHF"
+      ],
+      "divisas": [
+        "CHF"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "EA-4",
+      "mmt_lens": "INTERVENCION_SOBERANA_EA4",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
       "id": "27a621b6353ccd1b9e8dcbd76b690d3497d9a2965b97a1aafc5a5b9f3f869dee",
       "sha256": "27a621b6353ccd1b9e8dcbd76b690d3497d9a2965b97a1aafc5a5b9f3f869dee",
       "title": "U.S. auto sector dreads Trump's 'catastrophic' Jan. 1 tariffs — just like Canadians",
@@ -5996,36 +6026,6 @@
       "mmt_lens": "COST_PUSH",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "32888656d8c09e27766c48437cef842991908c06ef7a32b0315bdb21cc0fcbe5",
-      "sha256": "32888656d8c09e27766c48437cef842991908c06ef7a32b0315bdb21cc0fcbe5",
-      "title": "SNB sight deposits, week ending 25 December 2026: CHF 461.3bn (+5.2bn on the week)",
-      "url": "https://data.snb.ch/en/topics/snb/cube/snbgwdchfsgw?week=2026-12-25",
-      "source": "SNB",
-      "source_id": "snb-deposits",
-      "source_type": "oficial",
-      "published_at": "2026-12-28T09:00:00.000Z",
-      "currencies": [
-        "CHF"
-      ],
-      "divisas": [
-        "CHF"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "EA-4",
-      "mmt_lens": "INTERVENCION_SOBERANA_EA4",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
       "actual": null,
       "forecast": null,
       "previous": null,
