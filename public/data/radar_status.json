@@ -1,25 +1,17 @@
 {
   "schema": "radar-status/v1",
-  "last_check_at": "2026-12-29T03:31:16.311Z",
-  "feed_generated_at": "2026-12-29T03:31:16.268Z",
+  "last_check_at": "2026-12-29T03:36:23.941Z",
+  "feed_generated_at": "2026-12-29T03:36:23.900Z",
   "wrote_full_feed": true,
-  "new_items": 0,
+  "new_items": 1,
   "sources": {
-    "ok": 53,
+    "ok": 54,
     "cached": 0,
     "empty": 0,
-    "error": 1,
+    "error": 0,
     "total": 54
   },
-  "failing_sources": [
-    {
-      "id": "au-abs-treasury",
-      "status": "error",
-      "last_error": "HTTP 429",
-      "last_success_at": "2026-12-29T03:26:04.266Z",
-      "consecutive_failures": 1
-    }
-  ],
+  "failing_sources": [],
   "calendar_events": 36,
   "cadence": "Hourly GitHub Actions trigger + self-clocked loop: every 5 min, every 60 s within 15 min of a High-impact event"
 }
