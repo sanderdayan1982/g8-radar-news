@@ -1,60 +1,17 @@
 {
   "schema": "radar-status/v1",
-  "last_check_at": "2026-12-30T22:50:49.147Z",
-  "feed_generated_at": "2026-12-30T22:50:49.112Z",
+  "last_check_at": "2026-12-30T22:55:54.882Z",
+  "feed_generated_at": "2026-12-30T22:55:54.847Z",
   "wrote_full_feed": true,
-  "new_items": 0,
+  "new_items": 1,
   "sources": {
-    "ok": 48,
+    "ok": 54,
     "cached": 0,
-    "empty": 2,
-    "error": 4,
+    "empty": 0,
+    "error": 0,
     "total": 54
   },
-  "failing_sources": [
-    {
-      "id": "nz-treasury",
-      "status": "empty_feed",
-      "last_error": "HTTP null con 0 titulares extraídos: The operation was aborted due to timeout",
-      "last_success_at": "2026-12-30T22:22:37.398Z",
-      "consecutive_failures": 6
-    },
-    {
-      "id": "us-bls-bea",
-      "status": "error",
-      "last_error": "HTTP 503",
-      "last_success_at": "2026-12-30T22:22:37.398Z",
-      "consecutive_failures": 6
-    },
-    {
-      "id": "eurostat",
-      "status": "error",
-      "last_error": "The operation was aborted due to timeout",
-      "last_success_at": "2026-12-30T22:22:37.398Z",
-      "consecutive_failures": 6
-    },
-    {
-      "id": "au-abs-treasury",
-      "status": "error",
-      "last_error": "HTTP 503",
-      "last_success_at": "2026-12-30T22:22:37.398Z",
-      "consecutive_failures": 6
-    },
-    {
-      "id": "au-press",
-      "status": "error",
-      "last_error": "The operation was aborted due to timeout",
-      "last_success_at": "2026-12-30T22:22:37.398Z",
-      "consecutive_failures": 6
-    },
-    {
-      "id": "rnz-business",
-      "status": "empty_feed",
-      "last_error": "HTTP 200 con 0 titulares extraídos: The operation was aborted due to timeout",
-      "last_success_at": "2026-12-30T22:39:52.922Z",
-      "consecutive_failures": 2
-    }
-  ],
+  "failing_sources": [],
   "calendar_events": 36,
   "cadence": "Hourly GitHub Actions trigger + self-clocked loop: every 5 min, every 60 s within 15 min of a High-impact event"
 }
