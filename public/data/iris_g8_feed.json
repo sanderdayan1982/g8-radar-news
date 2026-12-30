@@ -3,16 +3,16 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-30T01:25:16.965Z",
+  "generated_at": "2026-12-30T01:30:23.063Z",
   "health": {
-    "sources_active": 54,
-    "sources_live": 54,
+    "sources_active": 53,
+    "sources_live": 53,
     "sources_cached": 0,
     "sources_total": 54,
-    "sources_empty": 0,
+    "sources_empty": 1,
     "sources_error": 0,
     "agenda_events_count": 36,
-    "status": "CLEAN",
+    "status": "DEGRADED",
     "agenda_state": "UP_TO_DATE",
     "agenda_covered_until": "2027-01-03T21:00:00.000Z"
   },
@@ -21,8 +21,8 @@
       "count_72h": 112,
       "count_official_45d": 242,
       "last_item_at": "2026-12-30T01:05:15.000Z",
-      "hours_since_last": 0.3,
-      "hours_since_last_business": 0.3,
+      "hours_since_last": 0.4,
+      "hours_since_last_business": 0.4,
       "silence": false
     },
     "EUR": {
@@ -37,56 +37,56 @@
       "count_72h": 6,
       "count_official_45d": 111,
       "last_item_at": "2026-12-29T09:52:26.000Z",
-      "hours_since_last": 15.5,
-      "hours_since_last_business": 15.5,
+      "hours_since_last": 15.6,
+      "hours_since_last_business": 15.6,
       "silence": true
     },
     "JPY": {
       "count_72h": 23,
       "count_official_45d": 218,
       "last_item_at": "2026-12-29T15:02:43.000Z",
-      "hours_since_last": 10.4,
-      "hours_since_last_business": 10.4,
+      "hours_since_last": 10.5,
+      "hours_since_last_business": 10.5,
       "silence": false
     },
     "CHF": {
       "count_72h": 28,
       "count_official_45d": 40,
       "last_item_at": "2026-12-29T17:46:23.000Z",
-      "hours_since_last": 7.6,
-      "hours_since_last_business": 7.6,
+      "hours_since_last": 7.7,
+      "hours_since_last_business": 7.7,
       "silence": false
     },
     "CAD": {
       "count_72h": 6,
       "count_official_45d": 60,
       "last_item_at": "2026-12-29T15:02:43.000Z",
-      "hours_since_last": 10.4,
-      "hours_since_last_business": 10.4,
+      "hours_since_last": 10.5,
+      "hours_since_last_business": 10.5,
       "silence": false
     },
     "AUD": {
       "count_72h": 50,
       "count_official_45d": 28,
       "last_item_at": "2026-12-30T01:17:00.000Z",
-      "hours_since_last": 0.1,
-      "hours_since_last_business": 0.1,
+      "hours_since_last": 0.2,
+      "hours_since_last_business": 0.2,
       "silence": false
     },
     "NZD": {
       "count_72h": 2,
       "count_official_45d": 56,
       "last_item_at": "2026-12-27T23:36:03.000Z",
-      "hours_since_last": 49.8,
-      "hours_since_last_business": 49.4,
+      "hours_since_last": 49.9,
+      "hours_since_last_business": 49.5,
       "silence": true
     },
     "XAU": {
       "count_72h": 11,
       "count_official_45d": 0,
       "last_item_at": "2026-12-29T21:25:12.000Z",
-      "hours_since_last": 4,
-      "hours_since_last_business": 4
+      "hours_since_last": 4.1,
+      "hours_since_last_business": 4.1
     }
   },
   "risk_map": [
@@ -99,7 +99,7 @@
           "lock_class": "OTRO_HIGH",
           "title": "FOMC Meeting Minutes",
           "time": "2026-12-30T19:00:00.000Z",
-          "hours_until": 17.6,
+          "hours_until": 17.5,
           "retirar_limitadas": false
         }
       ],
@@ -119,7 +119,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Israel x Iran ceasefire continues through December 31?",
-          "d24h_pp": 0.4
+          "d24h_pp": 0.55
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -129,7 +129,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?",
-          "d24h_pp": 0.5
+          "d24h_pp": 0.75
         },
         {
           "theme": "WASHINGTON",
@@ -149,12 +149,12 @@
         {
           "theme": "WASHINGTON",
           "question": "Will Trump veto the chip export bill?",
-          "d24h_pp": -1.95
+          "d24h_pp": 0.55
         },
         {
           "theme": "WASHINGTON",
           "question": "Trump impeached and removed before 2028?",
-          "d24h_pp": 0.1
+          "d24h_pp": 0.15
         },
         {
           "theme": "CHINA_TAIWAN",
@@ -209,7 +209,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Israel x Iran ceasefire continues through December 31?",
-          "d24h_pp": 0.4
+          "d24h_pp": 0.55
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -219,7 +219,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?",
-          "d24h_pp": 0.5
+          "d24h_pp": 0.75
         },
         {
           "theme": "RUSIA_UCRANIA",
@@ -229,7 +229,7 @@
         {
           "theme": "RUSIA_UCRANIA",
           "question": "NATO x Russia military clash by December 31, 2026?",
-          "d24h_pp": -1.65
+          "d24h_pp": -1.6
         },
         {
           "theme": "RUSIA_UCRANIA",
@@ -267,7 +267,7 @@
         {
           "theme": "RUSIA_UCRANIA",
           "question": "NATO x Russia military clash by December 31, 2026?",
-          "d24h_pp": -1.65
+          "d24h_pp": -1.6
         },
         {
           "theme": "RUSIA_UCRANIA",
@@ -310,7 +310,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Israel x Iran ceasefire continues through December 31?",
-          "d24h_pp": 0.4
+          "d24h_pp": 0.55
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -320,7 +320,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?",
-          "d24h_pp": 0.5
+          "d24h_pp": 0.75
         },
         {
           "theme": "CHINA_TAIWAN",
@@ -373,7 +373,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Israel x Iran ceasefire continues through December 31?",
-          "d24h_pp": 0.4
+          "d24h_pp": 0.55
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -383,7 +383,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?",
-          "d24h_pp": 0.5
+          "d24h_pp": 0.75
         },
         {
           "theme": "RUSIA_UCRANIA",
@@ -393,7 +393,7 @@
         {
           "theme": "RUSIA_UCRANIA",
           "question": "NATO x Russia military clash by December 31, 2026?",
-          "d24h_pp": -1.65
+          "d24h_pp": -1.6
         },
         {
           "theme": "RUSIA_UCRANIA",
@@ -436,7 +436,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Israel x Iran ceasefire continues through December 31?",
-          "d24h_pp": 0.4
+          "d24h_pp": 0.55
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -446,7 +446,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?",
-          "d24h_pp": 0.5
+          "d24h_pp": 0.75
         }
       ],
       "ea4_24h": false,
@@ -549,7 +549,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Israel x Iran ceasefire continues through December 31?",
-          "d24h_pp": 0.4
+          "d24h_pp": 0.55
         },
         {
           "theme": "IRAN_ORIENTE_MEDIO",
@@ -559,7 +559,7 @@
         {
           "theme": "IRAN_ORIENTE_MEDIO",
           "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?",
-          "d24h_pp": 0.5
+          "d24h_pp": 0.75
         },
         {
           "theme": "RUSIA_UCRANIA",
@@ -569,7 +569,7 @@
         {
           "theme": "RUSIA_UCRANIA",
           "question": "NATO x Russia military clash by December 31, 2026?",
-          "d24h_pp": -1.65
+          "d24h_pp": -1.6
         },
         {
           "theme": "RUSIA_UCRANIA",
@@ -604,12 +604,12 @@
         {
           "theme": "WASHINGTON",
           "question": "Will Trump veto the chip export bill?",
-          "d24h_pp": -1.95
+          "d24h_pp": 0.55
         },
         {
           "theme": "WASHINGTON",
           "question": "Trump impeached and removed before 2028?",
-          "d24h_pp": 0.1
+          "d24h_pp": 0.15
         }
       ],
       "ea4_24h": false,
@@ -935,7 +935,7 @@
       "actual": "-162.7B",
       "forecast": "-145.7B",
       "previous": "-149.5B",
-      "hours_from_now": -35.9,
+      "hours_from_now": -36,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -950,7 +950,7 @@
       "actual": "0.2%",
       "forecast": "0.5%",
       "previous": "0.9%",
-      "hours_from_now": -35.9,
+      "hours_from_now": -36,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -965,7 +965,7 @@
       "actual": "-0.6%",
       "forecast": "0.1%",
       "previous": "0.0%",
-      "hours_from_now": -11.4,
+      "hours_from_now": -11.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -980,7 +980,7 @@
       "actual": "2.4%",
       "forecast": "2.4%",
       "previous": "2.6%",
-      "hours_from_now": -11.4,
+      "hours_from_now": -11.5,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -995,7 +995,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": -3.9,
+      "hours_from_now": -4,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1010,7 +1010,7 @@
       "actual": null,
       "forecast": "-0.1%",
       "previous": "-0.2%",
-      "hours_from_now": 5.6,
+      "hours_from_now": 5.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1025,7 +1025,7 @@
       "actual": null,
       "forecast": "105.6",
       "previous": "106.1",
-      "hours_from_now": 6.6,
+      "hours_from_now": 6.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1040,7 +1040,7 @@
       "actual": null,
       "forecast": "3.7%",
       "previous": "4.1%",
-      "hours_from_now": 6.6,
+      "hours_from_now": 6.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1055,7 +1055,7 @@
       "actual": null,
       "forecast": "3.5%",
       "previous": "3.6%",
-      "hours_from_now": 7.6,
+      "hours_from_now": 7.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1070,7 +1070,7 @@
       "actual": null,
       "forecast": "3.1%",
       "previous": "3.1%",
-      "hours_from_now": 7.6,
+      "hours_from_now": 7.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1085,7 +1085,7 @@
       "actual": null,
       "forecast": "56.2",
       "previous": "57.4",
-      "hours_from_now": 13.3,
+      "hours_from_now": 13.2,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1100,7 +1100,7 @@
       "actual": null,
       "forecast": "0.5M",
       "previous": "0.8M",
-      "hours_from_now": 14.1,
+      "hours_from_now": 14,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1115,7 +1115,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 17.6,
+      "hours_from_now": 17.5,
       "window_status": "AVISO",
       "lock_class": "OTRO_HIGH",
       "lock_level": "AVISO",
@@ -1130,7 +1130,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 22.6,
+      "hours_from_now": 22.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1145,7 +1145,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 29.6,
+      "hours_from_now": 29.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1160,7 +1160,7 @@
       "actual": null,
       "forecast": "188K",
       "previous": "181K",
-      "hours_from_now": 36.1,
+      "hours_from_now": 36,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1175,7 +1175,7 @@
       "actual": null,
       "forecast": "-92B",
       "previous": "-101B",
-      "hours_from_now": 38.1,
+      "hours_from_now": 38,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1190,7 +1190,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 42.6,
+      "hours_from_now": 42.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1205,7 +1205,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 43.6,
+      "hours_from_now": 43.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1220,7 +1220,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 46.6,
+      "hours_from_now": 46.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1235,7 +1235,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 46.6,
+      "hours_from_now": 46.5,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1289,7 +1289,7 @@
         "event_title": "Israel x Iran ceasefire continues through...?",
         "question": "Israel x Iran ceasefire continues through December 31?",
         "prob": 97.5,
-        "d24h_pp": 0.4,
+        "d24h_pp": 0.55,
         "volume": 71909621.23,
         "liquidity": 121084.72,
         "end_date": "2027-01-01T04:59:00Z",
@@ -1327,7 +1327,7 @@
         "event_title": "Iran leader end of 2026?",
         "question": "Will Mojtaba Khamenei be head of state in Iran end of 2026?",
         "prob": 99.65,
-        "d24h_pp": 0.5,
+        "d24h_pp": 0.75,
         "volume": 42307487.96,
         "liquidity": 2032149.22,
         "end_date": "2027-01-01T04:59:00Z",
@@ -1363,7 +1363,7 @@
         "event_title": "NATO x Russia military clash by...?",
         "question": "NATO x Russia military clash by December 31, 2026?",
         "prob": 1.2,
-        "d24h_pp": -1.65,
+        "d24h_pp": -1.6,
         "volume": 14570011.32,
         "liquidity": 55725.59,
         "end_date": "2027-01-01T04:59:00Z",
@@ -1476,7 +1476,7 @@
         "event_title": "Will Trump veto the chip export bill?",
         "question": "Will Trump veto the chip export bill?",
         "prob": 3.4,
-        "d24h_pp": -1.95,
+        "d24h_pp": 0.55,
         "volume": 564486.01,
         "liquidity": 103687.82,
         "end_date": "2027-04-01T03:59:00Z",
@@ -1491,7 +1491,7 @@
         "event_title": "Trump impeached and removed by...?",
         "question": "Trump impeached and removed before 2028?",
         "prob": 20.75,
-        "d24h_pp": 0.1,
+        "d24h_pp": 0.15,
         "volume": 432233.9,
         "liquidity": 583251.13,
         "end_date": "2028-01-01T04:59:00Z",
