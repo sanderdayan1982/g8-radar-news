@@ -3,7 +3,7 @@
   "version": "3.0.0",
   "engine_version": "mmt-agent-op-v4.1-G8",
   "llm_calls": 0,
-  "generated_at": "2026-12-30T18:59:50.606Z",
+  "generated_at": "2026-12-30T19:00:56.220Z",
   "health": {
     "sources_active": 54,
     "sources_live": 54,
@@ -19,18 +19,18 @@
   "coverage": {
     "USD": {
       "count_72h": 153,
-      "count_official_45d": 241,
-      "last_item_at": "2026-12-30T18:42:40.000Z",
-      "hours_since_last": 0.3,
-      "hours_since_last_business": 0.3,
+      "count_official_45d": 242,
+      "last_item_at": "2026-12-30T19:00:00.000Z",
+      "hours_since_last": 0,
+      "hours_since_last_business": 0,
       "silence": false
     },
     "EUR": {
       "count_72h": 7,
       "count_official_45d": 142,
       "last_item_at": "2026-12-30T15:27:17.000Z",
-      "hours_since_last": 3.5,
-      "hours_since_last_business": 3.5,
+      "hours_since_last": 3.6,
+      "hours_since_last_business": 3.6,
       "silence": false
     },
     "GBP": {
@@ -45,28 +45,28 @@
       "count_72h": 28,
       "count_official_45d": 220,
       "last_item_at": "2026-12-30T15:27:47.000Z",
-      "hours_since_last": 3.5,
-      "hours_since_last_business": 3.5,
+      "hours_since_last": 3.6,
+      "hours_since_last_business": 3.6,
       "silence": false
     },
     "CHF": {
       "count_72h": 34,
       "count_official_45d": 40,
       "last_item_at": "2026-12-30T15:27:47.000Z",
-      "hours_since_last": 3.5,
-      "hours_since_last_business": 3.5,
+      "hours_since_last": 3.6,
+      "hours_since_last_business": 3.6,
       "silence": false
     },
     "CAD": {
       "count_72h": 6,
       "count_official_45d": 60,
       "last_item_at": "2026-12-30T15:27:47.000Z",
-      "hours_since_last": 3.5,
-      "hours_since_last_business": 3.5,
+      "hours_since_last": 3.6,
+      "hours_since_last_business": 3.6,
       "silence": false
     },
     "AUD": {
-      "count_72h": 55,
+      "count_72h": 53,
       "count_official_45d": 28,
       "last_item_at": "2026-12-30T18:00:00.000Z",
       "hours_since_last": 1,
@@ -92,17 +92,9 @@
   "risk_map": [
     {
       "currency": "USD",
-      "risk_level": "MEDIO",
-      "lock_level": "AVISO",
-      "lock_events": [
-        {
-          "lock_class": "OTRO_HIGH",
-          "title": "FOMC Meeting Minutes",
-          "time": "2026-12-30T19:00:00.000Z",
-          "hours_until": 0,
-          "retirar_limitadas": false
-        }
-      ],
+      "risk_level": "BAJO",
+      "lock_level": "NINGUNO",
+      "lock_events": [],
       "retirar_limitadas": false,
       "silence": false,
       "polymarket": [
@@ -184,9 +176,7 @@
       ],
       "ea4_24h": false,
       "agenda_confirmed": true,
-      "reasons": [
-        "evento de alto impacto"
-      ]
+      "reasons": []
     },
     {
       "currency": "EUR",
@@ -620,87 +610,73 @@
   "pair_risk": [
     {
       "pair": "EURUSD",
-      "risk_level": "MEDIO",
-      "lock_level": "AVISO",
+      "risk_level": "BAJO",
+      "lock_level": "NINGUNO",
       "legs": {
         "base": "EUR",
         "quote": "USD"
       },
-      "reasons": [
-        "evento de alto impacto"
-      ]
+      "reasons": []
     },
     {
       "pair": "GBPUSD",
-      "risk_level": "MEDIO",
-      "lock_level": "AVISO",
+      "risk_level": "BAJO",
+      "lock_level": "NINGUNO",
       "legs": {
         "base": "GBP",
         "quote": "USD"
       },
-      "reasons": [
-        "evento de alto impacto"
-      ]
+      "reasons": []
     },
     {
       "pair": "USDJPY",
-      "risk_level": "MEDIO",
-      "lock_level": "AVISO",
+      "risk_level": "BAJO",
+      "lock_level": "NINGUNO",
       "legs": {
         "base": "USD",
         "quote": "JPY"
       },
-      "reasons": [
-        "evento de alto impacto"
-      ]
+      "reasons": []
     },
     {
       "pair": "USDCHF",
-      "risk_level": "MEDIO",
-      "lock_level": "AVISO",
+      "risk_level": "BAJO",
+      "lock_level": "NINGUNO",
       "legs": {
         "base": "USD",
         "quote": "CHF"
       },
-      "reasons": [
-        "evento de alto impacto"
-      ]
+      "reasons": []
     },
     {
       "pair": "USDCAD",
-      "risk_level": "MEDIO",
-      "lock_level": "AVISO",
+      "risk_level": "BAJO",
+      "lock_level": "NINGUNO",
       "legs": {
         "base": "USD",
         "quote": "CAD"
       },
-      "reasons": [
-        "evento de alto impacto"
-      ]
+      "reasons": []
     },
     {
       "pair": "AUDUSD",
-      "risk_level": "MEDIO",
-      "lock_level": "AVISO",
+      "risk_level": "BAJO",
+      "lock_level": "NINGUNO",
       "legs": {
         "base": "AUD",
         "quote": "USD"
       },
-      "reasons": [
-        "evento de alto impacto"
-      ]
+      "reasons": []
     },
     {
       "pair": "NZDUSD",
-      "risk_level": "MEDIO",
-      "lock_level": "AVISO",
+      "risk_level": "BAJO",
+      "lock_level": "NINGUNO",
       "legs": {
         "base": "NZD",
         "quote": "USD"
       },
-      "reasons": [
-        "evento de alto impacto"
-      ]
+      "reasons": []
     },
     {
       "pair": "EURGBP",
@@ -914,15 +890,13 @@
     },
     {
       "pair": "XAUUSD",
-      "risk_level": "MEDIO",
-      "lock_level": "AVISO",
+      "risk_level": "BAJO",
+      "lock_level": "NINGUNO",
       "legs": {
         "base": "XAU",
         "quote": "USD"
       },
-      "reasons": [
-        "evento de alto impacto"
-      ]
+      "reasons": []
     }
   ],
   "agenda_window": [
@@ -1055,7 +1029,7 @@
       "actual": null,
       "forecast": "56.2",
       "previous": "57.4",
-      "hours_from_now": -4.2,
+      "hours_from_now": -4.3,
       "window_status": "✓ POST-EVENTO",
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1086,9 +1060,9 @@
       "forecast": null,
       "previous": null,
       "hours_from_now": 0,
-      "window_status": "AVISO",
+      "window_status": "✓ POST-EVENTO",
       "lock_class": "OTRO_HIGH",
-      "lock_level": "AVISO",
+      "lock_level": "NINGUNO",
       "retirar_limitadas": false
     },
     {
@@ -1265,7 +1239,7 @@
       "actual": null,
       "forecast": null,
       "previous": null,
-      "hours_from_now": 36.1,
+      "hours_from_now": 36,
       "window_status": null,
       "lock_class": null,
       "lock_level": "NINGUNO",
@@ -1920,6 +1894,36 @@
     }
   },
   "items": [
+    {
+      "id": "0431bafc727dfa559704612b36961b6925a309f7079749202b45e023ea0d13ab",
+      "sha256": "0431bafc727dfa559704612b36961b6925a309f7079749202b45e023ea0d13ab",
+      "title": "Minutes of the Federal Open Market Committee, December 8-9, 2026",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+      "source": "Fed",
+      "source_id": "fed",
+      "source_type": "oficial",
+      "published_at": "2026-12-30T19:00:00.000Z",
+      "currencies": [
+        "USD"
+      ],
+      "divisas": [
+        "USD"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
     {
       "id": "95211ac60530e423a0e188d8139b3fa87ca30b4435ed5217b78236a276e48e15",
       "sha256": "95211ac60530e423a0e188d8139b3fa87ca30b4435ed5217b78236a276e48e15",
@@ -3822,9 +3826,9 @@
       "z": null
     },
     {
-      "id": "7c8494bd568cf426f28a6a496f3792d11d1aa16c7437737b8b6761ba311bd2a9",
-      "sha256": "7c8494bd568cf426f28a6a496f3792d11d1aa16c7437737b8b6761ba311bd2a9",
-      "title": "AI boom puts five tech giants on track to outspend rest of S&P 500 combined",
+      "id": "c442e62e3c0acd7a67c926d0639b4edaa746e8b908342691a77cbce6af2c5d97",
+      "sha256": "c442e62e3c0acd7a67c926d0639b4edaa746e8b908342691a77cbce6af2c5d97",
+      "title": "Five tech giants on track to spend $1.2tn next year as AI dominates Wall Street",
       "url": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
       "source": "FT",
       "source_id": "ft-markets",
@@ -3852,6 +3856,32 @@
       "sha256": "45df68dfaebe589f9c29b25606aca16dfb476f3b52438d0452f3a177e72f37a6",
       "title": "Biggest hedge funds thrive in banner fundraising year for sector",
       "url": "https://www.ft.com/content/78924e1b-5bf2-4922-8d6f-031efb6d3e99?syn-25a6b1a6=1",
+      "source": "FT",
+      "source_id": "ft-markets",
+      "source_type": "agencia",
+      "published_at": "2026-12-30T05:00:13.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "Otros",
+      "categories": [
+        "Otros"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 1,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "7c8494bd568cf426f28a6a496f3792d11d1aa16c7437737b8b6761ba311bd2a9",
+      "sha256": "7c8494bd568cf426f28a6a496f3792d11d1aa16c7437737b8b6761ba311bd2a9",
+      "title": "AI boom puts five tech giants on track to outspend rest of S&P 500 combined",
+      "url": "https://www.ft.com/content/ff4d3c82-e08a-4ffb-958d-26a6047f9a55?syn-25a6b1a6=1",
       "source": "FT",
       "source_id": "ft-markets",
       "source_type": "agencia",
@@ -11394,96 +11424,6 @@
       "z": null
     },
     {
-      "id": "d071b2ea4223100c14544afadb4de8c8e015d908bfb7a5af2a94cf7964f9a829",
-      "sha256": "d071b2ea4223100c14544afadb4de8c8e015d908bfb7a5af2a94cf7964f9a829",
-      "title": "US attack on Cuba more of a headline risk than a macro risk, for now",
-      "url": "",
-      "source": "InvestingLive",
-      "source_id": "investinglive",
-      "source_type": "agencia",
-      "published_at": "2026-12-27T19:00:53.000Z",
-      "currencies": [
-        "USD"
-      ],
-      "divisas": [
-        "USD"
-      ],
-      "category": "Riesgo_Sistemico",
-      "categories": [
-        "Riesgo_Sistemico"
-      ],
-      "legacy_category": "geopolitica",
-      "ficha_v6": "A6 / B5 / B15",
-      "mmt_lens": "GEOPOLITICAL_RISK",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "18064366242d76569b5b3543e29dd351586ed9315de7ba3d41898d6f3563c152",
-      "sha256": "18064366242d76569b5b3543e29dd351586ed9315de7ba3d41898d6f3563c152",
-      "title": "AI, inflation and interest rate problems hit our 2026 economy",
-      "url": "https://www.abc.net.au/news/2026-12-28/inflation-interest-rates-and-ai-generated-familiar-looking-force/107463410",
-      "source": "ABC Australia",
-      "source_id": "abc-au",
-      "source_type": "agencia",
-      "published_at": "2026-12-27T19:00:19.000Z",
-      "currencies": [
-        "AUD"
-      ],
-      "divisas": [
-        "AUD"
-      ],
-      "category": "Inflacion_Empleo",
-      "categories": [
-        "Inflacion_Empleo"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "C2",
-      "mmt_lens": "INFLATION_PRINT",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
-      "id": "f69132982ffaae26046106f1715efb67e2b1f65b0bbea212dbec7ae0b010f780",
-      "sha256": "f69132982ffaae26046106f1715efb67e2b1f65b0bbea212dbec7ae0b010f780",
-      "title": "Five rate hikes, AI and a fuel supply crisis: the economic year that was",
-      "url": "https://www.abc.net.au/news/2026-12-28/inflation-interest-rates-and-ai-generated-familiar-looking-force/107463410",
-      "source": "ABC Australia",
-      "source_id": "abc-au",
-      "source_type": "agencia",
-      "published_at": "2026-12-27T19:00:19.000Z",
-      "currencies": [
-        "AUD"
-      ],
-      "divisas": [
-        "AUD"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 1,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "4664ac18d1c703d893da9c92bdddd5b57b0cd12a4580eed3de22fceeabe8fa59",
       "sha256": "4664ac18d1c703d893da9c92bdddd5b57b0cd12a4580eed3de22fceeabe8fa59",
       "title": "Quarterly Schedule of Outright Purchases of Japanese Government Bonds (Competitive Auction Method) (January-March 2027)",
@@ -16395,36 +16335,6 @@
       "z": null
     },
     {
-      "id": "80d9a815b9ef82483119f2fff1b069845682bb3064ef2188c0faa54020590222",
-      "sha256": "80d9a815b9ef82483119f2fff1b069845682bb3064ef2188c0faa54020590222",
-      "title": "60 years of the IEOM",
-      "url": "https://www.bis.org/speeches/20261217-60-years-ieom",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-17T00:00:00.000Z",
-      "currencies": [
-        "EUR"
-      ],
-      "divisas": [
-        "EUR"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "USUARIO_MONEDA",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "fa7343fb4d0a2f77c4908669395ecbd4515fae71616de4982f2114f7b28c502f",
       "sha256": "fa7343fb4d0a2f77c4908669395ecbd4515fae71616de4982f2114f7b28c502f",
       "title": "Financial stability in the age of AI",
@@ -16594,6 +16504,36 @@
       "mmt_lens": "REPRICING_MONETARIO",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 3,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "80d9a815b9ef82483119f2fff1b069845682bb3064ef2188c0faa54020590222",
+      "sha256": "80d9a815b9ef82483119f2fff1b069845682bb3064ef2188c0faa54020590222",
+      "title": "60 years of the IEOM",
+      "url": "https://www.bis.org/speeches/20261217-60-years-ieom",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-17T00:00:00.000Z",
+      "currencies": [
+        "EUR"
+      ],
+      "divisas": [
+        "EUR"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "USUARIO_MONEDA",
+      "impact": 2,
       "actual": null,
       "forecast": null,
       "previous": null,
@@ -18909,36 +18849,6 @@
       "z": null
     },
     {
-      "id": "e24ca348008ce69c5ff6a0cfa6bd34018409b4c090b9ef2dc91ca0c674e7eaf5",
-      "sha256": "e24ca348008ce69c5ff6a0cfa6bd34018409b4c090b9ef2dc91ca0c674e7eaf5",
-      "title": "Modernising UK financial markets - from experimentation to adoption",
-      "url": "https://www.bis.org/speeches/20261215-modernising-uk-financial-markets-experimentation-adoption",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-15T00:00:00.000Z",
-      "currencies": [
-        "GBP"
-      ],
-      "divisas": [
-        "GBP"
-      ],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "banco_central",
-      "ficha_v6": "A1 / B2",
-      "mmt_lens": "REPRICING_MONETARIO",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 3,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "a6c944858af268b8b7a2e28dfc10a83d33b2f8f9876f8c0f3a6f6d411cd7a487",
       "sha256": "a6c944858af268b8b7a2e28dfc10a83d33b2f8f9876f8c0f3a6f6d411cd7a487",
       "title": "Address - AfricaNenda Foundation SIIPS 2026 Report launch",
@@ -19288,6 +19198,36 @@
       "mmt_lens": "REPRICING_MONETARIO",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "e24ca348008ce69c5ff6a0cfa6bd34018409b4c090b9ef2dc91ca0c674e7eaf5",
+      "sha256": "e24ca348008ce69c5ff6a0cfa6bd34018409b4c090b9ef2dc91ca0c674e7eaf5",
+      "title": "Modernising UK financial markets - from experimentation to adoption",
+      "url": "https://www.bis.org/speeches/20261215-modernising-uk-financial-markets-experimentation-adoption",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-15T00:00:00.000Z",
+      "currencies": [
+        "GBP"
+      ],
+      "divisas": [
+        "GBP"
+      ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "banco_central",
+      "ficha_v6": "A1 / B2",
+      "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 3,
       "actual": null,
       "forecast": null,
       "previous": null,
@@ -21576,32 +21516,6 @@
       "z": null
     },
     {
-      "id": "fc9d4c05b7ee93794e96f8758c775f007fef71181b72e0a2558ce88a9cf4b19a",
-      "sha256": "fc9d4c05b7ee93794e96f8758c775f007fef71181b72e0a2558ce88a9cf4b19a",
-      "title": "Advancing intelligent economies through AI, digital transformation, and sustainable innovation",
-      "url": "https://www.bis.org/speeches/20261210-advancing-intelligent-economies-through-ai-digital-transformation-and-sustainable-innovation",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-10T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "97bef75751f0156dc1308a9d97cf44f3a7ac5700a2384bc573a1a9be0a336e65",
       "sha256": "97bef75751f0156dc1308a9d97cf44f3a7ac5700a2384bc573a1a9be0a336e65",
       "title": "Paving the way for Sri Lanka’s knowledge economy",
@@ -21961,6 +21875,32 @@
       "legacy_category": "otro",
       "ficha_v6": "A1 / B2",
       "mmt_lens": "REPRICING_MONETARIO",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "fc9d4c05b7ee93794e96f8758c775f007fef71181b72e0a2558ce88a9cf4b19a",
+      "sha256": "fc9d4c05b7ee93794e96f8758c775f007fef71181b72e0a2558ce88a9cf4b19a",
+      "title": "Advancing intelligent economies through AI, digital transformation, and sustainable innovation",
+      "url": "https://www.bis.org/speeches/20261210-advancing-intelligent-economies-through-ai-digital-transformation-and-sustainable-innovation",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-10T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
       "sovereignty_mmt": "SOBERANO_EMISOR",
       "impact": 2,
       "actual": null,
@@ -23282,32 +23222,6 @@
       "z": null
     },
     {
-      "id": "be7253a6a755c816780997a796fd6773a215cb21a411d8a2707150808020a8cb",
-      "sha256": "be7253a6a755c816780997a796fd6773a215cb21a411d8a2707150808020a8cb",
-      "title": "Climate and the cost of inaction",
-      "url": "https://www.bis.org/speeches/20261208-climate-and-cost-inaction",
-      "source": "BIS",
-      "source_id": "bis-speeches",
-      "source_type": "oficial",
-      "published_at": "2026-12-08T00:00:00.000Z",
-      "currencies": [],
-      "divisas": [],
-      "category": "BC",
-      "categories": [
-        "BC"
-      ],
-      "legacy_category": "otro",
-      "ficha_v6": null,
-      "mmt_lens": "CONTEXTO_GENERAL",
-      "sovereignty_mmt": "SOBERANO_EMISOR",
-      "impact": 2,
-      "actual": null,
-      "forecast": null,
-      "previous": null,
-      "calendar_title": null,
-      "z": null
-    },
-    {
       "id": "8c9dcb431b5ac5df110a288a99faa78a860a2b28b50a431b8df8fafbab962175",
       "sha256": "8c9dcb431b5ac5df110a288a99faa78a860a2b28b50a431b8df8fafbab962175",
       "title": "Expanding opportunity through Islamic finance",
@@ -23348,6 +23262,32 @@
       "divisas": [
         "CHF"
       ],
+      "category": "BC",
+      "categories": [
+        "BC"
+      ],
+      "legacy_category": "otro",
+      "ficha_v6": null,
+      "mmt_lens": "CONTEXTO_GENERAL",
+      "sovereignty_mmt": "SOBERANO_EMISOR",
+      "impact": 2,
+      "actual": null,
+      "forecast": null,
+      "previous": null,
+      "calendar_title": null,
+      "z": null
+    },
+    {
+      "id": "be7253a6a755c816780997a796fd6773a215cb21a411d8a2707150808020a8cb",
+      "sha256": "be7253a6a755c816780997a796fd6773a215cb21a411d8a2707150808020a8cb",
+      "title": "Climate and the cost of inaction",
+      "url": "https://www.bis.org/speeches/20261208-climate-and-cost-inaction",
+      "source": "BIS",
+      "source_id": "bis-speeches",
+      "source_type": "oficial",
+      "published_at": "2026-12-08T00:00:00.000Z",
+      "currencies": [],
+      "divisas": [],
       "category": "BC",
       "categories": [
         "BC"
@@ -29700,10 +29640,10 @@
       "z": null
     },
     {
-      "id": "fdae9631f1ed4ad74d57e128c133e01695168380dd800cfe76e786a9f025f7c0",
-      "sha256": "fdae9631f1ed4ad74d57e128c133e01695168380dd800cfe76e786a9f025f7c0",
-      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
+      "id": "c92c3a5b73348996a8612a3384610c86d915608a8e25a75de53dba3119652fb3",
+      "sha256": "c92c3a5b73348996a8612a3384610c86d915608a8e25a75de53dba3119652fb3",
+      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
       "source": "Fed",
       "source_id": "fed",
       "source_type": "oficial",
@@ -29730,10 +29670,10 @@
       "z": null
     },
     {
-      "id": "c92c3a5b73348996a8612a3384610c86d915608a8e25a75de53dba3119652fb3",
-      "sha256": "c92c3a5b73348996a8612a3384610c86d915608a8e25a75de53dba3119652fb3",
-      "title": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
+      "id": "fdae9631f1ed4ad74d57e128c133e01695168380dd800cfe76e786a9f025f7c0",
+      "sha256": "fdae9631f1ed4ad74d57e128c133e01695168380dd800cfe76e786a9f025f7c0",
+      "title": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
       "source": "Fed",
       "source_id": "fed",
       "source_type": "oficial",
